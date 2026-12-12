@@ -1,0 +1,22 @@
+{
+  "asOf": "2026-12-12",
+  "component": "F07 Python/C# public check for at most three represented plaintexts",
+  "status": "host implementation and fixture checks complete; F07-B1/B2/C1/C2 remain open",
+  "algorithm": "After each accepted interval refinement, count represented integers. If at most three remain, compare their public RSA encryptions with the blinded ciphertext, unblind the matching integer and re-encrypt it against the original ciphertext. This adds no private-oracle query.",
+  "relatedLeanProof": "Cryptopals.PaddingPublicEarlyController47.run_public_powers_le_three",
+  "sourceGitBlobSha256": {
+    "Python/Set6/bleichenbacher.py": "2f6be694f658b6ed69a52d0a7f51b060f6a3efe59f06b8275d1da1584429c87e",
+    "CSharp/Set6/Bleichenbacher.cs": "366f96bbdac2854dd95e44df11fd9c1356be6a69d793a213555c71b1d82bb480",
+    "CSharp/Set6/Solution6_48.cs": "52dd516606837a9e69d2ded50d5b0f57f14faafc86fd82ae7ce09f9216ea3160",
+    "tests/test_set6.py": "daf9a65132f6b6abaa138c06a2ced40482d8cb9374ca282416a741fa4adb3669"
+  },
+  "checks": [
+    "python -m pytest -q -p no:cacheprovider tests/test_set6.py::test_complete_case_exercises_blinding_and_multiple_intervals: 1 passed; Python reference/manual Challenge 47 and 48 agree",
+    "dotnet build CSharp --no-restore -c Release: succeeded with zero warnings and errors",
+    "Release C# --set 6 6.47: passed; 81474 oracle queries and two maximum intervals",
+    "Release C# --set 6 6.48: passed; reference/manual agreement, 124069 oracle queries, three maximum intervals and blinding factor three",
+    "python scripts/check_live_closure_ledger.py: 64 scoped accepted, two open, nine gates and 11 work units"
+  ],
+  "oldTrace": "The original Challenge 48 fixture trace certificate has 124074 queries and remains evidence for that original controller. It is not an exact trace certificate for the optimized host.",
+  "limitation": "No practical whole-route work bound or <=2^-128 wrong-or-missing theorem is established for admitted states with more than three candidates. The new host branch alone does not close either challenge result."
+}

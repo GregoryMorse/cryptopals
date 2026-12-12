@@ -136,11 +136,26 @@ public static class Bleichenbacher
             trace?.Rounds.Add(new(multiplier, before, intervals.ToArray(), queries));
             if (intervals.Length == 0) throw new ArgumentException("A conforming response eliminated every interval.");
             maximumIntervals = Math.Max(maximumIntervals, intervals.Length);
-            if (intervals.Length == 1 && intervals[0].Lower == intervals[0].Upper)
+            // Resolve up to three remaining representatives with public RSA
+            // arithmetic, without another query to the private-key service.
+            BigInteger remaining = 0;
+            foreach (var interval in intervals)
             {
-                BigInteger unblinded = intervals[0].Lower * Arithmetic.InvMod(s0, n) % n;
-                if (publicKey.EncryptInt(unblinded) != ciphertext) throw new ArgumentException("Recovered representative does not re-encrypt correctly.");
-                return new(unblinded, queries, rounds, maximumIntervals, s0);
+                remaining += interval.Upper - interval.Lower + 1;
+                if (remaining > 3) break;
+            }
+            if (remaining <= 3)
+            {
+                foreach (var interval in intervals)
+                    for (BigInteger candidate = interval.Lower; candidate <= interval.Upper; candidate++)
+                    {
+                        if (publicKey.EncryptInt(candidate) != blinded) continue;
+                        BigInteger unblinded = candidate * Arithmetic.InvMod(s0, n) % n;
+                        if (publicKey.EncryptInt(unblinded) != ciphertext)
+                            throw new ArgumentException("Recovered representative does not re-encrypt correctly.");
+                        return new(unblinded, queries, rounds, maximumIntervals, s0);
+                    }
+                throw new ArgumentException("No represented plaintext re-encrypts to the ciphertext.");
             }
             if (intervals.Length > 1)
             {

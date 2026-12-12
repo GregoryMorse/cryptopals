@@ -215,15 +215,25 @@ def recover_plaintext(
         if not intervals:
             raise ValueError("A conforming response eliminated every interval")
         maximum_intervals = max(maximum_intervals, len(intervals))
-        if len(intervals) == 1 and intervals[0][0] == intervals[0][1]:
-            unblinded = intervals[0][0] * invmod(blinding_factor, modulus) % modulus
-            if public.encrypt_int(unblinded) != ciphertext:
-                raise ValueError(
-                    "Recovered representative does not re-encrypt correctly"
-                )
-            return BleichenbacherResult(
-                unblinded, queries, rounds, maximum_intervals, blinding_factor
-            )
+        # A tiny remaining population can be checked against the public RSA
+        # ciphertext without spending another oracle query. This also handles
+        # several singleton intervals that the usual readout would keep searching.
+        if sum(upper - lower + 1 for lower, upper in intervals) <= 3:
+            for lower, upper in intervals:
+                for candidate in range(lower, upper + 1):
+                    if modexp(candidate, public.exponent, modulus) != blinded:
+                        continue
+                    unblinded = (
+                        candidate * invmod(blinding_factor, modulus) % modulus
+                    )
+                    if modexp(unblinded, public.exponent, modulus) != ciphertext:
+                        raise ValueError(
+                            "Recovered representative does not re-encrypt correctly"
+                        )
+                    return BleichenbacherResult(
+                        unblinded, queries, rounds, maximum_intervals, blinding_factor
+                    )
+            raise ValueError("No represented plaintext re-encrypts to the ciphertext")
 
         if len(intervals) > 1:
             multiplier = _search(public, blinded, ask, multiplier + 1, phase="multiple", trace=trace)

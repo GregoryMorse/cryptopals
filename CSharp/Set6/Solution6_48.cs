@@ -49,6 +49,6 @@ public static class Solution6_48
         return result.Message.SequenceEqual(Message) && result.Message.SequenceEqual(manual.Message)
             && result.Queries == manual.Queries && result.MaximumIntervals == manual.MaximumIntervals
             && result.BlindingFactor == manual.BlindingFactor
-            && result.Queries == 124074 && result.MaximumIntervals == 3 && result.BlindingFactor == 3;
+            && result.Queries == 124069 && result.MaximumIntervals == 3 && result.BlindingFactor == 3;
     }
 }

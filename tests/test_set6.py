@@ -438,7 +438,7 @@ def test_interval_union_merges_only_overlap_or_adjacency():
 def test_complete_case_exercises_blinding_and_multiple_intervals():
     message, queries, intervals, factor = complete.solve()
     assert message == complete.MESSAGE
-    assert queries == 124074 and intervals == 3 and factor == 3
+    assert queries == 124069 and intervals == 3 and factor == 3
     assert complete.solve_manual() == (message, queries, intervals, factor)
     assert simple.solve() == simple.solve_manual() == (simple.MESSAGE, 81474, 2)
 

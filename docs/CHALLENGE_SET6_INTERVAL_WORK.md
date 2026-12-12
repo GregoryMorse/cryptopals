@@ -24,8 +24,11 @@ result, finite cap and full failure event is proved.
 The existing `PaddingOracleSourceTrace` proves exact source-step semantics,
 candidate preservation and query accounting **given a finite completed
 execution**. `PaddingOracleRsa47.fixture_attack_completes` certifies 81474
-queries; the corresponding certified 48 fixture uses 124074 queries. Those
-certificates are reusable exact inputs, not a general completion theorem.
+queries; the corresponding original 48 trace certificate uses 124074 queries.
+The Python/C# public check of at most three remaining candidates now returns
+the same 48 plaintext after 124069 oracle queries. The older trace certificate
+remains evidence for its original controller, not an exact trace of this host
+optimization. Neither fixture certificate is a general completion theorem.
 
 The paper-scope receipt explicitly records that the paper's query analysis
 is heuristic. In particular, no theorem currently gives completion within
