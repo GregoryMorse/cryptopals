@@ -107,4 +107,48 @@ theorem concrete_observed_transcript_cross_count
     (observed_sequence_requested_full (finiteNext world full) []
       source.1 requests)
 
+theorem concrete_terminal_transcript_cross_count
+    (world : World) (full : List Bool)
+    (fallback : Nat → RawTable) (values : List RawTable)
+    (within : values.length ≤ requests)
+    (fullVisit : (requestedSlots (finiteNext world full) [] values).length =
+      values.length) :
+    Fintype.card (Fin requests → RawTable) *
+        Fintype.card {source : List.Vector RawTable requests //
+          observedFromSequence (finiteNext world full) [] requests
+            source.1 = values} =
+      Fintype.card (List.Vector RawTable requests) *
+        Fintype.card {source : Fin requests → RawTable //
+          observedFromOracle (finiteNext world full) source []
+            requests = values} := by
+  classical
+  obtain ⟨expected, expectedValues⟩ :=
+    full_values_have_indexed_assignment world full fallback values fullVisit
+  exact sequential_indexed_terminal_cross_count
+    (finiteNext world full) [] values requests within fullVisit
+    (finite_requested_slots_nodup world full [] values)
+    expected expectedValues
+
+theorem concrete_observed_terminal_cross_count
+    (world : World) (full : List Bool)
+    (fallback : Nat → RawTable)
+    (source : List.Vector RawTable requests) :
+    let values := observedFromSequence (finiteNext world full) [] requests
+      source.1
+    Fintype.card (Fin requests → RawTable) *
+        Fintype.card {other : List.Vector RawTable requests //
+          observedFromSequence (finiteNext world full) [] requests
+            other.1 = values} =
+      Fintype.card (List.Vector RawTable requests) *
+        Fintype.card {other : Fin requests → RawTable //
+          observedFromOracle (finiteNext world full) other []
+            requests = values} := by
+  classical
+  let values := observedFromSequence (finiteNext world full) [] requests
+    source.1
+  exact concrete_terminal_transcript_cross_count world full fallback values
+    (observed_sequence_length_le (finiteNext world full) [] source.1 requests)
+    (observed_sequence_requested_full (finiteNext world full) []
+      source.1 requests)
+
 end Cryptopals.Fault66SequentialTranscriptLaw

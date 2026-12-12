@@ -88,10 +88,11 @@ fixture run would not establish its `2^-128` guarantee.
    distinct adaptive slots and identifies its early-stop result and counters
    with both literal hosts. A [finite transcript law](benchmarks/fault66-sequential-transcript-law-proofs.json)
    now gives exact equal source proportions for every full request-ordered
-   table prefix and the same prefix at the concrete distinct indexed slots.
-   Whole terminal-event aggregation, including early stops and sampler abort,
-   is still required before transferring the `2^-128` result. The overlapping
-   lookahead tables cannot be taken as independent.
+   table prefix and every full terminal transcript, including an early
+   controller stop, at the concrete distinct indexed slots. Aggregating the
+   terminal fibers into the concrete final bad-result event and charging the
+   first sampler abort are still required before transferring the `2^-128`
+   result. The overlapping lookahead tables cannot be taken as independent.
 
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,
