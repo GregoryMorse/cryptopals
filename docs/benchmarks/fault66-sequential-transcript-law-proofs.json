@@ -2,7 +2,7 @@
   "passed": true,
   "asOf": "2026-12-12",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
-  "scope": "Finite adaptive prefix and full terminal-transcript proportion equality for request-ordered uniform table vectors and the concrete Challenge 66 distinct indexed table controller",
+  "scope": "Exact finite terminal-transcript cross-count for every value under request-ordered uniform table vectors and the concrete Challenge 66 distinct indexed table controller",
   "theoremNames": [
     "Cryptopals.FiniteSequentialAdaptiveLaw.observed_sequence_length_le",
     "Cryptopals.FiniteSequentialAdaptiveLaw.observed_sequence_requested_full",
@@ -18,7 +18,10 @@
     "Cryptopals.FiniteSequentialAdaptiveLaw.observed_oracle_terminal_iff_prefix",
     "Cryptopals.FiniteSequentialAdaptiveLaw.sequential_indexed_terminal_cross_count",
     "Cryptopals.Fault66SequentialTranscriptLaw.concrete_terminal_transcript_cross_count",
-    "Cryptopals.Fault66SequentialTranscriptLaw.concrete_observed_terminal_cross_count"
+    "Cryptopals.Fault66SequentialTranscriptLaw.concrete_observed_terminal_cross_count",
+    "Cryptopals.FiniteSequentialAdaptiveLaw.observed_oracle_requested_full",
+    "Cryptopals.FiniteSequentialAdaptiveLaw.sequential_indexed_terminal_cross_count_all_values",
+    "Cryptopals.Fault66SequentialTranscriptLaw.concrete_terminal_cross_count_all_values"
   ],
   "allowedAxioms": [
     "propext",
@@ -29,19 +32,20 @@
   "leanMemoryOptionMiB": 2048,
   "measuredPhysicalPeakMiB": null,
   "sourceSha256": {
-    "lean/FiniteSequentialAdaptiveLaw.lean": "ef2fe526233365f9d3634ad6a310f47de00f02d4f5a346ad11dae1f7a03b1665",
-    "lean/Fault66SequentialTranscriptLaw.lean": "99a6fe631d89cf810be0741d49a961d434dedd92776377c0eb10eedeaa0124f7",
-    "lean/AuditFault66SequentialTranscriptLaw.lean": "edbdec6b1bb18935c6b06fafc53858c676db3c98f2ed218831364fd89af56a99",
+    "lean/FiniteSequentialAdaptiveLaw.lean": "bbbc3963877605a3a114a2f84b8bb2e8aaf532e2e86506d473d9a5c8ba638e9d",
+    "lean/Fault66SequentialTranscriptLaw.lean": "ebded26c72668705e51b954ae14d1d1f1f810ff7680bbdfda070414568586b47",
+    "lean/AuditFault66SequentialTranscriptLaw.lean": "c584363a70468a4ceed9af1870dd3c7eb5714feb2cbc279cee0c72ceef800821",
     "lean/lakefile.toml": "b4c60be0a2ddfd54ac67d5ded17a87e9397bc8a78aae526ad3ea69d84a20431d"
   },
   "proved": [
     "An observed full sequential-controller transcript is exactly a fixed prefix of the request-ordered source vector; its exact finite source fiber has size card(table)^(requests minus visited length).",
     "For any full transcript with distinct indexed visits, the sequential-vector event and indexed-oracle event have equal event-to-source cardinal ratios, expressed without division as an exact cross-count.",
     "The concrete Challenge 66 finite next-slot controller has an indexed assignment for every full table transcript, and every observed request-ordered transcript satisfies the exact cross-count.",
-    "Every full terminal transcript, including an early controller stop, has the same exact finite source proportion under the request-ordered vector and the concrete indexed oracle; a stopped transcript cannot be mistaken for an unfinished prefix."
+    "Every full terminal transcript, including an early controller stop, has the same exact finite source proportion under the request-ordered vector and the concrete indexed oracle; a stopped transcript cannot be mistaken for an unfinished prefix.",
+    "The concrete terminal-transcript cross-count holds for every possible list of table values, including impossible or overlength transcripts as zero fibers. The generic proof keeps the enormous Challenge 66 source cardinal symbolic and compiles under Lean -M 2048."
   ],
   "notProvedByThisReceipt": [
-    "Aggregation of terminal transcript fibers into the concrete final bad-result event, including source-shaped sampler-abort transfer, or the direct actual-result 2^-128 theorem.",
+    "A Lean theorem transferring an arbitrary final bad-event measure through this all-values fiber equality, and the source-shaped first sampler-abort/actual-result 2^-128 join.",
     "Literal Python/C# 125-bit result/counter correspondence, OS source law, fixed SHA-256 ideal-function law, or Challenge 66 acceptance."
   ],
   "challenge66Accepted": false,

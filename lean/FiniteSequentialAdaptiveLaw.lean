@@ -56,6 +56,21 @@ theorem observed_sequence_requested_full {Index α : Type*}
               simpa [observedFromSequence, requestedSlots, chosen] using
                 congrArg Nat.succ (ih (history ++ [value]) rest)
 
+theorem observed_oracle_requested_full {Index α : Type*}
+    (next : List α → Option Index) (oracle : Index → α)
+    (history : List α) (fuel : Nat) :
+    (requestedSlots next history
+      (observedFromOracle next oracle history fuel)).length =
+        (observedFromOracle next oracle history fuel).length := by
+  induction fuel generalizing history with
+  | zero => simp [observedFromOracle, requestedSlots]
+  | succ previous ih =>
+      cases chosen : next history with
+      | none => simp [observedFromOracle, requestedSlots, chosen]
+      | some slot =>
+          simpa [observedFromOracle, requestedSlots, chosen] using
+            congrArg Nat.succ (ih (history ++ [oracle slot]))
+
 theorem observed_sequence_exact_iff_prefix {Index α : Type*}
     (next : List α → Option Index) (history values source : List α)
     (full : (requestedSlots next history values).length = values.length) :
@@ -342,5 +357,60 @@ theorem sequential_indexed_terminal_cross_count {Index α : Type*}
         ((observed_oracle_terminal_iff_prefix next source.1 history
           values n within full).mp source.2).2⟩
     simp
+
+theorem sequential_indexed_terminal_cross_count_all_values
+    {Index α : Type*}
+    [Fintype Index] [DecidableEq Index]
+    [Fintype α] [DecidableEq α]
+    (next : List α → Option Index) (history : List α) (n : Nat)
+    (distinct : ∀ values : List α,
+      (requestedSlots next history values).Nodup)
+    (assignment : ∀ values : List α,
+      (requestedSlots next history values).length = values.length →
+        ∃ expected : Index → α,
+          (requestedSlots next history values).map expected = values)
+    (values : List α) :
+    Fintype.card (Index → α) *
+        Fintype.card {source : List.Vector α n //
+          observedFromSequence next history n source.1 = values} =
+      Fintype.card (List.Vector α n) *
+        Fintype.card {source : Index → α //
+          observedFromOracle next source history n = values} := by
+  classical
+  by_cases within : values.length ≤ n
+  · by_cases full : (requestedSlots next history values).length =
+        values.length
+    · obtain ⟨expected, expectedValues⟩ := assignment values full
+      exact sequential_indexed_terminal_cross_count next history values n
+        within full (distinct values) expected expectedValues
+    · have seqEmpty : IsEmpty {source : List.Vector α n //
+          observedFromSequence next history n source.1 = values} :=
+        ⟨fun source => by
+          have reached := observed_sequence_requested_full next history
+            source.1.1 n
+          rw [source.2] at reached
+          exact full reached⟩
+      have oracleEmpty : IsEmpty {source : Index → α //
+          observedFromOracle next source history n = values} :=
+        ⟨fun source => by
+          have reached := observed_oracle_requested_full next source.1
+            history n
+          rw [source.2] at reached
+          exact full reached⟩
+      simp only [Fintype.card_eq_zero, mul_zero]
+  · have seqEmpty : IsEmpty {source : List.Vector α n //
+        observedFromSequence next history n source.1 = values} :=
+      ⟨fun source => by
+        have reached := observed_sequence_length_le next history
+          source.1.1 n
+        rw [source.2] at reached
+        exact within reached⟩
+    have oracleEmpty : IsEmpty {source : Index → α //
+        observedFromOracle next source history n = values} :=
+      ⟨fun source => by
+        have reached := observed_length_le next source.1 history n
+        rw [source.2] at reached
+        exact within reached⟩
+    simp only [Fintype.card_eq_zero, mul_zero]
 
 end Cryptopals.FiniteSequentialAdaptiveLaw

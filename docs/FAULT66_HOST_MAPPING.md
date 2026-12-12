@@ -87,12 +87,13 @@ fixture run would not establish its `2^-128` guarantee.
    remaining join assigns this table vector to the causal controller's
    distinct adaptive slots and identifies its early-stop result and counters
    with both literal hosts. A [finite transcript law](benchmarks/fault66-sequential-transcript-law-proofs.json)
-   now gives exact equal source proportions for every full request-ordered
-   table prefix and every full terminal transcript, including an early
-   controller stop, at the concrete distinct indexed slots. Aggregating the
-   terminal fibers into the concrete final bad-result event and charging the
-   first sampler abort are still required before transferring the `2^-128`
-   result. The overlapping lookahead tables cannot be taken as independent.
+   now gives exact equal source proportions for **every** terminal table
+   transcript at the concrete distinct indexed slots. Impossible and
+   overlength transcripts have zero mass on both sides; early controller
+   stops are included. A Lean final bad-event measure transfer, first sampler
+   abort charging and both literal host joins are still required before
+   applying the `2^-128` result. The overlapping lookahead tables cannot be
+   taken as independent.
 
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,

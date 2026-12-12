@@ -151,4 +151,23 @@ theorem concrete_observed_terminal_cross_count
     (observed_sequence_requested_full (finiteNext world full) []
       source.1 requests)
 
+theorem concrete_terminal_cross_count_all_values
+    (world : World) (full : List Bool)
+    (fallback : Nat → RawTable) (values : List RawTable) :
+    Fintype.card (Fin requests → RawTable) *
+        Fintype.card {source : List.Vector RawTable requests //
+          observedFromSequence (finiteNext world full) [] requests
+            source.1 = values} =
+      Fintype.card (List.Vector RawTable requests) *
+        Fintype.card {source : Fin requests → RawTable //
+          observedFromOracle (finiteNext world full) source []
+            requests = values} := by
+  classical
+  exact sequential_indexed_terminal_cross_count_all_values
+    (finiteNext world full) [] requests
+    (finite_requested_slots_nodup world full [])
+    (fun values fullVisit =>
+      full_values_have_indexed_assignment world full fallback values fullVisit)
+    values
+
 end Cryptopals.Fault66SequentialTranscriptLaw
