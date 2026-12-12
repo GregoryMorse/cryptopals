@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-12",
-  "proofEvidenceCutoffCommit": "2fcdd4a37edb4a5051363b7c4a6db05e2011fe5e",
-  "proofEvidenceCutoffMeaning": "The committed proof sources through this revision include the Challenge 66 scalar-domain result, both F07 budget obstructions and all earlier accepted components. Exact-name audits use prebuilt dependencies. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
+  "proofEvidenceCutoffCommit": "2840b741ec27660c9b53b581f32cf529731f12ba",
+  "proofEvidenceCutoffMeaning": "The committed proof sources include the cumulative SEA counter bound, the Challenge 66 scalar-domain result, both F07 budget obstructions and all earlier accepted components. Exact-name audits use prebuilt dependencies. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
   "authority": "docs/CURRENT_STATUS.md",
   "accountingCheck": "python scripts/check_live_closure_ledger.py",
   "status": "partial",
@@ -234,7 +234,7 @@
       ],
       "status": "open",
       "dependsOn": [],
-      "exit": "Paired original-entry cost and same-source finite failure/work theorems pass under explicit premises. Primary-paper fast-case attribution and fresh Python/C# edge-route parity are recorded. Current source mapping pins admission order, native counter scopes, C# limits and physical-source assumptions. Complete the deduplicated final-build forecast and frozen-source reconciliation.",
+      "exit": "The paired original-entry cost, same-source failure/work and cumulative matching counter bounds pass on stated domains. Edge-route parity and primary-paper fast-case attribution are recorded. Reconcile all supported entries, native accounting and physical-source premises against frozen sources and finish the deduplicated build forecast.",
       "sourceMap": "docs/CURVE_COUNTER_SOURCE_MAPPING.md"
     },
     {
@@ -293,7 +293,7 @@
     }
   ],
   "exactRemainingWorkUnitCount": 11,
-  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 108 checked component receipts below are evidence for these decisions. Some disprove a proposed bound.",
+  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 109 checked component receipts below are evidence for these decisions. Some disprove a proposed bound.",
   "conditionalResult56": {
     "status": "accepted-under-H_RC4",
     "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law",
@@ -357,7 +357,7 @@
       "step": 4,
       "gate": "F23",
       "dependsOn": [],
-      "nextEvidence": "Finish supported A6e.2 domain and edge joins against the checked paired work/failure theorems; audit physical source, native counters and build forecast. Primary-paper fast-case attribution is recorded separately.",
+      "nextEvidence": "Recheck the A6e.2 supported domains, edges, source assumptions and native counters against frozen inputs. The cumulative matching counter fits signed 64 bits. Deduplicate release build estimates across the full import closure.",
       "status": "open"
     },
     {
@@ -735,7 +735,7 @@
         59
       ],
       "receipt": "docs/benchmarks/curve-native-matching-counter59-proofs.json",
-      "claim": "Three exact-name Lean checks at -M 2048 bound one C# two-list matching call plus its following point-filter charges below Int64.MaxValue on the supported field-width and budget domain. The host accumulates matching_work over repeated Resolve calls; whole-run counter capacity and equality to complete Lean work/retention remain open."
+      "claim": "Three exact-name Lean checks at -M 2048 bound one C# two-list matching call plus its following point-filter charges below Int64.MaxValue on the supported field-width and budget domain. The cumulative proof has a separate receipt. The diagnostic counter excludes preparation, other arithmetic and retention."
     },
     {
       "id": "F07-four-candidate-local-window-gap",
@@ -1283,6 +1283,12 @@
       "challenges": [66],
       "receipt": "docs/benchmarks/fault66-scalar-domain-proofs.json",
       "claim": "The numeric-domain theorem derives the bit suffix and instantiates the public point and probability space. The mass-one and host corollaries use the same finite ideal model as the accepted result."
+    },
+    {
+      "id": "F23-SEA-cumulative-counter59",
+      "challenges": [59],
+      "receipt": "docs/benchmarks/sea-cumulative-matching59-proofs.json",
+      "claim": "The generated collection and refinement passes on an admitted prime-field configuration with supported width and budget have cumulative matching work at most 64 times point count times limit. All nonnegative prefixes fit Int64. Verified mode charges zero. The 21 exact-name checks and paired host tests cover this component only."
     }
   ],
   "openAcceptanceGates": [
@@ -1312,7 +1318,7 @@
       "challenges": [
         59
       ],
-      "exit": "Complete supported A6e.2 domain and edge joins using the checked paired original-entry cost and same-source finite failure/work bounds; reconcile physical-source/native-counter mapping and deduplicated build forecast. The primary-paper exponent and fast-case scope distinction is recorded."
+      "exit": "Complete A6e.2 supported domain and edge reconciliation under the paired original-entry cost and same-source finite failure/work bounds. Freeze the reviewed source mapping and deduplicate the build forecast. The generated cumulative counter bound and primary-paper scope distinction are recorded."
     },
     {
       "id": "F24",

@@ -24,13 +24,36 @@ fresh [paired host checks](benchmarks/schoof-host-routes.json) and
 reported route metadata on selected curves; they do not prove an equality for
 every admitted host execution.
 
-The [native counter capacity proof](benchmarks/curve-native-matching-counter59-proofs.json)
-checks that **one** C# `TwoListMatches` call plus its following point-filter loop
-fits `long` under the admitted `bits <= 33550335` and `budget <= Int32.MaxValue`
-limits. Its candidate-count charges are each `int`-sized and there are at most
-`bits` attempted points. `Count` can call `Resolve` repeatedly and adds each
-call's work to the same diagnostic field. A whole-run overflow bound for that
-accumulation is still open; the one-call theorem does not establish it.
+### Cumulative matching work
+
+The [one-call bound](benchmarks/curve-native-matching-counter59-proofs.json)
+covers one two-list match and its later point filters. The
+[whole-run proof](benchmarks/sea-cumulative-matching59-proofs.json) covers all
+generated calls on an admitted prime-field configuration under the shared
+width and budget limits. Write P for the number of prepared points and Q for
+the matching limit. Each call costs at most P Q in this diagnostic.
+
+1. Collection stops at the first sufficient modulus. All earlier prefixes cost
+   zero, leaving at most one charge of P Q.
+2. During refinement let V be the product of candidate counts. Singleton
+   factors leave V unchanged. A positive charge requires the partition check
+   L + 2R <= Q, with V = L R. Hence V < 2^62 for Q <= 2^31 - 1.
+3. Replacing an ambiguous slot by a singleton at least halves the product.
+   The capped bit length min(bitLength(V), 63) pays for all charged refinement
+   steps including an unsuccessful last attempt. Earlier steps with an oversized
+   product incur no matching charge.
+4. The refinement report already includes collection. The final certified pass
+   adds zero. Thus total matching work is at most 64 P Q. With P <= 33,550,335
+   the maximum from these bounds is 4,611,122,928,887,791,680, below 2^63.
+   Every prefix of nonnegative increments fits as well. Verified mode charges zero.
+
+Run `python scripts/check_sea_matching_capacity.py` to compare 144 C# and 288
+Python cases. On the curve y^2 = x^3 + x + 1 over F_97, budget eight permits
+eight charges on the first attempt and five more after one refinement. Both
+hosts report 13 and the independently enumerated order 97. This example tests
+accumulation beyond a single call's budget. The general proof applies to the
+source-shaped Lean controller. Runtime semantics and full cost accounting
+remain separate checks.
 
 The prime-field mathematical theorem applies after a genuine prime premise.
 For `field >= 2^64`, its finite failure law assumes uniform independent raw
