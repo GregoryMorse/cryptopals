@@ -16,8 +16,11 @@ bound for states representing more than three candidates remains open.
 | Output and challenge checks | Both challenge modules compare the manual and reference routes and verify the decoded message and counters. | `PaddingOracleRsa47.fixture_attack_completes`, `PaddingOracleEarlyFixture48.early_unblinds_to_plaintext`, and general soundness theorems. | Give 47 and 48 separate receipts for the final native mapping. Soundness of a returned value does not bound no-result probability or all resource use. |
 
 The Python and C# code agree on the relevant branch order and arithmetic in
-this review. Their executable paired fixture evidence is
-[`padding-public-early-host-alignment.json`](benchmarks/padding-public-early-host-alignment.json).
+this review. Their [complete four-route fixture transcript check](benchmarks/padding-public-transcript-current-hosts.json)
+independently verifies search bands, quotient gaps, interval states, the first
+public terminal state and counters on both current challenge fixtures. The
+[earlier host receipt](benchmarks/padding-public-early-host-alignment.json)
+records the initial 48 early-stop alignment.
 The precise gap for F07-B1/B2 is a **practical, same-route** query, bit-work
 and retained-state cap plus a whole wrong-or-missing probability bound from
 every admitted state with more than three candidates. The existing finite

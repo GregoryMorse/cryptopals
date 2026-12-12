@@ -28,13 +28,15 @@ The [machine ledger](LIVE_CLOSURE_LEDGER.json) is the authoritative count mirror
 
 **F07 no-result accounting:** The [new exact-name Lean proof](benchmarks/padding-public-early-exhaustion47-proofs.json) shows that the honest reachable early public controller cannot return no result before consuming all supplied query fuel. This identifies the remaining no-result event as budget exhaustion; its probability and a practical whole-route bit-work/state cap are still open.
 
+**F07 current host transcript check:** The [paired transcript receipt](benchmarks/padding-public-transcript-current-hosts.json) compares complete Python and C# manual/reference fixture traces for both challenges. An independent verifier checks every search band, quotient gap, interval update, first public terminal state, unblinding and counter. Challenge 47 finishes with one candidate after 81,474 oracle calls; Challenge 48 finishes with three after 124,069 calls. This improves F07-C1 fixture evidence, but arbitrary admitted-input correspondence and the F07-B probability/resource bound remain open.
+
 ### Work units inside the open gates
 
 | Unit | Required exit |
 | --- | --- |
 | **F07-B1** | Choose one computable practical public-input 47-48 controller; prove total query, bit-operation and retained-state caps including fallback and exhaustion. The [known two-candidate plateau](benchmarks/padding-early-plateau-discharge47-proofs.json) is bypassed by the early public check with zero further oracle calls; a practical cap from all admitted states with more than three candidates is still missing. The exhaustive fallback remains impractical. |
 | **F07-B2** | Prove that same route's complete wrong-or-no-result event `<= 2^-128` on its exact admitted input/source domain. |
-| **F07-C1** | Map both Python/C# manual routes' inputs, service replies, arithmetic, interval/factor/nonunit branches, termination and counters to the final Lean controller. The [source review](PADDING_47_48_SOURCE_MAP.md) pins current bytes and branch obligations; it is not the final correspondence proof. |
+| **F07-C1** | Map both Python/C# manual routes' inputs, service replies, arithmetic, interval/factor/nonunit branches, termination and counters to the final Lean controller. The [source review](PADDING_47_48_SOURCE_MAP.md) and [full fixture transcript comparison](benchmarks/padding-public-transcript-current-hosts.json) pin current bytes and trace behavior; they are not the final arbitrary-input correspondence proof. |
 | **F07-C2** | Pass paired checks and publish *separate* exact-name, allowed-axiom and source receipts for 47 and 48. |
 | **F22** | Audit primary Naito English/ICISC and P18 editions, Wang/Naito `P20-T1`-`P20-T4`, challenge-text/errata matches, and all 43 papers/256 clauses against actual theorem scope. Mark unsupported claims unverified. |
 | **F23** | Complete A6e.2: the [primary-paper scope comparison](CURVE_COUNTER_COMPLEXITY_WORK.md#primary-paper-boundary-for-a6e2) separates the papers' fast-case claims from the checked original-route `O(n^58)` and joint failure theorem. [Fresh paired edge checks](CURVE_COUNTER_COMPLEXITY_WORK.md#primary-paper-boundary-for-a6e2) pass; source-level edge/counter correspondence, host entropy and the deduplicated build forecast remain. |

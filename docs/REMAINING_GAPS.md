@@ -13,6 +13,8 @@ The [11 exact open units](CURRENT_STATUS.md#work-units-inside-the-open-gates) ar
 
 **F07-B2 no-result event:** The [audited early-controller theorem](benchmarks/padding-public-early-exhaustion47-proofs.json) proves every honest reachable no-result consumes all query fuel, including the public three-candidate branch. This removes uncharged early exits from the modeled route; it does not prove a practical budget or bound the probability of exhausting it.
 
+**F07-C1 full fixture traces:** The [current paired receipt](benchmarks/padding-public-transcript-current-hosts.json) checks four complete Python/C# routes per challenge and independently verifies all search bands, quotient gaps, interval states, the first public terminal state and counters. The 48 trace ends with three candidates at 124,069 queries; the 47 trace ends with one at 81,474. These finite fixtures do not establish correspondence for arbitrary admitted inputs or close F07-C1.
+
 ## Dated component evidence
 
 **F21-A1 exact-fiber receipt (2026-12-11):** [Four exact-name Lean proofs](benchmarks/fault66-actual-prior-index-fiber-iff-proofs.json) show that equality of actual prior indices is equivalent to agreement on the reached raw prefix and the previously queried shared outputs. A nonempty reached cell is exactly that fixed fiber for any witness of its index. The conditional law of fresh outputs and the counted-child event are still open; this receipt does not accept Challenge 66.
