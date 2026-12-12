@@ -1,5 +1,7 @@
 # Challenge 66 full-width host correspondence
 
+The [scoped result](benchmarks/challenge66-scoped-result.json) now cites the [numeric statement](../lean/Fault66ScalarDomain.lean). The [joint replay](benchmarks/fault66-scoped-replay-proofs.json) checked all seven groups with one Lake configuration and matched four previously checked host inputs by hash. These inputs are evidence of the mapping. The theorem still assumes the two return contracts and the stated finite source model.
+
 The [completed-candidate receipt](benchmarks/fault66-raw-completed-candidates-proofs.json)
 proves that a reached sampler-abort table is recorded for source accounting
 but is not a completed candidate. The accepted-output prefix supplies the

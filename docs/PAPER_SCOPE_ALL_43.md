@@ -1,7 +1,17 @@
 # Complete 43-paper mathematical scope ledger
 
-> **Live verdict (2026-12-12; checked proof cutoff 0c29374d):** 64/66 scoped Lean challenge results are accepted on stated domains and source laws; 47 and 48 remain open, none deferred. The full 1-66 release is OPEN: 11 identified exit tests in 9 gates. F07-B/C cover the two open results; F22/F23/F27 still require substantive paper, curve/source and host review; F24-F26/F28 freeze, audit, build and reconcile. 56 is conditional on unproved `H_RC4`; 66 is conditional on a uniform raw source and ideal fault-output function, with fixed SHA-256 and physical OS laws unproved. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
+> **Live verdict (2026-12-12; checked proof cutoff 4c2e1510):** 64/66 scoped Lean challenge results are accepted on stated domains and source laws; 47 and 48 remain open, none deferred. The full 1-66 release is OPEN: 11 identified exit tests in 9 gates. F07-B/C cover the two open results; F22/F23/F27 still require substantive paper, curve/source and host review; F24-F26/F28 freeze, audit, build and reconcile. 56 is conditional on unproved `H_RC4`; 66 is conditional on a uniform raw source and ideal fault-output function, with fixed SHA-256 and physical OS laws unproved. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
 > **This ledger:** Topic-specific paragraphs below record dated evidence or plans. Use the live status and machine ledger for the current gate disposition and exact remaining work.
+
+## Current source comparison
+
+The [comparison with the historical map](benchmarks/paper-source-updates.json) verifies all 3,749 source identities at the historical revision, including mixed line endings. Six project files changed. Across 728 directly cited files the checker reconciles 5,737 references to 5,507 distinct names. Five mapped proofs changed while retaining their statement text. Lean checked three shared-expression rewrites against their original definitions by reflexivity. The older conditional 1/512 premise for Challenge 66 remains a separate statement. The [accepted numeric theorem](benchmarks/fault66-scalar-domain-proofs.json) uses the explicit finite source model.
+
+The 30 affected clauses reference 1,019 distinct names. All 94 affected modules compiled with prebuilt dependencies. All 1,234 public names passed the axiom audit with no warnings. The largest measured compiler working set was 1,992,003,584 bytes. No compiler required a retry above `-M 2048`. All 26 curve clauses and their 423 mapped names were outside that affected group. This comparison checks the mapping and its modified inputs. F22 still requires [edition evidence](ERRATA_EVIDENCE.md) and a final check that each interpretation matches its hypotheses.
+
+Run `python scripts/check_paper_source_updates.py verify` for the recorded comparison. Add `--local-editions` to compare the four cached documents by SHA-256 without fetching them. Use `replay` instead of `verify` to repeat the affected Lean build and audits.
+
+## Historical scope partitions
 
 R10.4e.1 joins exactly the four accepted scope partitions: **15+9+13+6=43**.
 Its **256 result bundles** directly map **5507 distinct names**.

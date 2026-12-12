@@ -1,0 +1,988 @@
+{
+  "passed": true,
+  "sourcePlan": {
+    "historicalCommit": "21e211b8a72de86c5fb994166886be811a1d3467",
+    "toolchain": "leanprover/lean4:v4.35.0-rc3",
+    "paperMapSha256Lf": "807ebefaf728f3ba90742f15eade966bada4f346859d2498621eb9a9a69c21d3",
+    "transportMapSha256Lf": "bfa6478d34db564fed64e6e4b312c4d548347ab048f99888e677e3a3ec10aaaa",
+    "mixedLineEndingSources": 24,
+    "scopeSourceCount": 3749,
+    "scopeSourceBlobsSha256": "780790f7e7c4bb30c81a9576df28e4e4ce7b1258ba3b00990579638e89e356d6",
+    "changedSources": {
+      "lean/Fault66FullBudget.lean": "30ba105c8b40ab4a575da0e0386fe8709a259019",
+      "lean/GCM64PackedSignatureSpan.lean": "cd5fca3dedfdba2588ec9ec1d652df42d9a6ab7a",
+      "lean/GF128WordSquareFree.lean": "499465797580fc15d10b7e1a55079a47ea843882",
+      "lean/SquareFreeDegreeBudget63.lean": "badfce22f072e900974d595c0ae91716af4d4d67",
+      "lean/YunSeparation63.lean": "3119a90902c14b017f773be2f8339201e68f79d6",
+      "lean/YunSource63.lean": "d3fd29572ae21e2a2fc1e774114c120b3dc986fd"
+    },
+    "declarationLinks": {
+      "mappedSources": 728,
+      "declarationReferences": 5737,
+      "mappedNames": 5507,
+      "changedProofTextWithStatementRetained": [
+        "Cryptopals.YunSeparation63.entry_divides_current",
+        "Cryptopals.YunSeparation63.loop_layers_coprime_terminal",
+        "Cryptopals.YunSeparation63.loop_pairwise_coprime",
+        "Cryptopals.YunSource63.loop_entry_lower",
+        "Cryptopals.YunSource63.loop_increasing"
+      ],
+      "affectedClauses": [
+        "P37-02",
+        "P37-04",
+        "P37-05",
+        "P38-01",
+        "P38-02",
+        "P38-03",
+        "P38-04",
+        "P38-05",
+        "P39-01",
+        "P39-02",
+        "P39-03",
+        "P39-04",
+        "P39-05",
+        "P39-06",
+        "P39-07",
+        "P39-08",
+        "P39-09",
+        "P39-10",
+        "P39-11",
+        "P40-01",
+        "P40-02",
+        "P40-03",
+        "P40-04",
+        "P40-05",
+        "P40-06",
+        "P40-07",
+        "P40-08",
+        "P40a-01",
+        "P40a-02",
+        "P41-14"
+      ],
+      "affectedReferencesByPaper": {
+        "P37": 25,
+        "P38": 31,
+        "P39": 586,
+        "P40": 336,
+        "P40a": 36,
+        "P41": 5
+      },
+      "affectedMappedNames": 1019,
+      "affectedMappedNamesSha256": "80d128670512b06a97328781bfb745244ba21f1d8b6b9357096ec9f973cfc0eb",
+      "curveClauses": [
+        "P28-01",
+        "P28-02",
+        "P28-03",
+        "P28-04",
+        "P28-05",
+        "P28-06",
+        "P28-07",
+        "P29-01",
+        "P29-02",
+        "P29-03",
+        "P29-04",
+        "P29-05",
+        "P29-06",
+        "P29-07",
+        "P30-01",
+        "P30-02",
+        "P30-03",
+        "P30-04",
+        "P30-05",
+        "P30-06",
+        "P30-07",
+        "P30-08",
+        "P30a-01",
+        "P30a-02",
+        "P30a-03",
+        "P30a-04"
+      ],
+      "curveMappedNames": 423,
+      "curveMappedNamesSha256": "5c0aac31e80c25c30cc4883d1910ef289e8a076ebae6678bb266cb046c57a2a9",
+      "curveNamesRequiringRecheck": []
+    },
+    "errataLinks": {
+      "historicalCommit": "ba7eb0496e49a14690edad125bab0aa9632412e7",
+      "historicalInputs": 14,
+      "receiptSha256Lf": "10c5cb7d6026d6d6d55f80efc3078eac713181c8da334b7f98f4575113a5bb2d",
+      "changedProseOutsidePinCheck": [
+        "docs/CRYPTOPALS_ERRATA.md",
+        "docs/ERRATA_EVIDENCE.md",
+        "docs/HASH_CONSTRUCTION_ERRATA.md",
+        "docs/MD4_ERRATA.md"
+      ],
+      "dispositions": 14,
+      "nameLinksSha256": "0ba7ca1918d9fc891c18f9ed0e58619d69d53e57c7d0ecd7276b815b9e6884a1",
+      "distinctNames": 67,
+      "unresolvedObservations": [
+        "P20-T1",
+        "P20-T2",
+        "P20-T3",
+        "P20-T4"
+      ],
+      "unverifiedEditions": [
+        "naito-english-summary",
+        "naito-published-chapter"
+      ],
+      "p18RawEditionOpen": true,
+      "challengePublicEditionAttributionOpen": [
+        17,
+        28,
+        40,
+        41,
+        45,
+        46,
+        59,
+        60,
+        61
+      ]
+    },
+    "affectedModules": 94,
+    "buildOrder": [
+      "Fault66FullBudget",
+      "GCM64PackedSignatureSpan",
+      "GF128WordSquareFree",
+      "GCM64PackedSignatureEffect",
+      "GCM64PairedSelector",
+      "PackedBinaryIndependence",
+      "PackedMatrixSemantics",
+      "GF128WordFrobenius",
+      "Solution8_63",
+      "YunSource63",
+      "GCM64HostXorSelected",
+      "SelectedPackedWindow",
+      "BinaryInputPreparation",
+      "HighestBitElimination",
+      "PackedFreeVector",
+      "PackedPivotRefinement",
+      "PackedRowConstruction64",
+      "DdfCachedArithmetic63",
+      "GF128WordTrace",
+      "Solution8_65",
+      "PolynomialEvenCoefficients63",
+      "StableMultiplicitySort63",
+      "YunSeparation63",
+      "GCM64PackedCertifiedSelector",
+      "BinaryAffineSemantics",
+      "HighestPivotIndependence",
+      "PackedColumnController",
+      "DdfCachedState63",
+      "PolynomialWordPower63",
+      "GF128WordEDF",
+      "GCM65ByteChunks",
+      "SquareFreeSource63",
+      "GCM64SourceWindow",
+      "PackedAffineInput",
+      "HighestPivotReduction",
+      "CompleteBinaryController",
+      "DdfCachedExactDivision63",
+      "DdfCachedLoop63",
+      "EdfProperGcd63",
+      "GF128WordFactorization",
+      "GCM65ByteEncoding",
+      "SquareFreeDegreeBudget63",
+      "SourceSelectedWindow64",
+      "PackedAffineController",
+      "HighestPivotInsertion",
+      "HighestPivotSourceLoop",
+      "BinaryFreeColumns",
+      "BinaryProvenanceReplay",
+      "DdfCachedResult63",
+      "EdfCubicIdentity63",
+      "GF128WordFullFactorization",
+      "BinaryAffineReadout",
+      "HighestPivotScan",
+      "ComputedBinaryKernel",
+      "BinaryKernelCertificate",
+      "EdfLinearScan63",
+      "GF128WordRoot",
+      "PackedAffineKernel",
+      "PackedAffineParticular",
+      "HighestPivotPairedSelector",
+      "GCM64ComputedWindow",
+      "GeneratedBinaryCertificate",
+      "EdfFastPrefix63",
+      "GF128OneBlockUnique",
+      "PackedAffineSolver",
+      "HighestPivotOutput",
+      "GCM64ComputedScan",
+      "EdfSource63",
+      "GCM63Forgery",
+      "PackedAffineComplete",
+      "GCM64RankRefinement",
+      "EdfWork63",
+      "PolynomialFactorPipeline63",
+      "PackedAffineUnique65",
+      "GCM64CandidateBasis",
+      "PolynomialNormalization63",
+      "PackedAffineLength65",
+      "GCM64ControllerRows",
+      "FixedWidthRadixOrder63",
+      "PackedAffineWork",
+      "GCM64TerminalReadout",
+      "PolynomialHexOrder63",
+      "GCM64FiniteController",
+      "PolynomialFinalSort63",
+      "GCM64VariableWindow",
+      "PolynomialMultiplicity63",
+      "GCM64OptimizedSelection",
+      "TrialPrimeDivisors63",
+      "GCM64OptimizedController",
+      "RabinCached63",
+      "GCM64RetainedEdit",
+      "RabinSource63",
+      "GCM65CompleteComposition",
+      "PolynomialPostcondition63"
+    ],
+    "buildSourceBlobs": {
+      "Fault66FullBudget": "30ba105c8b40ab4a575da0e0386fe8709a259019",
+      "GCM64PackedSignatureSpan": "cd5fca3dedfdba2588ec9ec1d652df42d9a6ab7a",
+      "GF128WordSquareFree": "499465797580fc15d10b7e1a55079a47ea843882",
+      "GCM64PackedSignatureEffect": "6be725a5dc044452ebda31d29448e832566da237",
+      "GCM64PairedSelector": "d323c4b1f62a31f004e7deb8c4b94161ca08d2e0",
+      "PackedBinaryIndependence": "7b45fa69ba2c69dbf8e2cc416f28e490d9306617",
+      "PackedMatrixSemantics": "50774ec24bf73ca69bbfa6a5a3338b7fc0bc2920",
+      "GF128WordFrobenius": "3511b3b518031dce76de28877ac3ea63d0f1d72d",
+      "Solution8_63": "79ca24f755029fd3f50516282143e603b1c6961e",
+      "YunSource63": "d3fd29572ae21e2a2fc1e774114c120b3dc986fd",
+      "GCM64HostXorSelected": "b4f2011db3d3c66edad63ae4a8340bda54008d87",
+      "SelectedPackedWindow": "e50c6e06d8c7722c13973dc61ff2cae48585c8b4",
+      "BinaryInputPreparation": "afbdf611eeb646da01b35e1110f3fa5b01a4541c",
+      "HighestBitElimination": "6db4711ba5714334034ada20bd7379a95bdf6060",
+      "PackedFreeVector": "97e36f277e5739b0bc201d7a6c4466ab90f631ca",
+      "PackedPivotRefinement": "fb8b8357e9ff74cfab3d07cc1530fa35fc1a2317",
+      "PackedRowConstruction64": "245f8501873b65a38157c326f3152373754cbf72",
+      "DdfCachedArithmetic63": "084be6037535bfc65df0086cfe5401a3c8818702",
+      "GF128WordTrace": "d33dcfb2bbabccb81268da8e77b5334e79c5791c",
+      "Solution8_65": "ab94cee3e1b6bcccb342bee99e1fbf5cb2842379",
+      "PolynomialEvenCoefficients63": "b27e8f4723f0c33932116a3bcfd2f9ad73984b28",
+      "StableMultiplicitySort63": "dd4e97ef6cd03614e37c45689201073752df23f1",
+      "YunSeparation63": "3119a90902c14b017f773be2f8339201e68f79d6",
+      "GCM64PackedCertifiedSelector": "00e84ed15644658cd3173c8aafaf3d6d0b937df8",
+      "BinaryAffineSemantics": "239754e7e0fd12b2819415bfe2026470df86dcee",
+      "HighestPivotIndependence": "cdcf778d1180e0f5ae65a2292a129719091052c1",
+      "PackedColumnController": "0daba61cac79f85ebd1d9b7aa110c4ef4fb841d3",
+      "DdfCachedState63": "4640a0da350978c8dec9eab8d5f6129df09762a2",
+      "PolynomialWordPower63": "e0e03e82ea4e93ae50aa03cb1977c49d6c9a92f9",
+      "GF128WordEDF": "0bc02943069e76ec243edb93a63f6545b424ecec",
+      "GCM65ByteChunks": "b6787a22690fd65e757608b26fd3044e99dd9f80",
+      "SquareFreeSource63": "7922edabfbb7ddb8fc33d6c4411e222ca32598ca",
+      "GCM64SourceWindow": "b4276cb66bbc62a5e2f290d50714087dc4a7e858",
+      "PackedAffineInput": "0cbbb18b22640771c803314a70f8962951080f85",
+      "HighestPivotReduction": "a0a95301036ba19442e31aad6eb23f3d89475275",
+      "CompleteBinaryController": "457f85a8d3a855bfdbca9c142fd366cae6939e4d",
+      "DdfCachedExactDivision63": "e93aef1988455980861cbbfec3025cc53d037b54",
+      "DdfCachedLoop63": "e37846e37636b4916e18b803051dc23463f17668",
+      "EdfProperGcd63": "72d6b2055b1b2d8a87ec743421709cbf65652ea8",
+      "GF128WordFactorization": "59434e580ee71cfc09902759b892830242fbc236",
+      "GCM65ByteEncoding": "19b9bf0b5ea4bc814430827c0499bbf7e32c55d6",
+      "SquareFreeDegreeBudget63": "badfce22f072e900974d595c0ae91716af4d4d67",
+      "SourceSelectedWindow64": "0c793da72b4f5bb2d719e96db3f58dd929d577de",
+      "PackedAffineController": "56cdfda839e77f737e14278dac0c721b8105f08e",
+      "HighestPivotInsertion": "9686f2c8e44357f86306d3704eeabf3665b371bb",
+      "HighestPivotSourceLoop": "899182b7d69310d4a0b9a0100bca94a869897a21",
+      "BinaryFreeColumns": "2c733791473e08020fac802a1e7d702d79a620ae",
+      "BinaryProvenanceReplay": "5f08938498519198ea4257ed3aaacc1f91e2aa15",
+      "DdfCachedResult63": "d46b97f21178f6aa32758d185e1f1f97516cd6d8",
+      "EdfCubicIdentity63": "7826c2437fad0281712e2dfb1cd57622c80c6d95",
+      "GF128WordFullFactorization": "1fb9d6c919487063681b1b818716947c0984fa4c",
+      "BinaryAffineReadout": "97ee73fe461895345c246ec43e2563e7ae52ee29",
+      "HighestPivotScan": "d522dfb42a2d98867e0121b84006c15b07214ef9",
+      "ComputedBinaryKernel": "2f5179595427119784d7df6d4c8bb030e44d0d13",
+      "BinaryKernelCertificate": "a399361340280eb138034b3c2b9da65a90953479",
+      "EdfLinearScan63": "28618d0d31e088a37c5145fb06ab3d6b67bec2b1",
+      "GF128WordRoot": "a9a52f2794dda2075f4d04455536c1b124e8428f",
+      "PackedAffineKernel": "7ee146174906bb8d9d2c41a663b303f01ff4a4b8",
+      "PackedAffineParticular": "23fecbc5d1ee84191b11163bc501feaaa93d4c6e",
+      "HighestPivotPairedSelector": "c8127851437a21d1e584a450d01ef2a13f0ddc31",
+      "GCM64ComputedWindow": "4502a18a3ffdb3e124fb2096070997084d8329d4",
+      "GeneratedBinaryCertificate": "05d7824bd08549c7d7f88826b4bbffd9891d5a2c",
+      "EdfFastPrefix63": "5568eea6a3dbc7fe467381557716276a796b222c",
+      "GF128OneBlockUnique": "eb387cb37269cb749f437eebb1346d1b15c4ca31",
+      "PackedAffineSolver": "2acff695cd391e2dce40c6add7d3fa21100087c1",
+      "HighestPivotOutput": "952f7751126bf8944fdba5624c8dc1129a798102",
+      "GCM64ComputedScan": "db18d816658d7633722ff7fb3e7e3c1d11a72300",
+      "EdfSource63": "ee31030a694d4b05b0516b5b8f6953bae3a649b6",
+      "GCM63Forgery": "9f4d4c181fedd2bcba2e780d7924a87dc594cf0b",
+      "PackedAffineComplete": "01c692ca4e6c76c3353b60d7f0f2f078a5dd16c8",
+      "GCM64RankRefinement": "5ab46f4fbed71250a4f929dc2ba352570613bc70",
+      "EdfWork63": "17ab30a0b908dea24a53a5ac57709531c92bf601",
+      "PolynomialFactorPipeline63": "a22631bbc76f456dd7f932bdc25f13327f645f09",
+      "PackedAffineUnique65": "3db0697770f668f252dca1e6a22bd9837bf3536a",
+      "GCM64CandidateBasis": "12619f91912f391b07e3bf3b1c244c720d071a48",
+      "PolynomialNormalization63": "e864313ee4124c2b4492cfa26e85097ce616317f",
+      "PackedAffineLength65": "9daeb1d1b9ee7f1a7528aafedc55b0e3f19485e6",
+      "GCM64ControllerRows": "2327abf97f5183709bde338530872ca06e317dcf",
+      "FixedWidthRadixOrder63": "ba4ee5ead61e8bab7f20005097bfecd2b6b5c873",
+      "PackedAffineWork": "3ddc1f59fae60e13459c0836faf0bd88d61a7794",
+      "GCM64TerminalReadout": "ec13cd72ecd8f7de7b51a8b730547db4f1f8afb2",
+      "PolynomialHexOrder63": "146951ad1ca7e48e97a306e8219be3448444faca",
+      "GCM64FiniteController": "e7b31278a3b55361d18f25c23fc5b516cb47004a",
+      "PolynomialFinalSort63": "fb630254a1cfbf19f9f4048e41566845e440005c",
+      "GCM64VariableWindow": "7c6d6e99a04a61b1cbe5435baa3e2560b218f235",
+      "PolynomialMultiplicity63": "ff4c7f20f7d4f3257e79e7265d96f15a9d31a178",
+      "GCM64OptimizedSelection": "8787cc6398d4da1286d084e88b43455d59c7de91",
+      "TrialPrimeDivisors63": "1b7c589b6cf7622e886bfb96afefbbbe50e9d566",
+      "GCM64OptimizedController": "7b6d1c31475b5dc86ba3024f331bbad8cad325dd",
+      "RabinCached63": "7d3f0e83bf943d7d188566a665f1db39e7d38c41",
+      "GCM64RetainedEdit": "2cb2f504678c535cd72726e7a40e515689c50ab5",
+      "RabinSource63": "bab0d48490b564dfb70a66d449958f3acf0f9432",
+      "GCM65CompleteComposition": "056596773c34d68eecad44b04ecc214b0718eee4",
+      "PolynomialPostcondition63": "e4f4008e17323ad6b6f337f19f64f64891978542"
+    },
+    "publicNames": 1234,
+    "declarationSourcesSha256": "399b46384d1481fb3292e46e6b54f13fb8c4863fd07edb63881fffb4120ba5e1",
+    "additionalImports": [
+      "BinaryColumnRank",
+      "BinaryControllerWork",
+      "BinaryPivotSearch",
+      "BinaryRowSpan",
+      "ConcreteChallenge60Base",
+      "Fault66HazardTree",
+      "FiniteFirstAccepted",
+      "GCM64ExplicitSpan",
+      "GCM64FullMapRows",
+      "GCM64GrayScan",
+      "GCM64HostGrayAccumulator",
+      "GCM64HostSignatureRows",
+      "GCM64PackedRowProvenance",
+      "GCM64RrefNullspace",
+      "GCM64SelectedEffect",
+      "GCM64UniversalCertifiedSelector",
+      "GCM65DotParity",
+      "GCM65PackedFullRank",
+      "GF128Bytes",
+      "GF128Rabin",
+      "GF128WordGCD",
+      "PolynomialWordCanonical",
+      "Solution8_64"
+    ],
+    "scope": "Historical declaration text and current statements, plus a fresh build and axiom audit of the affected subgraph only.",
+    "limits": [
+      "Existing dependency objects outside the affected group are required.",
+      "A statement can refer to a definition whose body changed. Equality of statement text does not prove semantic equivalence.",
+      "Source correspondence alone does not verify the interpretations, primary editions or errata.",
+      "The historical conditional 1/512 premise is not asserted for the accepted Challenge 66 source model."
+    ],
+    "freshCombinedSourceBuild": false,
+    "completeF22": false
+  },
+  "execution": {
+    "axiomsSha256": "dc60f56d2c4ece2517113fbdadf736e35231e7cfffa1b04d2f9fb0eec4373d46",
+    "axiomCodes": "7777777777666777777777777777777777774667777777677676667776777766766777747776677777777777777777777777777777777777777777777777777777777777777777777777777776777777777777767766766670767777777777777770777777777777666777777777774777777777777777477777776774474474776447776777777777777677777777777777777777767777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777776776777777777777777777777777777777777777777667777777677777777774776677777007404770666674444666777666776777777776667777777777777767777777777777777777777777777777777777777777776777776777777776777777777777777777777777777777777777777777777777777777777777777777777777777777777777777477777777777776777767777777777777777777777767777767777477777774667777777707077777777767777777777777767767477777777777677774747467777777777777777777777777777677777777777777777777777777767667777477777747777777777777777777776777777777777644777777767676667466777777777777747677777747677777766777777777777777777667776777777777777777777777777777777777777777666774746447777777777777777777777777767777777777777777777777666666676766767777777677777777777777777777777777777777777777777777777777777777777777777777777777766074460777677777776666777777777777777777777777777777",
+    "allowedAxioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "memoryRetries": 0,
+    "peakWorkingSetBytes": 1992003584,
+    "totalWarnings": 0,
+    "serialSeconds": 1822.281,
+    "measurements": {
+      "modules": {
+        "Fault66FullBudget": {
+          "seconds": 200.709,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1885736960,
+          "warnings": 0
+        },
+        "GCM64PackedSignatureSpan": {
+          "seconds": 23.747,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1859788800,
+          "warnings": 0
+        },
+        "GF128WordSquareFree": {
+          "seconds": 24.274,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1561690112,
+          "warnings": 0
+        },
+        "GCM64PackedSignatureEffect": {
+          "seconds": 23.018,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1904689152,
+          "warnings": 0
+        },
+        "GCM64PairedSelector": {
+          "seconds": 19.605,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1843634176,
+          "warnings": 0
+        },
+        "PackedBinaryIndependence": {
+          "seconds": 19.081,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1830309888,
+          "warnings": 0
+        },
+        "PackedMatrixSemantics": {
+          "seconds": 24.333,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1904562176,
+          "warnings": 0
+        },
+        "GF128WordFrobenius": {
+          "seconds": 23.191,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1514586112,
+          "warnings": 0
+        },
+        "Solution8_63": {
+          "seconds": 18.572,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1483812864,
+          "warnings": 0
+        },
+        "YunSource63": {
+          "seconds": 18.103,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1485774848,
+          "warnings": 0
+        },
+        "GCM64HostXorSelected": {
+          "seconds": 32.016,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1896390656,
+          "warnings": 0
+        },
+        "SelectedPackedWindow": {
+          "seconds": 23.802,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1901428736,
+          "warnings": 0
+        },
+        "BinaryInputPreparation": {
+          "seconds": 29.433,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1913249792,
+          "warnings": 0
+        },
+        "HighestBitElimination": {
+          "seconds": 30.79,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1908875264,
+          "warnings": 0
+        },
+        "PackedFreeVector": {
+          "seconds": 59.47,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1897185280,
+          "warnings": 0
+        },
+        "PackedPivotRefinement": {
+          "seconds": 20.892,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1911767040,
+          "warnings": 0
+        },
+        "PackedRowConstruction64": {
+          "seconds": 26.373,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1885810688,
+          "warnings": 0
+        },
+        "DdfCachedArithmetic63": {
+          "seconds": 16.269,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1483558912,
+          "warnings": 0
+        },
+        "GF128WordTrace": {
+          "seconds": 20.785,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1555914752,
+          "warnings": 0
+        },
+        "Solution8_65": {
+          "seconds": 17.781,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1463918592,
+          "warnings": 0
+        },
+        "PolynomialEvenCoefficients63": {
+          "seconds": 17.591,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1475350528,
+          "warnings": 0
+        },
+        "StableMultiplicitySort63": {
+          "seconds": 16.36,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1483132928,
+          "warnings": 0
+        },
+        "YunSeparation63": {
+          "seconds": 15.909,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1474777088,
+          "warnings": 0
+        },
+        "GCM64PackedCertifiedSelector": {
+          "seconds": 33.093,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1888374784,
+          "warnings": 0
+        },
+        "BinaryAffineSemantics": {
+          "seconds": 29.639,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1897676800,
+          "warnings": 0
+        },
+        "HighestPivotIndependence": {
+          "seconds": 24.352,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1907699712,
+          "warnings": 0
+        },
+        "PackedColumnController": {
+          "seconds": 28.909,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1905504256,
+          "warnings": 0
+        },
+        "DdfCachedState63": {
+          "seconds": 17.42,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1474215936,
+          "warnings": 0
+        },
+        "PolynomialWordPower63": {
+          "seconds": 17.565,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1491374080,
+          "warnings": 0
+        },
+        "GF128WordEDF": {
+          "seconds": 16.063,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1513332736,
+          "warnings": 0
+        },
+        "GCM65ByteChunks": {
+          "seconds": 16.964,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1480810496,
+          "warnings": 0
+        },
+        "SquareFreeSource63": {
+          "seconds": 20.068,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1494634496,
+          "warnings": 0
+        },
+        "GCM64SourceWindow": {
+          "seconds": 40.535,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1894510592,
+          "warnings": 0
+        },
+        "PackedAffineInput": {
+          "seconds": 22.422,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1904300032,
+          "warnings": 0
+        },
+        "HighestPivotReduction": {
+          "seconds": 21.104,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1908981760,
+          "warnings": 0
+        },
+        "CompleteBinaryController": {
+          "seconds": 20.341,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1905950720,
+          "warnings": 0
+        },
+        "DdfCachedExactDivision63": {
+          "seconds": 17.513,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1460482048,
+          "warnings": 0
+        },
+        "DdfCachedLoop63": {
+          "seconds": 17.118,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1504276480,
+          "warnings": 0
+        },
+        "EdfProperGcd63": {
+          "seconds": 17.964,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1481224192,
+          "warnings": 0
+        },
+        "GF128WordFactorization": {
+          "seconds": 16.658,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1482334208,
+          "warnings": 0
+        },
+        "GCM65ByteEncoding": {
+          "seconds": 15.795,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1466818560,
+          "warnings": 0
+        },
+        "SquareFreeDegreeBudget63": {
+          "seconds": 18.561,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1488195584,
+          "warnings": 0
+        },
+        "SourceSelectedWindow64": {
+          "seconds": 24.451,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1900048384,
+          "warnings": 0
+        },
+        "PackedAffineController": {
+          "seconds": 23.806,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1899012096,
+          "warnings": 0
+        },
+        "HighestPivotInsertion": {
+          "seconds": 23.774,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1904906240,
+          "warnings": 0
+        },
+        "HighestPivotSourceLoop": {
+          "seconds": 23.938,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1893646336,
+          "warnings": 0
+        },
+        "BinaryFreeColumns": {
+          "seconds": 20.138,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1896738816,
+          "warnings": 0
+        },
+        "BinaryProvenanceReplay": {
+          "seconds": 20.547,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1891094528,
+          "warnings": 0
+        },
+        "DdfCachedResult63": {
+          "seconds": 15.911,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1470652416,
+          "warnings": 0
+        },
+        "EdfCubicIdentity63": {
+          "seconds": 17.033,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1499529216,
+          "warnings": 0
+        },
+        "GF128WordFullFactorization": {
+          "seconds": 18.216,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1488830464,
+          "warnings": 0
+        },
+        "BinaryAffineReadout": {
+          "seconds": 32.476,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1910497280,
+          "warnings": 0
+        },
+        "HighestPivotScan": {
+          "seconds": 12.046,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1906982912,
+          "warnings": 0
+        },
+        "ComputedBinaryKernel": {
+          "seconds": 11.29,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1906311168,
+          "warnings": 0
+        },
+        "BinaryKernelCertificate": {
+          "seconds": 11.138,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1913364480,
+          "warnings": 0
+        },
+        "EdfLinearScan63": {
+          "seconds": 9.475,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1501007872,
+          "warnings": 0
+        },
+        "GF128WordRoot": {
+          "seconds": 11.009,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1489432576,
+          "warnings": 0
+        },
+        "PackedAffineKernel": {
+          "seconds": 12.543,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1897787392,
+          "warnings": 0
+        },
+        "PackedAffineParticular": {
+          "seconds": 10.707,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1900220416,
+          "warnings": 0
+        },
+        "HighestPivotPairedSelector": {
+          "seconds": 10.35,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1918582784,
+          "warnings": 0
+        },
+        "GCM64ComputedWindow": {
+          "seconds": 10.382,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1892769792,
+          "warnings": 0
+        },
+        "GeneratedBinaryCertificate": {
+          "seconds": 11.061,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1909092352,
+          "warnings": 0
+        },
+        "EdfFastPrefix63": {
+          "seconds": 8.056,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1479901184,
+          "warnings": 0
+        },
+        "GF128OneBlockUnique": {
+          "seconds": 7.797,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1472786432,
+          "warnings": 0
+        },
+        "PackedAffineSolver": {
+          "seconds": 9.163,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1902288896,
+          "warnings": 0
+        },
+        "HighestPivotOutput": {
+          "seconds": 9.034,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1902538752,
+          "warnings": 0
+        },
+        "GCM64ComputedScan": {
+          "seconds": 9.131,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1906360320,
+          "warnings": 0
+        },
+        "EdfSource63": {
+          "seconds": 7.451,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1500278784,
+          "warnings": 0
+        },
+        "GCM63Forgery": {
+          "seconds": 7.262,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1470238720,
+          "warnings": 0
+        },
+        "PackedAffineComplete": {
+          "seconds": 9.175,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1900761088,
+          "warnings": 0
+        },
+        "GCM64RankRefinement": {
+          "seconds": 9.387,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1927020544,
+          "warnings": 0
+        },
+        "EdfWork63": {
+          "seconds": 7.838,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1497452544,
+          "warnings": 0
+        },
+        "PolynomialFactorPipeline63": {
+          "seconds": 7.205,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1487081472,
+          "warnings": 0
+        },
+        "PackedAffineUnique65": {
+          "seconds": 10.792,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1913847808,
+          "warnings": 0
+        },
+        "GCM64CandidateBasis": {
+          "seconds": 9.217,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1915682816,
+          "warnings": 0
+        },
+        "PolynomialNormalization63": {
+          "seconds": 7.448,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1493479424,
+          "warnings": 0
+        },
+        "PackedAffineLength65": {
+          "seconds": 9.505,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1894453248,
+          "warnings": 0
+        },
+        "GCM64ControllerRows": {
+          "seconds": 13.268,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1984897024,
+          "warnings": 0
+        },
+        "FixedWidthRadixOrder63": {
+          "seconds": 9.445,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1485463552,
+          "warnings": 0
+        },
+        "PackedAffineWork": {
+          "seconds": 12.196,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1907920896,
+          "warnings": 0
+        },
+        "GCM64TerminalReadout": {
+          "seconds": 11.134,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1935867904,
+          "warnings": 0
+        },
+        "PolynomialHexOrder63": {
+          "seconds": 8.714,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1492443136,
+          "warnings": 0
+        },
+        "GCM64FiniteController": {
+          "seconds": 11.642,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1920122880,
+          "warnings": 0
+        },
+        "PolynomialFinalSort63": {
+          "seconds": 9.163,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1481846784,
+          "warnings": 0
+        },
+        "GCM64VariableWindow": {
+          "seconds": 12.709,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1926397952,
+          "warnings": 0
+        },
+        "PolynomialMultiplicity63": {
+          "seconds": 8.139,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1474334720,
+          "warnings": 0
+        },
+        "GCM64OptimizedSelection": {
+          "seconds": 42.779,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1948016640,
+          "warnings": 0
+        },
+        "TrialPrimeDivisors63": {
+          "seconds": 10.351,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1498923008,
+          "warnings": 0
+        },
+        "GCM64OptimizedController": {
+          "seconds": 14.92,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1992003584,
+          "warnings": 0
+        },
+        "RabinCached63": {
+          "seconds": 10.33,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1493147648,
+          "warnings": 0
+        },
+        "GCM64RetainedEdit": {
+          "seconds": 10.042,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1942745088,
+          "warnings": 0
+        },
+        "RabinSource63": {
+          "seconds": 7.516,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1503723520,
+          "warnings": 0
+        },
+        "GCM65CompleteComposition": {
+          "seconds": 9.471,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1918820352,
+          "warnings": 0
+        },
+        "PolynomialPostcondition63": {
+          "seconds": 7.147,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1495429120,
+          "warnings": 0
+        }
+      },
+      "audit": {
+        "seconds": 11.084,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1939345408,
+        "warnings": 0
+      },
+      "sharing": {
+        "generatedSourceSha256Lf": "534a01e793dfa97eadd982f45679f6521ae0e88da97189589efb9b93e8424df0",
+        "definitionalEqualities": [
+          "Cryptopals.GF128WordSquareFree.unchanged_yunStep",
+          "Cryptopals.GF128WordSquareFree.unchanged_yunInitial",
+          "Cryptopals.YunSource63.unchanged_emitted"
+        ],
+        "axioms": {
+          "Cryptopals.GF128WordSquareFree.unchanged_yunStep": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GF128WordSquareFree.unchanged_yunInitial": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.YunSource63.unchanged_emitted": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "run": {
+          "seconds": 9.291,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1444982784,
+          "warnings": 0
+        }
+      }
+    }
+  }
+}

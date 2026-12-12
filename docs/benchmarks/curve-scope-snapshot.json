@@ -1,0 +1,70 @@
+{
+  "scope": "Committed curve-source comparison, original cost and admission evidence, and native edge checks.",
+  "passed": true,
+  "inputsSha256Lf": {
+    "docs/benchmarks/schoof-complexity-source-checkpoint.json": "feb88c68f5e1858f4af46f2676dc9c287332a0b7e4147cdf3fadd2aabdbcdb48",
+    "docs/benchmarks/sea-complexity-source-checkpoint.json": "23e6140d5b22246ee3a9e9c38ebaa15c256d1d310b09193ab955b67e0575b15f",
+    "docs/benchmarks/curve-arithmetic-model-source-checkpoint.json": "bbc7c0058b5c1d4733fff65e4c36a479e674665b022aed002b0b108fc5db3522",
+    "docs/benchmarks/curve-counter-complexity-source-checkpoint.json": "e3cef4c9e252c1c0a3dcf8fd5d47869e91bf5b26859fcfb496b5ba5303301e57",
+    "docs/benchmarks/curve-counter-paired-original-complexity-proofs.json": "642485b6fe9bc9b9b3e194a2e14396cc732f0ddc51867a099e3ec657f33d04f0",
+    "docs/benchmarks/curve-entry-paired-complexity-family-proofs.json": "e87f90f05e39e00dfc83bd932174b26d0ade656a2b7c72dc65c02c741908f05d",
+    "docs/benchmarks/curve-native-matching-counter59-proofs.json": "f47eaec4cf8f2e1e2f6b6a85806c2d668eec82dbb26e79a0c16a2a5ba5720c1d",
+    "docs/benchmarks/sea-cumulative-matching59-proofs.json": "9dddfbccc5032b46fcd06bad0a77f0df00cf345fd0ca1f8ad663f0388d24c265",
+    "docs/benchmarks/curve-paired-admission59-proofs.json": "0735f3f10e7431530e02354e2a971d5faabbc1b418f085c2009b38d5e90310f2",
+    "docs/benchmarks/schoof-host-routes.json": "64abf2fad5078a5f4fa12964a04b8fe5efed6b72246b399dd21852a5c6f0c8e8",
+    "docs/benchmarks/sea-host-routes.json": "6ad8481bcd88c435b273f1365bb414e4db28211e41938832f7a61048d643f900",
+    "docs/benchmarks/sea-certified-default-edge-check.json": "da530a3cb4c242e8e370cf62f174b372345f4741d0a892a4f2e8eb86bd53bc76",
+    "docs/benchmarks/sea-entry-arithmetic-routes.json": "8e951e1b90f2847e495e81e078d74755f8907ef60690b2719c6799cc56a214d0"
+  },
+  "sourceBlobsSha256": "6adeb24c880c07dca5a18bccbbcb2da8648787d5899ea5e88e5ff5aff2b001d1",
+  "distinctPinnedFiles": 2924,
+  "leanFiles": 2748,
+  "configurationSha256Lf": "ca0f166b48be762dda52dac704b3905e380a3ea942a450ed2189abbf3960377c",
+  "olderConfigurationsCheckedForCompatibleExtension": {
+    "curve-counter-paired-original-complexity-proofs": "42cefc2981691f25bf3b939540a07e044a16af72",
+    "curve-entry-paired-complexity-family-proofs": "31de46da3b5904b57254adc2bf1e8fe2b481f930"
+  },
+  "distinctRecordedProofNames": 408,
+  "namesSha256": "672a49003f6e2d702ef4fde3ffae5e1fc4354b85dc25905baa88d00df26fed92",
+  "paperScope": {
+    "adoptedPapers": [
+      "P28",
+      "P29",
+      "P30",
+      "P30a"
+    ],
+    "scopeReceipt": "docs/benchmarks/paper-scope-all-43.json",
+    "originalPaperExponentsClaimedForImplementation": false
+  },
+  "edgeChecks": {
+    "classicalCurves": 5,
+    "seaCasesPerHost": 18,
+    "uniqueCurvesRecounted": 7,
+    "largeCase": "The order and trace were compared with the recorded 31-bit fixture, not re-enumerated.",
+    "entryScreenCasesPerHost": 72,
+    "streamDecisionsPerHost": 68,
+    "repeatedMatchingCases": {
+      "order": 97,
+      "csharpCases": 144,
+      "pythonCases": 288,
+      "transcriptSha256": "2d015c5fdc0aafb157df8a89a75dc758322415ed338aeac4615b173995ae3216"
+    }
+  },
+  "buildClosure": {
+    "modules": 2790,
+    "moduleSetSha256": "62d7d21601fe0fa7e2cfbe53c8be60ffd33568418a2b7f7adf3d550c115594b4",
+    "timed": 813,
+    "untimed": 1977,
+    "measuredTargetSeconds": 34663.634,
+    "timedWithLeanCapOver2048MiB": 155,
+    "illustrativeSerialHours": 16.517
+  },
+  "limits": [
+    "The original curves must be valid over genuine prime fields in the represented width domain.",
+    "The strong simultaneous failure law assumes one shared uniform source for each fixed field.",
+    "The host edge checks support an algorithmic mapping. OS entropy and runtime semantics are unproved.",
+    "The original paper exponents and the costs of these implementations have different scopes.",
+    "The final accepted inventory and combined Lean build are outstanding."
+  ],
+  "completeF23": false
+}

@@ -1,5 +1,9 @@
 # Schoof and SEA original-entry source map
 
+The [current comparison](benchmarks/curve-scope-snapshot.json) matches 2,924 distinct file pins, including 2,748 Lean files, and 408 recorded proof names. It independently recounts seven small curves. For the larger 31-bit example it compares the recorded order and trace only. The [paper comparison](benchmarks/paper-source-updates.json) covers the separate 26-clause, 423-name curve scope. Counts from these overlapping inventories must not be added.
+
+Run `python scripts/check_curve_scope_snapshot.py verify` after the tracked-source forecast. The supported prime-field and shared-source assumptions still apply. The snapshot does not rerun every host or certify a physical source. Repeat this comparison on the final accepted checkout.
+
 This review maps the current Python and C# entry order and counters to the
 checked Lean models. It is an algorithmic source review, not a proof of either
 language's interpreter semantics or of physical random bytes. The paired

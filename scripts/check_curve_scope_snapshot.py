@@ -1,0 +1,340 @@
+"""Verify the supported curve claims against the committed source snapshot."""
+
+import argparse
+import json
+import tomllib
+from collections import defaultdict
+from functools import cache
+from hashlib import sha256
+from math import prod
+
+from check_paper_source_updates import (
+    ALLOWED_AXIOMS,
+    BENCH,
+    MIXED,
+    fingerprint,
+    git,
+    git_sources,
+    normalize_lf,
+    relative,
+    require,
+    restore_checkout,
+)
+
+RECEIPT = BENCH / "curve-scope-snapshot.json"
+LAYOUTS = BENCH / "curve-host-checkout-lines.json"
+COST = (
+    "schoof-complexity-source-checkpoint",
+    "sea-complexity-source-checkpoint",
+    "curve-arithmetic-model-source-checkpoint",
+)
+JOINT = "curve-counter-complexity-source-checkpoint"
+PAIRED = {
+    "curve-counter-paired-original-complexity-proofs": (
+        "42cefc2981691f25bf3b939540a07e044a16af72"
+    ),
+    "curve-entry-paired-complexity-family-proofs": (
+        "31de46da3b5904b57254adc2bf1e8fe2b481f930"
+    ),
+}
+PROOFS = (
+    *PAIRED,
+    "curve-native-matching-counter59-proofs",
+    "sea-cumulative-matching59-proofs",
+    "curve-paired-admission59-proofs",
+)
+HOSTS = (
+    "schoof-host-routes",
+    "sea-host-routes",
+    "sea-certified-default-edge-check",
+    "sea-entry-arithmetic-routes",
+)
+
+
+def source_tree():
+    rows = git(
+        "ls-tree",
+        "-rz",
+        "HEAD",
+        "--",
+        "lean",
+        "CSharp",
+        "Python",
+        "scripts",
+        "tests",
+        "docs/benchmarks",
+    )
+    tree = {}
+    for entry in rows.split(b"\0"):
+        if entry:
+            metadata, path = entry.split(b"\t", 1)
+            tree[path.decode("utf-8")] = metadata.split()[-1].decode("ascii")
+    return tree
+
+
+def check_lake(old_ref, expected, config):
+    raw = normalize_lf(git("show", old_ref + ":lean/lakefile.toml"))
+    require(
+        expected
+        in {sha256(raw).hexdigest(), sha256(raw.replace(b"\n", b"\r\n")).hexdigest()},
+        f"Unknown historical build configuration in {old_ref}",
+    )
+    old = tomllib.loads(raw.decode("utf-8"))
+    registered = {lib["name"]: lib for lib in config["lean_lib"]}
+    require(
+        all(registered.get(lib["name"]) == lib for lib in old.pop("lean_lib")),
+        "An original library changed",
+    )
+    require(
+        set(old.pop("defaultTargets")) <= set(config["defaultTargets"]),
+        "Lost original roots",
+    )
+    require(
+        old
+        == {k: v for k, v in config.items() if k not in ("lean_lib", "defaultTargets")},
+        "Changed Lake settings",
+    )
+
+
+@cache
+def enumerate_order(p, a, b):
+    require(5 <= p <= 8089, "Enumeration outside the reviewed small fields")
+    squares = [0] * p
+    for y in range(p):
+        squares[y * y % p] += 1
+    return 1 + sum(squares[(x**3 + a * x + b) % p] for x in range(p))
+
+
+def check_edges(receipts):
+    classical = receipts["schoof-host-routes"]["cases"]
+    sea = receipts["sea-host-routes"]["cases"]
+    counted = set()
+    require(len(classical) == 5 and len(sea) == 18, "Missing curve cases")
+    for row in classical:
+        p, a, b = (int(row[k]) for k in ("field", "a", "b"))
+        order = enumerate_order(p, a, b)
+        counted.add((p, a, b))
+        require(int(row["expectedOrder"]) == order, "Classical fixture order changed")
+        for mode in ("default", "odd"):
+            for language in ("python", "csharp"):
+                result = row[language][mode]
+                require(
+                    int(result["order"]) == order
+                    and int(result["trace"]) == p + 1 - order,
+                    "Classical result differs from enumeration",
+                )
+                for residue in result["residues"]:
+                    require(
+                        (p + 1 - order) % int(residue["ell"]) == int(residue["value"]),
+                        "Classical trace residue differs",
+                    )
+            require(
+                row["python"][mode]["residues"] == row["csharp"][mode]["residues"],
+                "Classical residue transcripts differ",
+            )
+    suites = defaultdict(set)
+    for row in sea:
+        case, result = row["case"], row["result"]
+        p, a, b = (int(case[k]) for k in ("p", "a", "b"))
+        suites[p, a, b, case.get("budget")].add(case["integer"])
+        require(
+            (p, a, b) == tuple(result[k] for k in ("field", "a", "b")),
+            "Wrong SEA input",
+        )
+        trace, order = result["trace"], result["order"]
+        require(
+            trace == p + 1 - order and trace**2 <= 4 * p,
+            "Inconsistent SEA order or trace",
+        )
+        if p <= 8089:
+            require(
+                order == enumerate_order(p, a, b), "SEA result differs from enumeration"
+            )
+            counted.add((p, a, b))
+        else:
+            require(
+                (p, a, b, order) == (2147483647, 2, 3, 2147477024),
+                "Unknown large fixture",
+            )
+        observations = result["observations"]
+        require(
+            prod(o["ell"] for o in observations) == result["modulus"], "Wrong modulus"
+        )
+        require(
+            all(trace % o["ell"] in o["candidates"] for o in observations),
+            "A recorded SEA candidate set excludes the trace",
+        )
+        limit = case.get("budget", p.bit_length() ** 2)
+        require(
+            0 <= result["point_attempts"] <= min(p, p.bit_length()),
+            "Invalid point count",
+        )
+        require(
+            0 <= result["matching_work"] <= 64 * result["point_attempts"] * limit,
+            "Invalid cumulative work",
+        )
+        if limit == 0:
+            require(result["point_attempts"] == 0, "Point attempted with zero budget")
+    require(
+        len(suites) == 9 and all(flags == {False, True} for flags in suites.values()),
+        "Missing a relation layout",
+    )
+    require({5, 7} <= {p for p, *_ in suites}, "Missing boundary fields")
+    require(any(key[3] == 0 for key in suites), "Missing zero-budget case")
+    return {
+        "classicalCurves": len(classical),
+        "seaCasesPerHost": len(sea),
+        "uniqueCurvesRecounted": len(counted),
+        "largeCase": (
+            "The order and trace were compared with the recorded 31-bit "
+            "fixture, not re-enumerated."
+        ),
+        "entryScreenCasesPerHost": receipts["sea-entry-arithmetic-routes"][
+            "casesPerHost"
+        ],
+        "streamDecisionsPerHost": receipts[PROOFS[-1]]["nativeResult"][
+            "decisionsPerHost"
+        ],
+        "repeatedMatchingCases": receipts[PROOFS[-2]]["nativeResult"],
+    }
+
+
+def snapshot():
+    tree = source_tree()
+    inputs, proofs, records, pins = {}, set(), {}, defaultdict(set)
+    config = normalize_lf(git("show", "HEAD:lean/lakefile.toml"))
+    lake = tomllib.loads(config.decode("utf-8"))
+    for stem in (*COST, JOINT, *PROOFS, *HOSTS):
+        path = BENCH / (stem + ".json")
+        raw = normalize_lf(path.read_bytes())
+        require(
+            normalize_lf(git("show", "HEAD:" + relative(path))) == raw,
+            f"Uncommitted {stem}",
+        )
+        inputs[relative(path)] = sha256(raw).hexdigest()
+        record = records[stem] = json.loads(raw)
+        require(record["passed"], f"Incomplete evidence: {stem}")
+        names = record.get("theoremNames", record.get("theorems", []))
+        if stem in COST:
+            require(
+                set(names) == record["axiomDependencies"].keys()
+                and all(
+                    set(deps) <= ALLOWED_AXIOMS
+                    for deps in record["axiomDependencies"].values()
+                ),
+                f"Missing dependencies: {stem}",
+            )
+            require(
+                record["exactNameAxiomQuery"]["exitCode"] == 0, f"Failed query: {stem}"
+            )
+        if stem in PROOFS:
+            require(
+                names
+                and record["exactNameAxiomAuditPassed"]
+                and set(record["allowedAxioms"]) == ALLOWED_AXIOMS,
+                f"Audit failed: {stem}",
+            )
+        if stem == JOINT:
+            require(
+                record["completeF23T1"] and set(names) <= proofs,
+                "Unbacked cost endpoint",
+            )
+            require(
+                not record["paperMap"][
+                    "originalPaperExponentsClaimedForImplementation"
+                ],
+                "Unverified exponent",
+            )
+        proofs.update(names)
+        for key in (
+            "sourceSha256",
+            "prerequisiteSourceSha256",
+            "sourceGitBlobSha256",
+            "sourceSha256LF",
+            "hostSourceSha256LF",
+            "inputSha256",
+        ):
+            for file, digest in record.get(key, {}).items():
+                if file == "lean/lakefile.toml":
+                    check_lake(PAIRED[stem], digest, lake)
+                else:
+                    pins[file].add(digest)
+
+    layouts = json.loads(MIXED.read_bytes()) | json.loads(LAYOUTS.read_bytes())
+    require(pins.keys() <= tree.keys(), "Uncommitted curve input")
+    for path, lf in git_sources(sorted(pins), tree):
+        options = [lf, lf.replace(b"\n", b"\r\n")]
+        if path in layouts:
+            options.append(restore_checkout(lf, layouts[path]))
+        require(
+            pins[path] <= {sha256(raw).hexdigest() for raw in options},
+            f"Changed input {path}",
+        )
+    forecast = json.loads((BENCH / "tracked-lean-build-forecast.json").read_bytes())
+    require(
+        forecast["configurationSha256Lf"]["lean/lakefile.toml"]
+        == sha256(config).hexdigest(),
+        "Recompute the build inventory",
+    )
+    return {
+        "scope": (
+            "Committed curve-source comparison, original cost and "
+            "admission evidence, and native edge checks."
+        ),
+        "passed": True,
+        "inputsSha256Lf": inputs,
+        "sourceBlobsSha256": fingerprint({file: tree[file] for file in pins}),
+        "distinctPinnedFiles": len(pins),
+        "leanFiles": sum(p.endswith(".lean") for p in pins),
+        "configurationSha256Lf": sha256(config).hexdigest(),
+        "olderConfigurationsCheckedForCompatibleExtension": PAIRED,
+        "distinctRecordedProofNames": len(proofs),
+        "namesSha256": fingerprint(sorted(proofs)),
+        "paperScope": records[JOINT]["paperMap"],
+        "edgeChecks": check_edges(records),
+        "buildClosure": forecast["focusedClosures"]["59-paired-and-capacity"],
+        "limits": [
+            (
+                "The original curves must be valid over genuine prime "
+                "fields in the represented width domain."
+            ),
+            (
+                "The strong simultaneous failure law assumes one shared "
+                "uniform source for each fixed field."
+            ),
+            (
+                "The host edge checks support an algorithmic mapping. OS "
+                "entropy and runtime semantics are unproved."
+            ),
+            (
+                "The original paper exponents and the costs of these "
+                "implementations have different scopes."
+            ),
+            "The final accepted inventory and combined Lean build are outstanding.",
+        ],
+        "completeF23": False,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("mode", choices=("verify", "record"))
+    args = parser.parse_args()
+    checked = snapshot()
+    if args.mode == "record":
+        RECEIPT.write_text(
+            json.dumps(checked, indent=2) + "\n", encoding="utf-8", newline="\n"
+        )
+    else:
+        require(
+            json.loads(RECEIPT.read_bytes()) == checked,
+            "Snapshot or accounting changed",
+        )
+    print(
+        f"{checked['distinctPinnedFiles']} files, "
+        f"{checked['distinctRecordedProofNames']} proof names"
+    )
+
+
+if __name__ == "__main__":
+    main()

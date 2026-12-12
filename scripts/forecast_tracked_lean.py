@@ -280,7 +280,11 @@ def timings(pins, object_format, toolchain):
             selected[module] = (row["seconds"], row["leanCapMiB"])
     historic_count = len(selected)
     receipts = {}
-    for name in ("sea-cumulative-matching59", "curve-paired-admission59"):
+    for name in (
+        "sea-cumulative-matching59",
+        "curve-paired-admission59",
+        "errata-domain",
+    ):
         latest_path = BENCH / f"{name}-proofs.json"
         newest = normalize_lf(latest_path.read_bytes())
         proof = json.loads(newest)
@@ -297,6 +301,21 @@ def timings(pins, object_format, toolchain):
                 and pins.get(path, {}).get("sha256Lf") == proof["sourceSha256LF"][path]
             ):
                 selected[module] = (run["seconds"], cap)
+    update_path = BENCH / "paper-source-updates.json"
+    newest = normalize_lf(update_path.read_bytes())
+    proof = json.loads(newest)
+    plan = proof["sourcePlan"]
+    check(proof["passed"] and plan["toolchain"] == toolchain, "Invalid paper audit")
+    receipts[relative(update_path)] = sha256(newest).hexdigest()
+    rows = proof["execution"]["measurements"]["modules"]
+    check(
+        list(rows) == plan["buildOrder"] == list(plan["buildSourceBlobs"]),
+        "Paper timings do not match the compiled modules",
+    )
+    for module, row in rows.items():
+        path = module_file(module)
+        if pins.get(path, {}).get("gitBlob") == plan["buildSourceBlobs"][module]:
+            selected[module] = (row["seconds"], row["leanCapMiB"])
     check(
         all(seconds >= 0 and cap > 0 for seconds, cap in selected.values()),
         "Invalid timing",

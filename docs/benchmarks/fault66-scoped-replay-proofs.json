@@ -1,0 +1,452 @@
+{
+  "asOf": "2026-12-12",
+  "scope": "F27 evidence for the accepted conditional numeric Challenge 66 result. All seven component groups replayed together on the same committed configuration.",
+  "freshModules": [
+    "FiniteUniformIndexedCoordinate",
+    "AuditFiniteUniformIndexedCoordinate",
+    "Fault66BitEncoding",
+    "Fault66ConcreteTemplates",
+    "Fault66RawControllerTerminal",
+    "Fault66RawNativeAbortWitness",
+    "Fault66RawNativeAbortResult",
+    "AuditFault66RawNativeAbortWitness",
+    "AuditFault66RawNativeAbortResult",
+    "Fault66RawNativeVisitWitness",
+    "Fault66CausalRawBoundUniform",
+    "Fault66ConcreteFullWidthResult",
+    "AuditFault66CausalRawBoundUniform",
+    "Fault66RawCompletedCandidates",
+    "Fault66ConcreteHostTransfer",
+    "AuditFault66RawCompletedCandidates",
+    "Fault66RawNativeWholeJoin",
+    "Fault66CanonicalHostResult",
+    "AuditFault66ConcreteFullWidthResult",
+    "AuditFault66RawNativeWholeJoin",
+    "AuditFault66CanonicalHostResult",
+    "Fault66ScalarDomain",
+    "AuditFault66ScalarDomain"
+  ],
+  "sourceSha256LF": {
+    "lean/Fault66BitEncoding.lean": "7df312b664d23facf701ce04ac73038999480aded1f915d50c124b2f7306d8ce",
+    "lean/Fault66CanonicalHostResult.lean": "36091116f74671d67789194adc93322447d8f8a342a84a557f926e9c8f43763e",
+    "lean/AuditFault66CanonicalHostResult.lean": "2f77fc2bc4aa15481fc76b69080f39e114689fdef164a2d79318dc8429920ae8",
+    "lean/Fault66ConcreteTemplates.lean": "0a8564b1ec7a2c724b0b495c2858c568380ee3b986eff429ccdd3b6eac868978",
+    "lean/Fault66ConcreteFullWidthResult.lean": "aba5b2e8fdc481750e724001394ecf65e87920231f19780f4ff4b02fa4407870",
+    "lean/Fault66ConcreteHostTransfer.lean": "46af6afb6420f41dd44fa0a7037a7ea101b576a693e4ac034316644fd338d655",
+    "lean/AuditFault66ConcreteFullWidthResult.lean": "981a56d8289ef1ebc950a8612b3031d7e23dc58e6fccecfac3983be4c80415c8",
+    "lean/Fault66RawControllerTerminal.lean": "f07e5aa26df3c802cab6a6c7f92bc45e27168c9573a77e4caff17b1ba9488c88",
+    "lean/Fault66RawNativeVisitWitness.lean": "7b4e2a8320c7f731c0746205406a4761a8b49310a3ac1876def9ef7809e35f4b",
+    "lean/Fault66RawNativeWholeJoin.lean": "533787b88227e52c71a7c5477bfd42bd61e9d4a99b6c39911dabaa5c3381c6f8",
+    "lean/AuditFault66RawNativeWholeJoin.lean": "dc51ce8942e87ceb8f2002af831abe1431681e85ecefeec33d1a619927d6a6ad",
+    "lean/Fault66RawNativeAbortWitness.lean": "f44a150af2bb708b1a7a96265f9c481bcbe40abab8c66b55449dc5fb1adc14fb",
+    "lean/AuditFault66RawNativeAbortWitness.lean": "090c6588bc638f90d7fc46cf4e3907f171ed5d321836f8f3d04952dc02e40648",
+    "lean/Fault66RawNativeAbortResult.lean": "472d109e042461cd1e4b8f79dc0e3e114cf92eeab448b2a026db3dcfe5eca402",
+    "lean/AuditFault66RawNativeAbortResult.lean": "4a6d26fbb81ad4944d736af968338fa566319d4b75c30dc766f4e0dd366b07c5",
+    "lean/FiniteUniformIndexedCoordinate.lean": "abea0bf638b62839de43d77acb3a5a7dbd6888539b51d997880d85b863a371ce",
+    "lean/AuditFiniteUniformIndexedCoordinate.lean": "fb53b59b633ddbd3da4ca33e54ab7f0a5d01c41233305efde4b4ada71b5941d1",
+    "lean/Fault66CausalRawBoundUniform.lean": "3df0b39d469fe0e1ccd9be1f2b8b045d1d70f6999020e18078bffbc7c715d406",
+    "lean/AuditFault66CausalRawBoundUniform.lean": "6e51e4803d3fa9e6e4d23566587c2cbeb394461c04dac7832a233bc97b6f8368",
+    "lean/Fault66RawCompletedCandidates.lean": "78a39281698d3440f24e133ae580fd846c1719cd6f2f147f61fada1c4a8df5eb",
+    "lean/AuditFault66RawCompletedCandidates.lean": "054ce2ed5867428f3318f7f791d43ab2cbc6483c14ec1b7b0ae917dff1ab6a28",
+    "lean/Fault66ScalarDomain.lean": "3081c207424c17288a8363fef45039a9c765741f4bf4bed3a628f733dacbeccc",
+    "lean/AuditFault66ScalarDomain.lean": "d9e8acbf8677b1b5c8fe1acd09c3bf4668c64ffc8f175cef2aa4af4ccec04504"
+  },
+  "toolchain": "Lean 4.35.0-rc3",
+  "theorems": [
+    "Cryptopals.FiniteUniformIndexedCoordinate.uniform_indexed_coordinate_law",
+    "Cryptopals.Fault66RawNativeAbortWitness.sampler_raw_run_has_exhausted_indexed_witness",
+    "Cryptopals.Fault66RawNativeAbortResult.sampler_raw_run_has_native_abort_result_witness",
+    "Cryptopals.Fault66CausalRawBoundUniform.causal_raw_wrong_or_missing_at_most_target_uniform",
+    "Cryptopals.Fault66RawCompletedCandidates.run_tables_eq_outputs_plus_abort",
+    "Cryptopals.Fault66RawCompletedCandidates.completed_points_length",
+    "Cryptopals.Fault66RawCompletedCandidates.sampled_point_eq_of_selected",
+    "Cryptopals.Fault66RawCompletedCandidates.completed_points_match_outputs",
+    "Cryptopals.Fault66RawCompletedCandidates.completed_candidate_count_eq_outputs",
+    "Cryptopals.Fault66RawCompletedCandidates.completed_points_eq_raw_points_of_no_sampler",
+    "Cryptopals.Fault66RawCompletedCandidates.completed_host_result_eq_stopped",
+    "Cryptopals.Fault66RawCompletedCandidates.completed_host_wrong_or_missing_at_most_target",
+    "Cryptopals.Fault66RawCompletedCandidates.host_wrong_or_missing_of_completed_agreement",
+    "Cryptopals.Fault66ConcreteTemplates.exists_stage_frame",
+    "Cryptopals.Fault66ConcreteTemplates.templates_known",
+    "Cryptopals.Fault66ConcreteTemplates.templates_full",
+    "Cryptopals.Fault66ConcreteFullWidthResult.full_width_wrong_or_missing_at_most_target",
+    "Cryptopals.Fault66ConcreteHostTransfer.full_width_host_wrong_or_missing_at_most_target",
+    "Cryptopals.Fault66RawControllerTerminal.controller_stop_next_none",
+    "Cryptopals.Fault66RawNativeVisitWitness.controller_raw_run_has_native_visit_result_witness",
+    "Cryptopals.Fault66RawNativeWholeJoin.controller_raw_run_has_native_result_witness",
+    "Cryptopals.Fault66BitEncoding.expected_bits_eq_take",
+    "Cryptopals.Fault66BitEncoding.full_width_encoding",
+    "Cryptopals.Fault66CanonicalHostResult.canonical_full_width_wrong_or_missing_at_most_target",
+    "Cryptopals.Fault66CanonicalHostResult.canonical_full_width_host_wrong_or_missing_at_most_target",
+    "Cryptopals.Fault66ScalarDomain.suffix_length",
+    "Cryptopals.Fault66ScalarDomain.suffix_roundtrip",
+    "Cryptopals.Fault66ScalarDomain.canonical_scalar",
+    "Cryptopals.Fault66ScalarDomain.source_mass_one",
+    "Cryptopals.Fault66ScalarDomain.scalar_wrong_or_missing_at_most_target",
+    "Cryptopals.Fault66ScalarDomain.scalar_host_wrong_or_missing_at_most_target"
+  ],
+  "theoremCount": 31,
+  "allowedAxioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sourceReceiptSha256Lf": {
+    "docs/benchmarks/fault66-canonical-full-width-result-proofs.json": "6435ee37ea440052304d4ad70177c3847066c2d53a663ad72a31be101738b743",
+    "docs/benchmarks/fault66-concrete-full-width-result-proofs.json": "e91006814bf1c4d5a89b128cb1133ee39391281e5d475144db4ac13cfd8cdf2b",
+    "docs/benchmarks/fault66-raw-native-whole-join-proofs.json": "fbd77ffe739b6ab9c9dcb1413230c18f492d6520148dd37118f0eb8278bf9c4d",
+    "docs/benchmarks/fault66-raw-native-abort-proofs.json": "6cacf0bcb2cdbb8a257b4c5855c53b9f0c15155c92e96faef1fb6ef857b031ee",
+    "docs/benchmarks/fault66-uniform-coordinate-bound-proofs.json": "1edc56fc55b0dc1079c268b86793d11c74c214b4283542498073a74fe5a9b751",
+    "docs/benchmarks/fault66-raw-completed-candidates-proofs.json": "9f6c6891b1208eb954d0964ae5d853135fd4e8586cc151685e056480d199d234",
+    "docs/benchmarks/fault66-scalar-domain-proofs.json": "f4cf960afb2cc456187e4c7e831ba39e2eb2549efed541c1026d1aa34c53e318",
+    "docs/benchmarks/fault66-full-width-native-paths.json": "c3cbf818f3cd09e40e986f703cf49a73009be577dcab5fbc125b13941653f2f7"
+  },
+  "configurationSha256Lf": {
+    "lean/lakefile.toml": "ca0f166b48be762dda52dac704b3905e380a3ea942a450ed2189abbf3960377c",
+    "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
+  },
+  "earlierCompatibleLakeCommits": {
+    "docs/benchmarks/fault66-canonical-full-width-result-proofs.json": "dc9e1c44eed3955f47aa08b9d72cd219bb7cb34a",
+    "docs/benchmarks/fault66-concrete-full-width-result-proofs.json": "13cbeda7a17e76d29c87263084cefb51256deabb",
+    "docs/benchmarks/fault66-raw-native-whole-join-proofs.json": "6fd179f5fc47a289db8b2c06c21870c16bb1814a",
+    "docs/benchmarks/fault66-raw-native-abort-proofs.json": "9f85d81a7a21bf946b095bf9e4c108a8f31b5b82",
+    "docs/benchmarks/fault66-uniform-coordinate-bound-proofs.json": "f6bb61f046d5b04c1088b91f1a2be493ee2affea",
+    "docs/benchmarks/fault66-raw-completed-candidates-proofs.json": "fdfc250ecd185b0275ae55e5e1652b120d583aa2"
+  },
+  "recordedHostInputsSha256Lf": {
+    "Python/Set8/Solution8_66.py": "70a2e268621038bcf3c528ed0233e6f2c8d324b4f81dd827ac08a479eeb2e3a5",
+    "CSharp/Set8/Solution8_66.cs": "64961a845305c8f06103d46ef50eea08e533ad1fd7f847ecef0c0ee5164c1bc2",
+    "CSharp/Runner.cs": "33effbcb993c70378d8f595bfba39a2e8be88c80626f654528aa8b0d38d075a3",
+    "tests/test_fault66_sampled.py": "dd72bd0e99bc758f8eb22002b079d93a29a7cfafeac05cbff47f35d921a08fe7"
+  },
+  "compilerOptions": [
+    "-M 2048",
+    "LEAN_NUM_THREADS=1"
+  ],
+  "freshCompile": {
+    "FiniteUniformIndexedCoordinate": {
+      "seconds": 26.688,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 1963687936,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "AuditFiniteUniformIndexedCoordinate": {
+      "seconds": 10.399,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 1951965184,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "Fault66BitEncoding": {
+      "seconds": 9.486,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 1876926464,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "Fault66ConcreteTemplates": {
+      "seconds": 9.884,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 1891078144,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "Fault66RawControllerTerminal": {
+      "seconds": 13.04,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2053931008,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "Fault66RawNativeAbortWitness": {
+      "seconds": 10.758,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2055376896,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "Fault66RawNativeAbortResult": {
+      "seconds": 11.131,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2056810496,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "AuditFault66RawNativeAbortWitness": {
+      "seconds": 9.671,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2045145088,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "AuditFault66RawNativeAbortResult": {
+      "seconds": 9.81,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2047336448,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "Fault66RawNativeVisitWitness": {
+      "seconds": 10.133,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2060685312,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "Fault66CausalRawBoundUniform": {
+      "seconds": 10.122,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2059091968,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "Fault66ConcreteFullWidthResult": {
+      "seconds": 9.924,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2057068544,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "AuditFault66CausalRawBoundUniform": {
+      "seconds": 9.832,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2049789952,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "Fault66RawCompletedCandidates": {
+      "seconds": 11.145,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2069016576,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "Fault66ConcreteHostTransfer": {
+      "seconds": 10.32,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2060226560,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "AuditFault66RawCompletedCandidates": {
+      "seconds": 11.193,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2054352896,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "Fault66RawNativeWholeJoin": {
+      "seconds": 12.529,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2058661888,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "Fault66CanonicalHostResult": {
+      "seconds": 11.377,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2057445376,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "AuditFault66ConcreteFullWidthResult": {
+      "seconds": 10.954,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2052567040,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "AuditFault66RawNativeWholeJoin": {
+      "seconds": 10.402,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2050838528,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "AuditFault66CanonicalHostResult": {
+      "seconds": 10.275,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2051784704,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "Fault66ScalarDomain": {
+      "seconds": 11.903,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2072088576,
+      "warnings": 0,
+      "exitCode": 0
+    },
+    "AuditFault66ScalarDomain": {
+      "seconds": 10.568,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2049437696,
+      "warnings": 0,
+      "exitCode": 0
+    }
+  },
+  "axiomDependencies": {
+    "Cryptopals.FiniteUniformIndexedCoordinate.uniform_indexed_coordinate_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66RawNativeAbortWitness.sampler_raw_run_has_exhausted_indexed_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66RawNativeAbortResult.sampler_raw_run_has_native_abort_result_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66CausalRawBoundUniform.causal_raw_wrong_or_missing_at_most_target_uniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66RawCompletedCandidates.run_tables_eq_outputs_plus_abort": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66RawCompletedCandidates.completed_points_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66RawCompletedCandidates.sampled_point_eq_of_selected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66RawCompletedCandidates.completed_points_match_outputs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66RawCompletedCandidates.completed_candidate_count_eq_outputs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66RawCompletedCandidates.completed_points_eq_raw_points_of_no_sampler": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66RawCompletedCandidates.completed_host_result_eq_stopped": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66RawCompletedCandidates.completed_host_wrong_or_missing_at_most_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66RawCompletedCandidates.host_wrong_or_missing_of_completed_agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ConcreteTemplates.exists_stage_frame": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ConcreteTemplates.templates_known": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ConcreteTemplates.templates_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ConcreteFullWidthResult.full_width_wrong_or_missing_at_most_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ConcreteHostTransfer.full_width_host_wrong_or_missing_at_most_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66RawControllerTerminal.controller_stop_next_none": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66RawNativeVisitWitness.controller_raw_run_has_native_visit_result_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66RawNativeWholeJoin.controller_raw_run_has_native_result_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66BitEncoding.expected_bits_eq_take": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66BitEncoding.full_width_encoding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66CanonicalHostResult.canonical_full_width_wrong_or_missing_at_most_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66CanonicalHostResult.canonical_full_width_host_wrong_or_missing_at_most_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ScalarDomain.suffix_length": [
+      "propext"
+    ],
+    "Cryptopals.Fault66ScalarDomain.suffix_roundtrip": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ScalarDomain.canonical_scalar": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ScalarDomain.source_mass_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ScalarDomain.scalar_wrong_or_missing_at_most_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.Fault66ScalarDomain.scalar_host_wrong_or_missing_at_most_target": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "limits": [
+    "Prebuilt dependency objects outside the listed modules, no combined release build.",
+    "The host inputs are checked by hash only. This replay measures the Lean proofs.",
+    "The raw-word law and ideal finite function model remain explicit."
+  ],
+  "passed": true,
+  "measuredPeakWorkingSetBytes": 2072088576,
+  "observedCompilerSeconds": 261.544,
+  "replay": "python scripts/check_lean_components.py docs/benchmarks/fault66-scoped-replay-proofs.json"
+}

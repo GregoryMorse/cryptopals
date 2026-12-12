@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import re
+from hashlib import sha256
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -95,6 +96,69 @@ def check_build_accounting(data: dict, front: str) -> None:
             f"{count:,}" in front and f"{count:,}" in coverage,
             f"Stale planning count in live summary or coverage document: {count}",
         )
+
+
+def check_scoped_result66(path: Path) -> None:
+    """Check the numeric endpoints and their supporting receipt chain."""
+    claim = json.loads(path.read_bytes())
+    require(
+        claim["accepted"]
+        and claim["challenge"] == 66
+        and not claim["completeProjectRelease"],
+        "Expected scoped Challenge 66 acceptance",
+    )
+    replay = json.loads((ROOT / claim["combinedScopedReplay"]).read_bytes())
+    proofs = claim["proofReceipts"]
+    inputs = replay["sourceReceiptSha256Lf"]
+    require(
+        replay["passed"]
+        and len(proofs) == len(set(proofs)) == 7
+        and set(inputs) == {*proofs, claim["nativeCheckReceipt"]},
+        "Incomplete Challenge 66 receipt chain",
+    )
+    names = set()
+    for file, digest in inputs.items():
+        raw = (ROOT / file).read_bytes().replace(b"\r\n", b"\n")
+        receipt = json.loads(raw)
+        require(
+            sha256(raw).hexdigest() == digest and receipt["passed"],
+            f"Changed Challenge 66 evidence {file}",
+        )
+        if file in proofs:
+            names.update(receipt.get("theorems", receipt.get("theoremNames", ())))
+    for group in ("sourceSha256LF", "recordedHostInputsSha256Lf"):
+        for file, digest in replay[group].items():
+            raw = (ROOT / file).read_bytes().replace(b"\r\n", b"\n")
+            require(
+                sha256(raw).hexdigest() == digest, f"Changed Challenge 66 source {file}"
+            )
+    require(
+        set(replay["sourceSha256LF"])
+        == {f"lean/{module}.lean" for module in replay["freshModules"]}
+        and list(replay["freshCompile"]) == replay["freshModules"]
+        and all(row["exitCode"] == 0 for row in replay["freshCompile"].values()),
+        "Missing Challenge 66 compile evidence",
+    )
+    prefix = "Cryptopals.Fault66ScalarDomain.scalar_"
+    require(
+        claim["wholeResultTheorem"] == prefix + "wrong_or_missing_at_most_target"
+        and claim["hostContractTheorem"]
+        == prefix + "host_wrong_or_missing_at_most_target"
+        and {claim["wholeResultTheorem"], claim["hostContractTheorem"]} <= names,
+        "Expected numeric Challenge 66 conclusions",
+    )
+    require(
+        set(replay["theorems"]) == names == set(replay["axiomDependencies"])
+        and len(replay["theorems"]) == replay["theoremCount"] == len(names)
+        and set(replay["allowedAxioms"])
+        == set(claim["axioms"])
+        == {"propext", "Classical.choice", "Quot.sound"}
+        and all(
+            set(used) <= set(claim["axioms"])
+            for used in replay["axiomDependencies"].values()
+        ),
+        "Unmatched Challenge 66 names or axioms",
+    )
 
 
 def main() -> None:
@@ -219,6 +283,7 @@ def main() -> None:
         (ROOT / result66["receipt"]).is_file(),
         "Missing Challenge 66 scoped acceptance receipt",
     )
+    check_scoped_result66(ROOT / result66["receipt"])
     require(
         data["finalReleaseStatus"].startswith("open"),
         "Final release was marked closed without the release gates",

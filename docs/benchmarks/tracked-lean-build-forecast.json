@@ -2,27 +2,27 @@
   "scope": "Planning estimate across all committed Lean sources, including auxiliary modules.",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "inspectorSha256Lf": "1e3ab4b31c67ac096cd35e88a00f8b47b6be84af1c8892ee35d5eadf9e50cf4b",
-  "sourceAndGitPinsSha256": "8cc92fc1cbffca4d0c5cb5dc389793c1da629098b8672e17359da18e7b86193c",
+  "sourceAndGitPinsSha256": "7f0db7457327059b886c28fd2fa3755dc8454d2b7d4426def2a1db7f08142e6b",
   "configurationSha256Lf": {
     "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
-    "lean/lakefile.toml": "e49466fcac98fe5e4b249ed2713ef71724e5dd1d543fea1900bdf6b6b2b0b908"
+    "lean/lakefile.toml": "ca0f166b48be762dda52dac704b3905e380a3ea942a450ed2189abbf3960377c"
   },
   "graph": {
-    "registered": 15253,
-    "defaultTargets": 5647,
+    "registered": 15255,
+    "defaultTargets": 5649,
     "missingRegistrations": [],
-    "modules": 15253,
-    "projectEdges": 29890,
+    "modules": 15255,
+    "projectEdges": 29895,
     "lakeNeedsEdgesBeyondImports": 1945,
     "distinctExternalModulesByProvider": {
       "Lean toolchain": 13,
       "mathlib": 561
     },
-    "headerSha256": "b93af529159d76ded0c312b58936b5d5364204d6eb00e5a5b58eff3d6aa73e4c",
-    "graphSha256": "39561d5582a2fb51679f014aa0dc72d821e0c73eb56f1fd1f29da0a7fa38ba98",
-    "serialOrderSha256": "2e3bfe1e6f715123f09c591c5ac66a0b15e3b6b9437c2bb3191ba225edb19579",
-    "staticAuditModules": 3751,
+    "headerSha256": "2f9b723b3431b0355de5b0177f5ed1e315b02d456e8b33f1512cb237b3dd931b",
+    "graphSha256": "bbc3f70824c5f80c088e1940d1b7ddd913ce653de50da5088b9877202224236e",
+    "serialOrderSha256": "1da8eb1890e28494a74947192506fb7e7b04826506561a60f16c4637339fb1e4",
+    "staticAuditModules": 3752,
     "outsideDefaultsAndStaticImports": 5,
     "outsideDefaultsAndAllAuditImports": [
       "Runner",
@@ -31,16 +31,16 @@
     ]
   },
   "scanner": {
-    "publicNamesAtProjectRoot": 56261,
-    "declarationsSha256": "5cfa6393b143e3cf8e21a00a9e3fa0c0803dabe69cdfa016a24d3f8e7c302c03",
-    "distinctStaticQueries": 38486,
+    "publicNamesAtProjectRoot": 56269,
+    "declarationsSha256": "4df368ea268caff666162a40d0fe8a9014eb9113e22cc6d5a5ed6fb2a3a8e4a6",
+    "distinctStaticQueries": 38494,
     "repeatedStaticQueries": 12028,
     "staticQueriesOutsideScannedDeclarations": 193,
     "requiringGeneratedQueries": 17968,
     "generatedBatchTargetSize": 128,
     "generatedBatches": 120,
     "generatedAuditImports": 5710,
-    "staticQueriesSha256": "bba48b3677db89ea3e2950f5428764326e22f16d510c522e283ed90f94f5d11b"
+    "staticQueriesSha256": "2605fabfe8cd68dca75f481834f4131a4ccf09820e064f1f2826fb135665eb4b"
   },
   "timings": {
     "historicalCommit": "13b1bb158ac0bfaf1cfd972e6568336d0b77421c",
@@ -50,46 +50,48 @@
     "historicalTimingsDropped": 3,
     "recentReceiptsSha256Lf": {
       "docs/benchmarks/sea-cumulative-matching59-proofs.json": "9dddfbccc5032b46fcd06bad0a77f0df00cf345fd0ca1f8ad663f0388d24c265",
-      "docs/benchmarks/curve-paired-admission59-proofs.json": "0735f3f10e7431530e02354e2a971d5faabbc1b418f085c2009b38d5e90310f2"
+      "docs/benchmarks/curve-paired-admission59-proofs.json": "0735f3f10e7431530e02354e2a971d5faabbc1b418f085c2009b38d5e90310f2",
+      "docs/benchmarks/errata-domain-proofs.json": "c1b664cd34046395c57619cf15ade15411dbe9de148bbc4861e4351b214c62be",
+      "docs/benchmarks/paper-source-updates.json": "4f7e03820616497fc94442263912466c38dfb59d7f8bb0de9c51d76ac2a6daad"
     },
-    "timingSha256": "b9769e7b11d7942246fb6eac3e39e177b790376b5423445b936a77fac5c71fad"
+    "timingSha256": "46c54814e90f94d65dce8b6e028994f65cc0f86597ed2ffc4db383ef5df8cc59"
   },
-  "commonMedianHighSeconds": 12.307,
+  "commonMedianHighSeconds": 12.543,
   "allTracked": {
-    "modules": 15253,
-    "moduleSetSha256": "c0fd40342955442487d6fa52e85b4859145d90160b9af845e1197672cf7f5de6",
-    "timed": 1533,
-    "untimed": 13720,
-    "measuredTargetSeconds": 46689.921,
+    "modules": 15255,
+    "moduleSetSha256": "db5d11f4c47c6e7a2a68cf679c6dc14448f55d4c3ad7addf46e9bcd104feaaae",
+    "timed": 1603,
+    "untimed": 13652,
+    "measuredTargetSeconds": 48026.921,
     "timedWithLeanCapOver2048MiB": 193,
-    "illustrativeSerialHours": 59.873
+    "illustrativeSerialHours": 60.907
   },
   "defaultClosure": {
-    "modules": 12648,
-    "moduleSetSha256": "0399f2c09fadfbc5bc3988ab572cd589e855fa67da76ba7fa2f90ca0e0a0f45a",
-    "timed": 1372,
-    "untimed": 11276,
-    "measuredTargetSeconds": 43571.405,
+    "modules": 12655,
+    "moduleSetSha256": "0b2736d4fa28a590e34a5472baa9e7f42700c435dbf5596b6a24d7f4cd0407c3",
+    "timed": 1442,
+    "untimed": 11213,
+    "measuredTargetSeconds": 44719.153,
     "timedWithLeanCapOver2048MiB": 167,
-    "illustrativeSerialHours": 50.651
+    "illustrativeSerialHours": 51.49
   },
   "defaultAndAllAuditClosures": {
-    "modules": 15250,
-    "moduleSetSha256": "66d4ed2eb90c1e4ef166acec53a555c6f709fc6d3a8309ec71d9157551c782c4",
-    "timed": 1533,
-    "untimed": 13717,
-    "measuredTargetSeconds": 46689.921,
+    "modules": 15252,
+    "moduleSetSha256": "b85355f22ca2e33e982b59ff97f344bbd60e3b57c464febefe62d47239bc64c8",
+    "timed": 1603,
+    "untimed": 13649,
+    "measuredTargetSeconds": 48026.921,
     "timedWithLeanCapOver2048MiB": 193,
-    "illustrativeSerialHours": 59.863
+    "illustrativeSerialHours": 60.896
   },
   "outsideDefaults": {
-    "modules": 2605,
-    "moduleSetSha256": "8b2a3c2deeffcdfaefd94689bb477cea93356ea264cbc99a3a4006e424dfed61",
+    "modules": 2600,
+    "moduleSetSha256": "dffd5e4d6d6c77c30369d513e32233f20f831699ba0d354bd0346bbccaa23138",
     "timed": 161,
-    "untimed": 2444,
-    "measuredTargetSeconds": 3118.516,
+    "untimed": 2439,
+    "measuredTargetSeconds": 3307.768,
     "timedWithLeanCapOver2048MiB": 26,
-    "illustrativeSerialHours": 9.221
+    "illustrativeSerialHours": 9.417
   },
   "focusedRoots": {
     "47-lower-bound": [
@@ -120,7 +122,7 @@
       "untimed": 12,
       "measuredTargetSeconds": 80.013,
       "timedWithLeanCapOver2048MiB": 0,
-      "illustrativeSerialHours": 0.063
+      "illustrativeSerialHours": 0.064
     },
     "48-lower-bound": {
       "modules": 4,
@@ -138,7 +140,7 @@
       "untimed": 271,
       "measuredTargetSeconds": 569.773,
       "timedWithLeanCapOver2048MiB": 0,
-      "illustrativeSerialHours": 1.085
+      "illustrativeSerialHours": 1.102
     },
     "59-paired-and-capacity": {
       "modules": 2790,
@@ -147,7 +149,7 @@
       "untimed": 1977,
       "measuredTargetSeconds": 34663.634,
       "timedWithLeanCapOver2048MiB": 155,
-      "illustrativeSerialHours": 16.387
+      "illustrativeSerialHours": 16.517
     }
   },
   "focusedUnion": {
@@ -157,7 +159,7 @@
     "untimed": 2239,
     "measuredTargetSeconds": 35213.646,
     "timedWithLeanCapOver2048MiB": 155,
-    "illustrativeSerialHours": 17.436
+    "illustrativeSerialHours": 17.583
   },
   "duplicateOccurrencesRemovedFromFocusedSum": 34,
   "limitations": [

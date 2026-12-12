@@ -1,8 +1,8 @@
 {
   "asOf": "2026-12-12",
   "trackedBuildPlanningReceipt": "docs/benchmarks/tracked-lean-build-forecast.json",
-  "proofEvidenceCutoffCommit": "0c29374db3cf0b3d10aa59b134fc31a798fb2278",
-  "proofEvidenceCutoffMeaning": "The committed proof sources include the exact paired curve admission and simultaneous failure law, cumulative SEA counter bound, Challenge 66 scalar-domain result, both F07 budget obstructions and all earlier accepted components. Exact-name audits use prebuilt dependencies. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
+  "proofEvidenceCutoffCommit": "4c2e1510a1e2602f15f6693ea720174d638b4602",
+  "proofEvidenceCutoffMeaning": "The committed proof sources through this revision include the errata domain checks, both F07 budget obstructions, the numeric Challenge 66 result and the paired curve law. Affected-group audits reuse dependencies. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
   "authority": "docs/CURRENT_STATUS.md",
   "accountingCheck": "python scripts/check_live_closure_ledger.py",
   "status": "partial",
@@ -225,7 +225,7 @@
       "challenges": [],
       "status": "open",
       "dependsOn": [],
-      "exit": "Verify remaining Naito English/ICISC and P18 primary editions, Wang/Naito P20-T1..T4 and challenge-text/errata matches; reconcile all 43 papers/256 clauses with final theorem domains and label unsupported claims unverified."
+      "exit": "The 43-paper/256-clause source comparison and four local mathematical qualifications passed. Verify the Naito English/ICISC and P18 editions, P20-T1..T4 and challenge wording against primary evidence. Reconcile all final domains and assumptions and leave unsupported attributions unverified."
     },
     {
       "id": "F23",
@@ -235,7 +235,7 @@
       ],
       "status": "open",
       "dependsOn": [],
-      "exit": "The raw curve domain, simultaneous 2^-248 bound on the two default uniform source models, paired cost and matching counter capacity are proved. Reconcile native admission, counter and physical-source premises against final frozen bytes and refresh the full build forecast.",
+      "exit": "The current snapshot reconciles 2,924 source pins and 408 proof names. Compare the supported paired curve route, paper cost scope and source assumptions to the final frozen inventory, then refresh the forecast.",
       "sourceMap": "docs/CURVE_COUNTER_SOURCE_MAPPING.md"
     },
     {
@@ -246,7 +246,7 @@
       "dependsOn": [
         "F07-C2"
       ],
-      "exit": "Freeze accepted source, exact-name and import inventory including F15-F20, serial build registration and source/configuration pins. All 15,253 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
+      "exit": "Freeze accepted source, exact-name and import inventory including F15-F20, serial build registration and source/configuration pins. All 15,255 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
     },
     {
       "id": "F25",
@@ -276,7 +276,7 @@
       "dependsOn": [
         "F07-C2"
       ],
-      "exit": "Reproduce adopted manual/reference Python/C# routes and pinned computational evidence against the same built state.",
+      "exit": "Reproduce adopted manual/reference Python/C# routes and pinned computational evidence against the same built state. Report or resolve outstanding repository-wide Ruff failures separately.",
       "partialEvidence66": "docs/benchmarks/fault66-f27-current-native-recheck.json: current paired 66 controlled paths pass; full frozen-source F27 remains open"
     },
     {
@@ -294,7 +294,7 @@
     }
   ],
   "exactRemainingWorkUnitCount": 11,
-  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 110 checked component receipts below are evidence for these decisions. Some disprove a proposed bound.",
+  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 111 checked component receipts below are evidence for these decisions. Some disprove a proposed bound.",
   "conditionalResult56": {
     "status": "accepted-under-H_RC4",
     "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law",
@@ -351,14 +351,14 @@
       "step": 3,
       "gate": "F22",
       "dependsOn": [],
-      "nextEvidence": "Primary editions, four Wang/Naito dispositions and 43-paper/256-clause theorem-domain reconciliation",
+      "nextEvidence": "Check remaining primary editions, four Naito observations and challenge-text editions. Match the final 43-paper theorem domains to the stated assumptions after the current 94-module replay.",
       "status": "open"
     },
     {
       "step": 4,
       "gate": "F23",
       "dependsOn": [],
-      "nextEvidence": "Compare the reviewed curve entries and supported source assumptions with the final frozen hosts, reconcile the scoped paper claims, then refresh the tracked projection.",
+      "nextEvidence": "Repeat the current source and paper comparison on frozen bytes, preserving physical-source assumptions, and refresh the projection.",
       "status": "open"
     },
     {
@@ -376,7 +376,7 @@
       "dependsOn": [
         "F07-C"
       ],
-      "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration. All 15,253 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims.",
+      "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration. All 15,255 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims.",
       "status": "open"
     },
     {
@@ -1296,6 +1296,12 @@
       "challenges": [59],
       "receipt": "docs/benchmarks/curve-paired-admission59-proofs.json",
       "claim": "For each supported input on a prime field the 2^-128 target is equivalent to the explicit raw conditions. On a fixed prime field at least five, every admissible configuration succeeds simultaneously except on at most 2^-248 of the uniform tables or the stopped shared streams. The host checks cover the decision and cumulative byte count after each predicate call."
+    },
+    {
+      "id": "F22-local-errata-domains",
+      "challenges": [17, 28, 41, 60],
+      "receipt": "docs/benchmarks/errata-domain-proofs.json",
+      "claim": "Eight exact mathematical qualifications cover a valid non-singleton suffix, strict padded-word growth, the unit criterion and a prime-factor example, and the same-period and cross-period reflection laws. Five supplementary existing declarations were checked. Public-edition attribution remains open."
     }
   ],
   "openAcceptanceGates": [
@@ -1318,19 +1324,19 @@
     {
       "id": "F22",
       "challenges": [],
-      "exit": "Verify primary editions and exact mathematical/challenge-text matches for remaining Naito English/ICISC, P18 and four Wang/Naito observations; reconcile all 43 papers/256 clauses with final theorem domains and displayed assumptions; retain unsupported corrections as unverified"
+      "exit": "Check the missing primary editions and public challenge wording, resolve or explicitly qualify P20-T1..T4 and compare all 256 final claim domains with the actual hypotheses. The affected proof replay alone covers neither interpretation nor attribution."
     },
     {
       "id": "F23",
       "challenges": [
         59
       ],
-      "exit": "Complete the final A6e.2 paper and frozen-source comparison and rerun the deduplicated forecast. The supported prime-field domain and joint failure and work bounds now have checked endpoints."
+      "exit": "Recheck the scoped A6e.2 and host evidence on the final accepted sources. Preserve the supported prime-field and shared-source domains and rerun the deduplicated forecast."
     },
     {
       "id": "F24",
       "challenges": [],
-      "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins. All 15,253 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
+      "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins. All 15,255 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
     },
     {
       "id": "F25",
