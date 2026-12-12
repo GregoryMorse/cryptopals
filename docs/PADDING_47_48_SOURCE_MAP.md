@@ -17,12 +17,12 @@ bound for states representing more than three candidates remains open.
 | Output and challenge checks | Both challenge modules compare the manual and reference routes and verify the decoded message and counters. | `PaddingOracleRsa47.fixture_attack_completes`, `PaddingOracleEarlyFixture48.early_unblinds_to_plaintext`, and general soundness theorems. | Give 47 and 48 separate receipts for the final native mapping. Soundness of a returned value does not bound no-result probability or all resource use. |
 
 The Python and C# code agree on the relevant branch order and arithmetic in
-this review. Their [earlier complete four-route fixture transcript check](benchmarks/padding-public-transcript-current-hosts.json)
+this review. Their [current-source complete four-route fixture transcript check](benchmarks/padding-public-transcript-current-hosts.json)
 independently verified search bands, quotient gaps, interval states, the first
 public terminal state and counters on both challenge fixtures. That receipt
-pins the source bytes before the new public nonunit branch; the unit search
-bodies have no algorithmic changes, and the [current source check](benchmarks/padding-nonunit-public-factor-hosts.json)
-records the branch and a passing C# Set 6 fixture regression. The
+pins the current source bytes, although both fixtures are units and do not
+enter the nonunit branch. The [current nonunit source check](benchmarks/padding-nonunit-public-factor-hosts.json)
+records that separate branch. The
 [earlier host receipt](benchmarks/padding-public-early-host-alignment.json)
 records the initial 48 early-stop alignment.
 The precise gap for F07-B1/B2 is a **practical, same-route** query, bit-work

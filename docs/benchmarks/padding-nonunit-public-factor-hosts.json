@@ -23,7 +23,7 @@
   },
   "limits": [
     "This aligns the host nonunit branch with an existing Lean arithmetic theorem; it does not prove literal Python/C# interpreter semantics.",
-    "The previous four-route fixture transcript receipt predates the new pre-entry gcd branch and has old host source hashes. The unit search bodies are unchanged apart from formatting, and the C# full Set 6 check passed on current bytes; a new four-route transcript pin remains for F07-C1.",
+    "The complete four-route unit-fixture transcript receipt has now been rerun on these current host source bytes. Those fixtures do not enter this nonunit branch; arbitrary-input correspondence remains open for F07-C1.",
     "The general unit-ciphertext selector's practical work cap and at-most-2^-128 total failure probability remain open."
   ]
 }

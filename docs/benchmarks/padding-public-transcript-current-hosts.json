@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-12",
-  "scope": "F07-C1 current Challenge 47/48 fixture transcript correspondence",
+  "scope": "F07-C1 Challenge 47/48 complete fixture transcript correspondence on current host source bytes, including the public nonunit pre-entry branch (which these unit fixtures do not take)",
   "status": "paired fixture check passed; F07-B1/B2/C1/C2 remain open",
   "checker": "python scripts/check_padding_oracle_transcript.py --challenge <47|48> --summary-only",
   "checkerBehavior": "Python reference and manual transcripts are compared as complete JSON values. The generated C# reference and manual transcripts must each equal the Python reference JSON. An independent verifier checks all search branches and bands, quotient gaps, query counts, interval refinements and unions, true-message retention, the first public terminal state with at most three candidates, public ciphertext selection, unblinding and re-encryption. The known fixture plaintext is used only by this verifier after each host run.",
@@ -36,15 +36,16 @@
   "sourceSha256Worktree": {
     "scripts/check_padding_oracle_transcript.py": "f20e405804bd2028bb272e46fd93aff17e459c49d400266af54f38c19f421a5c",
     "scripts/_common.py": "f68ffc08b97a0cf774998f9a3b0fc426554af2e2f7a6403149a5a391aeeb4358",
-    "Python/Set6/bleichenbacher.py": "78b72863015eccad2f35d1710e6c5e5dd52e0272205206e292a6f3d0f8b90ae9",
+    "Python/Set6/bleichenbacher.py": "3b5e8cf692be9408924bcb96e6aa8cb3c429c68df9433f7009134c54dccdbcb3",
     "Python/Set6/rsa.py": "3d7cb7f188f476fab3f1ee9896cd91700f1da7eb91f66075ffed2b582f7168f2",
-    "CSharp/Set6/Bleichenbacher.cs": "972f96094d825fe599b032ce62bbaf41b836ce4e89d511dda18af35bb6d187ea",
+    "CSharp/Set6/Bleichenbacher.cs": "064f8d6eebc58b685eba9bf9dcd4b5cbf4832e28a65be01097ec3ae23e704497",
     "CSharp/Set6/Rsa.cs": "71884eb2bd4564003f8429bb72cdc0deb3777a9b103203bad7679d50f531ed96",
     "data/rsa-set6-fixtures.json": "517627c26d52bd22e3e5642315fe67afe3ef44dfd17e0647dc6111fbbcafeead",
     "data/pratt-padding48.json": "c8a1f3c4a0dfb3d17d7359548074ca0f397c9b221e05d30a4b7c9bba02ed4b44"
   },
   "limits": [
     "The compact receipt retains the summaries and source hashes; the large complete transcript JSON was not saved. Re-run the checker to reproduce each four-route comparison.",
+    "These unit-ciphertext fixtures exercise the current source bytes but do not enter the separate public nonunit branch, which has its own current-source edge receipt.",
     "This fixed-fixture correspondence is not a literal Python/C# interpreter semantics proof or a source-law theorem. The general admitted-input route, practical work cap and <=2^-128 whole failure bound remain open.",
     "The independent transcript verifier is Python code, not a Lean theorem about literal interpreter semantics."
   ]
