@@ -79,6 +79,38 @@ HISTORICAL_PARSER = "c325277ad6b95a9d952b8d73157bacff4a2b0439"
 PARSER = "scripts/check_proofs.py"
 
 
+QUERY_BASELINE = "ea8c7ba096daaa70102529510dde408cb5e87bc2"
+
+
+def compare_query_replays(baseline, replay):
+    """Pin query identities and their exact axiom lists across checker upgrades."""
+    require(
+        replay["replayOfSha256LF"] == sha256(baseline).hexdigest(),
+        "Unknown baseline for the SEA query replay",
+    )
+    old = json.loads(baseline)
+    require(
+        old["passed"]
+        and old["toolchain"] == replay["toolchain"] == "Lean 4.35.0-rc3"
+        and old["leanCapMiB"] == replay["leanCapMiB"] == 2048
+        and old["generatedQuerySource"] == replay["generatedQuerySource"]
+        and old["queries"].keys() == replay["queries"].keys(),
+        "Changed SEA query inventory or toolchain",
+    )
+    previous = old["sourceSha256LF"].copy()
+    previous["scripts/check_proof_coverage.py"] = replay["sourceSha256LF"][
+        "scripts/check_proof_coverage.py"
+    ]
+    require(previous == replay["sourceSha256LF"], "Changed SEA replay inputs")
+    for group, earlier in old["queries"].items():
+        current = replay["queries"][group]
+        require(
+            earlier["sourceSha256LF"] == current["sourceSha256LF"]
+            and list(earlier["axioms"].items()) == list(current["axioms"].items()),
+            f"Different SEA query or axiom list for {group}",
+        )
+
+
 def verify_query_replay(pins):
     path = BENCH / "sea-axiom-query-coverage.json"
     raw = normalize_lf(path.read_bytes())
@@ -91,6 +123,8 @@ def verify_query_replay(pins):
         data["passed"] and data["priorCommit"] == PRE_QUERY_COMMIT,
         "Unverified SEA queries",
     )
+    baseline = normalize_lf(git("show", QUERY_BASELINE + ":" + relative(path)))
+    compare_query_replays(baseline, data)
     before = normalize_lf(git("show", HISTORICAL_PARSER + ":" + PARSER))
     require(
         pins[PARSER] == {sha256(before).hexdigest()},
@@ -134,6 +168,8 @@ def verify_query_replay(pins):
     )
     return {
         "queryReplaySha256Lf": sha256(raw).hexdigest(),
+        "priorQueryCommit": QUERY_BASELINE,
+        "priorQuerySha256Lf": data["replayOfSha256LF"],
         "priorParserCommit": HISTORICAL_PARSER,
         "previousParserSha256Lf": sha256(before).hexdigest(),
         "updatedParserSha256Lf": data["sourceSha256LF"][PARSER],

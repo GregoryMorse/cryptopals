@@ -145,3 +145,27 @@ def test_import_only_programs_allow_exact_query_addition_only(monkeypatch):
     edit = b"example : True := trivial\n"
     with pytest.raises(ValueError, match="Unexpected edit"):
         curves.check_program_audits()
+
+
+def test_sea_replay_requires_identical_query_outputs():
+    path = "docs/benchmarks/sea-axiom-query-coverage.json"
+    baseline = curves.normalize_lf(
+        curves.git("show", curves.QUERY_BASELINE + ":" + path)
+    )
+    replay = json.loads((papers.ROOT / path).read_bytes())
+    curves.compare_query_replays(baseline, replay)
+    changed = copy.deepcopy(replay)
+    names = changed["queries"]["WitnessPrime"]["axioms"]
+    last = next(reversed(names))
+    assert last.endswith("'")
+    names[last] = [] if names[last] else ["propext"]
+    with pytest.raises(ValueError, match="Different SEA query"):
+        curves.compare_query_replays(baseline, changed)
+    changed = copy.deepcopy(replay)
+    del changed["queries"]["WitnessPrime"]
+    with pytest.raises(ValueError, match="inventory"):
+        curves.compare_query_replays(baseline, changed)
+    changed = copy.deepcopy(replay)
+    changed["sourceSha256LF"]["scripts/check_proofs.py"] = "0" * 64
+    with pytest.raises(ValueError, match="inputs"):
+        curves.compare_query_replays(baseline, changed)
