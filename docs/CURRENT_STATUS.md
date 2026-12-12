@@ -30,6 +30,8 @@ The [machine ledger](LIVE_CLOSURE_LEDGER.json) is the authoritative count mirror
 
 **F07 current host transcript check:** The [paired transcript receipt](benchmarks/padding-public-transcript-current-hosts.json) compares complete Python and C# manual/reference fixture traces for both challenges. An independent verifier checks every search band, quotient gap, interval update, first public terminal state, unblinding and counter. Challenge 47 finishes with one candidate after 81,474 oracle calls; Challenge 48 finishes with three after 124,069 calls. This improves F07-C1 fixture evidence, but arbitrary admitted-input correspondence and the F07-B probability/resource bound remain open.
 
+**F27 Challenge 66 recheck:** The [current native receipt](benchmarks/fault66-f27-current-native-recheck.json) reruns the paired Python reference/manual and C# controlled full-width paths on unchanged source bytes: 3 tests pass. This supports the already accepted conditional scoped result; F27 remains open for the full frozen-source inventory.
+
 ### Work units inside the open gates
 
 | Unit | Required exit |

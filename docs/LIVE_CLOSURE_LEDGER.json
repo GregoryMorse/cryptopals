@@ -273,7 +273,8 @@
       "dependsOn": [
         "F07-C2"
       ],
-      "exit": "Reproduce adopted manual/reference Python/C# routes and pinned computational evidence against the same built state."
+      "exit": "Reproduce adopted manual/reference Python/C# routes and pinned computational evidence against the same built state.",
+      "partialEvidence66": "docs/benchmarks/fault66-f27-current-native-recheck.json: current paired 66 controlled paths pass; full frozen-source F27 remains open"
     },
     {
       "id": "F28",

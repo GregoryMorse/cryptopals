@@ -1,0 +1,24 @@
+{
+  "asOf": "2026-12-12",
+  "scope": "F27 partial: current Challenge 66 Python/C# full-width controlled paths",
+  "passed": true,
+  "command": "DOTNET_CLI_HOME=<workspace> python -m pytest -q -p no:cacheprovider tests/test_fault66_sampled.py",
+  "result": "3 passed in 27.40 s; one pre-existing PytestConfigWarning for the unknown cache_dir option",
+  "checked": [
+    "The test builds the C# Release project with --no-restore and compares its sampled-candidate output with Python reference and manual vectors.",
+    "The test compares 125-bit, 123-stage controlled full-width success vectors, rejection-sampler draws, candidate and oracle-query counts, and sampled failure paths across Python reference/manual and C#.",
+    "Current source bytes match the source pins in the prior host mapping receipt."
+  ],
+  "sourceSha256Worktree": {
+    "Python/Set8/Solution8_66.py": "70a2e268621038bcf3c528ed0233e6f2c8d324b4f81dd827ac08a479eeb2e3a5",
+    "CSharp/Set8/Solution8_66.cs": "64961a845305c8f06103d46ef50eea08e533ad1fd7f847ecef0c0ee5164c1bc2",
+    "CSharp/Runner.cs": "33effbcb993c70378d8f595bfba39a2e8be88c80626f654528aa8b0d38d075a3",
+    "tests/test_fault66_sampled.py": "dd72bd0e99bc758f8eb22002b079d93a29a7cfafeac05cbff47f35d921a08fe7",
+    "lean/Fault66CanonicalHostResult.lean": "36091116f74671d67789194adc93322447d8f8a342a84a557f926e9c8f43763e"
+  },
+  "acceptedScopedMathematicalResult": "docs/benchmarks/challenge66-scoped-result.json",
+  "limits": [
+    "These finite native checks do not prove Python/C# language semantics, physical OS entropy, or that fixed SHA-256 realizes the ideal fault-output function.",
+    "F27 remains open until the complete adopted native inventory is checked against the final frozen build state."
+  ]
+}
