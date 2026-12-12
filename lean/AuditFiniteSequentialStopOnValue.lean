@@ -1,0 +1,13 @@
+import FiniteSequentialStopOnValue
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.FiniteSequentialStopOnValue.observed_stop_eq_through_first
+#print axioms Cryptopals.FiniteSequentialStopOnValue.observed_stop_eq_through_first
+#check Cryptopals.FiniteSequentialStopOnValue.initial_observed_stop_eq_prefix
+#print axioms Cryptopals.FiniteSequentialStopOnValue.initial_observed_stop_eq_prefix
+#check Cryptopals.FiniteSequentialStopOnValue.oracle_stop_eq_through_first
+#print axioms Cryptopals.FiniteSequentialStopOnValue.oracle_stop_eq_through_first
+#check Cryptopals.FiniteSequentialStopOnValue.initial_oracle_stop_eq_prefix
+#print axioms Cryptopals.FiniteSequentialStopOnValue.initial_oracle_stop_eq_prefix

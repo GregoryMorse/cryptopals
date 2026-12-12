@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Causal first-sampler-stop transcript probability transport and raw sequential visited-point correspondence for Challenge 66",
+  "theoremNames": [
+    "Cryptopals.FiniteSequentialStopOnValue.observed_stop_eq_through_first",
+    "Cryptopals.FiniteSequentialStopOnValue.initial_observed_stop_eq_prefix",
+    "Cryptopals.FiniteSequentialStopOnValue.oracle_stop_eq_through_first",
+    "Cryptopals.FiniteSequentialStopOnValue.initial_oracle_stop_eq_prefix",
+    "Cryptopals.Fault66CausalStopEventTransport.sequential_stopped_is_terminal_prefix",
+    "Cryptopals.Fault66CausalStopEventTransport.indexed_stopped_is_terminal_prefix",
+    "Cryptopals.Fault66CausalStopEventTransport.stopped_bad_event_fraction_eq",
+    "Cryptopals.Fault66CausalOrderedFill.ordered_filled_as_spliced_lists",
+    "Cryptopals.Fault66CausalOrderedFill.spliced_sequence_eq_ordered_filled_lists",
+    "Cryptopals.Fault66CausalOrderedFill.spliced_tables_eq_ordered_filled",
+    "Cryptopals.Fault66CausalOrderedFill.ordered_run_tables_eq_stopped_sequence",
+    "Cryptopals.Fault66CausalOrderedFill.ordered_run_observables_eq_raw_run",
+    "Cryptopals.Fault66CausalOrderedFill.initial_ordered_run_observables_eq",
+    "Cryptopals.Fault66CausalOrderedFill.raw_visit_points_eq_spliced_stopped"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteSequentialStopOnValue.lean": "3c61a7233700523298eb4f04a8da03691c147f53f195ba174df7bbdd994c54c5",
+    "lean/AuditFiniteSequentialStopOnValue.lean": "372783280aa230bf99315387d747e94a8ab64ee026ec18146d213c239c60c165",
+    "lean/Fault66CausalStopEventTransport.lean": "c2bde3954e8854386819d1471a68044814fd192ebe20a679bdf603d5c8903f3f",
+    "lean/AuditFault66CausalStopEventTransport.lean": "1b021f6ee105da9c38641189f170324363857338241be54d1d2497f5bc4795a6",
+    "lean/Fault66CausalOrderedFill.lean": "be4150fbf0978d246db491d9500a321386f5c0b4a50f9553c79294561bcf22e7",
+    "lean/AuditFault66CausalOrderedFill.lean": "2d4cefcf4135400dd8542bba8dc85ebd8e43f4571fc976857c4f9fcf7302451f",
+    "lean/lakefile.toml": "22954c9f07ca699bb6e9c4e2056f7b59311d3b8cecaa8805f6dd94e45782b524"
+  },
+  "proved": [
+    "A generic stop-on-first-bad reader is exactly the prefix through that first bad value of the controller terminal transcript, both for request-ordered sequences and indexed oracles.",
+    "Every bad-event predicate of the Challenge 66 stopped table transcript has the same exact rational cardinal fraction under uniform request-ordered full tables and uniform distinct indexed tables.",
+    "For a sequential raw stream with at least 256 words per reserved request, ordered lazy filled tables equal the full measure-preserving spliced table vector, including every unread suffix.",
+    "The causal ordered-fill run visits exactly the prefix through its first exhausted table; the original sequential raw parser has the same outputs, remaining stream, charged raw words, stop reason and visited candidate points.",
+    "Consequently the sequential raw parser visited points equal the stopped transcript of the measure-preserving full table vector pathwise."
+  ],
+  "notProvedByThisReceipt": [
+    "Final Challenge 66 result and counters as deterministic functions of the stopped table transcript; exact clean-source result join to the existing indexed modeled-host bound.",
+    "Complete literal Python/C# 125-bit field, observation, final-bit and exceptional-path correspondence; physical OS randomness and fixed SHA-256 ideal-function law.",
+    "Final Challenge 66 acceptance or a fresh combined project build."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

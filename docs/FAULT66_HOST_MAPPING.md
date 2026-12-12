@@ -95,9 +95,17 @@ fixture run would not establish its `2^-128` guarantee.
    predicate of the terminal table transcript. The [full-table agreement](benchmarks/fault66-splice-table-agreement-proofs.json)
    identifies the entire measure-preserving spliced table vector with lazy
    filled tables drawn from the actual sequential raw-prefix requests. The
-   remaining join identifies the causal host's early-stop result and first
-   sampler abort with a predicate of those tables, then joins both literal
-   hosts. The overlapping lookahead tables cannot be taken as independent.
+   [stop-aware ordered-fill proof](benchmarks/fault66-causal-stopped-source-proofs.json)
+   now proves that the first exhausted table is the last visited table,
+   transports every predicate of that stopped table transcript exactly from
+   uniform ordered tables to the distinct indexed slots, and identifies the
+   sequential raw parser's visited candidate points with the stopped
+   transcript of the measure-preserving spliced table vector. It also proves
+   the raw parser and ordered-fill run have identical outputs, remaining raw
+   stream, raw-word count, stop reason, and visited points. The remaining
+   join reconstructs the terminal result and counters as functions of the
+   stopped transcript and connects both literal hosts. The overlapping
+   lookahead tables cannot be taken as independent.
 
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,

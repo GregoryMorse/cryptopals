@@ -1,0 +1,11 @@
+import Fault66CausalStopEventTransport
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66CausalStopEventTransport.sequential_stopped_is_terminal_prefix
+#print axioms Cryptopals.Fault66CausalStopEventTransport.sequential_stopped_is_terminal_prefix
+#check Cryptopals.Fault66CausalStopEventTransport.indexed_stopped_is_terminal_prefix
+#print axioms Cryptopals.Fault66CausalStopEventTransport.indexed_stopped_is_terminal_prefix
+#check Cryptopals.Fault66CausalStopEventTransport.stopped_bad_event_fraction_eq
+#print axioms Cryptopals.Fault66CausalStopEventTransport.stopped_bad_event_fraction_eq
