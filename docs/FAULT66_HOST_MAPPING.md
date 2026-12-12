@@ -7,6 +7,14 @@ proves that the source-shaped 123-stage Lean loop returns the same result and
 counts the same visited candidates. It requires a clean-source agreement when
 applied to a separate host result.
 
+The [point-result and summary join](benchmarks/fault66-point-result-summary-join-proofs.json)
+now reconstructs the indexed modeled scalar and both counters from the
+visited points. It identifies the indexed controller's complete transcript
+with the native visited tables and, when sampler exhaustion is absent, with
+the stopped causal summary. The full raw-tape source law transports every
+event of that replayed result for each fixed ideal world. The literal Python
+and C# implementation joins remain open.
+
 ## Source review
 
 | Host action | Python | C# | Lean evidence | Boundary |
@@ -53,70 +61,22 @@ fixture run would not establish its `2^-128` guarantee.
 
 ## Exact remaining F21-B work
 
-1. Transport the source law from sequential raw words to the adaptive indexed
-   table model. The [causal raw-run proof](benchmarks/fault66-causal-raw-run-proofs.json)
-   now gives a deterministic online parser for an arbitrary finite raw-word
-   stream, including exact sequential consumption, first sampler abort,
-   controller stop, raw-word accounting, and finite replay of every visited
-   table at a distinct reserved slot. It does not show that the replayed
-   indexed source has the required uniform product distribution under an
-   i.i.d. raw-word stream. In fact, its `rawWindow` stores 256 words of
-   lookahead, while an accepted candidate consumes only through the first
-   accepted word. If that first word succeeds, the next table starts with the
-   first table's second word; the two represented tables overlap and cannot
-   themselves have an independent product law. The [generic transcript count](benchmarks/fault66-adaptive-transcript-count-proofs.json)
-   gives the exact `1/|RawTable|^m` mass for a fixed full, distinct transcript
-   *when the indexed tables are independent*. The [Challenge 66 specialization](benchmarks/fault66-causal-transcript-mass-proofs.json)
-   now applies that count to every concrete parser transcript at its actual
-   finite reserved slots. The [fresh-filler run proof](benchmarks/fault66-fresh-filled-run-proofs.json)
-   replaces unread lookahead by arbitrary filler and proves the *entire*
-   observable run unchanged: outputs, remaining words, charged words, stop
-   reason and visited points. The remaining source-law theorem must show that
-   independent uniform raw words plus independent filler induce independent
-   uniform indexed tables at the adaptive visited slots. The [stopped-word swap](benchmarks/fault66-stopped-word-swap-proofs.json)
-   is an involution for one full request and preserves the uniform pair law.
-   The [variable splice sequence](benchmarks/fault66-variable-splice-sequence-proofs.json)
-   strengthens this to a bijection for any fixed number of requests: an
-   independent tape plus a vector of fresh filler blocks maps to a vector of
-   full tables plus a residual tape, with exact finite uniform-measure
-   transport despite each data-dependent stopping position. The
-   [whole-sequence observation proof](benchmarks/fault66-splice-observed-sequence-proofs.json)
-   now shows that every table's selected raw word or exhaustion outcome
-   matches the sequential sampler, and the original unread raw tape remains
-   a prefix of the residual tape throughout the full request sequence. The
-   remaining join assigns this table vector to the causal controller's
-   distinct adaptive slots and identifies its early-stop result and counters
-   with both literal hosts. A [finite transcript law](benchmarks/fault66-sequential-transcript-law-proofs.json)
-   now gives exact equal source proportions for **every** terminal table
-   transcript at the concrete distinct indexed slots. Impossible and
-   overlength transcripts have zero mass on both sides; early controller
-   stops are included. The [terminal event transport](benchmarks/fault66-terminal-event-transport-proofs.json)
-   sums those fibers and proves equal rational source fractions for **any**
-   predicate of the terminal table transcript. The [full-table agreement](benchmarks/fault66-splice-table-agreement-proofs.json)
-   identifies the entire measure-preserving spliced table vector with lazy
-   filled tables drawn from the actual sequential raw-prefix requests. The
-   [stop-aware ordered-fill proof](benchmarks/fault66-causal-stopped-source-proofs.json)
-   now proves that the first exhausted table is the last visited table,
-   transports every predicate of that stopped table transcript exactly from
-   uniform ordered tables to the distinct indexed slots, and identifies the
-   sequential raw parser's visited candidate points with the stopped
-   transcript of the measure-preserving spliced table vector. It also proves
-   the raw parser and ordered-fill run have identical outputs, remaining raw
-   stream, raw-word count, stop reason, and visited points, and that this
-   complete causal summary is a deterministic function of the stopped
-   transcript. The [summary law](benchmarks/fault66-causal-summary-law-proofs.json)
-   gives exact equal finite fractions for every predicate of that summary.
-   The [full raw-source equivalence](benchmarks/fault66-full-raw-source-equivalence-proofs.json)
-   now gives exact equal finite probabilities for every such summary event
-   between a uniform raw tape alone and indexed uniform tables at the full
-   reserved budget, for each fixed world. The remaining join reconstructs
-   recovered bits, oracle-query count and terminal result from visited
-   points and connects both literal hosts. The overlapping
-   lookahead tables cannot be taken as independent.
+The full-budget uniform raw-tape law and the clean indexed modeled-result
+join now pass. The [source-law receipt](benchmarks/fault66-full-raw-source-equivalence-proofs.json)
+and [point-result receipt](benchmarks/fault66-point-result-summary-join-proofs.json)
+are separate checked components. Overlapping 256-word lookahead windows are
+handled by a measure-preserving splice; they are not treated as independent
+raw tables. These theorems are conditional on the displayed ideal-world and
+uniform raw-word laws.
 
-2. Show that Python and C# candidate point, classifier, victim, stage stop,
-   final-bit, and counter behavior instantiate that same source-shaped loop,
-   including every exceptional branch that can occur on admitted inputs.
-3. Apply the checked `actual_result_wrong_or_missing_at_most_target` theorem
-   to both host results, record the exact source assumptions, and publish the
-   Challenge 66 acceptance receipt. Until then, the challenge remains open.
+1. Match the literal Python and C# sequential raw draws and adaptive visited
+   slots to the indexed model on clean runs. Prove that each native sampler
+   abort has an exhausted represented slot, or charge any other abort cause
+   to the final bad event.
+2. Match both hosts' integer and field point construction, classifier and
+   victim observations, 123-stage control, final public-point bit, outputs,
+   exceptional branches and exact candidate/query counters to that same run.
+3. Join those correspondences to the checked indexed whole-event theorem;
+   state its physical-source and ideal-function premises, audit exact names
+   and allowed axioms, and publish the final Challenge 66 receipt. Until that
+   receipt passes, Challenge 66 remains open.

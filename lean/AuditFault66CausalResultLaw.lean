@@ -1,0 +1,7 @@
+import Fault66CausalResultLaw
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66CausalResultLaw.raw_only_replayed_result_bad_event_fraction_eq_indexed
+#print axioms Cryptopals.Fault66CausalResultLaw.raw_only_replayed_result_bad_event_fraction_eq_indexed

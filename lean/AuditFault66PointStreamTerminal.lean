@@ -1,0 +1,9 @@
+import Fault66PointStreamTerminal
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66PointStreamTerminal.native_point_stream_terminal
+#print axioms Cryptopals.Fault66PointStreamTerminal.native_point_stream_terminal
+#check Cryptopals.Fault66PointStreamTerminal.initial_native_point_stream_terminal
+#print axioms Cryptopals.Fault66PointStreamTerminal.initial_native_point_stream_terminal

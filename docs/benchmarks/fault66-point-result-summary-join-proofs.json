@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 point-stream result reconstruction and clean indexed causal-summary join",
+  "theoremNames": [
+    "Cryptopals.Fault66PointStreamResult.fold_stage_prefix",
+    "Cryptopals.Fault66PointStreamResult.fold_native_point_stream",
+    "Cryptopals.Fault66PointStreamResult.native_scalar_result_from_point_stream",
+    "Cryptopals.Fault66PointStreamTerminal.native_point_stream_terminal",
+    "Cryptopals.Fault66PointStreamTerminal.initial_native_point_stream_terminal",
+    "Cryptopals.Fault66ActualPointResult.actual_native_scalar_result_from_visited_points",
+    "Cryptopals.Fault66ActualPointResult.actual_visited_controller_terminal",
+    "Cryptopals.Fault66CausalResultLaw.raw_only_replayed_result_bad_event_fraction_eq_indexed",
+    "Cryptopals.Fault66IndexedSummaryJoin.indexed_native_observed_transcript",
+    "Cryptopals.Fault66IndexedSummaryJoin.indexed_stopped_native_transcript_of_clean",
+    "Cryptopals.Fault66IndexedSummaryJoin.indexed_native_result_eq_replayed_of_clean",
+    "Cryptopals.Fault66IndexedSummaryJoin.clean_of_no_sampler_exhaustion",
+    "Cryptopals.Fault66IndexedSummaryJoin.indexed_native_result_eq_replayed_without_exhaustion"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66PointStreamResult.lean": "4fe0b30fdd33d3dc05090cfd513c53fde7370f3c479e9f56507d117caf51b503",
+    "lean/AuditFault66PointStreamResult.lean": "a77630470615acef2d737c6fb3343562282d924a8561f8c212e95379bb5f5172",
+    "lean/Fault66PointStreamTerminal.lean": "5c780cf8e671a0fc47673dea33a551e4be46297453d7b5ec7de49c5606ce3e52",
+    "lean/AuditFault66PointStreamTerminal.lean": "45afe5c7fce37e9c41e0b8897ce890af4f4a691e38a1f0465f00ef7a51f71bb2",
+    "lean/Fault66ActualPointResult.lean": "63ce41be21b8482e5dbcf6fc14c2ae199450c5075cf3b66977aac5827cdc83ee",
+    "lean/AuditFault66ActualPointResult.lean": "b27c8fe3b8a6c669afd1c3edf9213e1e56b46abdd99d1a26fe3ffe6e491bdb26",
+    "lean/Fault66CausalResultLaw.lean": "9aaad21741771a565bdd8a187dedb234281fe8b91348551a855012c2549afdfb",
+    "lean/AuditFault66CausalResultLaw.lean": "37822711ceb0ac3c82d9f9f9f28449fc8dd6685c822465bcefe5ce447dabed4a",
+    "lean/Fault66IndexedSummaryJoin.lean": "27ddb3c209bc26aee3176a8bc0ba273857d1aafc81a54a20a504af28724c28f7",
+    "lean/AuditFault66IndexedSummaryJoin.lean": "8103ccee918dbf1e7f909083061fda4e6d889ee29e2b3e790f33973ff2b07675",
+    "lean/lakefile.toml": "a553517e32d6c8e3b67d1c8948f80311b108e25cf813599f34f03a9e63147f1c"
+  },
+  "proved": [
+    "The source-shaped 123-stage result, recovered bit list and exact candidate and oracle-query counts are determined by the visited point stream, including incomplete scans and the terminal public-point bit.",
+    "The actual indexed native scalar result is the point-stream replay of its visited raw-table points; the point controller is terminal after those visits.",
+    "The indexed adaptive transcript through the whole reserved budget equals the actual native visited tables. On a clean sampler source, the first-exhaustion stopped transcript is the same transcript, and the complete native scalar result and counters equal its replayed causal summary.",
+    "The no-sampler-exhaustion event supplies the clean-source premise. Every event of the replayed scalar and counters has exactly equal finite rational mass under full-budget uniform sequential raw words and the indexed uniform table source for each fixed ideal world."
+  ],
+  "notProvedByThisReceipt": [
+    "Literal Python/C# raw-source, point arithmetic, classifier/observation, exceptional-path and terminal-result correspondence.",
+    "A final raw-host wrong-or-missing <=2^-128 theorem under the physical source model, or a fresh combined project build."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

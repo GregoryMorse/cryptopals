@@ -1,0 +1,9 @@
+import Fault66ActualPointResult
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66ActualPointResult.actual_native_scalar_result_from_visited_points
+#print axioms Cryptopals.Fault66ActualPointResult.actual_native_scalar_result_from_visited_points
+#check Cryptopals.Fault66ActualPointResult.actual_visited_controller_terminal
+#print axioms Cryptopals.Fault66ActualPointResult.actual_visited_controller_terminal

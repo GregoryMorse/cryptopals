@@ -1,0 +1,11 @@
+import Fault66PointStreamResult
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66PointStreamResult.fold_stage_prefix
+#print axioms Cryptopals.Fault66PointStreamResult.fold_stage_prefix
+#check Cryptopals.Fault66PointStreamResult.fold_native_point_stream
+#print axioms Cryptopals.Fault66PointStreamResult.fold_native_point_stream
+#check Cryptopals.Fault66PointStreamResult.native_scalar_result_from_point_stream
+#print axioms Cryptopals.Fault66PointStreamResult.native_scalar_result_from_point_stream
