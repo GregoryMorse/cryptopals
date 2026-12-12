@@ -3,7 +3,7 @@
 > **Live verdict (2026-12-13; checked proof cutoff 38961076):** 64/66 scoped Lean challenge results are accepted on stated domains and source laws; 47 and 48 remain open, none deferred. The full 1-66 release is OPEN: 11 identified exit tests in 9 gates. F07-B/C cover the two open results; F22/F23/F27 still require substantive paper, curve/source and host review; F24-F26/F28 freeze, audit, build and reconcile. 56 is conditional on unproved `H_RC4`; 66 is conditional on a uniform raw source and ideal fault-output function, with fixed SHA-256 and physical OS laws unproved. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
 > **This ledger:** Topic-specific paragraphs below record dated evidence or plans. Use the live status and machine ledger for the current gate disposition and exact remaining work.
 
-**Current status, 2026-12-12.** [F22](CURRENT_STATUS.md#read-this-first-exact-remaining-work) remains open for the Naito English/ICISC and P18 primary editions, `P20-T1` through `P20-T4`, the public challenge wording and the final domain comparison. The [archival comparison](benchmarks/paper-source-updates.json) reconciles the 14 historical inputs, 14 Wang/Naito dispositions and 67 distinct linked names. Four cached edition hashes passed the optional offline check. A byte match does not establish a reading of a table.
+**Current status, 2026-12-13.** [F22](CURRENT_STATUS.md#read-this-first-exact-remaining-work) remains open for the Naito English/ICISC and P18 primary editions, `P20-T1` through `P20-T4`, the public challenge wording and a final comparison against the [individual scope notes](PAPER_DOMAIN_REVIEW.md). The [archival comparison](benchmarks/paper-source-updates.json) reconciles the 14 historical inputs, 14 Wang/Naito dispositions and 67 distinct linked names. Four cached edition hashes passed the optional offline check. A byte match does not establish a reading of a table.
 
 **F22 exit checklist:** [Live work unit](CURRENT_STATUS.md#work-units-inside-the-open-gates). A paper or challenge correction is accepted only when the cited primary edition, exact mathematical statement, corresponding Lean domain/premises and final disposition agree; otherwise retain the claim as unverified. This errata file is evidence input, not a completed final audit.
 
@@ -27,7 +27,7 @@ The P17 evidence distinguishes the two checked mathematical corrections `P17-E1`
 
 ## Challenge-text errata
 
-The [eight new results](../lean/ErrataDomainChecks.lean) and [five supporting queries](benchmarks/errata-domain-proofs.json) address the four local questions left in the original reconciliation receipt. The proof checker replays the eight new results with the existing dependencies. The five earlier declarations are listed separately in the receipt.
+The [eight new results](../lean/ErrataDomainChecks.lean) and [five supporting queries](benchmarks/errata-domain-proofs.json) address the four local questions left in the original reconciliation receipt. The proof checker replayed all 13 declarations together, including the five earlier supporting results.
 
 The [challenge errata ledger](CRYPTOPALS_ERRATA.md) identifies the public edition links. It supplies no pinned local snapshots of those pages, so the original wording, prose corrections, and publication history remain open for edition verification. The table records the separate mathematical evidence available for the nine substantive entries.
 

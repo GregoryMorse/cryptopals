@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "scope": "Editorial notes and statement links for the registered groups only.",
+  "paperCount": 43,
+  "clauseCount": 256,
+  "closureFiles": 3749,
+  "mappedSources": 728,
+  "mappedNames": 5507,
+  "declarationReferences": 5737,
+  "changedProofBodiesWithRetainedStatement": [
+    "Cryptopals.YunSeparation63.entry_divides_current",
+    "Cryptopals.YunSeparation63.loop_layers_coprime_terminal",
+    "Cryptopals.YunSeparation63.loop_pairwise_coprime",
+    "Cryptopals.YunSource63.loop_entry_lower",
+    "Cryptopals.YunSource63.loop_increasing"
+  ],
+  "identicalDomainAndLawFields": 62,
+  "genericCostFields": 82,
+  "editionLevelOnly": [
+    "P16-1",
+    "P16-2",
+    "P16-3",
+    "P16-4",
+    "P16-5",
+    "P17-1",
+    "P17-2",
+    "P17-3",
+    "P17-4",
+    "P17-5",
+    "P17-6",
+    "P18-1",
+    "P18-2",
+    "P18-3",
+    "P18-4",
+    "P18-5",
+    "P18-6",
+    "P18-7",
+    "P18-8"
+  ],
+  "retainedLocators": 237,
+  "sha256": {
+    "historicalMapLf": "807ebefaf728f3ba90742f15eade966bada4f346859d2498621eb9a9a69c21d3",
+    "sourceComparisonPlan": "adacb9e8cad11f4d72eacfbd1a9a3c2886a969fda56007ae38a005de1bffa22c",
+    "reviewLf": "22beb9bba6147cf0b5a1afc21fa493d7912786a6e6adceb888cda39aef00757d",
+    "citedSourcesLf": "f97be711f8d47d3d66933371dec436231c9ad6eb62a08acc60979891d1b536a4",
+    "reviewToDeclarations": "28aadf4b6ae5d15895208e94dfea4116502d3d5be0bbc33c3ee1c5d24b48e4af"
+  },
+  "newLeanReplay": false,
+  "editorialInterpretationsMechanicallyProved": false,
+  "primaryAttributionsVerifiedByThisCheck": false,
+  "completeF22": false
+}

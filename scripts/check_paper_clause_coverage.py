@@ -1,11 +1,10 @@
 """Check the exact local proof map for all registered mathematical paper clauses."""
 
 import argparse
+import json
 from collections import Counter, defaultdict
 from hashlib import sha256
-import json
 from pathlib import Path
-
 
 ROOT = Path(__file__).resolve().parents[1]
 SCOPE = "docs/benchmarks/paper-scope-all-43.json"
@@ -13,12 +12,17 @@ CONSTRUCTIONS = "docs/benchmarks/paper-scope-p16-p18.json"
 RECEIPT = ROOT / "docs/benchmarks/paper-clause-coverage.json"
 STANDARD_AXIOMS = {"Classical.choice", "Quot.sound", "propext"}
 NORMALIZED_COST_SCOPES = {
-    "The exact accepted theorem/source model and probability/domain review; no additional paper average or native runtime claim.",
-    "Use only the exact count/weight/work units in the selected checked declarations. No additional runtime, asymptotic or paper-average cost theorem is asserted by normalization.",
+    "The exact accepted theorem/source model and probability/domain review; "
+    "no additional paper average or native runtime claim.",
+    "Use only the exact count/weight/work units in the selected checked declarations. "
+    "No additional runtime, asymptotic or paper-average cost theorem is asserted "
+    "by normalization.",
 }
 
 
 def check():
+    if not __debug__:
+        raise RuntimeError("The paper map checker requires Python assertions")
     inputs = {}
 
     def read(path):
@@ -35,7 +39,9 @@ def check():
     assert not scope["allHostRecoveryBudgetsDischarged"]
     assert constructions["passed"] and constructions["fullP16P18ConstructionAcceptance"]
 
-    editions = {edition["paperId"]: edition for edition in constructions["primaryVersions"]}
+    editions = {
+        edition["paperId"]: edition for edition in constructions["primaryVersions"]
+    }
     source_digests = scope["sourceSha256"]
     proof_receipts = scope["sourceNameProvenance"]
     accepted_axioms = scope["axiomDependencies"]
@@ -50,7 +56,10 @@ def check():
         seen.add(cid)
         clauses_by_paper[pid].append(cid)
         for field in ("claim", "domain", "law", "costUnits", "boundary"):
-            assert isinstance(clause[field], str) and clause[field].strip(), (cid, field)
+            assert isinstance(clause[field], str) and clause[field].strip(), (
+                cid,
+                field,
+            )
         if clause["costUnits"] in NORMALIZED_COST_SCOPES:
             counts["normalizedCostScopeBundles"] += 1
 
@@ -64,8 +73,13 @@ def check():
             assert clause["scopePartitionReceipt"] in proof_receipts[name], (cid, name)
             assert set(accepted_axioms[name]) <= STANDARD_AXIOMS, (cid, name)
             block = entry.get("exactDeclarationBlock", entry.get("exactDeclaration"))
-            block_hash = entry.get("declarationBlockSha256", entry.get("declarationSha256"))
-            assert block and sha256(block.encode("utf-8")).hexdigest() == block_hash, (cid, name)
+            block_hash = entry.get(
+                "declarationBlockSha256", entry.get("declarationSha256")
+            )
+            assert block and sha256(block.encode("utf-8")).hexdigest() == block_hash, (
+                cid,
+                name,
+            )
         counts["declarationReferences"] += len(declarations)
         proof_names.update(names)
 
@@ -85,20 +99,29 @@ def check():
     assert proof_names == set(scope["resultMappedTheoremNames"])
     assert len(proof_names) == scope["resultMappedExactEndpointCount"]
     assert set(clauses_by_paper) == set(scope["paperIds"])
-    assert counts["bundlesWithRetainedPrimaryLocator"] + len(edition_locators) == len(seen)
+    assert counts["bundlesWithRetainedPrimaryLocator"] + len(edition_locators) == len(
+        seen
+    )
     for paper in scope["rows"]:
         pid = paper["paperId"]
-        assert paper["mathematicalScopeAccepted"] and paper["sourceAndLawBoundaryRetained"], pid
+        assert (
+            paper["mathematicalScopeAccepted"] and paper["sourceAndLawBoundaryRetained"]
+        ), pid
         assert clauses_by_paper[pid] == paper["resultBundleIds"], pid
 
-    anchors = ["Cryptopals.CollisionPaperErrata.reversed_low_bit_length_mismatch",
-               "Cryptopals.CollisionPaperErrata.corrected_zero_based_bridge_length",
-               "Cryptopals.CollisionPaperErrata.corrected_processed_count_bridge_length"]
+    anchors = [
+        "Cryptopals.CollisionPaperErrata.reversed_low_bit_length_mismatch",
+        "Cryptopals.CollisionPaperErrata.corrected_zero_based_bridge_length",
+        "Cryptopals.CollisionPaperErrata.corrected_processed_count_bridge_length",
+    ]
     assert set(anchors) <= proof_names
     return {
         "passed": True,
         "pureMathematicsOnly": True,
-        "scope": "Every registered mathematical paper clause and its exact local proof and interpretation boundary.",
+        "scope": (
+            "Every registered mathematical paper clause and its exact local proof "
+            "and interpretation boundary."
+        ),
         "scopeReceipt": SCOPE,
         "paperIds": scope["paperIds"],
         "registeredClauseCount": len(seen),
@@ -106,7 +129,9 @@ def check():
         "distinctMappedTheoremNames": len(proof_names),
         "declarationReferences": counts["declarationReferences"],
         "normalizedCostScopeBundles": counts["normalizedCostScopeBundles"],
-        "bundlesWithRetainedPrimaryLocator": counts["bundlesWithRetainedPrimaryLocator"],
+        "bundlesWithRetainedPrimaryLocator": counts[
+            "bundlesWithRetainedPrimaryLocator"
+        ],
         "editionLevelLocators": edition_locators,
         "verifiedClauseIdsByPaper": dict(clauses_by_paper),
         "allOriginalPaperClaimsAccepted": False,
@@ -126,12 +151,25 @@ def main():
     args = parser.parse_args()
     result = check()
     if args.mode == "record":
-        RECEIPT.write_bytes((json.dumps(result, indent=2) + "\n").replace("\n", "\r\n").encode("utf-8"))
+        RECEIPT.write_bytes(
+            (json.dumps(result, indent=2) + "\n").replace("\n", "\r\n").encode("utf-8")
+        )
     else:
-        assert result == json.loads(RECEIPT.read_bytes()), "The clause receipt differs from the current scope map."
-    print(json.dumps({"passed": True, "mode": args.mode, "papers": len(result["paperIds"]),
-                      "clauses": result["registeredClauseCount"], "distinctMappedNames": result["distinctMappedTheoremNames"],
-                      "editionLevelLocators": len(result["editionLevelLocators"])}))
+        assert result == json.loads(RECEIPT.read_bytes()), (
+            "The clause receipt differs from the current scope map."
+        )
+    print(
+        json.dumps(
+            {
+                "passed": True,
+                "mode": args.mode,
+                "papers": len(result["paperIds"]),
+                "clauses": result["registeredClauseCount"],
+                "distinctMappedNames": result["distinctMappedTheoremNames"],
+                "editionLevelLocators": len(result["editionLevelLocators"]),
+            }
+        )
+    )
 
 
 if __name__ == "__main__":

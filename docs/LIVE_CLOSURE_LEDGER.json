@@ -225,7 +225,7 @@
       "challenges": [],
       "status": "open",
       "dependsOn": [],
-      "exit": "The 43-paper/256-clause source comparison and four local mathematical qualifications passed. Verify the Naito English/ICISC and P18 editions, P20-T1..T4 and challenge wording against primary evidence. Reconcile all final domains and assumptions and leave unsupported attributions unverified."
+      "exit": "The 43-paper source comparison, four local mathematical qualifications and all 256 individual scope links passed. See docs/PAPER_DOMAIN_REVIEW.md and docs/benchmarks/paper-domain-review.json. Verify the Naito English/ICISC and P18 editions, P20-T1..T4 and challenge wording against primary evidence. Recheck the reviewed domains on frozen sources and leave unsupported attributions unverified."
     },
     {
       "id": "F23",
@@ -351,7 +351,7 @@
       "step": 3,
       "gate": "F22",
       "dependsOn": [],
-      "nextEvidence": "Check remaining primary editions, four Naito observations and challenge-text editions. Match the final 43-paper theorem domains to the stated assumptions after the current 94-module replay.",
+      "nextEvidence": "Check remaining primary editions, four Naito observations and challenge-text editions. Reconcile the current 256 scope notes and their 5,737 links against the frozen inventory.",
       "status": "open"
     },
     {
@@ -1336,7 +1336,7 @@
     {
       "id": "F22",
       "challenges": [],
-      "exit": "Check the missing primary editions and public challenge wording, resolve or explicitly qualify P20-T1..T4 and compare all 256 final claim domains with the actual hypotheses. The affected proof replay alone covers neither interpretation nor attribution."
+      "exit": "Check the missing primary editions and public challenge wording, resolve or explicitly qualify P20-T1..T4 and recheck the 256 individual scope notes on the frozen sources. The link check verifies identity only. Interpretations and attribution require separate review."
     },
     {
       "id": "F23",
