@@ -264,6 +264,145 @@ theorem initial_ordered_run_observables_eq
       (runOrdered world full fillers [] raw) := by
   exact ordered_run_observables_eq_raw_run world full fillers [] [] raw rfl
 
+def transcriptOutputs (tables : List RawTable) : List Raw :=
+  tables.filterMap chosenRaw
+
+def transcriptRawWords (tables : List RawTable) : Nat :=
+  (tables.map (fun table => stoppedCost good 256 (List.ofFn table))).sum
+
+noncomputable def transcriptReason (world : World) (full : List Bool)
+    (history tables : List RawTable) : StopReason :=
+  if tables.any exhausted then .sampler
+  else if (nextTableSlot world full (history ++ tables)).isNone then
+    .controller else .fuel
+
+private theorem transcript_raw_words_nil : transcriptRawWords [] = 0 := rfl
+
+private theorem transcript_raw_words_cons (table : RawTable)
+    (rest : List RawTable) :
+    transcriptRawWords (table :: rest) =
+      stoppedCost good 256 (List.ofFn table) + transcriptRawWords rest := by
+  simp only [transcriptRawWords, List.map_cons, List.sum_cons]
+
+theorem filled_table_cost_eq_consume
+    (raw : List Raw) (enough : 256 ≤ raw.length)
+    (filler : RawTable) :
+    stoppedCost good 256 (List.ofFn (freshFilledTable raw enough filler)) =
+      (consume good 256 raw).2.2 := by
+  have equal : List.ofFn (freshFilledTable raw enough filler) =
+      (splice good 256 raw (List.ofFn filler)).1 := by
+    rw [fresh_filled_table_as_list]
+    simp only [Cryptopals.FirstAcceptedFreshFiller.filledWindow,
+      splice, stoppedCost]
+  rw [equal]
+  exact splice_cost_stable good 256 raw (List.ofFn filler) enough
+
+theorem ordered_run_outputs_eq_transcript
+    (world : World) (full : List Bool)
+    (fillers history : List RawTable) (raw : List Raw) :
+    (runOrdered world full fillers history raw).outputs =
+      transcriptOutputs (runOrdered world full fillers history raw).tables := by
+  induction fillers generalizing history raw with
+  | nil => simp [runOrdered, transcriptOutputs]
+  | cons filler rest ih =>
+      cases chosen : nextTableSlot world full history with
+      | none => simp [runOrdered, chosen, transcriptOutputs]
+      | some slot =>
+          by_cases enough : 256 ≤ raw.length
+          · let table := freshFilledTable raw enough filler
+            let draw := consume good 256 raw
+            have selected := fresh_filled_chosen_raw_eq_consume
+              raw enough filler
+            cases accepted : draw.1 with
+            | none =>
+                have failed : chosenRaw table = none := by
+                  simpa only [table, draw, accepted] using selected
+                simp [runOrdered, chosen, enough, table, draw,
+                  accepted, transcriptOutputs, failed]
+            | some output =>
+                have picked : chosenRaw table = some output := by
+                  simpa only [table, draw, accepted] using selected
+                have tail := ih (history ++ [table]) draw.2.1
+                simp [runOrdered, chosen, enough, table, draw,
+                  accepted, transcriptOutputs, picked, tail]
+          · simp [runOrdered, chosen, enough, transcriptOutputs]
+
+theorem ordered_run_raw_words_eq_transcript
+    (world : World) (full : List Bool)
+    (fillers history : List RawTable) (raw : List Raw) :
+    (runOrdered world full fillers history raw).rawWords =
+      transcriptRawWords (runOrdered world full fillers history raw).tables := by
+  induction fillers generalizing history raw with
+  | nil => simp only [runOrdered, transcript_raw_words_nil]
+  | cons filler rest ih =>
+      cases chosen : nextTableSlot world full history with
+      | none => simp only [runOrdered, chosen, transcript_raw_words_nil]
+      | some slot =>
+          by_cases enough : 256 ≤ raw.length
+          · let table := freshFilledTable raw enough filler
+            let draw := consume good 256 raw
+            have cost : stoppedCost good 256 (List.ofFn table) =
+                draw.2.2 := by
+              simpa only [table, draw] using
+                filled_table_cost_eq_consume raw enough filler
+            cases accepted : draw.1 with
+            | none =>
+                have accepted' : (consume good 256 raw).1 = none := by
+                  simpa only [draw] using accepted
+                simpa only [runOrdered, chosen, dite_eq_left enough,
+                  accepted', transcript_raw_words_cons,
+                  transcript_raw_words_nil, Nat.add_zero, table, draw]
+                  using cost.symm
+            | some output =>
+                have tail := ih (history ++ [table]) draw.2.1
+                have accepted' : (consume good 256 raw).1 = some output := by
+                  simpa only [draw] using accepted
+                simp only [runOrdered, chosen, dite_eq_left enough,
+                  accepted', transcript_raw_words_cons]
+                exact congrArg₂ Nat.add cost.symm tail
+          · simp only [runOrdered, chosen, dite_eq_right enough,
+              transcript_raw_words_nil]
+
+theorem ordered_run_reason_eq_transcript
+    (world : World) (full : List Bool)
+    (fillers history : List RawTable) (raw : List Raw)
+    (enough : 256 * fillers.length ≤ raw.length) :
+    (runOrdered world full fillers history raw).reason =
+      transcriptReason world full history
+        (runOrdered world full fillers history raw).tables := by
+  induction fillers generalizing history raw with
+  | nil => simp [runOrdered, transcriptReason]
+  | cons filler rest ih =>
+      have enoughFirst : 256 ≤ raw.length := by
+        simp only [List.length_cons] at enough
+        omega
+      let table := freshFilledTable raw enoughFirst filler
+      let draw := consume good 256 raw
+      have tailLength : draw.2.1.length + draw.2.2 = raw.length :=
+        consume_length_conservation good 256 raw
+      have costBound : draw.2.2 ≤ 256 := consume_cost_le_cap good 256 raw
+      have enoughTail : 256 * rest.length ≤ draw.2.1.length := by
+        simp only [List.length_cons] at enough
+        omega
+      cases chosen : nextTableSlot world full history with
+      | none => simp [runOrdered, chosen, transcriptReason]
+      | some slot =>
+          cases accepted : draw.1 with
+          | none =>
+              have failed : exhausted table = true := by
+                simp [exhausted, table, draw,
+                  fresh_filled_chosen_raw_eq_consume, accepted]
+              simp [runOrdered, chosen, enoughFirst, draw, accepted,
+                transcriptReason, table, failed]
+          | some output =>
+              have passed : exhausted table = false := by
+                simp [exhausted, table, draw,
+                  fresh_filled_chosen_raw_eq_consume, accepted]
+              have tail := ih (history ++ [table]) draw.2.1 enoughTail
+              simp [runOrdered, chosen, enoughFirst, draw, accepted,
+                transcriptReason, table, passed, List.any_cons,
+                List.append_assoc, tail]
+
 theorem raw_visit_points_eq_spliced_stopped
     (world : World) (full : List Bool)
     (tapeLength : Nat) (capBound : 256 ≤ tapeLength)
@@ -298,5 +437,117 @@ theorem raw_visit_points_eq_spliced_stopped
             (fillers.map blockOfTable)).1.map
               (fun block => block.get))).map sampledPoint := by
         rw [sourceTables]
+
+theorem raw_outputs_and_cost_eq_spliced_stopped
+    (world : World) (full : List Bool)
+    (tapeLength : Nat) (capBound : 256 ≤ tapeLength)
+    (raw extra : List Raw) (tape : Tape Raw tapeLength)
+    (tapeEq : tape.val = raw ++ extra)
+    (fillers : List RawTable)
+    (enough : 256 * fillers.length ≤ raw.length) :
+    let stopped := observedFromSequence (stopAtExhaustion world full) []
+      fillers.length
+      ((run good 256 tapeLength capBound tape
+        (fillers.map blockOfTable)).1.map
+          (fun block => block.get))
+    (Fault66CausalRawRun.run world full fillers.length [] raw).outputs =
+        transcriptOutputs stopped ∧
+      (Fault66CausalRawRun.run world full fillers.length [] raw).rawWords =
+        transcriptRawWords stopped := by
+  have observable := initial_ordered_run_observables_eq
+    world full fillers raw
+  have visits := ordered_run_tables_eq_stopped_sequence
+    world full fillers [] raw enough rfl
+  have sourceTables := spliced_tables_eq_ordered_filled
+    tapeLength capBound raw extra tape tapeEq fillers enough
+  constructor
+  · calc
+      (Fault66CausalRawRun.run world full fillers.length [] raw).outputs =
+          (runOrdered world full fillers [] raw).outputs := observable.1
+      _ = transcriptOutputs (runOrdered world full fillers [] raw).tables :=
+        ordered_run_outputs_eq_transcript world full fillers [] raw
+      _ = transcriptOutputs
+          (observedFromSequence (stopAtExhaustion world full) []
+            fillers.length (orderedFilledTables raw fillers)) :=
+        congrArg transcriptOutputs visits
+      _ = _ := by rw [sourceTables]
+  · calc
+      (Fault66CausalRawRun.run world full fillers.length [] raw).rawWords =
+          (runOrdered world full fillers [] raw).rawWords :=
+        observable.2.2.1
+      _ = transcriptRawWords (runOrdered world full fillers [] raw).tables :=
+        ordered_run_raw_words_eq_transcript world full fillers [] raw
+      _ = transcriptRawWords
+          (observedFromSequence (stopAtExhaustion world full) []
+            fillers.length (orderedFilledTables raw fillers)) :=
+        congrArg transcriptRawWords visits
+      _ = _ := by rw [sourceTables]
+
+structure CausalSummary where
+  points : List Point
+  outputs : List Raw
+  rawWords : Nat
+  reason : StopReason
+  deriving DecidableEq
+
+noncomputable def rawSummary (report : Report) : CausalSummary :=
+  ⟨report.tables.map sampledPoint, report.outputs,
+    report.rawWords, report.reason⟩
+
+noncomputable def transcriptSummary (world : World) (full : List Bool)
+    (tables : List RawTable) : CausalSummary :=
+  ⟨tables.map sampledPoint, transcriptOutputs tables,
+    transcriptRawWords tables, transcriptReason world full [] tables⟩
+
+theorem raw_summary_eq_spliced_stopped
+    (world : World) (full : List Bool)
+    (tapeLength : Nat) (capBound : 256 ≤ tapeLength)
+    (raw extra : List Raw) (tape : Tape Raw tapeLength)
+    (tapeEq : tape.val = raw ++ extra)
+    (fillers : List RawTable)
+    (enough : 256 * fillers.length ≤ raw.length) :
+    rawSummary
+      (Fault66CausalRawRun.run world full fillers.length [] raw) =
+    transcriptSummary world full
+      (observedFromSequence (stopAtExhaustion world full) []
+        fillers.length
+        ((run good 256 tapeLength capBound tape
+          (fillers.map blockOfTable)).1.map
+            (fun block => block.get))) := by
+  have points := raw_visit_points_eq_spliced_stopped
+    world full tapeLength capBound raw extra tape tapeEq fillers enough
+  have outputsAndCost := raw_outputs_and_cost_eq_spliced_stopped
+    world full tapeLength capBound raw extra tape tapeEq fillers enough
+  have observable := initial_ordered_run_observables_eq
+    world full fillers raw
+  have reason := ordered_run_reason_eq_transcript
+    world full fillers [] raw enough
+  have visits := ordered_run_tables_eq_stopped_sequence
+    world full fillers [] raw enough rfl
+  have sourceTables := spliced_tables_eq_ordered_filled
+    tapeLength capBound raw extra tape tapeEq fillers enough
+  have reasonEq :
+      (Fault66CausalRawRun.run world full fillers.length [] raw).reason =
+      transcriptReason world full []
+        (observedFromSequence (stopAtExhaustion world full) []
+          fillers.length
+          ((run good 256 tapeLength capBound tape
+            (fillers.map blockOfTable)).1.map
+              (fun block => block.get))) := by
+    calc
+      (Fault66CausalRawRun.run world full fillers.length [] raw).reason =
+          (runOrdered world full fillers [] raw).reason :=
+        observable.2.2.2.1
+      _ = transcriptReason world full []
+          (runOrdered world full fillers [] raw).tables := reason
+      _ = transcriptReason world full []
+          (observedFromSequence (stopAtExhaustion world full) []
+            fillers.length (orderedFilledTables raw fillers)) :=
+        congrArg (transcriptReason world full []) visits
+      _ = _ := by rw [sourceTables]
+  cases outputsAndCost with
+  | intro outputEq costEq =>
+      simp only [rawSummary, transcriptSummary,
+        points, outputEq, costEq, reasonEq]
 
 end Cryptopals.Fault66CausalOrderedFill

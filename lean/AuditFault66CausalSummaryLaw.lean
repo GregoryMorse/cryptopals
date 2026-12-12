@@ -1,0 +1,7 @@
+import Fault66CausalSummaryLaw
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66CausalSummaryLaw.causal_summary_bad_event_fraction_eq
+#print axioms Cryptopals.Fault66CausalSummaryLaw.causal_summary_bad_event_fraction_eq

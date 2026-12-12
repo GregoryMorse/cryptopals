@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Exact finite probability law for any event of the Challenge 66 causal raw-parser summary",
+  "theoremNames": [
+    "Cryptopals.Fault66CausalSummaryLaw.causal_summary_bad_event_fraction_eq"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66CausalSummaryLaw.lean": "927addcf3aa17c2e91269abd0144537862bd3111f36052442666fe5af535a7dd",
+    "lean/AuditFault66CausalSummaryLaw.lean": "260fca22cf9680603e385d81b80fc4de0d18665e857235c3d4711bb4aaffa024",
+    "lean/Fault66CausalOrderedFill.lean": "b3d1b74b5cb8b2f76a5008f5b4abb66256dd3bfb1f71f410242b4408f0193c78",
+    "lean/Fault66CausalStopEventTransport.lean": "c2bde3954e8854386819d1471a68044814fd192ebe20a679bdf603d5c8903f3f",
+    "lean/lakefile.toml": "fe798d6c1bc1df77fad7bc2df5bc8a98ac2b793e02400b94997ea06b4c5c9f47"
+  },
+  "proved": [
+    "Every bad-event predicate of the Challenge 66 causal summary has exactly equal rational cardinal fraction under uniform request-ordered tables and distinct indexed uniform tables for every fixed ideal world.",
+    "Combined with the stopped-source pathwise theorem, the summary covers the sequential raw parser visited points, accepted words, raw-word charge and stop reason."
+  ],
+  "notProvedByThisReceipt": [
+    "Recovered bits, oracle-query count and terminal result from the visited candidate-point sequence; both literal Python/C# source and operation joins.",
+    "Physical OS randomness and fixed SHA-256 ideal-function law; final Challenge 66 2^-128 acceptance and fresh combined build."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

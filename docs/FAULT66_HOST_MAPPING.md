@@ -102,9 +102,12 @@ fixture run would not establish its `2^-128` guarantee.
    sequential raw parser's visited candidate points with the stopped
    transcript of the measure-preserving spliced table vector. It also proves
    the raw parser and ordered-fill run have identical outputs, remaining raw
-   stream, raw-word count, stop reason, and visited points. The remaining
-   join reconstructs the terminal result and counters as functions of the
-   stopped transcript and connects both literal hosts. The overlapping
+   stream, raw-word count, stop reason, and visited points, and that this
+   complete causal summary is a deterministic function of the stopped
+   transcript. The [summary law](benchmarks/fault66-causal-summary-law-proofs.json)
+   gives exact equal finite fractions for every predicate of that summary.
+   The remaining join reconstructs recovered bits, oracle-query count and
+   terminal result from visited points and connects both literal hosts. The overlapping
    lookahead tables cannot be taken as independent.
 
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
