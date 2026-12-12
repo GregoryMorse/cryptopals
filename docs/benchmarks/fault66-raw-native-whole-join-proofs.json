@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 clean sequential raw-word run to complete indexed source-shaped native loop, including scalar and both counters",
+  "theoremNames": [
+    "Cryptopals.Fault66RawControllerTerminal.controller_stop_next_none",
+    "Cryptopals.Fault66RawNativeVisitWitness.controller_raw_run_has_native_visit_result_witness",
+    "Cryptopals.Fault66RawNativeWholeJoin.controller_raw_run_has_native_result_witness"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66RawControllerTerminal.lean": "f07e5aa26df3c802cab6a6c7f92bc45e27168c9573a77e4caff17b1ba9488c88",
+    "lean/Fault66RawNativeVisitWitness.lean": "7b4e2a8320c7f731c0746205406a4761a8b49310a3ac1876def9ef7809e35f4b",
+    "lean/Fault66RawNativeWholeJoin.lean": "533787b88227e52c71a7c5477bfd42bd61e9d4a99b6c39911dabaa5c3381c6f8",
+    "lean/AuditFault66RawNativeWholeJoin.lean": "dc51ce8942e87ceb8f2002af831abe1431681e85ecefeec33d1a619927d6a6ad",
+    "lean/lakefile.toml": "c4d5722891d1761c95736050cdc381fc5434281cd7f0a47b2576469881984f3d"
+  },
+  "proved": [
+    "A causal raw run with controller stop has no further requested table slot.",
+    "Every completed full-budget causal raw run admits a finite indexed source whose source-shaped native 123-stage loop visits exactly the raw report's tables and returns the same scalar, candidate count and query count as the table-point stream.",
+    "The equality also holds for the completed-candidate point stream, which excludes a rejected table on sampler abort. The theorem's controller-stop premise restricts this witness to non-aborting completed runs."
+  ],
+  "failedIntermediateBuilds": [
+    "A combined unsplit proof exceeded Lean -M 2048 and then -M 3072 while checking the large joint import. Splitting controller terminal, native visit witness and completed-point substitution compiled all three modules and the audit at -M 2048."
+  ],
+  "remainingPremises": [
+    "The result is a source-shaped Lean program join, not a proof of literal Python or C# language semantics.",
+    "Sampler-abort charging is in the separate full raw-source result bound and completed-candidate receipt; this witness theorem assumes a controller stop.",
+    "Physical random-source and fixed SHA-256 ideal-function laws remain outside the checked theorem."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

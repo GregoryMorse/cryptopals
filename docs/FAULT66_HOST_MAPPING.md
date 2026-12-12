@@ -12,6 +12,14 @@ The audited `host_wrong_or_missing_of_completed_agreement` theorem gives the
 final transfer with no separate indexed-coordinate law premise; its
 pointwise host-result agreement remains an explicit obligation.
 
+The [whole native-loop join](benchmarks/fault66-raw-native-whole-join-proofs.json)
+now supplies a pathwise indexed witness for every controller-terminated
+sequential raw run. Its native loop has exactly the raw report's visited
+tables and the same scalar, candidate count and query count as the completed
+point stream. This closes the missing *modeled* clean-run composition;
+mapping the literal Python/C# loops and their primitive source laws remains
+the F21-B exit.
+
 **Live status:** Challenge 66 remains open. The finite ideal-source modeled host
 has a Lean-checked whole wrong-or-missing bound of at most `2^-128`. The
 [actual-frame transfer receipt](benchmarks/fault66-actual-source-host-transfer-proofs.json)
