@@ -1,90 +1,413 @@
 {
   "asOf": "2026-12-12",
-  "proofEvidenceCutoffCommit": "6fd179f5fc47a289db8b2c06c21870c16bb1814a",
-  "proofEvidenceCutoffMeaning": "Only committed exact-name/axiom-audited receipts through this commit count. This cutoff includes the completed-candidate raw-run proof and its receipt. Uncommitted Lean drafts and cached oleans are excluded; no fresh combined build has passed.",
+  "proofEvidenceCutoffCommit": "dc9e1c44eed3955f47aa08b9d72cd219bb7cb34a",
+  "proofEvidenceCutoffMeaning": "Only committed exact-name/axiom-audited proof receipts through this commit count. It includes the canonical Challenge 66 theorem. The separate scoped acceptance/source review follows this proof cutoff and will be frozen by F24/F25. Uncommitted Lean drafts and cached oleans are excluded; no fresh combined build has passed.",
   "authority": "docs/CURRENT_STATUS.md",
   "accountingCheck": "python scripts/check_live_closure_ledger.py",
   "status": "partial",
   "finalReleaseStatus": "open; no accepted final combined 1-66 release receipt",
-  "scopedVersusFinal": "The 63 accepted challenge results are scoped Lean statements on their displayed domains and source laws. The complete native/source/paper/build release has not been accepted; the final-release status of those 63 is unassessed rather than passed or failed.",
-  "knownWorkInventoryBoundary": "14 is the exact count of presently identified exits in 10 gates, not an effort estimate or a theorem count. F24/F25/F27 can discover additional obligations; final end-to-end exhaustiveness is not established before those audits run.",
+  "scopedVersusFinal": "The 64 accepted challenge results are scoped Lean statements on their displayed domains and source laws. Challenge 66 uses an ideal fault-output function and uniform raw-word law. The complete native/source/paper/build release has not been accepted; final-release status is unassessed.",
+  "knownWorkInventoryBoundary": "11 is the exact count of presently identified exits in 9 gates, not an effort estimate or theorem count. F24/F25/F27 can discover additional obligations; final end-to-end exhaustiveness is not established before those audits run.",
   "acceptanceMeaning": "Scoped Lean mathematical and algorithmic result under each theorem's explicit domain and source law; not an unconditional native/runtime/source certificate",
   "statusTiers": {
-    "scopedLeanChallengeResults": "63 accepted on displayed domains and source laws; 47, 48, 66 open",
-    "completeChallengeResultGates": "F07-B, F07-C and F21-B are open; F21-A ideal modeled-host total probability passes under its explicit source and abort premises, while literal host joins remain",
+    "scopedLeanChallengeResults": "64 accepted on displayed domains and source laws; 47 and 48 open; 66 accepted conditionally under its ideal fault-output and uniform raw-word model",
+    "completeChallengeResultGates": "F07-B and F07-C are open for 47/48. F21-B is scoped-accepted for 66 under the canonical ideal-model theorem and algorithmic source audit; F27 must recheck native routes on frozen bytes.",
     "crossChallengeRelease": "F22-F28 remain open; F22 paper attribution, F23 curve-order scope/cost and F27 native-route review are substantive",
-    "literalNativeAndPhysicalSources": "Not certified by the 63-result count; frozen source/premise inventory, native audit and fresh combined build are pending"
+    "literalNativeAndPhysicalSources": "Not certified by the 64-result count; frozen source/premise inventory, native audit and fresh combined build are pending"
   },
   "remainingByLayer": {
-    "challengeResults": {"challengeIds": [47, 48, 66], "gateIds": ["F07-B", "F07-C", "F21-B"], "workUnitCount": 7, "meaning": "New whole-result, total-failure, work and source/host joins are required; this is not final validation only."},
-    "substantiveCrossChallenge": {"gateIds": ["F22", "F23", "F27"], "workUnitCount": 3, "meaning": "Paper/errata, Schoof/SEA domain/cost/source and native/computational-evidence review remain; these audits may reveal further proof gaps."},
-    "inventoryBuildHandoff": {"gateIds": ["F24", "F25", "F26", "F28"], "workUnitCount": 4, "meaning": "Freeze inventory, audit premises and axioms, perform a fresh combined Lean 4.35.0-rc3 build and publish the reconciled verdict."},
-    "optionalStrongerRC4": {"challengeId": 56, "gateCount": 0, "workUnitCount": 0, "meaning": "An unconditional actual-population result would require proving H_RC4; current empirical validation does not establish it. This is outside the adopted premise-aware release gate and no hardness/impossibility claim is supported."}
+    "challengeResults": {
+      "challengeIds": [
+        47,
+        48
+      ],
+      "gateIds": [
+        "F07-B",
+        "F07-C"
+      ],
+      "workUnitCount": 4,
+      "meaning": "One practical 47/48 whole-result route, total-failure/work theorem, two host joins and distinct receipts remain."
+    },
+    "substantiveCrossChallenge": {
+      "gateIds": [
+        "F22",
+        "F23",
+        "F27"
+      ],
+      "workUnitCount": 3,
+      "meaning": "Paper/errata, Schoof/SEA domain/cost/source and native/computational-evidence review remain; these audits may reveal further proof gaps."
+    },
+    "inventoryBuildHandoff": {
+      "gateIds": [
+        "F24",
+        "F25",
+        "F26",
+        "F28"
+      ],
+      "workUnitCount": 4,
+      "meaning": "Freeze inventory, audit premises and axioms, perform a fresh combined Lean 4.35.0-rc3 build and publish the reconciled verdict."
+    },
+    "optionalStrongerRC4": {
+      "challengeId": 56,
+      "gateCount": 0,
+      "workUnitCount": 0,
+      "meaning": "An unconditional actual-population result would require proving H_RC4; current empirical validation does not establish it. This is outside the adopted premise-aware release gate and no hardness/impossibility claim is supported."
+    }
   },
   "mathematicalWorkMeaning": "Result theorem, whole wrong-or-missing probability including exhaustion, resource bound, and source/host correspondence needed to apply the theorem. Math/crypto/native/release labels describe evidence, not different standards of completion.",
-  "exhaustivenessLimit": "The 14 work units are the presently identified exits. F24/F25/F27 may reveal further source, premise or theorem mismatches; no pre-audit list can certify an exhaustive literal-code closure.",
-  "closureRule": "A challenge result is accepted only on its displayed domain and source premises; full 1-66 closure additionally requires all four challenge gates and F22-F28. Historical receipts, overlapping component counts, uncommitted drafts and local compiled artifacts do not pass a gate.",
-  "wholeGoalVerdict": "OPEN: 47, 48 and 66 have no accepted full result; F22, F23 and F27 retain substantive paper/curve/source work; F24-F26 and F28 retain inventory, premise, fresh-build and final reconciliation work. Challenge 56 is accepted only under explicit unproved H_RC4. No deferrals. No fresh combined all-66 build. The 63-result count is scoped Lean mathematics, not literal native or physical-source verification.",
+  "exhaustivenessLimit": "The 11 work units are presently identified exits. F24/F25/F27 may reveal further source, premise or theorem mismatches; no pre-audit list can certify exhaustive literal-code closure.",
+  "closureRule": "A challenge result is accepted only on its displayed domain and source premises; full 1-66 closure additionally requires both open 47/48 challenge gates and F22-F28. Historical receipts, overlapping component counts, uncommitted drafts and local compiled artifacts do not pass a gate.",
+  "wholeGoalVerdict": "OPEN: 47 and 48 lack accepted practical complete results. Challenge 66 has an accepted scoped <=2^-128 ideal-model result with an algorithmic Python/C# source audit, conditional on uniform raw words and ideal fault outputs; physical OS/SHA laws and literal language semantics are not proved. F22, F23 and F27 retain substantive paper/curve/source work; F24-F26 and F28 retain inventory, premise, fresh-build and reconciliation work. Challenge 56 is conditional on H_RC4. No deferrals or fresh combined all-66 build.",
   "closureStandards": {
-    "adopted": "Premise-aware Lean results on stated domains plus final source/build/research audit; 63 accepted, 47/48/66 open",
+    "adopted": "Premise-aware Lean results on stated domains plus final source/build/research audit; 64 accepted, 47/48 open, 66 conditional on its ideal source model",
     "unconditionalRealRC4": "Not achieved: H_RC4 is unproved; if this stronger standard is required, challenge 56 also reopens. The finite-sample certificate does not prove the true RC4 population law or bound validation rejection unconditionally; no exhaustive 2^128-key certificate exists here. No impossibility or P-versus-NP comparison is supported."
   },
   "acceptedChallengeIds": [
-    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
-    17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32,
-    33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46,
-    49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
   ],
-  "openChallengeIds": [47, 48, 66],
+  "openChallengeIds": [
+    47,
+    48
+  ],
   "deferredChallengeIds": [],
-  "acceptedCount": 63,
-  "openCount": 3,
-  "openChallengeAcceptanceGateCount": 3,
+  "acceptedCount": 64,
+  "openCount": 2,
+  "openChallengeAcceptanceGateCount": 2,
   "openCrossChallengeReleaseGateCount": 7,
-  "openGateCount": 10,
+  "openGateCount": 9,
   "challengeResultWork": {
-    "47": {"status": "open", "gates": ["F07-B", "F07-C"], "checked": "Compact controller, public readout and a finite-source <=2^-128 hybrid are checked separately", "remaining": ["Choose and prove one practical public-input route with total query, bit-work and retained-state bounds", "Bound that same route's entire wrong-or-missing event, including exhaustion, by 2^-128", "Prove and pair-check Python/C# service, arithmetic, terminal and counter correspondence"]},
-    "48": {"status": "open", "gates": ["F07-B", "F07-C"], "checked": "Shares the checked F07 components with 47", "remaining": ["Apply the final practical bounded route and whole-event theorem to the challenge-48 result", "Prove and pair-check both hosts on that same route; accept 48 separately from 47"]},
-    "66": {"status": "open", "gates": ["F21-B"], "checked": "Conditional indexed 123-stage <=2^-128 modeled result, finite work, prior/current/tail finite-source coordinates, reached-history raw-table event factorization, marginal admitted-current-table law, prior-query-set factor, bounded actual completed-history self-consistency, consumed-only output and observation causality, equality of all strictly earlier actual completed histories and source-shaped indexed on-demand success results from one reached prior raw/output projection, and a finite prior-state index through which the entire actual indexed reached-history event factors across source worlds under that same raw/output agreement. The witnessed reached-and-admitted cell has a checked ideal-source good-pair mass of at least 1/4097 under the exact key-dependent output fiber. The admitted prior-cell union is now proved equal to the full actual indexed reached-and-admitted event. The full finite-uniform ideal source satisfies reached-and-admitted mass divided by 4097 at most selected good-pair mass, including zero reached mass. Equality of the actual finite prior index also fixes the current global-prior SourceFrame across independently regenerated source worlds; individual empty cells are handled. For a fixed source, reached predicates are invariant under global-prior frame installation. The selected-good union reaches an actual successful next child, and the 1/4097 mass bound survives any actual finite prior-index filter, including zero-mass filters. The actual observed bounded prior transcript factors through that index, and the 1/4097 mass bound holds for each observed-state admitted slice. A full-raw-table curve-fiber theorem charges both prior-input scalar collisions and all 256-word sampler rejections within the same 1/4097 local bound. The full actual reached-cell union is identified and has the 1/4097 lower mass bound for each observed transcript state, including zero-mass states and current-table rejection, in the same selected-good event that already yields an actual successful child. The state-fixed frame is now checked on reached histories. The actual reached-child partition and direct actual-reached WeightedLaw pass. The concrete ideal modeled-host wrong-or-missing <=2^-128 theorem and deterministic event coverage now pass with the indexed draw law now derived from the finite uniform source and the abort event charged; both literal hosts remain open. The stronger whole-array equality theorem has a separate agreement premise at every stage. A finite variable-splice sequence bijectively transports a uniform raw tape plus fresh filler vector to a uniform full-table vector plus residual tape. Its whole sequence of selected words and exhaustion outcomes matches sequential raw sampling pathwise, with the original unread tape preserved as a prefix. Exact all-terminal-transcript sequential/indexed proportions now pass for the concrete controller, including impossible transcripts and early stops. Exact finite rational probability now transfers for any terminal-table bad-event predicate. The measure-preserving table vector now agrees exactly with lazy per-request sequential raw-prefix filled tables. The joint uniform sequential raw-tape/ideal-world modeled host now has a checked <=2^-128 whole wrong-or-missing bound, including bounded sampler exhaustion, under displayed coordinate/frame/curve premises. Literal Python/C# source-to-model result/counter joins and physical source assumptions remain open. Deterministic sequential sampler, no-repeat visits, frozen assignment, compatible nonexhausted modeled schedule stability and one-sided abort overapproximation also pass as scoped components.", "remaining": ["Connect the actual sequential source/visited-slot order and both 125-bit hosts' points, observations, terminal branch and counters to the indexed model on clean runs; show any actual sampler abort has an exhausted represented slot or charge another source failure", "Join both native correspondences to the now checked joint raw-word whole bad-event theorem, then audit the exact final result"]}
+    "47": {
+      "status": "open",
+      "gates": [
+        "F07-B",
+        "F07-C"
+      ],
+      "checked": "Compact controller, public readout and a finite-source <=2^-128 hybrid are checked separately",
+      "remaining": [
+        "Choose and prove one practical public-input route with total query, bit-work and retained-state bounds",
+        "Bound that same route's entire wrong-or-missing event, including exhaustion, by 2^-128",
+        "Prove and pair-check Python/C# service, arithmetic, terminal and counter correspondence"
+      ]
+    },
+    "48": {
+      "status": "open",
+      "gates": [
+        "F07-B",
+        "F07-C"
+      ],
+      "checked": "Shares the checked F07 components with 47",
+      "remaining": [
+        "Apply the final practical bounded route and whole-event theorem to the challenge-48 result",
+        "Prove and pair-check both hosts on that same route; accept 48 separately from 47"
+      ]
+    }
   },
   "exactRemainingWorkUnits": [
-    {"id": "F07-B1", "gate": "F07-B", "challenges": [47, 48], "status": "open", "dependsOn": [], "exit": "Choose a practical computable public-input controller and prove total query, bit-operation and retained-state caps including fallback and exhaustion. Existing compact selector has a long-running counterexample; exhaustive fallback is impractical."},
-    {"id": "F07-B2", "gate": "F07-B", "challenges": [47, 48], "status": "open", "dependsOn": ["F07-B1"], "exit": "Prove the same bounded route's whole wrong-or-no-result event <=2^-128 on its exact admitted input/source domain."},
-    {"id": "F07-C1", "gate": "F07-C", "challenges": [47, 48], "status": "open", "dependsOn": ["F07-B2"], "exit": "Map both manual Python/C# public inputs, service responses, arithmetic, interval/factor/nonunit branches, termination and counters to the final Lean route."},
-    {"id": "F07-C2", "gate": "F07-C", "challenges": [47, 48], "status": "open", "dependsOn": ["F07-C1"], "exit": "Pass paired native checks and publish separate exact-name, allowed-axiom and source receipts for Challenges 47 and 48."},
-    {"id": "F21-B1", "gate": "F21-B", "challenges": [66], "status": "open", "dependsOn": [], "exit": "Match both literal 125-bit hosts' sequential raw-source calls and adaptive visited slots to indexed model on clean runs; prove every native sampler abort has an exhausted represented slot or charge another source failure."},
-    {"id": "F21-B2", "gate": "F21-B", "challenges": [66], "status": "open", "dependsOn": ["F21-B1"], "exit": "Transport native integer/field points, observations, all 123-stage control, terminal bit and counters to the same modeled run."},
-    {"id": "F21-B3", "gate": "F21-B", "challenges": [66], "status": "open", "dependsOn": ["F21-B2"], "exit": "Apply the checked joint sequential raw-word modeled-host <=2^-128 theorem to both literal hosts under stated source/ideal-function premises; audit each final result and source correspondence."},
-    {"id": "F22", "gate": "F22", "challenges": [], "status": "open", "dependsOn": [], "exit": "Verify remaining Naito English/ICISC and P18 primary editions, Wang/Naito P20-T1..T4 and challenge-text/errata matches; reconcile all 43 papers/256 clauses with final theorem domains and label unsupported claims unverified."},
-    {"id": "F23", "gate": "F23", "challenges": [59], "status": "open", "dependsOn": [], "exit": "Paired original-entry cost and same-source finite failure/work theorems now pass under explicit premises. Complete supported A6e.2 paper/domain attribution, edge inputs, physical source/native counter correspondence and deduplicated build forecast."},
-    {"id": "F24", "gate": "F24", "challenges": [], "status": "open", "dependsOn": ["F07-C2", "F21-B3"], "exit": "Freeze accepted source, exact-name and import inventory including F15-F20, serial build registration and source/configuration pins."},
-    {"id": "F25", "gate": "F25", "challenges": [], "status": "open", "dependsOn": ["F24"], "exit": "Audit clean-checkout bytes/transport, all source-law and algorithmic premises, exact names and allowed axioms."},
-    {"id": "F26", "gate": "F26", "challenges": [], "status": "open", "dependsOn": ["F25"], "exit": "Run one fresh combined Lean 4.35.0-rc3 build and exact-name/axiom audit; publish measured physical peak separately from Lean -M."},
-    {"id": "F27", "gate": "F27", "challenges": [], "status": "open", "dependsOn": ["F07-C2", "F21-B3"], "exit": "Reproduce adopted manual/reference Python/C# routes and pinned computational evidence against the same built state."},
-    {"id": "F28", "gate": "F28", "challenges": [], "status": "open", "dependsOn": ["F22", "F23", "F26", "F27"], "exit": "Reconcile all challenge, paper, domain, assumption and receipt claims and publish scoped final verdict."}
+    {
+      "id": "F07-B1",
+      "gate": "F07-B",
+      "challenges": [
+        47,
+        48
+      ],
+      "status": "open",
+      "dependsOn": [],
+      "exit": "Choose a practical computable public-input controller and prove total query, bit-operation and retained-state caps including fallback and exhaustion. Existing compact selector has a long-running counterexample; exhaustive fallback is impractical."
+    },
+    {
+      "id": "F07-B2",
+      "gate": "F07-B",
+      "challenges": [
+        47,
+        48
+      ],
+      "status": "open",
+      "dependsOn": [
+        "F07-B1"
+      ],
+      "exit": "Prove the same bounded route's whole wrong-or-no-result event <=2^-128 on its exact admitted input/source domain."
+    },
+    {
+      "id": "F07-C1",
+      "gate": "F07-C",
+      "challenges": [
+        47,
+        48
+      ],
+      "status": "open",
+      "dependsOn": [
+        "F07-B2"
+      ],
+      "exit": "Map both manual Python/C# public inputs, service responses, arithmetic, interval/factor/nonunit branches, termination and counters to the final Lean route."
+    },
+    {
+      "id": "F07-C2",
+      "gate": "F07-C",
+      "challenges": [
+        47,
+        48
+      ],
+      "status": "open",
+      "dependsOn": [
+        "F07-C1"
+      ],
+      "exit": "Pass paired native checks and publish separate exact-name, allowed-axiom and source receipts for Challenges 47 and 48."
+    },
+    {
+      "id": "F22",
+      "gate": "F22",
+      "challenges": [],
+      "status": "open",
+      "dependsOn": [],
+      "exit": "Verify remaining Naito English/ICISC and P18 primary editions, Wang/Naito P20-T1..T4 and challenge-text/errata matches; reconcile all 43 papers/256 clauses with final theorem domains and label unsupported claims unverified."
+    },
+    {
+      "id": "F23",
+      "gate": "F23",
+      "challenges": [
+        59
+      ],
+      "status": "open",
+      "dependsOn": [],
+      "exit": "Paired original-entry cost and same-source finite failure/work theorems now pass under explicit premises. Complete supported A6e.2 paper/domain attribution, edge inputs, physical source/native counter correspondence and deduplicated build forecast."
+    },
+    {
+      "id": "F24",
+      "gate": "F24",
+      "challenges": [],
+      "status": "open",
+      "dependsOn": [
+        "F07-C2"
+      ],
+      "exit": "Freeze accepted source, exact-name and import inventory including F15-F20, serial build registration and source/configuration pins."
+    },
+    {
+      "id": "F25",
+      "gate": "F25",
+      "challenges": [],
+      "status": "open",
+      "dependsOn": [
+        "F24"
+      ],
+      "exit": "Audit clean-checkout bytes/transport, all source-law and algorithmic premises, exact names and allowed axioms."
+    },
+    {
+      "id": "F26",
+      "gate": "F26",
+      "challenges": [],
+      "status": "open",
+      "dependsOn": [
+        "F25"
+      ],
+      "exit": "Run one fresh combined Lean 4.35.0-rc3 build and exact-name/axiom audit; publish measured physical peak separately from Lean -M."
+    },
+    {
+      "id": "F27",
+      "gate": "F27",
+      "challenges": [],
+      "status": "open",
+      "dependsOn": [
+        "F07-C2"
+      ],
+      "exit": "Reproduce adopted manual/reference Python/C# routes and pinned computational evidence against the same built state."
+    },
+    {
+      "id": "F28",
+      "gate": "F28",
+      "challenges": [],
+      "status": "open",
+      "dependsOn": [
+        "F22",
+        "F23",
+        "F26",
+        "F27"
+      ],
+      "exit": "Reconcile all challenge, paper, domain, assumption and receipt claims and publish scoped final verdict."
+    }
   ],
-  "exactRemainingWorkUnitCount": 14,
-  "workUnitCountingRule": "The 14 work units refine 10 unique acceptance gates; they are not 14 additional gates or equally sized rounds. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 99 checked component receipts below are inputs, not passed work units.",
-  "conditionalResult56": {"status": "accepted-under-H_RC4", "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law", "empiricalEvidence": "Cached finite-sample study with a false-certification bound conditional on validation passing; it does not certify the full key population", "unproved": "Uniform-key RC4 z16/z32 population-moment hypothesis H_RC4; empirical validation does not bound its own rejection unconditionally", "unconditionalUpgrade": "Optional research under the adopted premise-aware standard; would reopen challenge 56 if required"},
-  "substantiveOpenGateIds": ["F21-B", "F07-B", "F07-C", "F22", "F23", "F27"],
-  "registrationAndPublicationGateIds": ["F24", "F25", "F26", "F28"],
-  "historicalFirstSevenRounds": {
-    "checked": ["F20", "F19", "F18", "F15", "F16", "F17"],
-    "open": ["F07"],
-    "note": "Six scoped results checked and joint F07 open. F21 is an additional substantive round. This historical seven is not the seven F22-F28 release gates."
+  "exactRemainingWorkUnitCount": 11,
+  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates; they are not 11 additional gates or equally sized rounds. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 99 checked component receipts below are inputs, not passed work units.",
+  "conditionalResult56": {
+    "status": "accepted-under-H_RC4",
+    "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law",
+    "empiricalEvidence": "Cached finite-sample study with a false-certification bound conditional on validation passing; it does not certify the full key population",
+    "unproved": "Uniform-key RC4 z16/z32 population-moment hypothesis H_RC4; empirical validation does not bound its own rejection unconditionally",
+    "unconditionalUpgrade": "Optional research under the adopted premise-aware standard; would reopen challenge 56 if required"
   },
-  "gateExecutionPlanMeaning": "Suggested dependency order for the 11 open gates, not an effort estimate or a claim that independent F22/F23 work must wait. F07-B contains the remaining public-input result mathematics; F21-B and F07-C close host/result correspondence; F22/F23/F27 are substantive. F24-F26/F28 finalize evidence only after their prerequisites pass.",
+  "substantiveOpenGateIds": [
+    "F07-B",
+    "F07-C",
+    "F22",
+    "F23",
+    "F27"
+  ],
+  "registrationAndPublicationGateIds": [
+    "F24",
+    "F25",
+    "F26",
+    "F28"
+  ],
+  "historicalFirstSevenRounds": {
+    "checked": [
+      "F20",
+      "F19",
+      "F18",
+      "F15",
+      "F16",
+      "F17"
+    ],
+    "open": [
+      "F07"
+    ],
+    "note": "Six scoped results checked and joint F07 open. F21/66 is now accepted on its ideal-model domain; the historical seven is not the seven F22-F28 release gates."
+  },
+  "gateExecutionPlanMeaning": "Suggested dependency order for the 9 open gates, not an effort estimate. F07-B/C close 47/48; F22/F23/F27 are substantive. F24-F26/F28 finalize evidence only after their prerequisites pass.",
   "gateExecutionPlan": [
-    {"step": 1, "gate": "F07-B", "dependsOn": [], "nextEvidence": "Choose one practical 47-48 public-input route with complete resource caps and a same-route whole wrong-or-missing <=2^-128 theorem", "status": "open"},
-    {"step": 2, "gate": "F21-B", "dependsOn": [], "nextEvidence": "Map sequential source/slots, actual points, observations, aborts, terminal result and counters of both 125-bit hosts to the accepted indexed result", "status": "open"},
-    {"step": 3, "gate": "F07-C", "dependsOn": ["F07-B"], "nextEvidence": "Map both Python/C# service, arithmetic, terminal and counter routes and publish separate 47 and 48 acceptance receipts", "status": "open"},
-    {"step": 4, "gate": "F22", "dependsOn": [], "nextEvidence": "Primary editions, four Wang/Naito dispositions and 43-paper/256-clause theorem-domain reconciliation", "status": "open"},
-    {"step": 5, "gate": "F23", "dependsOn": [], "nextEvidence": "Join checked paired Schoof/SEA cost and same-source finite failure/work theorems to supported A6e.2 scope, edge inputs, source/counters and build forecast", "status": "open"},
-    {"step": 6, "gate": "F27", "dependsOn": ["F07-C", "F21-B"], "nextEvidence": "Reproduce adopted Python/C# manual/reference routes and computational evidence against the selected source state", "status": "open"},
-    {"step": 7, "gate": "F24", "dependsOn": ["F07-C", "F21-B"], "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration", "status": "open"},
-    {"step": 8, "gate": "F25", "dependsOn": ["F24"], "nextEvidence": "Clean-checkout byte, premise, name and standard-axiom audit", "status": "open"},
-    {"step": 9, "gate": "F26", "dependsOn": ["F25"], "nextEvidence": "Fresh complete Lean 4.35.0-rc3 build with measured physical memory", "status": "open"},
-    {"step": 10, "gate": "F28", "dependsOn": ["F07-B", "F07-C", "F21-B", "F22", "F23", "F24", "F25", "F26", "F27"], "nextEvidence": "Reconcile and publish all challenge/paper/source/premise/evidence limits and final verdict", "status": "open"}
+    {
+      "step": 1,
+      "gate": "F07-B",
+      "dependsOn": [],
+      "nextEvidence": "Choose one practical 47-48 public-input route with complete resource caps and a same-route whole wrong-or-missing <=2^-128 theorem",
+      "status": "open"
+    },
+    {
+      "step": 2,
+      "gate": "F07-C",
+      "dependsOn": [
+        "F07-B"
+      ],
+      "nextEvidence": "Map both Python/C# service, arithmetic, terminal and counter routes and publish separate 47 and 48 acceptance receipts",
+      "status": "open"
+    },
+    {
+      "step": 3,
+      "gate": "F22",
+      "dependsOn": [],
+      "nextEvidence": "Primary editions, four Wang/Naito dispositions and 43-paper/256-clause theorem-domain reconciliation",
+      "status": "open"
+    },
+    {
+      "step": 4,
+      "gate": "F23",
+      "dependsOn": [],
+      "nextEvidence": "Join checked paired Schoof/SEA cost and same-source finite failure/work theorems to supported A6e.2 scope, edge inputs, source/counters and build forecast",
+      "status": "open"
+    },
+    {
+      "step": 5,
+      "gate": "F27",
+      "dependsOn": [
+        "F07-C"
+      ],
+      "nextEvidence": "Reproduce adopted Python/C# manual/reference routes and computational evidence against the selected source state",
+      "status": "open"
+    },
+    {
+      "step": 6,
+      "gate": "F24",
+      "dependsOn": [
+        "F07-C"
+      ],
+      "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration",
+      "status": "open"
+    },
+    {
+      "step": 7,
+      "gate": "F25",
+      "dependsOn": [
+        "F24"
+      ],
+      "nextEvidence": "Clean-checkout byte, premise, name and standard-axiom audit",
+      "status": "open"
+    },
+    {
+      "step": 8,
+      "gate": "F26",
+      "dependsOn": [
+        "F25"
+      ],
+      "nextEvidence": "Fresh complete Lean 4.35.0-rc3 build with measured physical memory",
+      "status": "open"
+    },
+    {
+      "step": 9,
+      "gate": "F28",
+      "dependsOn": [
+        "F07-B",
+        "F07-C",
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26",
+        "F27"
+      ],
+      "nextEvidence": "Reconcile and publish all challenge/paper/source/premise/evidence limits and final verdict",
+      "status": "open"
+    }
   ],
   "contiguousAcceptedPrefixEndsAt": 46,
   "acceptedWithNamedLimits": {
@@ -93,125 +416,864 @@
     "59": "Certified curve/selector domains; paired original-entry cost and same-source finite failure/work components pass, but F23 paper/domain/edge/physical-source/native/build joins remain open",
     "60": "Finite uniform KDF/MAC collision laws; fixed SHA/HMAC not proved",
     "61": "Fixed-source adopted route",
-    "62": "Deterministic generated 20-signature fixture"
+    "62": "Deterministic generated 20-signature fixture",
+    "66": "Complete <=2^-128 sequential raw-word ideal-model result for canonical 125-bit secrets; uniform independent raw words and ideal fresh fault-output world are model premises, with fixed SHA-256 and physical OS laws unproved. Algorithmic Python/C# mapping is source audited; F27 rechecks frozen bytes."
   },
   "checkedComponentsWithoutChallengeAcceptance": [
-    {"id": "F07-A", "challenges": [47, 48], "receipt": "docs/benchmarks/padding-public-selected-route48-proofs.json", "claim": "Computable public-input readout equals the selected-factor model under an honest decryption prefix service; model finite-source result transfers"},
-    {"id": "F21-A-conditional-uniform", "challenges": [66], "receipt": "docs/benchmarks/fault66-curve-conditional-source-law-proofs.json", "claim": "Whole modeled 2^-128 bound follows from a positive-mass reached-history conditional uniform-next law, with zero-mass histories handled exactly; actual source law and host coverage remain open"},
-    {"id": "F21-A-fixed-prior-fiber", "challenges": [66], "receipt": "docs/benchmarks/fault66-fixed-prior-uniform-next-proofs.json", "claim": "Uniform finite product conditioned on one fixed prior state and admitted next-source fiber has the exact conditional uniform law; identifying actual reached histories with those fibers remains open"},
-    {"id": "F21-A-constructed-good-child", "challenges": [66], "receipt": "docs/benchmarks/fault66-constructed-good-child-proofs.json", "claim": "Each counted good accepted-table/full-function pair at a strict prefix of the constructed bounded host trace selects the exact sampler index and creates a successful next child; per-run deterministic implication only"},
-    {"id": "F21-A-observed-state-good-prefix", "challenges": [66], "receipt": "docs/benchmarks/fault66-observed-state-good-prefix-proofs.json", "claim": "Pointwise counted good pair implies successful-child prefix membership for a fixed frame and transfers to the constructed trace at the run's observed prior state; exact counted-event set packaging remains open"},
-    {"id": "F21-B-indexed-raw-trace", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-raw-trace-proofs.json", "claim": "Bounded stage/candidate raw-table indexing equals the sampled-key trace and constructed trace, with exact accepted scalar and RecordedRealization; full online Python/C# route and terminal coverage remain open"},
-    {"id": "F21-B-indexed-modeled-host-result", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-modeled-host-result-proofs.json", "claim": "Conditional <=2^-128 wrong-or-missing result for the full indexed sampled trace and modeled point list; recorded realization, point-list equality and terminal prefix are discharged; weighted source law and native correspondence remain premises"},
-    {"id": "F21-B-indexed-on-demand-result", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-lazy-host-result-proofs.json", "claim": "Canonical first-success consumed prefix agrees with the full indexed modeled result, stops at success or stage exhaustion, consumes at most 430080 candidates per stage, and inherits the conditional <=2^-128 wrong-or-missing result; actual Python/C# correspondence and reached-history source law remain open"},
-    {"id": "F21-B-indexed-scan-cost", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-scan-cost-proofs.json", "claim": "Executable modeled short-circuit scan returns the same result as scan, counts candidates exactly as the consumed first-success prefix, charges one oracle query when the classifier returns a target bit, and proves queries <= candidates <= 52899840 across all 123 indexed modeled stages; actual Python/C# counter correspondence remains open"},
-    {"id": "F21-B-full-loop-counts", "challenges": [66], "receipt": "docs/benchmarks/fault66-full-loop-counts-proofs.json", "claim": "Executable 123-stage indexed recovery stops at first missing stage, accumulates work only at reached stages, returns the same scalar/absence as recoverScalar, and proves queries <= candidates <= 52899840; actual Python/C# and sampler-abort correspondence remain open"},
-    {"id": "F21-B-native-counter-fixture", "challenges": [66], "receipt": "docs/benchmarks/fault66-native-counter-fixture.json", "claim": "Paired Python/C# controlled fixtures pass early success, unclassified skip (2 candidates/1 query), classified victim fault then success (2 candidates/2 queries), stage exhaustion and sampler exhaustion; small-fixture evidence only"},
-    {"id": "F21-B-synthetic-abort-transfer", "challenges": [66], "receipt": "docs/benchmarks/fault66-synthetic-abort-transfer-proofs.json", "claim": "Conditional <=2^-128 result transfers to an abstract actualResult under clean-run agreement with the indexed on-demand model; the synthetic union of exhausted reserved tables may overcount native aborts, so exact abort-event equality is not required"},
-    {"id": "F21-B-sequential-raw-coupling", "challenges": [66], "receipt": "docs/benchmarks/fault66-sequential-raw-coupling-proofs.json", "claim": "Any finite successful list of reserved 256-word tables has a sequential stream containing exactly the consumed prefixes, matching scalars and exact raw-word count; a following reached exhausted table consumes all 256 words and stops. Native visit order, observations and source law remain open"},
-    {"id": "F21-B-native-loop-control", "challenges": [66], "receipt": "docs/benchmarks/fault66-native-loop-schedule-proofs.json", "claim": "Tail-recursive 123-stage source-shaped loop equals the indexed counted model in result, final-bit readout and counters, with queries <= candidates <= 52899840; paired Python/C# two-stage source fixture passes. Full native function/visit-order correspondence and source law remain open"},
-    {"id": "F21-B-native-modeled-result", "challenges": [66], "receipt": "docs/benchmarks/fault66-native-modeled-host-result-proofs.json", "claim": "Source-shaped counted loop equals modeledHostResult for arbitrary points/observations and inherits the indexed on-demand <=2^-128 wrong-or-missing bound under the existing explicit reached-history and uniform raw-table premises; actual Python/C# correspondence and source law remain open"},
-    {"id": "F21-A-csharp-raw-mask", "challenges": [66], "receipt": "docs/benchmarks/fault66-csharp-raw-mask-proofs.json", "claim": "C# 16-byte top-bit mask is exactly unsigned big-endian reduction modulo 2^125 and equals the generic maskedWord sampler; each 125-bit output has eight 128-bit precursors. OS-byte uniformity and adaptive reached-history source law remain premises"},
-    {"id": "F21-B-native-observation-semantics", "challenges": [66], "receipt": "docs/benchmarks/fault66-native-observation-bridge-proofs.json", "claim": "For arbitrary group, point, fault and bits, source-shaped checked prefix and victim return match oracle, classifier matches classify, and both stage functions equal the concrete 125-bit modeled stageTarget/stageObserve. Fixed SHA, point construction and native visit order remain open"},
-    {"id": "F21-B-native-scalar-point", "challenges": [66], "receipt": "docs/benchmarks/fault66-native-scalar-point-proofs.json", "claim": "Generic host-shaped scalar loop equals group scalar multiplication; certified sampled keys give exactly the modeled point and never infinity; a successful raw table's first accepted word selects that point. Native group-add implementation, visited-slot order, source law and whole host result remain open"},
-    {"id": "F21-B-native-affine-scalar", "challenges": [66], "receipt": "docs/benchmarks/fault66-native-affine-scalar-proofs.json", "claim": "For every field and admitted curve point, the raw Option-coordinate affine-add and low-bit-first scalar-loop program returns the encoding of group scalar multiplication; certified Challenge 66 sampled keys produce the encoded point and not infinity. Native integer inversion/modulo and coordinate transport, sequential visited-slot order, source law and full host result remain open"},
-    {"id": "F21-B-native-manual-affine-scale", "challenges": [66], "receipt": "docs/benchmarks/fault66-native-manual-affine-scale-proofs.json", "claim": "A source-shaped manual-Euclidean-inverse affine add succeeds on every represented prime-field curve-point pair and equals group addition; its low-bit-first scalar loop never errors, and every admitted Challenge 66 sampled key yields finite coordinates. A controlled paired Python/C# fixture passed. Literal host integer/field mapping, sequential visited slots, adaptive source law and complete host result remain open"},
-    {"id": "F21-B-indexed-native-stream-coupling", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-native-stream-coupling-proofs.json", "claim": "Ten audited Lean names prove chronological reserved stage/trial visits of the source-shaped modeled 123-stage loop, visit count equal to its candidate counter, and sequential consumed-prefix supply of exactly visited raw tables on modeled nonexhausted runs with selected-scalar equality and a 256*123*attemptsPerStage raw-word cap. Literal Python/C# correspondence, F21-A law and full 66 result remain open"},
-    {"id": "F21-AB-native-visit-freshness", "challenges": [66], "receipt": "docs/benchmarks/fault66-native-visit-freshness-proofs.json", "claim": "Eight audited Lean names prove that every bounded source-shaped modeled visit list is strictly increasing and duplicate-free, specialized to the indexed 123-stage Challenge 66 route, including early stops. This is deterministic index freshness; conditional uniformity of source contents, literal host mapping and full 66 acceptance remain open"},
-    {"id": "F21-B-native-stream-windows", "challenges": [66], "receipt": "docs/benchmarks/fault66-native-stream-windows-proofs.json", "claim": "Fifteen audited Lean names prove an all-branch converse for any sufficiently long finite sequential raw stream: successful requests extract matching full 256-word reserved tables and scalars, while failure identifies the first reached exhausted table after a successful prefix, with exact consumed words bounded by 256*requests. Assignment to the frozen modeled visit schedule is checked separately; adaptive schedule preservation and literal Python/C# source mapping remain open"},
-    {"id": "F21-B-indexed-stream-assignment", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-stream-assignment-proofs.json", "claim": "Eight audited Lean names assign sequential source tables to the distinct chronological indexes of a fixed indexed modeled visit schedule, on both successful runs and first reached exhaustion, with matching selected scalars, raw-word budgets and unchanged unvisited fallback slots. Success-side compatible schedule stability and one-sided abort charging are checked separately; source law and literal Python/C# host mapping remain open"},
-    {"id": "F21-B-compatible-stream-stability", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-stream-stability-proofs.json", "claim": "Twelve audited Lean names prove selected-key equality preserves the full indexed trace, points and 123-stage visit schedule. Matching selected raw outputs at distinct original visits plus fallback elsewhere suffices; every nonexhausted modeled run admits a finite sequential source witness and assigned tables with the same resulting adaptive visit schedule and cost <=256 per visit. This existential modeled witness does not identify an arbitrary OS stream, establish an adaptive source law or prove Python/C# correspondence; exact first-abort prefix equivalence is unnecessary under the one-sided transfer"},
-    {"id": "F21-B-abort-overapprox", "challenges": [66], "receipt": "docs/benchmarks/fault66-abort-overapprox-proofs.json", "claim": "Three new Lean names and two rechecked transfer names show an exhausted represented reserved slot belongs to samplerExhaustion and any actual-abort set with such witnesses is included in that modeled event. The existing whole-result transfer needs agreement only off samplerExhaustion, so exact first-abort visit-prefix or event equality is not a gate. The Python/C# witness and clean-run agreement remain open"},
-    {"id": "F21-A-arbitrary-prior-uniform-next", "challenges": [66], "receipt": "docs/benchmarks/finite-adaptive-next-uniform-proofs.json", "claim": "For a finite uniform product of prior data and a fresh independent coordinate, conditioning on any nonempty reached prior-state subset and admission leaves the next coordinate uniform on its admitted set. Prior data may include previous draws and a shared output function; actual reached-history identification, full joint source law, counted-event set inclusion and host correspondence remain open"},
-    {"id": "F21-A-indexed-prefix-causality", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-prefix-causality-proofs.json", "claim": "Four audited Lean theorems prove that, with shared output fixed, an indexed stage trace's first k choices and reached-prefix membership of length k are invariant under changes to later slot tables when selected keys at earlier stage slots agree. Across-stage source-fiber identification, full joint source law, sampler abort and exact counted-event inclusion remain open"},
-    {"id": "F21-A-indexed-stage-causality", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-stage-causality-proofs.json", "claim": "Eight audited Lean theorems prove complete earlier-stage point and truncated visit-schedule equality when selected keys before any stage boundary agree; each full 123-stage modeled schedule has this same earlier-stage visit prefix. Joining the partial current-stage prefix to actual reached-history source events, joint law, sampler abort, counted-event inclusion and both native hosts remain open"},
-    {"id": "F21-A-indexed-current-prefix-causality", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-current-prefix-causality-proofs.json", "claim": "Nine audited Lean theorems prove that the first k selected reserved keys of one stage determine its first k trace choices, generated points, first-success consumed points and source-shaped visit slots, including the exact scan-counter/consumed-length identity. The whole-run reached-history event, joint source law, counted-event inclusion and native hosts remain open"},
-    {"id": "F21-A-native-reached-prefix", "challenges": [66], "receipt": "docs/benchmarks/fault66-native-reached-prefix-proofs.json", "claim": "Eight audited Lean theorems compose prior-stage completion and current-stage trial prefixes: a modeled indexed reached-trial/history event and full visit prefix are invariant under changes to raw tables at or after the reached cutoff, with one shared output function fixed. Set-level prior-fiber factorization, joint source law, counted-event inclusion and native hosts remain open"},
-    {"id": "F21-A-indexed-prior-source-fiber", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-prior-source-fiber-proofs.json", "claim": "Four audited Lean theorems factor each indexed reached-history event exactly through prior raw-table coordinates and one shared output function. The full finite-product prior/next/tail counting law, existing counted-source interface, sampler abort, counted-event inclusion and native hosts remain open"},
-    {"id": "F21-A-indexed-source-coordinates", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-source-coordinates-proofs.json", "claim": "Ten audited exact names establish a complete prior/current/tail coordinate bijection for the indexed raw-table source with one shared ideal output function, factor the indexed reached-history event through its prior projection, and prove generic finite uniform-counting-measure transport across a bijection. Later receipts establish marginal admitted-current-table conditioning and the actual reached-event zero-mass-safe finite-source inequality; the counted-state/child interface, abort and native hosts remain open"},
-    {"id": "F21-A-indexed-ideal-source-law", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-ideal-source-law-proofs.json", "claim": "Twelve audited names identify each actual indexed reached history with a finite past-state subset, prove a reached source makes it positive, equate its admitted-current-table pullback to the indexed reached/admitted event, and derive marginal conditional uniformity of the current raw table from the complete uniformly sampled finite ideal source. Later receipts establish the key-dependent actual reached-event all-mass finite-source inequality; abort, exact good-child inclusion, lower-source-law application and both native hosts remain open"},
-    {"id": "F21-A-lower-mass-source", "challenges": [66], "receipt": "docs/benchmarks/fault66-state-dependent-lower-source-proofs.json", "claim": "Two audited Lean theorems show that a per-reached-prefix good-child mass of at least 1/4097 feeds the same 123-stage wrong-or-missing <=2^-128 theorem. This lower-mass contract can consume a mixture over prior fibers with different key-dependent query sets; a later receipt proves the actual zero-mass-safe finite-source inequality, while good-child inclusion, abort, contract application and native hosts remain open"},
-    {"id": "F21-A-indexed-prior-query-set", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-prior-query-set-proofs.json", "claim": "Seven audited names prove that the actual indexed sampler keys used by supplied bounded prior transcripts, the key-dependent globalPrior pair set, and the SourceFrame.prior installed by globalFrames factor through the earlier raw-table view. Supplied completed histories and revealed shared-output values are not yet identified as the actual finite reached-history fiber; the 1/4097 source mass and Challenge 66 remain open."},
-    {"id": "F23-paired-original-complexity", "challenges": [59], "receipt": "docs/benchmarks/curve-counter-paired-original-complexity-proofs.json", "claim": "Six audited Lean names join the two original-entry reports on matching prime-field curves: exact same cardinality when admitted, complete finite summed work and retention, combined canonical default O(n^58) and supplied matching O(n^(29*d)) under displayed family premises. F23 paper/domain/edge/native/build joins remain open."},
-    {"id": "F23-same-source-work-failure", "challenges": [59], "receipt": "docs/benchmarks/curve-entry-paired-complexity-family-proofs.json", "claim": "Five audited Lean names apply the original paired source contract's finite bad-report count <=2^-128 and canonical default O(n^58) full work/retention to the same input family, deriving the default matching sign. Prime, admitted-curve, bounded-setting, canonical-width and finite independent-draw premises remain explicit; F23 paper/domain/edge/physical-source/native/build joins remain open."},
-    {"id": "F21-A-indexed-output-prefix-causality", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-output-prefix-causality-proofs.json", "claim": "Three audited Lean names prove that, with supplied completed histories and fixed first-raw-derived frames, equal earlier indexed raw-table views plus agreement of the shared output functions on the actual key-dependent prior query set preserve the current trace-prefix event. The later actual-completed-history receipt strengthens this to regenerated frames and constructs the bounded completed histories; the entire reached-history fiber and fresh-output law remain open."},
-    {"id": "F21-A-actual-completed-history", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-completed-history-proofs.json", "claim": "Ten audited Lean names prove global-prior frame installation preserves complete indexed traces, point lists and first-success consumed lists, define bounded actual modeled completed histories self-consistently, and upgrade current-prefix raw/output causality to separately regenerated frames for a shared completed history. The later observation-invariance receipt supplies a generic consumed-history equality interface; the actual source-fiber join remains open."},
-    {"id": "F21-A-proposed-observation-invariance", "challenges": [66], "receipt": "docs/benchmarks/fault66-proposed-observation-invariance-proofs.json", "claim": "Ten audited Lean names show candidate classifier/victim observations are fixed by agreement on conservative proposed input pairs, the first-success split is fixed by agreement on actually consumed points without inspecting the unread suffix, and equal traces/points plus those consumed observations give equal completed histories. Deriving these hypotheses from the earlier raw/revealed-output fiber, whole reached-history factorization, fresh-output mass, counted-child inclusion and native hosts remain open."},
-    {"id": "F21-A-consumed-path-query-coverage", "challenges": [66], "receipt": "docs/benchmarks/fault66-consumed-path-query-coverage-proofs.json", "claim": "Six audited Lean names prove every path point has a strict prefix, its proposed inputs are in the recorded history pairs, consumed first-success points equal the truncated path points, and pair agreement fixes those observations. With complete trace equality for fixed frames/keys, consumed completed paths agree. Actual earlier raw/revealed-output fibers must still force the needed trace-prefix equality and whole reached-history event; fresh-output mass, counted-child inclusion and native hosts remain open."},
-    {"id": "F21-A-completed-prefix-output-fiber", "challenges": [66], "receipt": "docs/benchmarks/fault66-completed-prefix-output-fiber-proofs.json", "claim": "Three audited Lean names show output agreement on a fixed stage's consumed history pairs forces equality of the trace prefix, first-success consumed points and completed path under fixed frames and keys; unread trace suffix equality is unnecessary. The actual all-stage earlier raw/revealed-output fiber still must preserve selected keys and regenerated frames and factor the reached event. Fresh-output mass, counted-child inclusion and native hosts remain open."},
-    {"id": "F21-A-indexed-completed-stage-fiber", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-completed-stage-fiber-proofs.json", "claim": "One audited Lean theorem proves that equal prior raw views and revealed-output values force equal completed paths at one stage with separately regenerated raw-source keys and global-prior frames, when both frame families share a supplied earlier-history array. Identifying that array with both actual 123-stage completed-history arrays, whole reached-event factorization, fresh-output mass, counted-child inclusion and native hosts remain open."},
-    {"id": "F21-A-actual-completed-array-fiber", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-completed-array-fiber-proofs.json", "claim": "Two audited Lean names identify actual modeled completedHistory with its direct first-success trace form and prove cross-world equality of the entire 123-stage actual completed-history arrays under a stage-indexed family of equal prior raw views and revealed-output values on the first run's actual consumed prefixes. The later reached-earlier-stage receipt derives the required agreements for all strictly earlier stages from one reached prior projection; current-stage prefix, whole-event factorization, fresh-output mass, counted-child inclusion and native hosts remain open."},
-    {"id": "F21-A-reached-earlier-completed-fiber", "challenges": [66], "receipt": "docs/benchmarks/fault66-reached-earlier-completed-fiber-proofs.json", "claim": "Seven audited Lean names show a single reached-stage prior raw view restricts to every earlier reserved stage, every earlier completed-stage shared-output query lies in the reached prior, one actual stage fiber fixes its completed history, and therefore all strictly earlier actual completed histories agree across source worlds. The later actual-current-prefix receipt adds trace-prefix equivalence; the stopping/reached event, fresh-output mass, counted-child inclusion and native hosts remain open."},
-    {"id": "F21-A-actual-current-trace-prefix", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-current-trace-prefix-proofs.json", "claim": "Three audited Lean names prove equivalence of the actual current trace-prefix event across separately regenerated source worlds from one reached raw/output projection, and show that global-prior frame installation preserves fixed-world reached-trial/history predicates. The later stopping-fiber receipt adds current on-demand consumed-count equivalence, and the later earlier-success receipt settles earlier-stage result equality; whole reached-event factorization, fresh-output mass, counted-child inclusion and native hosts remain open."},
-    {"id": "F21-A-actual-current-stopping-fiber", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-current-stopping-fiber-proofs.json", "claim": "Five audited Lean names prove prefix-local first-success scan reachability, including the on-demand consumed list, and equivalence of the combined current trace-prefix and reached-count event across actual indexed source worlds under one prior raw/output projection. The later earlier-success receipt closes the earlier-stage result equality; whole reached-event factorization, fresh-output mass, counted-child inclusion and native hosts remain open."},
-    {"id": "F21-A-actual-earlier-success-fiber", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-earlier-success-fiber-proofs.json", "claim": "Seven exact-name standard-axiom Lean checks identify the full and on-demand indexed result at every strictly earlier actual stage and prove it equal across separately regenerated source worlds from one reached raw/output projection. The combined whole reached-history event factor, fresh-output mass, counted-child inclusion and literal hosts remain open."},
-    {"id": "F21-A-actual-reached-history-fiber", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-reached-history-fiber-proofs.json", "claim": "Three exact-name standard-axiom Lean checks decompose the actual indexed reached-history predicate and prove its full equivalence across independently regenerated source worlds sharing one reached prior raw/output projection. This is fiber invariance; the explicit finite prior-state index, counted good-child identification, fresh-output mass and literal hosts remain open."},
-    {"id": "F21-A-actual-prior-state-index", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-prior-state-index-proofs.json", "claim": "Four exact-name standard-axiom Lean checks prove the raw-prefix/masked-output prior-state type finite, derive the necessary raw/output agreement from equal indices, and express the complete actual indexed reached event as a predicate pullback of that index. Later receipts prove witnessed-cell good mass, the disjoint-cell mixture, full reached-and-admitted event equality and its zero-mass-safe finite-source inequality; successful-child inclusion, abort and literal hosts remain open."},
-    {"id": "F21-A-actual-prior-cell-partition", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-prior-cell-partition-proofs.json", "claim": "Four exact-name standard-axiom Lean checks partition the actual indexed reached-history source event into disjoint finite prior-index cells and prove the exact measured sum under explicit cell measurability. Per-cell fresh-output mass, counted-child inclusion and literal hosts remain open."},
-    {"id": "F21-A-actual-prior-index-fiber-iff", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-prior-index-fiber-iff-proofs.json", "claim": "Four exact-name standard-axiom Lean checks prove equality of actual prior indices iff the reached raw prefix and previously queried shared outputs agree, and identify every nonempty reached cell with a witness's fixed raw/output fiber. The later reached-cell, mixture and event-bridge receipts prove positive actual reached-event good-pair mass; counted-child inclusion remains open."},
-    {"id": "F21-A-actual-reached-cell-good-mass", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-reached-cell-good-mass-proofs.json", "claim": "Seventeen exact-name standard-axiom Lean checks identify the actual reached-and-admitted source cell as the pullback of fixed old raw/output coordinates and free tail, prove that the regenerated frame uses its exact key-dependent prior query set, and transport the curve-specific 1/4097 ideal-source good-pair mass to each witnessed reached cell. The later mixture and event-bridge receipts handle disjoint/empty cells and the full reached-and-admitted event; sampler abort, counted-child inclusion and literal hosts remain open."},
-    {"id": "F21-A-actual-reached-mixture", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-reached-mixture-proofs.json", "claim": "Thirteen exact-name standard-axiom Lean checks combine the actual admitted prior-index cells into a disjoint finite union, handle empty individual cells, and give selected good-pair mass at least 1/4097 conditional on positive mass of that union. Later event-bridge and unconditional-mass receipts identify this union with the actual reached-and-admitted event and handle zero reached mass; successful-child inclusion, sampler abort, LowerSourceLaw and literal hosts remain open."},
-    {"id": "F21-A-actual-reached-event-bridge", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-reached-event-bridge-proofs.json", "claim": "Four exact-name standard-axiom Lean checks identify the finite admitted prior-cell union exactly with the actual indexed reached-and-admitted event and transport its positive-mass ideal-source 1/4097 selected good-pair bound onto that actual event. A later receipt handles zero mass; successful-child inclusion, sampler abort, LowerSourceLaw and literal hosts remain open."},
-    {"id": "F21-A-actual-reached-unconditional-mass", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-reached-unconditional-mass-proofs.json", "claim": "Three exact-name standard-axiom Lean checks prove the disjoint-cell 4097-to-1 cardinal inequality and, under the full finite uniform ideal source, actual reached-and-admitted mass divided by 4097 at most selected good-pair mass without a positive-reached-mass premise. This covers zero reached mass; successful-child inclusion, sampler abort, LowerSourceLaw and literal hosts remain open."},
-    {"id": "F21-A-actual-frame-fiber", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-frame-fiber-proofs.json", "claim": "Two exact-name standard-axiom Lean checks show that equality of actual prior indices fixes the current global-prior SourceFrame across independently regenerated source worlds. Selected witness good-pair membership in the actual frame and successful-child inclusion remain open; the attempted direct pair elaboration exceeded Lean recursion limits and was not retained."},
-    {"id": "F21-A-selected-good-actual-pair", "challenges": [66], "receipt": "docs/benchmarks/fault66-selected-good-actual-pair-proofs.json", "claim": "Five audited names transport a selected witness good pair to the actual current SourceFrame under the same actual finite prior index. The subsequent selected-child receipt closes F21-A1; adaptive source and host joins remain open."},
-    {"id": "F21-A-selected-good-child", "challenges": [66], "receipt": "docs/benchmarks/fault66-selected-good-child-proofs.json", "claim": "Eight audited names prove that every source in the selected good-cell union reaches an actual finite next choice with keep=false and actual indexed trace extending the history. This completes F21-A1, while F21-A2/A3 and Challenge 66 remain open."},
-    {"id": "F21-A-filtered-selected-mass", "challenges": [66], "receipt": "docs/benchmarks/fault66-filtered-selected-mass-proofs.json", "claim": "Five audited names give the actual reached/admitted event restricted by any finite prior-index predicate at least 1/4097 selected-good mass under the full finite uniform ideal source, including empty filters. Observed-state factor, sampler abort, LowerSourceLaw and literal hosts remain open."},
-    {"id": "F21-A-observed-state-mass", "challenges": [66], "receipt": "docs/benchmarks/fault66-observed-state-mass-proofs.json", "claim": "Nine exact-name standard-axiom Lean checks encode actual completed earlier histories as bounded transcripts, factor that observed state through the actual finite prior index, and prove a 1/4097 ideal-source bound for each observed-state reached-and-admitted slice, including empty states. Full live-event law, sampler abort, frame/state join and literal hosts remain open."},
-    {"id": "F21-A-full-table-fiber-mass", "challenges": [66], "receipt": "docs/benchmarks/fault66-full-table-mass-proofs.json", "claim": "Fourteen exact-name standard-axiom Lean checks prove 1/4097 good mass for each concrete reached curve-output fiber over all raw tables, charging prior-input scalar collisions and 256-word sampler rejections, and preserve the bound with an independent finite raw tail. The full actual reached-cell/observed-state mixture and LowerSourceLaw remain open."},
-    {"id": "F21-A-full-observed-state-mass", "challenges": [66], "receipt": "docs/benchmarks/fault66-full-observed-state-mass-proofs.json", "claim": "Thirteen exact-name standard-axiom Lean checks identify the full actual reached prior cells, prove a 4097-to-1 selected-good count in each cell, and filter their union to each actual observed bounded transcript state, including zero-mass states and all current raw-table rejection outcomes. State-fixed frame and good-to-child LowerSourceLaw join remain open."},
-    {"id": "F21-A-full-cell-existing-good-mass", "challenges": [66], "receipt": "docs/benchmarks/fault66-full-cell-existing-good-mass-proofs.json", "claim": "Seven exact-name standard-axiom Lean checks prove every nonempty full reached prior cell contains an admitted source and has at least 1/4097 mass in the existing selected-good event. This lower bound survives every finite prior-index filter and specializes to every observed transcript state, including zero mass and rejected current tables. The same selected-good event already has a checked actual successful-child theorem; later receipts fix the reached-state frame, while the full trace-prefix source-law join remains open."},
-    {"id": "F21-A-observed-frame-reconstruction-steps", "challenges": [66], "receipt": "docs/benchmarks/fault66-observed-frame-reconstruction-steps-proofs.json", "claim": "Five exact-name standard-axiom Lean checks recover scalar keys from recorded choice indices and show equal bounded observed transcripts fix every completed earlier-stage choice history. These are deterministic steps toward the state-fixed frame, not a source law or Challenge 66 result."},
-    {"id": "F21-A-observed-state-frame", "challenges": [66], "receipt": "docs/benchmarks/fault66-observed-state-frame-proofs.json", "claim": "Ten exact-name standard-axiom Lean checks prove equal observed prior transcripts and the same actual reached current history fix every earlier and current proposed pair set and the exact global-prior SourceFrame across independently regenerated source worlds. A state-indexed representative frame equals each actual frame on reached sources. The direct actual-reached source law still needs a successful visited-child lower mass."},
-    {"id": "F21-A-indexed-reached-child-partition", "challenges": [66], "receipt": "docs/benchmarks/fault66-indexed-reached-child-partition-proofs.json", "claim": "Five exact-name standard-axiom Lean checks prove actual visited child events are disjoint, each is contained in its visited parent, and their total finite ideal-source mass is at most that parent. This supplies the partition side of a direct actual-reached WeightedLaw; successful visited-child lower mass and final Challenge 66 result remain open."},
-    {"id": "F21-A-good-or-terminal-mass", "challenges": [66], "receipt": "docs/benchmarks/fault66-good-or-terminal-mass-proofs.json", "claim": "One audited generic Lean theorem bounds continuing-child mass once 1/4097 of reached-parent mass is terminal or in a successful visited child; later source-specific proof supplies that cover."},
-    {"id": "F21-A-actual-reached-weighted-law", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-reached-weighted-law-proofs.json", "claim": "Seven audited Lean names prove selected good mass is terminal or in a successful visited child, derive a direct state-indexed actual-reached WeightedLaw from the finite ideal source, bound all 123 stage failures by 2^-129, and bound a covered wrong-or-missing event plus sampler exhaustion by 2^-128 under an explicit raw-table draw law. This closes F21-A2; concrete modeled host-event coverage and literal hosts remain open."},
-    {"id": "F21-A-actual-host-event-coverage", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-host-event-coverage-proofs.json", "claim": "Thirteen exact-name standard-axiom Lean checks identify a first empty actual reached stage, transfer the complete valid path to its observed-state frame, cover the concrete ideal modeled-host wrong-or-missing event by stage failure or sampler exhaustion, and prove its <=2^-128 total mass under explicit draw-law, fixed-secret and one-sided abort premises. F21-A3 and the modeled F21-A gate pass; both literal hosts and Challenge 66 remain open."},
-    {"id": "F21-B-actual-source-host-transfer", "challenges": [66], "receipt": "docs/benchmarks/fault66-actual-source-host-transfer-proofs.json", "claim": "Nine exact-name standard-axiom Lean checks specialize sequential visited-slot/table extraction to source-dependent actual frames, with matching selected scalar labels and a 256*123*attempts raw-word cap. The full source-shaped 123-stage scalar loop returns the ideal modeled result and its candidate counter equals visited tables. A generic actual-result theorem transfers the modeled <=2^-128 bound under an explicit clean-source agreement premise. The literal Python/C# source/point/observation/abort/terminal/counter agreement is not proved; F21-B and Challenge 66 remain open."},
-    {"id": "F21-B-causal-stream-replay", "challenges": [66], "receipt": "docs/benchmarks/fault66-causal-stream-replay-proofs.json", "claim": "Seven exact-name standard-axiom Lean checks establish generic causal sequential-output replay through a finite indexed assignment and prove the actual observed-history 66 visit list is distinct and within allocated slots. Specialization to that visit list retains the equality with a concrete causal next-slot controller as an explicit premise. That controller, raw-word-to-table conversion and literal host agreement remain open; F21-B and 66 are not accepted."},
-    {"id": "F21-B-concrete-causal-controller", "challenges": [66], "receipt": "docs/benchmarks/fault66-concrete-causal-controller-proofs.json", "claim": "Eight exact-name standard-axiom Lean checks define a concrete online stage/trial controller from consumed point history, prove its slot is reserved, accepted/rejected/stopped transitions, and identify each sampled table point with the certified native candidate. Equality with the precomputed actualNativeVisits scanner and raw sequential host stream remains open; F21-B and 66 are not accepted."},
-    {"id": "F21-B-causal-scan-visit-bridge", "challenges": [66], "receipt": "docs/benchmarks/fault66-causal-scan-visit-bridge-proofs.json", "claim": "Six exact-name standard-axiom Lean checks identify the concrete online point controller visit sequence with the source-dependent actualNativeVisits scanner list. Stage short-circuit consumption, stage-to-stage state transitions, and slot-list concatenation are proved. Raw-table sampled-point stream equality, sampler abort and literal Python/C# terminal/counter joins remain open; F21-B and Challenge 66 are not accepted."},
-    {"id": "F21-B-causal-point-table-bridge", "challenges": [66], "receipt": "docs/benchmarks/fault66-causal-point-table-bridge-proofs.json", "claim": "Eight exact-name standard-axiom Lean checks identify each bounded indexed candidate point with its reserved raw table, identify the actual lazy consumed point stream with the mapped visited tables, prove the concrete causal table controller visits exactly actualNativeVisits, and construct a finite indexed replay of those tables with untouched unvisited slots. Sequential raw-word/abort and literal Python/C# result/counter joins remain open; F21-B and Challenge 66 are not accepted."},
-    {"id": "F21-B-causal-controller-freshness", "challenges": [66], "receipt": "docs/benchmarks/fault66-causal-controller-freshness-proofs.json", "claim": "Six exact-name standard-axiom Lean checks prove the concrete online table controller visits strictly increasing, distinct reserved slots for any table transcript and that any finite table transcript admits causal finite indexed replay with untouched unvisited slots. The arbitrary sequential raw-word to table-transcript parser, first abort and literal host result/counter joins remain open; F21-B and Challenge 66 are not accepted."},
-    {"id": "F21-B-causal-raw-run", "challenges": [66], "receipt": "docs/benchmarks/fault66-causal-raw-run-proofs.json", "claim": "Fourteen exact-name standard-axiom Lean checks construct a finite causal raw-word parser, establish exact sequential consumption and first sampler-abort behavior, bound its words and replay its visited tables at distinct indexed slots. Adaptive source-law transport from sequential i.i.d. raw words to uniform indexed tables and literal Python/C# result/counter joins remain open; F21-B and Challenge 66 are not accepted."},
-    {"id": "F21-B-adaptive-transcript-count", "challenges": [66], "receipt": "docs/benchmarks/fault66-adaptive-transcript-count-proofs.json", "claim": "Five exact-name standard-axiom Lean checks give a generic exact fixed-transcript event identity and uniform indexed-source cardinality: distinct causal visits yield transcript mass 1/card(output alphabet)^visited count. The actual raw-run lookahead tables overlap after early acceptance and do not have the independent indexed-table law; fresh filler or a lazy stopped-word coupling and both literal host joins remain open. F21-B and Challenge 66 are not accepted."},
-    {"id": "F21-B-causal-transcript-mass", "challenges": [66], "receipt": "docs/benchmarks/fault66-causal-transcript-mass-proofs.json", "claim": "Five exact-name standard-axiom Lean checks specialize the generic finite uniform indexed-source mass formula to every concrete Challenge 66 raw-run table transcript at distinct reserved slots. The current lookahead tables still overlap after early acceptance, so this is not a sequential raw-word distribution theorem. Fresh-filler/lazy stopped-word coupling and both literal host joins remain open; F21-B and Challenge 66 are not accepted."},
-    {"id": "F21-B-fresh-filled-run", "challenges": [66], "receipt": "docs/benchmarks/fault66-fresh-filled-run-proofs.json", "claim": "Nine exact-name standard-axiom Lean checks replace unread lookahead words by arbitrary filler without changing any accepted raw word, sampled scalar, causal candidate point, whole-run output, remaining stream, charged raw-word count or stop reason. Independent uniform raw words plus independent filler have not yet been shown to induce the uniform indexed-table law at adaptive visits. Literal Python/C# terminal/counter joins remain open; F21-B and Challenge 66 are not accepted."},
-    {"id": "F21-B-stopped-word-swap", "challenges": [66], "receipt": "docs/benchmarks/fault66-stopped-word-swap-proofs.json", "claim": "Eight exact-name standard-axiom Lean checks prove one capped-request stopped-prefix suffix swap preserves its output and cost, is an involution on two full blocks and preserves the uniform full-pair law. Composition across the adaptive Challenge 66 schedule and both literal host joins remain open; F21-B and Challenge 66 are not accepted."},
-    {"id": "F21-B-variable-splice-sequence", "challenges": [66], "receipt": "docs/benchmarks/fault66-variable-splice-sequence-proofs.json", "claim": "Nine exact-name standard-axiom Lean checks prove the variable-length stopped-word splice preserves the host-selected raw word and unread prefix, is bijective, composes for any fixed number of fresh fillers, and transports the finite uniform tape/filler source to a uniform full-table-vector/residual-tape source. The raw host run to spliced table-vector and adaptive indexed-slot correspondence, both literal Python/C# joins and Challenge 66 acceptance remain open."},
-    {"id": "F21-B-splice-observed-sequence", "challenges": [66], "receipt": "docs/benchmarks/fault66-splice-observed-sequence-proofs.json", "claim": "Five exact-name standard-axiom Lean checks prove the complete finite spliced table sequence has exactly the sequential raw sampler?s selected-word or exhaustion outcome at every request, with the original unread tape preserved as a prefix of the residual tape. The adaptive controller/visited-slot, early-stop/counter and literal Python/C# joins remain open; Challenge 66 is not accepted."},
-    {"id": "F21-B-sequential-transcript-law", "challenges": [66], "receipt": "docs/benchmarks/fault66-sequential-transcript-law-proofs.json", "claim": "Eighteen exact-name standard-axiom Lean checks give exact cross-count equality for every possible terminal table transcript at the concrete distinct indexed Challenge 66 slots, including early controller stops and zero-mass impossible transcripts. Together with the finite stopped-splice sequence and raw-outcome match, this closes the table-level terminal-transcript proportion calculation. Lean final bad-event measure transfer, sampler-abort transfer and literal Python/C# result/counter joins remain; Challenge 66 is open."},
-    {"id": "F21-B-terminal-event-transport", "challenges": [66], "receipt": "docs/benchmarks/fault66-terminal-event-transport-proofs.json", "claim": "Six exact-name standard-axiom Lean checks aggregate all terminal table transcript fibers and prove equal finite rational source probability for every bad-event predicate of the concrete Challenge 66 terminal table transcript under uniform request-ordered vectors and uniform indexed tables. The pathwise sequential host early-stop/first sampler-abort join, literal Python/C# result/counter joins and final 2^-128 acceptance remain open."},
-    {"id": "F21-B-splice-table-agreement", "challenges": [66], "receipt": "docs/benchmarks/fault66-splice-table-agreement-proofs.json", "claim": "Two exact-name standard-axiom Lean checks identify the entire measure-preserving stopped-splice table vector with lazy one-fresh-filler-per-request full tables drawn from the actual sequential raw-prefix requests. The causal host early-stop/first sampler-abort and literal Python/C# result/counter joins remain; Challenge 66 is open."},
-    {"id": "F21-B-causal-stopped-source", "challenges": [66], "receipt": "docs/benchmarks/fault66-causal-stopped-source-proofs.json", "claim": "Twenty-one exact-name standard-axiom Lean checks prove the first exhausted table ends the causal visit transcript, equal finite fractions for every stopped-transcript event under uniform ordered and indexed tables, exact identity of ordered filled tables with the measure-preserving spliced vector, and sequential raw-parser visited-point equality with that stopped transcript, including the exact full-budget tape specialization. Raw and ordered runs agree on outputs, remaining stream, raw-word count, stop reason and visited points; their complete causal summary is a deterministic function of the stopped spliced transcript. Reconstructing recovered bits, oracle-query count and final result from the visited points, then joining literal Python/C# hosts, remain; Challenge 66 is open."},
-    {"id": "F21-B-causal-summary-law", "challenges": [66], "receipt": "docs/benchmarks/fault66-causal-summary-law-proofs.json", "claim": "One exact-name standard-axiom Lean theorem proves every predicate of the Challenge 66 causal summary (visited points, accepted outputs, raw-word count and stop reason) has the same exact finite rational probability under uniform request-ordered and distinct indexed full tables. The summary itself is pathwise equal to the sequential raw parser on the spliced source. Recovered-bit/query/final-result and literal Python/C# joins remain; Challenge 66 is open."},
-    {"id": "F21-B-full-raw-source-equivalence", "challenges": [66], "receipt": "docs/benchmarks/fault66-full-raw-source-equivalence-proofs.json", "claim": "Six exact-name standard-axiom Lean theorems prove a full-budget raw-tape/filler to uniform-table/residual equivalence, pathwise equality of the causal summary under that equivalence, and exact equal rational event fractions for every causal-summary predicate under a uniform raw tape alone versus distinct indexed uniform tables for each fixed ideal world. Recovering bits/query count/final result from the summary and literal Python/C# host joins remain; Challenge 66 is open."},
-    {"id": "F21-B-point-result-summary-join", "challenges": [66], "receipt": "docs/benchmarks/fault66-point-result-summary-join-proofs.json", "claim": "Thirteen exact-name standard-axiom Lean theorems reconstruct the source-shaped scalar, candidate and oracle-query counts from visited points, identify the complete indexed native transcript with the finite causal controller, join the indexed native result to the stopped summary on no-sampler-exhaustion sources, and transport every replayed scalar/counter event from uniform raw tape alone to indexed uniform tables for each fixed ideal world. Literal Python/C# host joins and final whole-result acceptance remain open."},
-    {"id": "F21-B-joint-raw-result-bound", "challenges": [66], "receipt": "docs/benchmarks/fault66-joint-raw-result-bound-proofs.json", "claim": "Ten new audited standard-axiom Lean theorems lift fixed-world exact event fractions to a joint finite ideal world and prove the complete uniform sequential raw-word modeled-host wrong-or-missing probability is <=2^-128, including bounded sampler exhaustion. This is conditional on displayed source/frame/curve premises; both literal host joins and physical source assumptions remain open."},
-    {"id": "F21-B-raw-host-transfer", "challenges": [66], "receipt": "docs/benchmarks/fault66-raw-host-transfer-proofs.json", "claim": "One audited standard-axiom Lean theorem proves that any full-width host satisfying the explicit sampler-abort and nonabort causal-result correspondence contract inherits the sequential raw-word modeled <=2^-128 whole-event bound. Both literal hosts' satisfaction of the contract remains to be established."},
-    {"id": "F21-B-uniform-coordinate-bound", "challenges": [66], "receipt": "docs/benchmarks/fault66-uniform-coordinate-bound-proofs.json", "claim": "Two audited standard-axiom Lean theorems derive each indexed table-coordinate law from the finite uniform product source and prove the whole sequential raw-word modeled-host <=2^-128 bound, including bounded sampler exhaustion, without the redundant draw-law premise. Literal Python/C# host joins and physical OS/SHA premises remain open."},
-    {"id": "F21-B-raw-completed-candidates", "challenges": [66], "receipt": "docs/benchmarks/fault66-raw-completed-candidates-proofs.json", "claim": "Nine audited standard-axiom Lean theorems prove that a sampler abort records exactly one rejected table with no completed candidate, each completed point corresponds in order to an accepted raw sampler output and scalar label, the modeled candidate counter equals accepted-output count even on later abort, the completed-candidate terminal result inherits the whole modeled <=2^-128 bound, and any host agreeing with that result inherits the bound under an explicit agreement premise. Literal Python/C# host joins and physical OS/SHA premises remain open."},
-    {"id": "F21-B-raw-native-whole-join", "challenges": [66], "receipt": "docs/benchmarks/fault66-raw-native-whole-join-proofs.json", "claim": "Three audited standard-axiom Lean theorems prove every controller-terminated full-budget sequential raw-word run has an indexed source witness whose complete source-shaped native loop visits the same tables and returns the same scalar, candidate count and query count as the completed point stream. Literal Python/C# source mapping and physical OS/SHA premises remain open."},
-    {"id": "F21-B-raw-native-abort-join", "challenges": [66], "receipt": "docs/benchmarks/fault66-raw-native-abort-proofs.json", "claim": "Two audited standard-axiom Lean theorems prove every sampler-terminated sequential raw-word run admits a represented indexed exhausted slot in the budgeted sampler event and a source-shaped native host no-result witness. Paired Python/C# controlled-route tests pass 3/3. Literal source mapping and physical OS/SHA premises remain open."},
-    {"id": "F21-B-concrete-full-width-result", "challenges": [66], "receipt": "docs/benchmarks/fault66-concrete-full-width-result-proofs.json", "claim": "Five audited standard-axiom Lean theorems construct the stage templates from admitted full-width bits, prove the complete uniform-raw-tape and ideal-function modeled wrong-or-missing bound <=2^-128, and transfer it to a host under explicit sampler and controller path agreements. Literal language semantics and physical OS/SHA laws remain outside the checked theorem."},
-    {"id": "F21-B-canonical-full-width-result", "challenges": [66], "receipt": "docs/benchmarks/fault66-canonical-full-width-result-proofs.json", "claim": "Four audited standard-axiom Lean theorems derive the terminal bit encoding from the 124 post-leading bits and specialize the complete <=2^-128 ideal modeled and host-contract results to the canonical 125-bit scalar. Literal host semantics and physical OS/SHA laws remain outside the theorem."}
+    {
+      "id": "F07-A",
+      "challenges": [
+        47,
+        48
+      ],
+      "receipt": "docs/benchmarks/padding-public-selected-route48-proofs.json",
+      "claim": "Computable public-input readout equals the selected-factor model under an honest decryption prefix service; model finite-source result transfers"
+    },
+    {
+      "id": "F21-A-conditional-uniform",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-curve-conditional-source-law-proofs.json",
+      "claim": "Whole modeled 2^-128 bound follows from a positive-mass reached-history conditional uniform-next law, with zero-mass histories handled exactly; actual source law and host coverage remain open"
+    },
+    {
+      "id": "F21-A-fixed-prior-fiber",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-fixed-prior-uniform-next-proofs.json",
+      "claim": "Uniform finite product conditioned on one fixed prior state and admitted next-source fiber has the exact conditional uniform law; identifying actual reached histories with those fibers remains open"
+    },
+    {
+      "id": "F21-A-constructed-good-child",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-constructed-good-child-proofs.json",
+      "claim": "Each counted good accepted-table/full-function pair at a strict prefix of the constructed bounded host trace selects the exact sampler index and creates a successful next child; per-run deterministic implication only"
+    },
+    {
+      "id": "F21-A-observed-state-good-prefix",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-observed-state-good-prefix-proofs.json",
+      "claim": "Pointwise counted good pair implies successful-child prefix membership for a fixed frame and transfers to the constructed trace at the run's observed prior state; exact counted-event set packaging remains open"
+    },
+    {
+      "id": "F21-B-indexed-raw-trace",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-raw-trace-proofs.json",
+      "claim": "Bounded stage/candidate raw-table indexing equals the sampled-key trace and constructed trace, with exact accepted scalar and RecordedRealization; full online Python/C# route and terminal coverage remain open"
+    },
+    {
+      "id": "F21-B-indexed-modeled-host-result",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-modeled-host-result-proofs.json",
+      "claim": "Conditional <=2^-128 wrong-or-missing result for the full indexed sampled trace and modeled point list; recorded realization, point-list equality and terminal prefix are discharged; weighted source law and native correspondence remain premises"
+    },
+    {
+      "id": "F21-B-indexed-on-demand-result",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-lazy-host-result-proofs.json",
+      "claim": "Canonical first-success consumed prefix agrees with the full indexed modeled result, stops at success or stage exhaustion, consumes at most 430080 candidates per stage, and inherits the conditional <=2^-128 wrong-or-missing result; actual Python/C# correspondence and reached-history source law remain open"
+    },
+    {
+      "id": "F21-B-indexed-scan-cost",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-scan-cost-proofs.json",
+      "claim": "Executable modeled short-circuit scan returns the same result as scan, counts candidates exactly as the consumed first-success prefix, charges one oracle query when the classifier returns a target bit, and proves queries <= candidates <= 52899840 across all 123 indexed modeled stages; actual Python/C# counter correspondence remains open"
+    },
+    {
+      "id": "F21-B-full-loop-counts",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-full-loop-counts-proofs.json",
+      "claim": "Executable 123-stage indexed recovery stops at first missing stage, accumulates work only at reached stages, returns the same scalar/absence as recoverScalar, and proves queries <= candidates <= 52899840; actual Python/C# and sampler-abort correspondence remain open"
+    },
+    {
+      "id": "F21-B-native-counter-fixture",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-native-counter-fixture.json",
+      "claim": "Paired Python/C# controlled fixtures pass early success, unclassified skip (2 candidates/1 query), classified victim fault then success (2 candidates/2 queries), stage exhaustion and sampler exhaustion; small-fixture evidence only"
+    },
+    {
+      "id": "F21-B-synthetic-abort-transfer",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-synthetic-abort-transfer-proofs.json",
+      "claim": "Conditional <=2^-128 result transfers to an abstract actualResult under clean-run agreement with the indexed on-demand model; the synthetic union of exhausted reserved tables may overcount native aborts, so exact abort-event equality is not required"
+    },
+    {
+      "id": "F21-B-sequential-raw-coupling",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-sequential-raw-coupling-proofs.json",
+      "claim": "Any finite successful list of reserved 256-word tables has a sequential stream containing exactly the consumed prefixes, matching scalars and exact raw-word count; a following reached exhausted table consumes all 256 words and stops. Native visit order, observations and source law remain open"
+    },
+    {
+      "id": "F21-B-native-loop-control",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-native-loop-schedule-proofs.json",
+      "claim": "Tail-recursive 123-stage source-shaped loop equals the indexed counted model in result, final-bit readout and counters, with queries <= candidates <= 52899840; paired Python/C# two-stage source fixture passes. Full native function/visit-order correspondence and source law remain open"
+    },
+    {
+      "id": "F21-B-native-modeled-result",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-native-modeled-host-result-proofs.json",
+      "claim": "Source-shaped counted loop equals modeledHostResult for arbitrary points/observations and inherits the indexed on-demand <=2^-128 wrong-or-missing bound under the existing explicit reached-history and uniform raw-table premises; actual Python/C# correspondence and source law remain open"
+    },
+    {
+      "id": "F21-A-csharp-raw-mask",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-csharp-raw-mask-proofs.json",
+      "claim": "C# 16-byte top-bit mask is exactly unsigned big-endian reduction modulo 2^125 and equals the generic maskedWord sampler; each 125-bit output has eight 128-bit precursors. OS-byte uniformity and adaptive reached-history source law remain premises"
+    },
+    {
+      "id": "F21-B-native-observation-semantics",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-native-observation-bridge-proofs.json",
+      "claim": "For arbitrary group, point, fault and bits, source-shaped checked prefix and victim return match oracle, classifier matches classify, and both stage functions equal the concrete 125-bit modeled stageTarget/stageObserve. Fixed SHA, point construction and native visit order remain open"
+    },
+    {
+      "id": "F21-B-native-scalar-point",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-native-scalar-point-proofs.json",
+      "claim": "Generic host-shaped scalar loop equals group scalar multiplication; certified sampled keys give exactly the modeled point and never infinity; a successful raw table's first accepted word selects that point. Native group-add implementation, visited-slot order, source law and whole host result remain open"
+    },
+    {
+      "id": "F21-B-native-affine-scalar",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-native-affine-scalar-proofs.json",
+      "claim": "For every field and admitted curve point, the raw Option-coordinate affine-add and low-bit-first scalar-loop program returns the encoding of group scalar multiplication; certified Challenge 66 sampled keys produce the encoded point and not infinity. Native integer inversion/modulo and coordinate transport, sequential visited-slot order, source law and full host result remain open"
+    },
+    {
+      "id": "F21-B-native-manual-affine-scale",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-native-manual-affine-scale-proofs.json",
+      "claim": "A source-shaped manual-Euclidean-inverse affine add succeeds on every represented prime-field curve-point pair and equals group addition; its low-bit-first scalar loop never errors, and every admitted Challenge 66 sampled key yields finite coordinates. A controlled paired Python/C# fixture passed. Literal host integer/field mapping, sequential visited slots, adaptive source law and complete host result remain open"
+    },
+    {
+      "id": "F21-B-indexed-native-stream-coupling",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-native-stream-coupling-proofs.json",
+      "claim": "Ten audited Lean names prove chronological reserved stage/trial visits of the source-shaped modeled 123-stage loop, visit count equal to its candidate counter, and sequential consumed-prefix supply of exactly visited raw tables on modeled nonexhausted runs with selected-scalar equality and a 256*123*attemptsPerStage raw-word cap. Literal Python/C# correspondence, F21-A law and full 66 result remain open"
+    },
+    {
+      "id": "F21-AB-native-visit-freshness",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-native-visit-freshness-proofs.json",
+      "claim": "Eight audited Lean names prove that every bounded source-shaped modeled visit list is strictly increasing and duplicate-free, specialized to the indexed 123-stage Challenge 66 route, including early stops. This is deterministic index freshness; conditional uniformity of source contents, literal host mapping and full 66 acceptance remain open"
+    },
+    {
+      "id": "F21-B-native-stream-windows",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-native-stream-windows-proofs.json",
+      "claim": "Fifteen audited Lean names prove an all-branch converse for any sufficiently long finite sequential raw stream: successful requests extract matching full 256-word reserved tables and scalars, while failure identifies the first reached exhausted table after a successful prefix, with exact consumed words bounded by 256*requests. Assignment to the frozen modeled visit schedule is checked separately; adaptive schedule preservation and literal Python/C# source mapping remain open"
+    },
+    {
+      "id": "F21-B-indexed-stream-assignment",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-stream-assignment-proofs.json",
+      "claim": "Eight audited Lean names assign sequential source tables to the distinct chronological indexes of a fixed indexed modeled visit schedule, on both successful runs and first reached exhaustion, with matching selected scalars, raw-word budgets and unchanged unvisited fallback slots. Success-side compatible schedule stability and one-sided abort charging are checked separately; source law and literal Python/C# host mapping remain open"
+    },
+    {
+      "id": "F21-B-compatible-stream-stability",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-stream-stability-proofs.json",
+      "claim": "Twelve audited Lean names prove selected-key equality preserves the full indexed trace, points and 123-stage visit schedule. Matching selected raw outputs at distinct original visits plus fallback elsewhere suffices; every nonexhausted modeled run admits a finite sequential source witness and assigned tables with the same resulting adaptive visit schedule and cost <=256 per visit. This existential modeled witness does not identify an arbitrary OS stream, establish an adaptive source law or prove Python/C# correspondence; exact first-abort prefix equivalence is unnecessary under the one-sided transfer"
+    },
+    {
+      "id": "F21-B-abort-overapprox",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-abort-overapprox-proofs.json",
+      "claim": "Three new Lean names and two rechecked transfer names show an exhausted represented reserved slot belongs to samplerExhaustion and any actual-abort set with such witnesses is included in that modeled event. The existing whole-result transfer needs agreement only off samplerExhaustion, so exact first-abort visit-prefix or event equality is not a gate. The Python/C# witness and clean-run agreement remain open"
+    },
+    {
+      "id": "F21-A-arbitrary-prior-uniform-next",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/finite-adaptive-next-uniform-proofs.json",
+      "claim": "For a finite uniform product of prior data and a fresh independent coordinate, conditioning on any nonempty reached prior-state subset and admission leaves the next coordinate uniform on its admitted set. Prior data may include previous draws and a shared output function; actual reached-history identification, full joint source law, counted-event set inclusion and host correspondence remain open"
+    },
+    {
+      "id": "F21-A-indexed-prefix-causality",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-prefix-causality-proofs.json",
+      "claim": "Four audited Lean theorems prove that, with shared output fixed, an indexed stage trace's first k choices and reached-prefix membership of length k are invariant under changes to later slot tables when selected keys at earlier stage slots agree. Across-stage source-fiber identification, full joint source law, sampler abort and exact counted-event inclusion remain open"
+    },
+    {
+      "id": "F21-A-indexed-stage-causality",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-stage-causality-proofs.json",
+      "claim": "Eight audited Lean theorems prove complete earlier-stage point and truncated visit-schedule equality when selected keys before any stage boundary agree; each full 123-stage modeled schedule has this same earlier-stage visit prefix. Joining the partial current-stage prefix to actual reached-history source events, joint law, sampler abort, counted-event inclusion and both native hosts remain open"
+    },
+    {
+      "id": "F21-A-indexed-current-prefix-causality",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-current-prefix-causality-proofs.json",
+      "claim": "Nine audited Lean theorems prove that the first k selected reserved keys of one stage determine its first k trace choices, generated points, first-success consumed points and source-shaped visit slots, including the exact scan-counter/consumed-length identity. The whole-run reached-history event, joint source law, counted-event inclusion and native hosts remain open"
+    },
+    {
+      "id": "F21-A-native-reached-prefix",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-native-reached-prefix-proofs.json",
+      "claim": "Eight audited Lean theorems compose prior-stage completion and current-stage trial prefixes: a modeled indexed reached-trial/history event and full visit prefix are invariant under changes to raw tables at or after the reached cutoff, with one shared output function fixed. Set-level prior-fiber factorization, joint source law, counted-event inclusion and native hosts remain open"
+    },
+    {
+      "id": "F21-A-indexed-prior-source-fiber",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-prior-source-fiber-proofs.json",
+      "claim": "Four audited Lean theorems factor each indexed reached-history event exactly through prior raw-table coordinates and one shared output function. The full finite-product prior/next/tail counting law, existing counted-source interface, sampler abort, counted-event inclusion and native hosts remain open"
+    },
+    {
+      "id": "F21-A-indexed-source-coordinates",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-source-coordinates-proofs.json",
+      "claim": "Ten audited exact names establish a complete prior/current/tail coordinate bijection for the indexed raw-table source with one shared ideal output function, factor the indexed reached-history event through its prior projection, and prove generic finite uniform-counting-measure transport across a bijection. Later receipts establish marginal admitted-current-table conditioning and the actual reached-event zero-mass-safe finite-source inequality; the counted-state/child interface, abort and native hosts remain open"
+    },
+    {
+      "id": "F21-A-indexed-ideal-source-law",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-ideal-source-law-proofs.json",
+      "claim": "Twelve audited names identify each actual indexed reached history with a finite past-state subset, prove a reached source makes it positive, equate its admitted-current-table pullback to the indexed reached/admitted event, and derive marginal conditional uniformity of the current raw table from the complete uniformly sampled finite ideal source. Later receipts establish the key-dependent actual reached-event all-mass finite-source inequality; abort, exact good-child inclusion, lower-source-law application and both native hosts remain open"
+    },
+    {
+      "id": "F21-A-lower-mass-source",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-state-dependent-lower-source-proofs.json",
+      "claim": "Two audited Lean theorems show that a per-reached-prefix good-child mass of at least 1/4097 feeds the same 123-stage wrong-or-missing <=2^-128 theorem. This lower-mass contract can consume a mixture over prior fibers with different key-dependent query sets; a later receipt proves the actual zero-mass-safe finite-source inequality, while good-child inclusion, abort, contract application and native hosts remain open"
+    },
+    {
+      "id": "F21-A-indexed-prior-query-set",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-prior-query-set-proofs.json",
+      "claim": "Seven audited names prove that the actual indexed sampler keys used by supplied bounded prior transcripts, the key-dependent globalPrior pair set, and the SourceFrame.prior installed by globalFrames factor through the earlier raw-table view. Supplied completed histories and revealed shared-output values are not yet identified as the actual finite reached-history fiber; the 1/4097 source mass and Challenge 66 remain open."
+    },
+    {
+      "id": "F23-paired-original-complexity",
+      "challenges": [
+        59
+      ],
+      "receipt": "docs/benchmarks/curve-counter-paired-original-complexity-proofs.json",
+      "claim": "Six audited Lean names join the two original-entry reports on matching prime-field curves: exact same cardinality when admitted, complete finite summed work and retention, combined canonical default O(n^58) and supplied matching O(n^(29*d)) under displayed family premises. F23 paper/domain/edge/native/build joins remain open."
+    },
+    {
+      "id": "F23-same-source-work-failure",
+      "challenges": [
+        59
+      ],
+      "receipt": "docs/benchmarks/curve-entry-paired-complexity-family-proofs.json",
+      "claim": "Five audited Lean names apply the original paired source contract's finite bad-report count <=2^-128 and canonical default O(n^58) full work/retention to the same input family, deriving the default matching sign. Prime, admitted-curve, bounded-setting, canonical-width and finite independent-draw premises remain explicit; F23 paper/domain/edge/physical-source/native/build joins remain open."
+    },
+    {
+      "id": "F21-A-indexed-output-prefix-causality",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-output-prefix-causality-proofs.json",
+      "claim": "Three audited Lean names prove that, with supplied completed histories and fixed first-raw-derived frames, equal earlier indexed raw-table views plus agreement of the shared output functions on the actual key-dependent prior query set preserve the current trace-prefix event. The later actual-completed-history receipt strengthens this to regenerated frames and constructs the bounded completed histories; the entire reached-history fiber and fresh-output law remain open."
+    },
+    {
+      "id": "F21-A-actual-completed-history",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-completed-history-proofs.json",
+      "claim": "Ten audited Lean names prove global-prior frame installation preserves complete indexed traces, point lists and first-success consumed lists, define bounded actual modeled completed histories self-consistently, and upgrade current-prefix raw/output causality to separately regenerated frames for a shared completed history. The later observation-invariance receipt supplies a generic consumed-history equality interface; the actual source-fiber join remains open."
+    },
+    {
+      "id": "F21-A-proposed-observation-invariance",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-proposed-observation-invariance-proofs.json",
+      "claim": "Ten audited Lean names show candidate classifier/victim observations are fixed by agreement on conservative proposed input pairs, the first-success split is fixed by agreement on actually consumed points without inspecting the unread suffix, and equal traces/points plus those consumed observations give equal completed histories. Deriving these hypotheses from the earlier raw/revealed-output fiber, whole reached-history factorization, fresh-output mass, counted-child inclusion and native hosts remain open."
+    },
+    {
+      "id": "F21-A-consumed-path-query-coverage",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-consumed-path-query-coverage-proofs.json",
+      "claim": "Six audited Lean names prove every path point has a strict prefix, its proposed inputs are in the recorded history pairs, consumed first-success points equal the truncated path points, and pair agreement fixes those observations. With complete trace equality for fixed frames/keys, consumed completed paths agree. Actual earlier raw/revealed-output fibers must still force the needed trace-prefix equality and whole reached-history event; fresh-output mass, counted-child inclusion and native hosts remain open."
+    },
+    {
+      "id": "F21-A-completed-prefix-output-fiber",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-completed-prefix-output-fiber-proofs.json",
+      "claim": "Three audited Lean names show output agreement on a fixed stage's consumed history pairs forces equality of the trace prefix, first-success consumed points and completed path under fixed frames and keys; unread trace suffix equality is unnecessary. The actual all-stage earlier raw/revealed-output fiber still must preserve selected keys and regenerated frames and factor the reached event. Fresh-output mass, counted-child inclusion and native hosts remain open."
+    },
+    {
+      "id": "F21-A-indexed-completed-stage-fiber",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-completed-stage-fiber-proofs.json",
+      "claim": "One audited Lean theorem proves that equal prior raw views and revealed-output values force equal completed paths at one stage with separately regenerated raw-source keys and global-prior frames, when both frame families share a supplied earlier-history array. Identifying that array with both actual 123-stage completed-history arrays, whole reached-event factorization, fresh-output mass, counted-child inclusion and native hosts remain open."
+    },
+    {
+      "id": "F21-A-actual-completed-array-fiber",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-completed-array-fiber-proofs.json",
+      "claim": "Two audited Lean names identify actual modeled completedHistory with its direct first-success trace form and prove cross-world equality of the entire 123-stage actual completed-history arrays under a stage-indexed family of equal prior raw views and revealed-output values on the first run's actual consumed prefixes. The later reached-earlier-stage receipt derives the required agreements for all strictly earlier stages from one reached prior projection; current-stage prefix, whole-event factorization, fresh-output mass, counted-child inclusion and native hosts remain open."
+    },
+    {
+      "id": "F21-A-reached-earlier-completed-fiber",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-reached-earlier-completed-fiber-proofs.json",
+      "claim": "Seven audited Lean names show a single reached-stage prior raw view restricts to every earlier reserved stage, every earlier completed-stage shared-output query lies in the reached prior, one actual stage fiber fixes its completed history, and therefore all strictly earlier actual completed histories agree across source worlds. The later actual-current-prefix receipt adds trace-prefix equivalence; the stopping/reached event, fresh-output mass, counted-child inclusion and native hosts remain open."
+    },
+    {
+      "id": "F21-A-actual-current-trace-prefix",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-current-trace-prefix-proofs.json",
+      "claim": "Three audited Lean names prove equivalence of the actual current trace-prefix event across separately regenerated source worlds from one reached raw/output projection, and show that global-prior frame installation preserves fixed-world reached-trial/history predicates. The later stopping-fiber receipt adds current on-demand consumed-count equivalence, and the later earlier-success receipt settles earlier-stage result equality; whole reached-event factorization, fresh-output mass, counted-child inclusion and native hosts remain open."
+    },
+    {
+      "id": "F21-A-actual-current-stopping-fiber",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-current-stopping-fiber-proofs.json",
+      "claim": "Five audited Lean names prove prefix-local first-success scan reachability, including the on-demand consumed list, and equivalence of the combined current trace-prefix and reached-count event across actual indexed source worlds under one prior raw/output projection. The later earlier-success receipt closes the earlier-stage result equality; whole reached-event factorization, fresh-output mass, counted-child inclusion and native hosts remain open."
+    },
+    {
+      "id": "F21-A-actual-earlier-success-fiber",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-earlier-success-fiber-proofs.json",
+      "claim": "Seven exact-name standard-axiom Lean checks identify the full and on-demand indexed result at every strictly earlier actual stage and prove it equal across separately regenerated source worlds from one reached raw/output projection. The combined whole reached-history event factor, fresh-output mass, counted-child inclusion and literal hosts remain open."
+    },
+    {
+      "id": "F21-A-actual-reached-history-fiber",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-reached-history-fiber-proofs.json",
+      "claim": "Three exact-name standard-axiom Lean checks decompose the actual indexed reached-history predicate and prove its full equivalence across independently regenerated source worlds sharing one reached prior raw/output projection. This is fiber invariance; the explicit finite prior-state index, counted good-child identification, fresh-output mass and literal hosts remain open."
+    },
+    {
+      "id": "F21-A-actual-prior-state-index",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-prior-state-index-proofs.json",
+      "claim": "Four exact-name standard-axiom Lean checks prove the raw-prefix/masked-output prior-state type finite, derive the necessary raw/output agreement from equal indices, and express the complete actual indexed reached event as a predicate pullback of that index. Later receipts prove witnessed-cell good mass, the disjoint-cell mixture, full reached-and-admitted event equality and its zero-mass-safe finite-source inequality; successful-child inclusion, abort and literal hosts remain open."
+    },
+    {
+      "id": "F21-A-actual-prior-cell-partition",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-prior-cell-partition-proofs.json",
+      "claim": "Four exact-name standard-axiom Lean checks partition the actual indexed reached-history source event into disjoint finite prior-index cells and prove the exact measured sum under explicit cell measurability. Per-cell fresh-output mass, counted-child inclusion and literal hosts remain open."
+    },
+    {
+      "id": "F21-A-actual-prior-index-fiber-iff",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-prior-index-fiber-iff-proofs.json",
+      "claim": "Four exact-name standard-axiom Lean checks prove equality of actual prior indices iff the reached raw prefix and previously queried shared outputs agree, and identify every nonempty reached cell with a witness's fixed raw/output fiber. The later reached-cell, mixture and event-bridge receipts prove positive actual reached-event good-pair mass; counted-child inclusion remains open."
+    },
+    {
+      "id": "F21-A-actual-reached-cell-good-mass",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-reached-cell-good-mass-proofs.json",
+      "claim": "Seventeen exact-name standard-axiom Lean checks identify the actual reached-and-admitted source cell as the pullback of fixed old raw/output coordinates and free tail, prove that the regenerated frame uses its exact key-dependent prior query set, and transport the curve-specific 1/4097 ideal-source good-pair mass to each witnessed reached cell. The later mixture and event-bridge receipts handle disjoint/empty cells and the full reached-and-admitted event; sampler abort, counted-child inclusion and literal hosts remain open."
+    },
+    {
+      "id": "F21-A-actual-reached-mixture",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-reached-mixture-proofs.json",
+      "claim": "Thirteen exact-name standard-axiom Lean checks combine the actual admitted prior-index cells into a disjoint finite union, handle empty individual cells, and give selected good-pair mass at least 1/4097 conditional on positive mass of that union. Later event-bridge and unconditional-mass receipts identify this union with the actual reached-and-admitted event and handle zero reached mass; successful-child inclusion, sampler abort, LowerSourceLaw and literal hosts remain open."
+    },
+    {
+      "id": "F21-A-actual-reached-event-bridge",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-reached-event-bridge-proofs.json",
+      "claim": "Four exact-name standard-axiom Lean checks identify the finite admitted prior-cell union exactly with the actual indexed reached-and-admitted event and transport its positive-mass ideal-source 1/4097 selected good-pair bound onto that actual event. A later receipt handles zero mass; successful-child inclusion, sampler abort, LowerSourceLaw and literal hosts remain open."
+    },
+    {
+      "id": "F21-A-actual-reached-unconditional-mass",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-reached-unconditional-mass-proofs.json",
+      "claim": "Three exact-name standard-axiom Lean checks prove the disjoint-cell 4097-to-1 cardinal inequality and, under the full finite uniform ideal source, actual reached-and-admitted mass divided by 4097 at most selected good-pair mass without a positive-reached-mass premise. This covers zero reached mass; successful-child inclusion, sampler abort, LowerSourceLaw and literal hosts remain open."
+    },
+    {
+      "id": "F21-A-actual-frame-fiber",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-frame-fiber-proofs.json",
+      "claim": "Two exact-name standard-axiom Lean checks show that equality of actual prior indices fixes the current global-prior SourceFrame across independently regenerated source worlds. Selected witness good-pair membership in the actual frame and successful-child inclusion remain open; the attempted direct pair elaboration exceeded Lean recursion limits and was not retained."
+    },
+    {
+      "id": "F21-A-selected-good-actual-pair",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-selected-good-actual-pair-proofs.json",
+      "claim": "Five audited names transport a selected witness good pair to the actual current SourceFrame under the same actual finite prior index. The subsequent selected-child receipt closes F21-A1; adaptive source and host joins remain open."
+    },
+    {
+      "id": "F21-A-selected-good-child",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-selected-good-child-proofs.json",
+      "claim": "Eight audited names prove that every source in the selected good-cell union reaches an actual finite next choice with keep=false and actual indexed trace extending the history. This completes F21-A1, while F21-A2/A3 and Challenge 66 remain open."
+    },
+    {
+      "id": "F21-A-filtered-selected-mass",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-filtered-selected-mass-proofs.json",
+      "claim": "Five audited names give the actual reached/admitted event restricted by any finite prior-index predicate at least 1/4097 selected-good mass under the full finite uniform ideal source, including empty filters. Observed-state factor, sampler abort, LowerSourceLaw and literal hosts remain open."
+    },
+    {
+      "id": "F21-A-observed-state-mass",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-observed-state-mass-proofs.json",
+      "claim": "Nine exact-name standard-axiom Lean checks encode actual completed earlier histories as bounded transcripts, factor that observed state through the actual finite prior index, and prove a 1/4097 ideal-source bound for each observed-state reached-and-admitted slice, including empty states. Full live-event law, sampler abort, frame/state join and literal hosts remain open."
+    },
+    {
+      "id": "F21-A-full-table-fiber-mass",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-full-table-mass-proofs.json",
+      "claim": "Fourteen exact-name standard-axiom Lean checks prove 1/4097 good mass for each concrete reached curve-output fiber over all raw tables, charging prior-input scalar collisions and 256-word sampler rejections, and preserve the bound with an independent finite raw tail. The full actual reached-cell/observed-state mixture and LowerSourceLaw remain open."
+    },
+    {
+      "id": "F21-A-full-observed-state-mass",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-full-observed-state-mass-proofs.json",
+      "claim": "Thirteen exact-name standard-axiom Lean checks identify the full actual reached prior cells, prove a 4097-to-1 selected-good count in each cell, and filter their union to each actual observed bounded transcript state, including zero-mass states and all current raw-table rejection outcomes. State-fixed frame and good-to-child LowerSourceLaw join remain open."
+    },
+    {
+      "id": "F21-A-full-cell-existing-good-mass",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-full-cell-existing-good-mass-proofs.json",
+      "claim": "Seven exact-name standard-axiom Lean checks prove every nonempty full reached prior cell contains an admitted source and has at least 1/4097 mass in the existing selected-good event. This lower bound survives every finite prior-index filter and specializes to every observed transcript state, including zero mass and rejected current tables. The same selected-good event already has a checked actual successful-child theorem; later receipts fix the reached-state frame, while the full trace-prefix source-law join remains open."
+    },
+    {
+      "id": "F21-A-observed-frame-reconstruction-steps",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-observed-frame-reconstruction-steps-proofs.json",
+      "claim": "Five exact-name standard-axiom Lean checks recover scalar keys from recorded choice indices and show equal bounded observed transcripts fix every completed earlier-stage choice history. These are deterministic steps toward the state-fixed frame, not a source law or Challenge 66 result."
+    },
+    {
+      "id": "F21-A-observed-state-frame",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-observed-state-frame-proofs.json",
+      "claim": "Ten exact-name standard-axiom Lean checks prove equal observed prior transcripts and the same actual reached current history fix every earlier and current proposed pair set and the exact global-prior SourceFrame across independently regenerated source worlds. A state-indexed representative frame equals each actual frame on reached sources. The direct actual-reached source law still needs a successful visited-child lower mass."
+    },
+    {
+      "id": "F21-A-indexed-reached-child-partition",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-indexed-reached-child-partition-proofs.json",
+      "claim": "Five exact-name standard-axiom Lean checks prove actual visited child events are disjoint, each is contained in its visited parent, and their total finite ideal-source mass is at most that parent. This supplies the partition side of a direct actual-reached WeightedLaw; successful visited-child lower mass and final Challenge 66 result remain open."
+    },
+    {
+      "id": "F21-A-good-or-terminal-mass",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-good-or-terminal-mass-proofs.json",
+      "claim": "One audited generic Lean theorem bounds continuing-child mass once 1/4097 of reached-parent mass is terminal or in a successful visited child; later source-specific proof supplies that cover."
+    },
+    {
+      "id": "F21-A-actual-reached-weighted-law",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-reached-weighted-law-proofs.json",
+      "claim": "Seven audited Lean names prove selected good mass is terminal or in a successful visited child, derive a direct state-indexed actual-reached WeightedLaw from the finite ideal source, bound all 123 stage failures by 2^-129, and bound a covered wrong-or-missing event plus sampler exhaustion by 2^-128 under an explicit raw-table draw law. This closes F21-A2; concrete modeled host-event coverage and literal hosts remain open."
+    },
+    {
+      "id": "F21-A-actual-host-event-coverage",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-host-event-coverage-proofs.json",
+      "claim": "Thirteen exact-name standard-axiom Lean checks identify a first empty actual reached stage, transfer the complete valid path to its observed-state frame, cover the concrete ideal modeled-host wrong-or-missing event by stage failure or sampler exhaustion, and prove its <=2^-128 total mass under explicit draw-law, fixed-secret and one-sided abort premises. F21-A3 and the modeled F21-A gate pass; both literal hosts and Challenge 66 remain open."
+    },
+    {
+      "id": "F21-B-actual-source-host-transfer",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-actual-source-host-transfer-proofs.json",
+      "claim": "Nine exact-name standard-axiom Lean checks specialize sequential visited-slot/table extraction to source-dependent actual frames, with matching selected scalar labels and a 256*123*attempts raw-word cap. The full source-shaped 123-stage scalar loop returns the ideal modeled result and its candidate counter equals visited tables. A generic actual-result theorem transfers the modeled <=2^-128 bound under an explicit clean-source agreement premise. The literal Python/C# source/point/observation/abort/terminal/counter agreement is not proved; F21-B and Challenge 66 remain open."
+    },
+    {
+      "id": "F21-B-causal-stream-replay",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-causal-stream-replay-proofs.json",
+      "claim": "Seven exact-name standard-axiom Lean checks establish generic causal sequential-output replay through a finite indexed assignment and prove the actual observed-history 66 visit list is distinct and within allocated slots. Specialization to that visit list retains the equality with a concrete causal next-slot controller as an explicit premise. That controller, raw-word-to-table conversion and literal host agreement remain open; F21-B and 66 are not accepted."
+    },
+    {
+      "id": "F21-B-concrete-causal-controller",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-concrete-causal-controller-proofs.json",
+      "claim": "Eight exact-name standard-axiom Lean checks define a concrete online stage/trial controller from consumed point history, prove its slot is reserved, accepted/rejected/stopped transitions, and identify each sampled table point with the certified native candidate. Equality with the precomputed actualNativeVisits scanner and raw sequential host stream remains open; F21-B and 66 are not accepted."
+    },
+    {
+      "id": "F21-B-causal-scan-visit-bridge",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-causal-scan-visit-bridge-proofs.json",
+      "claim": "Six exact-name standard-axiom Lean checks identify the concrete online point controller visit sequence with the source-dependent actualNativeVisits scanner list. Stage short-circuit consumption, stage-to-stage state transitions, and slot-list concatenation are proved. Raw-table sampled-point stream equality, sampler abort and literal Python/C# terminal/counter joins remain open; F21-B and Challenge 66 are not accepted."
+    },
+    {
+      "id": "F21-B-causal-point-table-bridge",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-causal-point-table-bridge-proofs.json",
+      "claim": "Eight exact-name standard-axiom Lean checks identify each bounded indexed candidate point with its reserved raw table, identify the actual lazy consumed point stream with the mapped visited tables, prove the concrete causal table controller visits exactly actualNativeVisits, and construct a finite indexed replay of those tables with untouched unvisited slots. Sequential raw-word/abort and literal Python/C# result/counter joins remain open; F21-B and Challenge 66 are not accepted."
+    },
+    {
+      "id": "F21-B-causal-controller-freshness",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-causal-controller-freshness-proofs.json",
+      "claim": "Six exact-name standard-axiom Lean checks prove the concrete online table controller visits strictly increasing, distinct reserved slots for any table transcript and that any finite table transcript admits causal finite indexed replay with untouched unvisited slots. The arbitrary sequential raw-word to table-transcript parser, first abort and literal host result/counter joins remain open; F21-B and Challenge 66 are not accepted."
+    },
+    {
+      "id": "F21-B-causal-raw-run",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-causal-raw-run-proofs.json",
+      "claim": "Fourteen exact-name standard-axiom Lean checks construct a finite causal raw-word parser, establish exact sequential consumption and first sampler-abort behavior, bound its words and replay its visited tables at distinct indexed slots. Adaptive source-law transport from sequential i.i.d. raw words to uniform indexed tables and literal Python/C# result/counter joins remain open; F21-B and Challenge 66 are not accepted."
+    },
+    {
+      "id": "F21-B-adaptive-transcript-count",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-adaptive-transcript-count-proofs.json",
+      "claim": "Five exact-name standard-axiom Lean checks give a generic exact fixed-transcript event identity and uniform indexed-source cardinality: distinct causal visits yield transcript mass 1/card(output alphabet)^visited count. The actual raw-run lookahead tables overlap after early acceptance and do not have the independent indexed-table law; fresh filler or a lazy stopped-word coupling and both literal host joins remain open. F21-B and Challenge 66 are not accepted."
+    },
+    {
+      "id": "F21-B-causal-transcript-mass",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-causal-transcript-mass-proofs.json",
+      "claim": "Five exact-name standard-axiom Lean checks specialize the generic finite uniform indexed-source mass formula to every concrete Challenge 66 raw-run table transcript at distinct reserved slots. The current lookahead tables still overlap after early acceptance, so this is not a sequential raw-word distribution theorem. Fresh-filler/lazy stopped-word coupling and both literal host joins remain open; F21-B and Challenge 66 are not accepted."
+    },
+    {
+      "id": "F21-B-fresh-filled-run",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-fresh-filled-run-proofs.json",
+      "claim": "Nine exact-name standard-axiom Lean checks replace unread lookahead words by arbitrary filler without changing any accepted raw word, sampled scalar, causal candidate point, whole-run output, remaining stream, charged raw-word count or stop reason. Independent uniform raw words plus independent filler have not yet been shown to induce the uniform indexed-table law at adaptive visits. Literal Python/C# terminal/counter joins remain open; F21-B and Challenge 66 are not accepted."
+    },
+    {
+      "id": "F21-B-stopped-word-swap",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-stopped-word-swap-proofs.json",
+      "claim": "Eight exact-name standard-axiom Lean checks prove one capped-request stopped-prefix suffix swap preserves its output and cost, is an involution on two full blocks and preserves the uniform full-pair law. Composition across the adaptive Challenge 66 schedule and both literal host joins remain open; F21-B and Challenge 66 are not accepted."
+    },
+    {
+      "id": "F21-B-variable-splice-sequence",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-variable-splice-sequence-proofs.json",
+      "claim": "Nine exact-name standard-axiom Lean checks prove the variable-length stopped-word splice preserves the host-selected raw word and unread prefix, is bijective, composes for any fixed number of fresh fillers, and transports the finite uniform tape/filler source to a uniform full-table-vector/residual-tape source. The raw host run to spliced table-vector and adaptive indexed-slot correspondence, both literal Python/C# joins and Challenge 66 acceptance remain open."
+    },
+    {
+      "id": "F21-B-splice-observed-sequence",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-splice-observed-sequence-proofs.json",
+      "claim": "Five exact-name standard-axiom Lean checks prove the complete finite spliced table sequence has exactly the sequential raw sampler?s selected-word or exhaustion outcome at every request, with the original unread tape preserved as a prefix of the residual tape. The adaptive controller/visited-slot, early-stop/counter and literal Python/C# joins remain open; Challenge 66 is not accepted."
+    },
+    {
+      "id": "F21-B-sequential-transcript-law",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-sequential-transcript-law-proofs.json",
+      "claim": "Eighteen exact-name standard-axiom Lean checks give exact cross-count equality for every possible terminal table transcript at the concrete distinct indexed Challenge 66 slots, including early controller stops and zero-mass impossible transcripts. Together with the finite stopped-splice sequence and raw-outcome match, this closes the table-level terminal-transcript proportion calculation. Lean final bad-event measure transfer, sampler-abort transfer and literal Python/C# result/counter joins remain; Challenge 66 is open."
+    },
+    {
+      "id": "F21-B-terminal-event-transport",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-terminal-event-transport-proofs.json",
+      "claim": "Six exact-name standard-axiom Lean checks aggregate all terminal table transcript fibers and prove equal finite rational source probability for every bad-event predicate of the concrete Challenge 66 terminal table transcript under uniform request-ordered vectors and uniform indexed tables. The pathwise sequential host early-stop/first sampler-abort join, literal Python/C# result/counter joins and final 2^-128 acceptance remain open."
+    },
+    {
+      "id": "F21-B-splice-table-agreement",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-splice-table-agreement-proofs.json",
+      "claim": "Two exact-name standard-axiom Lean checks identify the entire measure-preserving stopped-splice table vector with lazy one-fresh-filler-per-request full tables drawn from the actual sequential raw-prefix requests. The causal host early-stop/first sampler-abort and literal Python/C# result/counter joins remain; Challenge 66 is open."
+    },
+    {
+      "id": "F21-B-causal-stopped-source",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-causal-stopped-source-proofs.json",
+      "claim": "Twenty-one exact-name standard-axiom Lean checks prove the first exhausted table ends the causal visit transcript, equal finite fractions for every stopped-transcript event under uniform ordered and indexed tables, exact identity of ordered filled tables with the measure-preserving spliced vector, and sequential raw-parser visited-point equality with that stopped transcript, including the exact full-budget tape specialization. Raw and ordered runs agree on outputs, remaining stream, raw-word count, stop reason and visited points; their complete causal summary is a deterministic function of the stopped spliced transcript. Reconstructing recovered bits, oracle-query count and final result from the visited points, then joining literal Python/C# hosts, remain; Challenge 66 is open."
+    },
+    {
+      "id": "F21-B-causal-summary-law",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-causal-summary-law-proofs.json",
+      "claim": "One exact-name standard-axiom Lean theorem proves every predicate of the Challenge 66 causal summary (visited points, accepted outputs, raw-word count and stop reason) has the same exact finite rational probability under uniform request-ordered and distinct indexed full tables. The summary itself is pathwise equal to the sequential raw parser on the spliced source. Recovered-bit/query/final-result and literal Python/C# joins remain; Challenge 66 is open."
+    },
+    {
+      "id": "F21-B-full-raw-source-equivalence",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-full-raw-source-equivalence-proofs.json",
+      "claim": "Six exact-name standard-axiom Lean theorems prove a full-budget raw-tape/filler to uniform-table/residual equivalence, pathwise equality of the causal summary under that equivalence, and exact equal rational event fractions for every causal-summary predicate under a uniform raw tape alone versus distinct indexed uniform tables for each fixed ideal world. Recovering bits/query count/final result from the summary and literal Python/C# host joins remain; Challenge 66 is open."
+    },
+    {
+      "id": "F21-B-point-result-summary-join",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-point-result-summary-join-proofs.json",
+      "claim": "Thirteen exact-name standard-axiom Lean theorems reconstruct the source-shaped scalar, candidate and oracle-query counts from visited points, identify the complete indexed native transcript with the finite causal controller, join the indexed native result to the stopped summary on no-sampler-exhaustion sources, and transport every replayed scalar/counter event from uniform raw tape alone to indexed uniform tables for each fixed ideal world. Literal Python/C# host joins and final whole-result acceptance remain open."
+    },
+    {
+      "id": "F21-B-joint-raw-result-bound",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-joint-raw-result-bound-proofs.json",
+      "claim": "Ten new audited standard-axiom Lean theorems lift fixed-world exact event fractions to a joint finite ideal world and prove the complete uniform sequential raw-word modeled-host wrong-or-missing probability is <=2^-128, including bounded sampler exhaustion. This is conditional on displayed source/frame/curve premises; both literal host joins and physical source assumptions remain open."
+    },
+    {
+      "id": "F21-B-raw-host-transfer",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-raw-host-transfer-proofs.json",
+      "claim": "One audited standard-axiom Lean theorem proves that any full-width host satisfying the explicit sampler-abort and nonabort causal-result correspondence contract inherits the sequential raw-word modeled <=2^-128 whole-event bound. Both literal hosts' satisfaction of the contract remains to be established."
+    },
+    {
+      "id": "F21-B-uniform-coordinate-bound",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-uniform-coordinate-bound-proofs.json",
+      "claim": "Two audited standard-axiom Lean theorems derive each indexed table-coordinate law from the finite uniform product source and prove the whole sequential raw-word modeled-host <=2^-128 bound, including bounded sampler exhaustion, without the redundant draw-law premise. Literal Python/C# host joins and physical OS/SHA premises remain open."
+    },
+    {
+      "id": "F21-B-raw-completed-candidates",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-raw-completed-candidates-proofs.json",
+      "claim": "Nine audited standard-axiom Lean theorems prove that a sampler abort records exactly one rejected table with no completed candidate, each completed point corresponds in order to an accepted raw sampler output and scalar label, the modeled candidate counter equals accepted-output count even on later abort, the completed-candidate terminal result inherits the whole modeled <=2^-128 bound, and any host agreeing with that result inherits the bound under an explicit agreement premise. Literal Python/C# host joins and physical OS/SHA premises remain open."
+    },
+    {
+      "id": "F21-B-raw-native-whole-join",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-raw-native-whole-join-proofs.json",
+      "claim": "Three audited standard-axiom Lean theorems prove every controller-terminated full-budget sequential raw-word run has an indexed source witness whose complete source-shaped native loop visits the same tables and returns the same scalar, candidate count and query count as the completed point stream. Literal Python/C# source mapping and physical OS/SHA premises remain open."
+    },
+    {
+      "id": "F21-B-raw-native-abort-join",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-raw-native-abort-proofs.json",
+      "claim": "Two audited standard-axiom Lean theorems prove every sampler-terminated sequential raw-word run admits a represented indexed exhausted slot in the budgeted sampler event and a source-shaped native host no-result witness. Paired Python/C# controlled-route tests pass 3/3. Literal source mapping and physical OS/SHA premises remain open."
+    },
+    {
+      "id": "F21-B-concrete-full-width-result",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-concrete-full-width-result-proofs.json",
+      "claim": "Five audited standard-axiom Lean theorems construct the stage templates from admitted full-width bits, prove the complete uniform-raw-tape and ideal-function modeled wrong-or-missing bound <=2^-128, and transfer it to a host under explicit sampler and controller path agreements. Literal language semantics and physical OS/SHA laws remain outside the checked theorem."
+    },
+    {
+      "id": "F21-B-canonical-full-width-result",
+      "challenges": [
+        66
+      ],
+      "receipt": "docs/benchmarks/fault66-canonical-full-width-result-proofs.json",
+      "claim": "Four audited standard-axiom Lean theorems derive the terminal bit encoding from the 124 post-leading bits and specialize the complete <=2^-128 ideal modeled and host-contract results to the canonical 125-bit scalar. Literal host semantics and physical OS/SHA laws remain outside the theorem."
+    }
   ],
   "openAcceptanceGates": [
-    {"id": "F07-B", "challenges": [47, 48], "exit": "Practical whole-route query/bit-work/state cap and total wrong-or-missing probability at most 2^-128 on that same route"},
-    {"id": "F07-C", "challenges": [47, 48], "exit": "Final manual Python and C# source/observation/terminal/work correspondence and paired checks"},
-    {"id": "F21-B", "challenges": [66], "exit": "Establish clean-run agreement of both actual 125-bit Python/C# results with the indexed on-demand Lean model: the compatible nonexhausted modeled schedule and one-sided abort charging are checked; actual sequential source/visited-slot mapping, literal integer/field point construction, classifier/victim observations, 123-stage control, final-bit branch and counters remain. Prove any native sampler abort has an exhausted represented reserved slot, or include other abort causes in the stated source premise. Exact first-abort visit-prefix or synthetic-event equality is not required. Join F21-A source premises and complete exact Lean/native audits."},
-    {"id": "F22", "challenges": [], "exit": "Verify primary editions and exact mathematical/challenge-text matches for remaining Naito English/ICISC, P18 and four Wang/Naito observations; reconcile all 43 papers/256 clauses with final theorem domains and displayed assumptions; retain unsupported corrections as unverified"},
-    {"id": "F23", "challenges": [59], "exit": "Use the checked paired original-entry cost and same-source finite failure/work bounds to close supported A6e.2 domain and paper scope without strengthening literature exponents; reconcile edge inputs, physical source/native counter mapping and deduplicated build forecast"},
-    {"id": "F24", "challenges": [], "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins"},
-    {"id": "F25", "challenges": [], "exit": "Verify clean-checkout bytes/transport, all source-law and algorithmic premises, exact names and standard-axiom boundary against frozen inventory"},
-    {"id": "F26", "challenges": [], "exit": "Freshly compile and exact-name/standard-axiom audit the complete adopted 1-66 Lean 4.35.0-rc3 source closure; report measured physical memory separately from -M cap"},
-    {"id": "F27", "challenges": [], "exit": "Reproduce adopted manual/reference Python and C# routes, source correspondence and pinned computational evidence against the same built state"},
-    {"id": "F28", "challenges": [], "exit": "Reconcile all current ledgers, theorem domains, 66 challenge dispositions, 43 paper scopes, evidence pins and conditional assumptions; publish exact final handoff"}
+    {
+      "id": "F07-B",
+      "challenges": [
+        47,
+        48
+      ],
+      "exit": "Practical whole-route query/bit-work/state cap and total wrong-or-missing probability at most 2^-128 on that same route"
+    },
+    {
+      "id": "F07-C",
+      "challenges": [
+        47,
+        48
+      ],
+      "exit": "Final manual Python and C# source/observation/terminal/work correspondence and paired checks"
+    },
+    {
+      "id": "F22",
+      "challenges": [],
+      "exit": "Verify primary editions and exact mathematical/challenge-text matches for remaining Naito English/ICISC, P18 and four Wang/Naito observations; reconcile all 43 papers/256 clauses with final theorem domains and displayed assumptions; retain unsupported corrections as unverified"
+    },
+    {
+      "id": "F23",
+      "challenges": [
+        59
+      ],
+      "exit": "Use the checked paired original-entry cost and same-source finite failure/work bounds to close supported A6e.2 domain and paper scope without strengthening literature exponents; reconcile edge inputs, physical source/native counter mapping and deduplicated build forecast"
+    },
+    {
+      "id": "F24",
+      "challenges": [],
+      "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins"
+    },
+    {
+      "id": "F25",
+      "challenges": [],
+      "exit": "Verify clean-checkout bytes/transport, all source-law and algorithmic premises, exact names and standard-axiom boundary against frozen inventory"
+    },
+    {
+      "id": "F26",
+      "challenges": [],
+      "exit": "Freshly compile and exact-name/standard-axiom audit the complete adopted 1-66 Lean 4.35.0-rc3 source closure; report measured physical memory separately from -M cap"
+    },
+    {
+      "id": "F27",
+      "challenges": [],
+      "exit": "Reproduce adopted manual/reference Python and C# routes, source correspondence and pinned computational evidence against the same built state"
+    },
+    {
+      "id": "F28",
+      "challenges": [],
+      "exit": "Reconcile all current ledgers, theorem domains, 66 challenge dispositions, 43 paper scopes, evidence pins and conditional assumptions; publish exact final handoff"
+    }
   ],
   "additionalReleaseRegistration": "F15-F20 already have scoped mathematical results; register their ordered final acceptance receipts inside F24 without reopening those results or adding another gate",
   "optionalResearchNotReleaseGate": [
     "Unconditional exact RC4 z16/z32 uniform-key population theorem",
-    "Fresh-source variants of the adopted fixed-source 61 and 62 results"
+    "Fresh-source variants of the adopted fixed-source 61 and 62 results",
+    "An unconditional deterministic fixed-SHA-256 and physical-source Challenge 66 guarantee beyond the adopted ideal-source model"
   ],
   "frozenHistoricalReceipts": [
     "docs/benchmarks/challenge-mathematics-1-66.json",
@@ -223,13 +1285,53 @@
     "docs/benchmarks/pure-math-work-unit-status.json"
   ],
   "ledgerDocumentClasses": {
-    "liveAuthorities": ["docs/CURRENT_STATUS.md", "docs/LIVE_CLOSURE_LEDGER.json"],
-    "topicLedgersWithLivePointerAndHistoricalBody": ["docs/REMAINING_GAPS.md", "docs/FORMALIZATION_STATUS.md", "docs/MATHEMATICAL_GAPS.md", "docs/ORDERED_AUDIT.md", "docs/PURE_MATH_ROUNDS.md", "docs/PURE_MATH_NEXT.md", "docs/PURE_MATH_EXECUTION.md", "docs/MATHEMATICS_FINISH_ROUNDS.md", "docs/MATH_60_66_PRIORITY.md", "docs/RELEASE_STATUS_HANDOFF.md", "docs/RESEARCH_PAPERS.md", "docs/PAPER_SCOPE_ALL_43.md", "docs/MD4_ERRATA.md", "docs/RC4_BIAS_AUDIT.md", "docs/RC4_REMEDIATION.md", "docs/SCHOOF_COUNTER_COST_GAPS.md", "docs/CURVE_COUNTER_COMPLEXITY_WORK.md", "docs/FAULT66_FULL_WIDTH_MATH.md", "docs/CURVE_FAMILY59_MATHEMATICS.md", "docs/ERRATA_EVIDENCE.md", "docs/CRYPTOPALS_ERRATA.md", "docs/HASH_CONSTRUCTION_ERRATA.md", "docs/PROOF_COVERAGE.md", "docs/RELIABILITY.md", "docs/PROGRESS_55_66.md"],
-    "historicalSnapshots": ["docs/FINAL_OPEN_ENTRY_AUDIT.md", "docs/PURE_MATH_ROUNDS_HISTORY.md"],
+    "liveAuthorities": [
+      "docs/CURRENT_STATUS.md",
+      "docs/LIVE_CLOSURE_LEDGER.json"
+    ],
+    "topicLedgersWithLivePointerAndHistoricalBody": [
+      "docs/REMAINING_GAPS.md",
+      "docs/FORMALIZATION_STATUS.md",
+      "docs/MATHEMATICAL_GAPS.md",
+      "docs/ORDERED_AUDIT.md",
+      "docs/PURE_MATH_ROUNDS.md",
+      "docs/PURE_MATH_NEXT.md",
+      "docs/PURE_MATH_EXECUTION.md",
+      "docs/MATHEMATICS_FINISH_ROUNDS.md",
+      "docs/MATH_60_66_PRIORITY.md",
+      "docs/RELEASE_STATUS_HANDOFF.md",
+      "docs/RESEARCH_PAPERS.md",
+      "docs/PAPER_SCOPE_ALL_43.md",
+      "docs/MD4_ERRATA.md",
+      "docs/RC4_BIAS_AUDIT.md",
+      "docs/RC4_REMEDIATION.md",
+      "docs/SCHOOF_COUNTER_COST_GAPS.md",
+      "docs/CURVE_COUNTER_COMPLEXITY_WORK.md",
+      "docs/FAULT66_FULL_WIDTH_MATH.md",
+      "docs/CURVE_FAMILY59_MATHEMATICS.md",
+      "docs/ERRATA_EVIDENCE.md",
+      "docs/CRYPTOPALS_ERRATA.md",
+      "docs/HASH_CONSTRUCTION_ERRATA.md",
+      "docs/PROOF_COVERAGE.md",
+      "docs/RELIABILITY.md",
+      "docs/PROGRESS_55_66.md"
+    ],
+    "historicalSnapshots": [
+      "docs/FINAL_OPEN_ENTRY_AUDIT.md",
+      "docs/PURE_MATH_ROUNDS_HISTORY.md"
+    ],
     "frozenEvidenceRule": "Dated benchmark JSON receipts preserve their original conclusions and counts. Use this file's current counts; do not edit or add old 57/9 or 20-unit snapshots into live totals."
   },
-  "legacySnapshotWarning": "The three frozen 57-accepted/9-open challenge and probability receipts and the old 20-remaining pure-math work-unit JSON are dated evidence, not live counters. Do not edit their original conclusions or sum their units with this ledger. docs/benchmarks/mathematics-finish-rounds.json is explicitly planningOnly; docs/benchmarks/pure-math-work-unit-status.json is superseded even though it lacks such a machine flag. The only live counts are acceptedCount=63, openCount=3, openGateCount=10 and exactRemainingWorkUnitCount=14 in this file.",
+  "legacySnapshotWarning": "Frozen historical 57-accepted/9-open and 20-remaining-work-unit receipts are dated evidence, not live counters. Current live counts are acceptedCount=64, openCount=2, openGateCount=9 and exactRemainingWorkUnitCount=11. Historical conclusions are retained.",
   "freshCombinedAll66BuildPublished": false,
-  "interpretation": "The 10 open gates are three tests for three challenge results plus seven cross-challenge/release gates, not 11 missing challenge results. F22, F23 and F27 contain substantive research/curve/native work; F24-F26 and F28 register or verify claims. Challenge 56 is accepted only under explicit unproved H_RC4 and fresh-key sampling; its empirical test does not prove that law or bound calibration rejection unconditionally. An unconditional RC4 claim would reopen 56 and change the count, but is optional under the adopted scope. A demand for unconditional physical-source or fixed-hash guarantees across all 66 would also require reauditing other conditional results; no count for that stronger standard is established. Historical receipts are immutable checkpoint evidence. Conditional source laws remain premises unless independently established. Uncommitted drafts are not accepted evidence.",
-  "fullEndToEndGoalComplete": false
+  "interpretation": "The 9 open gates are two tests shared by 47/48 plus seven cross-challenge/release gates. F22, F23 and F27 contain substantive research/curve/native work. Challenge 56 is conditional on unproved H_RC4; Challenge 66 is conditional on a uniform raw source and ideal fault-output world. Physical OS entropy, fixed SHA-256 and literal Python/C# language semantics are not proved by the scoped Lean theorem. Historical receipts are immutable checkpoint evidence. Uncommitted drafts are not accepted evidence.",
+  "fullEndToEndGoalComplete": false,
+  "conditionalResult66": {
+    "status": "accepted-under-uniform-raw-and-ideal-fault-world",
+    "receipt": "docs/benchmarks/challenge66-scoped-result.json",
+    "proved": "Complete 123-stage sequential raw-word modeled wrong-or-missing event <=2^-128 for canonical 125-bit secrets, with explicit clean and sampler-abort path joins",
+    "hostEvidence": "Algorithmic source-level Python/C# induction and 3/3 paired controlled-route tests; literal language semantics are outside Lean",
+    "unproved": "Physical OS raw-word distribution and fixed deterministic SHA-256 ideal-function law",
+    "unconditionalUpgrade": "Optional stronger research beyond the adopted premise-aware standard; F27 must recheck the native route on frozen bytes"
+  }
 }

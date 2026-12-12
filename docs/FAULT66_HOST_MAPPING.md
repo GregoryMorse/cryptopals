@@ -5,20 +5,21 @@ proves that a reached sampler-abort table is recorded for source accounting
 but is not a completed candidate. The accepted-output prefix supplies the
 completed points, paired in order with each accepted raw output and its
 scalar label, has the same modeled terminal result, and inherits the
-whole `2^-128` bound. Literal Python/C# source and counter joins remain open.
+whole `2^-128` bound. The default Python/C# algorithmic mapping is audited
+below; literal language semantics remain outside Lean.
 The modeled candidate counter is now proved equal to the accepted-output
 count even when a later sampler abort records a final rejected table.
 The audited `host_wrong_or_missing_of_completed_agreement` theorem gives the
 final transfer with no separate indexed-coordinate law premise; its
-pointwise host-result agreement remains an explicit obligation.
+pointwise host-result agreement is the source-level contract reviewed below.
 
 The [whole native-loop join](benchmarks/fault66-raw-native-whole-join-proofs.json)
 now supplies a pathwise indexed witness for every controller-terminated
 sequential raw run. Its native loop has exactly the raw report's visited
 tables and the same scalar, candidate count and query count as the completed
 point stream. This closes the missing *modeled* clean-run composition;
-mapping the literal Python/C# loops and their primitive source laws remains
-the F21-B exit.
+mapping literal Python/C# interpreter semantics and primitive source laws
+remains outside the scoped theorem and belongs to the final F27 audit.
 
 The [abort-side join](benchmarks/fault66-raw-native-abort-proofs.json) supplies
 the corresponding pathwise witness for every sampler-terminated raw run. Its
@@ -39,7 +40,7 @@ also proves that the 123 recovered positions and final public-point bit encode
 the scalar represented by all 124 post-leading bits. Thus no independent
 terminal-encoding equation is required of an admitted secret.
 
-**Live status:** Challenge 66 remains open. The finite ideal-source modeled host
+**Live status:** Challenge 66 has an accepted **scoped, conditional** result. The finite ideal-source modeled host
 has a Lean-checked whole wrong-or-missing bound of at most `2^-128`. The
 [actual-frame transfer receipt](benchmarks/fault66-actual-source-host-transfer-proofs.json)
 proves that the source-shaped 123-stage Lean loop returns the same result and
@@ -51,8 +52,8 @@ now reconstructs the indexed modeled scalar and both counters from the
 visited points. It identifies the indexed controller's complete transcript
 with the native visited tables and, when sampler exhaustion is absent, with
 the stopped causal summary. The full raw-tape source law transports every
-event of that replayed result for each fixed ideal world. The literal Python
-and C# implementation joins remain open.
+event of that replayed result for each fixed ideal world. The default Python
+and C# algorithmic mapping is audited below; F27 repeats it on frozen bytes.
 
 The [joint raw-source result bound](benchmarks/fault66-joint-raw-result-bound-proofs.json)
 now checks the whole sequential raw-word modeled host event at `≤ 2^-128`,
@@ -81,7 +82,7 @@ its two premises.
 | Draw a 125-bit raw word and reject values outside `[0, BASE_ORDER-2]`, at most 256 times per candidate | `Solution8_66.py`, `sample_nonzero_scalar`, line 266 | `Solution8_66.cs`, `DrawRawScalar` and `SampleNonzeroScalar`, lines 196 and 210 | `Fault66UniformScalarSampler`, `Fault66NativeStreamWindows`, `Fault66ActualNativeStreamCoupling` | The physical `secrets.randbits` and `RandomNumberGenerator.Fill` distributions are not proved by Lean. The ideal raw-table law is a displayed premise. |
 | Build a candidate point and count each visited candidate, including an unclassified one | `recover_with_scalar_candidates`, line 287 | `RecoverWithScalarCandidates`, line 227 | `Fault66NativeConcreteAffineScalar`, `Fault66NativeConcreteManualAffineScale`, `Fault66ActualNativeResult.actual_native_candidate_count_eq_visited_tables` | The host integer/field implementations are source reviewed and paired-route tested; a literal language-semantics proof is not present. |
 | Classify the branch, then query the victim only for a classified candidate; append the complement on a no-fault response | `_advance`, `_discriminating_branch`, `FaultOracle.multiply`, lines 121, 141, 104 | `Advance`, `Discriminating`, `FaultOracle.Multiply`, lines 129, 144, 32 | `Fault66NativeConcreteObservationBridge`, `Fault66NativeLoopSchedule`, `Fault66ActualNativeResult.actual_native_host_eq_ideal` | The classifier/victim functions are modeled over a shared ideal fault function. Fixed SHA-256 behavior is not proved to have that ideal law. |
-| Stop after 123 recovered stages and resolve the final bit against the public point; return result and counters, or fail on stage exhaustion | `recover_with_scalar_candidates`, lines 287–329 | `RecoverWithScalarCandidates`, lines 227–263 | `Fault66NativeLoopSchedule`, `Fault66ActualHostEventCoverage`, `Fault66ActualSourceResultTransfer` | The actual host to indexed-source clean-run equality and all exceptional-path charging remain the F21-B exit. |
+| Stop after 123 recovered stages and resolve the final bit against the public point; return result and counters, or fail on stage exhaustion | `recover_with_scalar_candidates`, lines 287–329 | `RecoverWithScalarCandidates`, lines 227–263 | `Fault66NativeLoopSchedule`, `Fault66ActualHostEventCoverage`, `Fault66ActualSourceResultTransfer` | The default host mapping is supported by the induction and paired fixtures below; F27 repeats it on frozen bytes. Literal language semantics remain outside Lean. |
 
 The host constants agree: `FULL_WIDTH_BITS = 125`, `TRIALS_PER_STAGE =
 430080`, and `RAW_DRAWS_PER_TRIAL = 256` in Python; the C# constants have the
@@ -173,7 +174,26 @@ proof of the physical source law. The full-width route has a deliberately
 enormous certified worst-case budget, so a single fixture run would not
 establish its `2^-128` guarantee.
 
-## Exact remaining F21-B work
+## Scoped source-audit conclusion
+
+For the default full-width entry points, the source-level induction above
+establishes the two algorithmic contracts displayed by
+`canonical_full_width_host_wrong_or_missing_at_most_target`: a reached
+256-rejection sampler abort yields no scalar, and every other terminal path
+uses the same sequential accepted points, branch observations, 123-stage
+prefix rule and final public-point comparison as the checked causal replay.
+Candidate and victim-query counters agree with the source-shaped native loop.
+The paired Python reference/manual and C# fixtures confirm representative
+success, sampler-abort, stage-exhaustion and terminal-failure paths; their
+source hashes remain pinned in the native-path receipt.
+
+This is an algorithmic source review. It does not formalize Python or C#
+language semantics, OS entropy, or the deterministic SHA-256 predicate as a
+uniform ideal function. The scoped result uses those explicit source/model
+assumptions. F27 must repeat the native/source audit against the final frozen
+checkout before the project-wide release is accepted.
+
+## Historical F21-B work list (before scoped acceptance)
 
 The full-budget uniform raw-tape law, the clean indexed modeled-result join,
 and the complete raw-word modeled wrong-or-missing bound now pass. The

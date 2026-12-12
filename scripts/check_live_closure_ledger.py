@@ -90,6 +90,11 @@ def main() -> None:
             "RC4 optional upgrade is not an accepted conditional result")
     require(layers["optionalStrongerRC4"]["gateCount"] == 0,
             "Optional RC4 upgrade was accidentally made a release gate")
+    result66 = data["conditionalResult66"]
+    require(66 in accepted and result66["status"].startswith("accepted-under-"),
+            "Challenge 66 conditional disposition is inconsistent")
+    require((ROOT / result66["receipt"]).is_file(),
+            "Missing Challenge 66 scoped acceptance receipt")
     require(data["finalReleaseStatus"].startswith("open"),
             "Final release was marked closed without the release gates")
     require(re.fullmatch(r"[0-9a-f]{40}", data["proofEvidenceCutoffCommit"]) is not None,
@@ -123,7 +128,7 @@ def main() -> None:
     require("## Snapshot: what remains" in status,
             "Canonical status has no short live snapshot")
     front = status.split("## Evidence and gate detail", 1)[0]
-    for token in ("63", "47", "48", "66",
+    for token in (str(data["acceptedCount"]), "47", "48", "66",
                   str(data["exactRemainingWorkUnitCount"]), str(data["openGateCount"]), "H_RC4",
                   data["proofEvidenceCutoffCommit"],
                   "unassessed"):

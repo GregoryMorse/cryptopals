@@ -1,0 +1,35 @@
+{
+  "accepted": true,
+  "asOf": "2026-12-12",
+  "challenge": 66,
+  "acceptanceTier": "scoped Lean mathematical and algorithmic result under explicit source model; not a literal runtime or physical-source certificate",
+  "proofCutoffCommit": "dc9e1c44eed3955f47aa08b9d72cd219bb7cb34a",
+  "wholeResultTheorem": "Cryptopals.Fault66CanonicalHostResult.canonical_full_width_wrong_or_missing_at_most_target",
+  "hostContractTheorem": "Cryptopals.Fault66CanonicalHostResult.canonical_full_width_host_wrong_or_missing_at_most_target",
+  "claim": "For every admitted canonical 125-bit secret and matching public point, the complete 123-stage sequential raw-word ideal-model result has wrong-or-missing probability at most 2^-128, including bounded sampler exhaustion, stage exhaustion and terminal failure. A host whose sampler and non-sampler paths agree with the modeled result inherits that bound.",
+  "workBound": "At most 123 * 430080 completed or exhausted trial slots and 256 * 123 * 430080 raw-word requests; the query count does not exceed the completed candidate count. The linked Lean raw-run and native-loop work theorems check these caps.",
+  "sourcePremises": [
+    "A uniform independent finite tape of 125-bit raw words supplies the bounded rejection sampler.",
+    "The fault-output function is sampled uniformly from all finite point-pair outcome functions; using fixed SHA-256 as that ideal function is an unproved random-oracle model assumption.",
+    "The secret has one leading bit and 124 post-leading bits and is below the verified base-point order; its public point is the corresponding base multiple.",
+    "Python/C# default full-width paths satisfy the displayed sampler-abort and non-abort algorithmic contracts under the stated primitive/runtime source assumptions. This is a source-review conclusion, not a Lean theorem about language semantics."
+  ],
+  "proofReceipts": [
+    "docs/benchmarks/fault66-canonical-full-width-result-proofs.json",
+    "docs/benchmarks/fault66-concrete-full-width-result-proofs.json",
+    "docs/benchmarks/fault66-raw-native-whole-join-proofs.json",
+    "docs/benchmarks/fault66-raw-native-abort-proofs.json",
+    "docs/benchmarks/fault66-uniform-coordinate-bound-proofs.json"
+  ],
+  "hostReview": "docs/FAULT66_HOST_MAPPING.md",
+  "nativeCheckReceipt": "docs/benchmarks/fault66-full-width-native-paths.json",
+  "nativeCheckResult": "Python reference/manual and C# controlled full-width paths: 3/3 tests passed; Release .NET build: zero warnings and errors. The test vectors exercise four 123-stage successes plus sampler, stage and terminal failures.",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "leanMemoryOptionMiB": 2048,
+  "remainingReleaseWork": [
+    "F27 re-audits adopted native routes and computational evidence against the final built state.",
+    "F24-F26 freeze the source inventory, audit premises and compile one fresh combined Lean 4.35.0-rc3 checkout.",
+    "An unconditional failure theorem for deterministic SHA-256 and physical OS randomness is not claimed."
+  ],
+  "completeProjectRelease": false
+}
