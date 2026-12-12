@@ -8,6 +8,7 @@ from functools import cache
 from hashlib import sha256
 from math import prod
 
+import check_curve_edge_orders as edge_orders
 from check_paper_source_updates import (
     ALLOWED_AXIOMS,
     BENCH,
@@ -39,12 +40,14 @@ PAIRED = {
 }
 PROOFS = (
     *PAIRED,
+    edge_orders.PROOF.stem,
     "curve-native-matching-counter59-proofs",
     "sea-cumulative-matching59-proofs",
     "curve-paired-admission59-proofs",
 )
 HOSTS = (
     "schoof-host-routes",
+    edge_orders.REPORT.stem,
     "sea-host-routes",
     "sea-certified-default-edge-check",
     "sea-entry-arithmetic-routes",
@@ -196,14 +199,50 @@ def enumerate_order(p, a, b):
     return 1 + sum(squares[(x**3 + a * x + b) % p] for x in range(p))
 
 
+def check_order_comparison(record, equations):
+    """Validate the recorded host schedule and its link to the Lean statements."""
+    jobs = list(edge_orders.cases(equations))
+    transcripts = record["pairedTranscriptSha256"]
+    require(
+        record["passed"]
+        and record["sourceSha256LF"] == edge_orders.pins()
+        and record["proofSha256Lf"] == edge_orders.source_digest(edge_orders.PROOF),
+        "Changed curve edge proof or host inputs",
+    )
+    require(
+        record["casesSha256"] == edge_orders.digest([job.request() for job in jobs])
+        and record["casesPerHost"] == len(jobs) == len(transcripts)
+        and record["schoofPerHost"] == sum(job.route != "sea" for job in jobs)
+        and record["seaPerHost"] == sum(job.route == "sea" for job in jobs)
+        and record["certifiedSeaRechecksPerHost"] == sum(job.certified for job in jobs)
+        and all(len(h) == 64 and len(bytes.fromhex(h)) == 32 for h in transcripts),
+        "Incomplete paired comparison with Lean edge orders",
+    )
+    return {
+        "provedCurves": len(equations),
+        "casesPerHost": len(jobs),
+        "pairedReportsSha256": edge_orders.digest(transcripts),
+        "cardinalities": [
+            dict(field=p, a=a, b=b, order=n, trace=p + 1 - n, theorem=name)
+            for (p, a, b), (n, name) in sorted(equations.items())
+        ],
+    }
+
+
 def check_edges(receipts):
     classical = receipts["schoof-host-routes"]["cases"]
     sea = receipts["sea-host-routes"]["cases"]
+    equations = edge_orders.certified_orders()
+    comparison = check_order_comparison(receipts[edge_orders.REPORT.stem], equations)
     counted = set()
     require(len(classical) == 5 and len(sea) == 18, "Missing curve cases")
     for row in classical:
         p, a, b = (int(row[k]) for k in ("field", "a", "b"))
         order = enumerate_order(p, a, b)
+        require(
+            order == equations[p, a, b][0],
+            "Classical enumeration differs from Lean",
+        )
         counted.add((p, a, b))
         require(int(row["expectedOrder"]) == order, "Classical fixture order changed")
         for mode in ("default", "odd"):
@@ -234,6 +273,10 @@ def check_edges(receipts):
         )
         trace, order = result["trace"], result["order"]
         require(
+            (p, a, b) in equations and order == equations[p, a, b][0],
+            "SEA order differs from Lean",
+        )
+        require(
             trace == p + 1 - order and trace**2 <= 4 * p,
             "Inconsistent SEA order or trace",
         )
@@ -242,11 +285,6 @@ def check_edges(receipts):
                 order == enumerate_order(p, a, b), "SEA result differs from enumeration"
             )
             counted.add((p, a, b))
-        else:
-            require(
-                (p, a, b, order) == (2147483647, 2, 3, 2147477024),
-                "Unknown large fixture",
-            )
         observations = result["observations"]
         require(
             prod(o["ell"] for o in observations) == result["modulus"], "Wrong modulus"
@@ -270,16 +308,16 @@ def check_edges(receipts):
         len(suites) == 9 and all(flags == {False, True} for flags in suites.values()),
         "Missing a relation layout",
     )
-    require({5, 7} <= {p for p, *_ in suites}, "Missing boundary fields")
+    require(
+        {(p, a, b) for p, a, b, _ in suites} == equations.keys(),
+        "Missing a proved curve in the SEA comparison",
+    )
     require(any(key[3] == 0 for key in suites), "Missing zero-budget case")
     return {
         "classicalCurves": len(classical),
         "seaCasesPerHost": len(sea),
         "uniqueCurvesRecounted": len(counted),
-        "largeCase": (
-            "The order and trace were compared with the recorded 31-bit "
-            "fixture, not re-enumerated."
-        ),
+        "independentOrders": comparison,
         "entryScreenCasesPerHost": receipts["sea-entry-arithmetic-routes"][
             "casesPerHost"
         ],
@@ -404,6 +442,7 @@ def snapshot():
         "paperScope": records[JOINT]["paperMap"],
         "edgeChecks": check_edges(records),
         "buildClosure": forecast["focusedClosures"]["59-paired-and-capacity"],
+        "edgeClosure": forecast["focusedClosures"]["59-edge-orders"],
         "limits": [
             (
                 "The original curves must be valid over genuine prime "
