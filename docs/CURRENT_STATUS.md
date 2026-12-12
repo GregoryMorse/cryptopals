@@ -10,7 +10,7 @@ The currently identified queue is **11 work units in 9 gates**. Four units in F0
 
 **Challenge 56 / RC4 is also conditional.** Its complete operational `<= 2^-128` result, including calibration rejection, uses explicit unproved `H_RC4` uniform-key population moments and fresh-key sampling. The empirical study does not prove that population law. An unconditional population theorem is optional stronger research under the adopted premise-aware standard; no impossibility or P-versus-NP comparison has been established.
 
-**Evidence cutoff:** `ce49ac97bb537d3f03cf18bea68cbb265791246e` is the latest committed component proof. The 101 component receipts are inputs to the scoped results and remaining audits, not 101 completed gates. Uncommitted drafts and cached `.olean` files are excluded. The separate scoped Challenge 66 acceptance receipt is committed and will be frozen by F24/F25.
+**Evidence cutoff:** `902613e77bb321ec3b1c704f28e289a1ec55b7b6` is the latest committed component proof. The 102 component receipts are inputs to the scoped results and remaining audits, not 102 completed gates. Uncommitted drafts and cached `.olean` files are excluded. The separate scoped Challenge 66 acceptance receipt is committed and will be frozen by F24/F25.
 
 The [machine ledger](LIVE_CLOSURE_LEDGER.json) is the authoritative count mirror. `python scripts/check_live_closure_ledger.py` checks accounting and document pointers; it does not establish theorem truth or source laws. The details below this snapshot are dated proof checkpoints and can mention older counts.
 
@@ -25,6 +25,8 @@ The [machine ledger](LIVE_CLOSURE_LEDGER.json) is the authoritative count mirror
 | **48** | Open | Same F07-B/C route, including factor/nonunit/terminal behavior, its own total bound and separate receipt. |
 
 **F07 host alignment in progress:** Python and C# now check a remaining interval population of at most three against the public ciphertext, matching the already proved early-readout branch. The [paired host receipt](benchmarks/padding-public-early-host-alignment.json) records the Challenge 48 fixture's five saved oracle queries (124069 instead of 124074). The [new Lean prefix certificate](benchmarks/padding-oracle-early-fixture48-proofs.json) verifies the 735-step state and public finish; the older 737-step certificate remains intact. These fixture results do not close F07-B1/B2 or establish full F07-C1 correspondence.
+
+**F07 no-result accounting:** The [new exact-name Lean proof](benchmarks/padding-public-early-exhaustion47-proofs.json) shows that the honest reachable early public controller cannot return no result before consuming all supplied query fuel. This identifies the remaining no-result event as budget exhaustion; its probability and a practical whole-route bit-work/state cap are still open.
 
 ### Work units inside the open gates
 

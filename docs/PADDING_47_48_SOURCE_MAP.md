@@ -22,6 +22,10 @@ The precise gap for F07-B1/B2 is a **practical, same-route** query, bit-work
 and retained-state cap plus a whole wrong-or-missing probability bound from
 every admitted state with more than three candidates. The existing finite
 exhaustive fallback has a mathematical failure bound but is not practical.
+The [Lean no-result theorem](benchmarks/padding-public-early-exhaustion47-proofs.json)
+rules out silent early failure on an honest reachable interval state; all
+modeled no-result outcomes consume the supplied query budget. It does not
+bound the chance of that budget being exhausted.
 
 ## Reviewed source SHA-256 (worktree bytes)
 

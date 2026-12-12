@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-12",
-  "proofEvidenceCutoffCommit": "ce49ac97bb537d3f03cf18bea68cbb265791246e",
-  "proofEvidenceCutoffMeaning": "Only committed exact-name/axiom-audited proof receipts through this commit count. It includes the canonical Challenge 66 result and the F07 early-plateau clarification. The separate scoped Challenge 66 acceptance/source review is committed. Uncommitted Lean drafts and cached oleans are excluded; no fresh combined build has passed.",
+  "proofEvidenceCutoffCommit": "902613e77bb321ec3b1c704f28e289a1ec55b7b6",
+  "proofEvidenceCutoffMeaning": "Only committed exact-name/axiom-audited proof receipts through this commit count. It includes the canonical Challenge 66 result, F07 early public fixture, and F07 no-result budget-exhaustion theorem. The separate scoped Challenge 66 acceptance/source review is committed. Uncommitted Lean drafts and cached oleans are excluded; no fresh combined build has passed.",
   "authority": "docs/CURRENT_STATUS.md",
   "accountingCheck": "python scripts/check_live_closure_ledger.py",
   "status": "partial",
@@ -289,7 +289,7 @@
     }
   ],
   "exactRemainingWorkUnitCount": 11,
-  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates; they are not 11 additional gates or equally sized rounds. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 101 checked component receipts below are inputs, not passed work units.",
+  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates; they are not 11 additional gates or equally sized rounds. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 102 checked component receipts below are inputs, not passed work units.",
   "conditionalResult56": {
     "status": "accepted-under-H_RC4",
     "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law",
@@ -1229,6 +1229,12 @@
       ],
       "receipt": "docs/benchmarks/padding-oracle-early-fixture48-proofs.json",
       "claim": "Eight audited standard-axiom Lean theorems validate the 735-step certified fixture prefix at 124069 private-oracle queries, its three candidates, the first public match against the actual blinded ciphertext, and unblinding to the original plaintext. This fixed-fixture proof does not give a practical global cap, total failure law, or literal host semantics."
+    },
+    {
+      "id": "F07-B2-early-no-result-exhausts",
+      "challenges": [47, 48],
+      "receipt": "docs/benchmarks/padding-public-early-exhaustion47-proofs.json",
+      "claim": "One audited standard-axiom Lean theorem proves that any no-result from the honest reachable early public controller consumes its entire query fuel. The at-most-three public branch cannot silently fail. This identifies the no-result event but does not bound its probability, provide a practical fuel/bit-work/state cap, or close F07."
     }
   ],
   "openAcceptanceGates": [
