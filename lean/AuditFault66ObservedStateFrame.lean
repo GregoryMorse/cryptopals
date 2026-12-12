@@ -1,0 +1,15 @@
+import Fault66ObservedStateFrame
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66ObservedPriorPairs.reached_choice_at
+#print axioms Cryptopals.Fault66ObservedPriorPairs.reached_history_keys_agree
+#print axioms Cryptopals.Fault66ObservedPriorPairs.reached_history_pairs_agree
+#print axioms Cryptopals.Fault66ObservedEarlierPairs.completed_history_prefix
+#print axioms Cryptopals.Fault66ObservedEarlierPairs.observed_fixes_earlier_pairs
+#print axioms Cryptopals.Fault66ObservedEarlierPairs.observed_fixes_previous_stage_pairs
+#print axioms Cryptopals.Fault66ObservedFrameEquality.actual_reached_template_prefix
+#print axioms Cryptopals.Fault66ObservedFrameEquality.observed_reached_fixes_global_prior
+#print axioms Cryptopals.Fault66ObservedFrameEquality.observed_reached_fixes_global_frame
+#print axioms Cryptopals.Fault66ObservedStateFrame.observed_frame_eq_actual_on_reached

@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 exact state-fixed frame on actual reached histories",
+  "theoremNames": [
+    "Cryptopals.Fault66ObservedPriorPairs.reached_choice_at",
+    "Cryptopals.Fault66ObservedPriorPairs.reached_history_keys_agree",
+    "Cryptopals.Fault66ObservedPriorPairs.reached_history_pairs_agree",
+    "Cryptopals.Fault66ObservedEarlierPairs.completed_history_prefix",
+    "Cryptopals.Fault66ObservedEarlierPairs.observed_fixes_earlier_pairs",
+    "Cryptopals.Fault66ObservedEarlierPairs.observed_fixes_previous_stage_pairs",
+    "Cryptopals.Fault66ObservedFrameEquality.actual_reached_template_prefix",
+    "Cryptopals.Fault66ObservedFrameEquality.observed_reached_fixes_global_prior",
+    "Cryptopals.Fault66ObservedFrameEquality.observed_reached_fixes_global_frame",
+    "Cryptopals.Fault66ObservedStateFrame.observed_frame_eq_actual_on_reached"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66ObservedPriorPairs.lean": "c20f0a3e34a738cff832e7dabc0005514c80c6593b4f3568fa0ebb4ac74959c0",
+    "lean/Fault66ObservedEarlierPairs.lean": "24617699a893e3d8b933267623bef890be832fa1df0bfca11e85d871ac94b3f9",
+    "lean/Fault66ObservedFrameEquality.lean": "452e17857266f12811a82faf1b57f5338bab4b048fee430254f9a925a47e555e",
+    "lean/Fault66ObservedStateFrame.lean": "00a96bf78feb4eef24e5fb4cb03343d962644ddc42a5880c5fb296398cfa759e",
+    "lean/AuditFault66ObservedStateFrame.lean": "04fbef47de407a1cfd160053047a6f04fe96fd31177ffd6e13bf2e23dcd25500",
+    "lean/lakefile.toml": "bbd8481d8e10a7e04ecf2e2d3c931cde96b948149a845377106ccac81ba1a1d8"
+  },
+  "proved": [
+    "Equal reached choice prefixes recover equal sampled keys at every earlier choice, and hence equal proposed-input pair sets.",
+    "Equal bounded observed prior transcripts fix the union of proposed-input pairs from all earlier completed stages.",
+    "Equal observed state and the same actual reached current history fix the global prior set and exact current SourceFrame across independently regenerated source worlds.",
+    "A state-indexed representative frame equals the actual source frame on every reached source with that state and current history."
+  ],
+  "notProvedByThisReceipt": [
+    "The parent event of LowerSourceLaw is a full trace prefix, while this theorem fixes frames on actual reached histories. The exact event/law join is still open.",
+    "The final conditional 123-stage result, both literal Python/C# host correspondences, or Challenge 66 acceptance."
+  ],
+  "completeF21A2": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
