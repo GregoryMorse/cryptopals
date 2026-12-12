@@ -2,7 +2,7 @@
 
 ## Snapshot: what remains
 
-**Latest component proof:** The [seven audited completed-candidate theorems](benchmarks/fault66-raw-completed-candidates-proofs.json) show that a sampler abort records one rejected raw table but constructs no candidate from it. Each completed point corresponds in order to an accepted raw sampler output. The corrected completed-point view has the same modeled terminal result and preserves the whole `2^-128` bound. Challenge 66 remains open pending both literal host joins.
+**Latest component proof:** The [eight audited completed-candidate theorems](benchmarks/fault66-raw-completed-candidates-proofs.json) show that a sampler abort records one rejected raw table but constructs no candidate from it. Each completed point corresponds in order to an accepted raw sampler output. The corrected completed-point view has the same modeled terminal result and preserves the whole `2^-128` bound. A host inherits that bound under an explicit completed-result agreement premise. Challenge 66 remains open pending both literal host joins.
 
 **The full project is open.** Exactly **63 of 66 scoped Lean challenge-result claims** are accepted on their stated domains and source assumptions. **47, 48, and 66** have no accepted complete result; none is deferred. These 63 claims are not a certificate for every literal Python/C# execution, every physical source, every paper attribution, or a fresh all-project build. The final-release receipt count is **zero**.
 

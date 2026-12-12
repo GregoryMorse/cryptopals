@@ -176,4 +176,34 @@ theorem completed_host_wrong_or_missing_at_most_target
     base publicPoint secret nonzero given encoded
   simpa only [completed_host_result_eq_stopped] using baseBound
 
+theorem host_wrong_or_missing_of_completed_agreement
+    [Fintype World] [Nonempty World]
+    [MeasurableSpace RawSource] [MeasurableSingletonClass RawSource]
+    [MeasurableSpace IndexedSource]
+    [MeasurableSingletonClass IndexedSource]
+    [MeasurableSpace RawTable] [MeasurableSingletonClass RawTable]
+    (templates : Fin 123 → List Nat → SourceFrame)
+    (full : List Bool) (length : full.length = 124)
+    (templateKnown : ∀ (stage : Fin 123) history,
+      (templates stage history).known = full.take stage.val)
+    (templateFull : ∀ (stage : Fin 123) history,
+      fullBits (templates stage history) = full)
+    (base publicPoint : Point) (secret : Nat)
+    (nonzero : base ≠ 0)
+    (given : publicPoint = secret • base)
+    (encoded : secret = 2 * coefficient 1
+      (expectedBits (bitAt full) 123 0) +
+        (if bitAt full 123 then 1 else 0))
+    (hostResult : RawSource → Option Nat)
+    (agrees : ∀ source : RawSource,
+      hostResult source = completedHostResult source.2 full base publicPoint
+        (run source.2 full requests [] source.1.val)) :
+    (uniformOn (Set.univ : Set RawSource)).real
+      {source | hostResult source ≠ some secret} ≤
+        (1 : ℝ) / 2 ^ 128 := by
+  have bound := completed_host_wrong_or_missing_at_most_target
+    templates full length templateKnown templateFull
+    base publicPoint secret nonzero given encoded
+  simpa only [agrees] using bound
+
 end Cryptopals.Fault66RawCompletedCandidates

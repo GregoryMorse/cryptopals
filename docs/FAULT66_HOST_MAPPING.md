@@ -6,6 +6,9 @@ but is not a completed candidate. The accepted-output prefix supplies the
 completed points, paired in order with each accepted raw output and its
 scalar label, has the same modeled terminal result, and inherits the
 whole `2^-128` bound. Literal Python/C# source and counter joins remain open.
+The audited `host_wrong_or_missing_of_completed_agreement` theorem gives the
+final transfer with no separate indexed-coordinate law premise; its
+pointwise host-result agreement remains an explicit obligation.
 
 **Live status:** Challenge 66 remains open. The finite ideal-source modeled host
 has a Lean-checked whole wrong-or-missing bound of at most `2^-128`. The

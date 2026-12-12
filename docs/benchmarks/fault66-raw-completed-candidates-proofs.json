@@ -10,21 +10,23 @@
     "Cryptopals.Fault66RawCompletedCandidates.completed_points_match_outputs",
     "Cryptopals.Fault66RawCompletedCandidates.completed_points_eq_raw_points_of_no_sampler",
     "Cryptopals.Fault66RawCompletedCandidates.completed_host_result_eq_stopped",
-    "Cryptopals.Fault66RawCompletedCandidates.completed_host_wrong_or_missing_at_most_target"
+    "Cryptopals.Fault66RawCompletedCandidates.completed_host_wrong_or_missing_at_most_target",
+    "Cryptopals.Fault66RawCompletedCandidates.host_wrong_or_missing_of_completed_agreement"
   ],
   "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
   "exactNameAxiomAuditPassed": true,
   "leanMemoryOptionMiB": 2048,
   "measuredPhysicalPeakMiB": null,
   "sourceSha256": {
-    "lean/Fault66RawCompletedCandidates.lean": "d76844b9cf408541cc70b387d020fe9a8d75753a8cec42bd3db6d926045f3feb",
-    "lean/AuditFault66RawCompletedCandidates.lean": "da9cc44767639fa2bdce06eeaa4bb5280ad90a5f934efa05ae46db75b05a48d9",
+    "lean/Fault66RawCompletedCandidates.lean": "034932be744e1b47e0ac1aabb10393f67f94bab3242785256fa1bf3eadd69648",
+    "lean/AuditFault66RawCompletedCandidates.lean": "3ae1f821399ae9edfbfda40d8b424d248db6592791d7a304635656aa87735cd7",
     "lean/lakefile.toml": "341f944d85e1996a98cbb82fc71b9ee5c6944ea1ae048dc5d2d6af85260297a9"
   },
   "proved": [
     "Every causal raw run records exactly one more table than accepted outputs iff it stops on bounded sampler exhaustion.",
     "Completed candidate points exclude that final rejected table; on non-sampler paths they equal the existing causal point summary. Every completed point corresponds in order to one accepted raw sampler output and its scalar label.",
-    "The completed-candidate terminal result equals the stopped modeled result on every causal run and inherits its whole wrong-or-missing probability bound of at most 2^-128."
+    "The completed-candidate terminal result equals the stopped modeled result on every causal run and inherits its whole wrong-or-missing probability bound of at most 2^-128.",
+    "Any host result that agrees with this completed-candidate result on every finite raw source inherits the same bound, with agreement explicit in the theorem signature."
   ],
   "remainingPremises": [
     "The probability theorem retains its displayed finite uniform raw-tape/ideal-world, frame, curve and public-point premises.",
