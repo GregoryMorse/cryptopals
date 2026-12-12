@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Finite adaptive transcript proportion equality for request-ordered uniform table vectors and the concrete Challenge 66 distinct indexed table controller",
+  "theoremNames": [
+    "Cryptopals.FiniteSequentialAdaptiveLaw.observed_sequence_length_le",
+    "Cryptopals.FiniteSequentialAdaptiveLaw.observed_sequence_requested_full",
+    "Cryptopals.FiniteSequentialAdaptiveLaw.observed_sequence_exact_iff_prefix",
+    "Cryptopals.FiniteSequentialAdaptiveLaw.prefixFiberEquiv",
+    "Cryptopals.FiniteSequentialAdaptiveLaw.sequential_prefix_fiber_power",
+    "Cryptopals.FiniteSequentialAdaptiveLaw.adaptive_sequential_exact_transcript_power",
+    "Cryptopals.FiniteSequentialAdaptiveLaw.sequential_indexed_transcript_cross_count",
+    "Cryptopals.Fault66SequentialTranscriptLaw.full_values_have_indexed_assignment",
+    "Cryptopals.Fault66SequentialTranscriptLaw.concrete_sequential_indexed_transcript_cross_count",
+    "Cryptopals.Fault66SequentialTranscriptLaw.concrete_observed_transcript_cross_count"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteSequentialAdaptiveLaw.lean": "83b15641348756d0b89722c109be3e1ece319bd04eb14f849d9773918a661098",
+    "lean/Fault66SequentialTranscriptLaw.lean": "621559bcd2cde153064d470502c986ef892ec17e2d8a93d5f7ba8a0f25eaf9ad",
+    "lean/AuditFault66SequentialTranscriptLaw.lean": "87a59db5c0e20368414f478cbe4e463b0bc1e553c8161b101592dc78de619984",
+    "lean/lakefile.toml": "b4c60be0a2ddfd54ac67d5ded17a87e9397bc8a78aae526ad3ea69d84a20431d"
+  },
+  "proved": [
+    "An observed full sequential-controller transcript is exactly a fixed prefix of the request-ordered source vector; its exact finite source fiber has size card(table)^(requests minus visited length).",
+    "For any full transcript with distinct indexed visits, the sequential-vector event and indexed-oracle event have equal event-to-source cardinal ratios, expressed without division as an exact cross-count.",
+    "The concrete Challenge 66 finite next-slot controller has an indexed assignment for every full table transcript, and every observed request-ordered transcript satisfies the exact cross-count."
+  ],
+  "notProvedByThisReceipt": [
+    "Equality of full terminal-result event measures after early stop and sampler exhaustion, or the direct actual-result 2^-128 transfer.",
+    "Literal Python/C# 125-bit result/counter correspondence, OS source law, fixed SHA-256 ideal-function law, or Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

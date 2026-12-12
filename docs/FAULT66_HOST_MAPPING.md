@@ -86,8 +86,12 @@ fixture run would not establish its `2^-128` guarantee.
    a prefix of the residual tape throughout the full request sequence. The
    remaining join assigns this table vector to the causal controller's
    distinct adaptive slots and identifies its early-stop result and counters
-   with both literal hosts. The overlapping lookahead tables cannot be taken
-   as independent.
+   with both literal hosts. A [finite transcript law](benchmarks/fault66-sequential-transcript-law-proofs.json)
+   now gives exact equal source proportions for every full request-ordered
+   table prefix and the same prefix at the concrete distinct indexed slots.
+   Whole terminal-event aggregation, including early stops and sampler abort,
+   is still required before transferring the `2^-128` result. The overlapping
+   lookahead tables cannot be taken as independent.
 
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,
