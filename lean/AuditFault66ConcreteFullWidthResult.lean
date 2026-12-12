@@ -1,0 +1,16 @@
+import Fault66ConcreteHostTransfer
+
+#check Cryptopals.Fault66ConcreteTemplates.exists_stage_frame
+#print axioms Cryptopals.Fault66ConcreteTemplates.exists_stage_frame
+
+#check Cryptopals.Fault66ConcreteTemplates.templates_known
+#print axioms Cryptopals.Fault66ConcreteTemplates.templates_known
+
+#check Cryptopals.Fault66ConcreteTemplates.templates_full
+#print axioms Cryptopals.Fault66ConcreteTemplates.templates_full
+
+#check Cryptopals.Fault66ConcreteFullWidthResult.full_width_wrong_or_missing_at_most_target
+#print axioms Cryptopals.Fault66ConcreteFullWidthResult.full_width_wrong_or_missing_at_most_target
+
+#check Cryptopals.Fault66ConcreteHostTransfer.full_width_host_wrong_or_missing_at_most_target
+#print axioms Cryptopals.Fault66ConcreteHostTransfer.full_width_host_wrong_or_missing_at_most_target

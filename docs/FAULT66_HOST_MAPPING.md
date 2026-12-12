@@ -27,6 +27,13 @@ budgeted sampler-exhaustion event, and makes the source-shaped native host
 return no scalar. The clean and sampler-abort terminal paths are now both
 covered by checked modeled joins.
 
+The [concrete full-width theorem](benchmarks/fault66-concrete-full-width-result-proofs.json)
+constructs the stage templates from the admitted secret bits and proves the
+whole sequential modeled wrong-or-missing bound `≤ 2^-128`. Its companion host
+transfer displays exactly two remaining path-agreement premises. The fixed
+SHA-256 ideal-function and physical OS raw-word laws are explicit source
+assumptions, not consequences of the deterministic fixtures.
+
 **Live status:** Challenge 66 remains open. The finite ideal-source modeled host
 has a Lean-checked whole wrong-or-missing bound of at most `2^-128`. The
 [actual-frame transfer receipt](benchmarks/fault66-actual-source-host-transfer-proofs.json)

@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 explicit 125-bit stage templates and complete sequential raw-word wrong-or-missing result under uniform finite ideal sources",
+  "theoremNames": [
+    "Cryptopals.Fault66ConcreteTemplates.exists_stage_frame",
+    "Cryptopals.Fault66ConcreteTemplates.templates_known",
+    "Cryptopals.Fault66ConcreteTemplates.templates_full",
+    "Cryptopals.Fault66ConcreteFullWidthResult.full_width_wrong_or_missing_at_most_target",
+    "Cryptopals.Fault66ConcreteHostTransfer.full_width_host_wrong_or_missing_at_most_target"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66ConcreteTemplates.lean": "0a8564b1ec7a2c724b0b495c2858c568380ee3b986eff429ccdd3b6eac868978",
+    "lean/Fault66ConcreteFullWidthResult.lean": "aba5b2e8fdc481750e724001394ecf65e87920231f19780f4ff4b02fa4407870",
+    "lean/Fault66ConcreteHostTransfer.lean": "46af6afb6420f41dd44fa0a7037a7ea101b576a693e4ac034316644fd338d655",
+    "lean/AuditFault66ConcreteFullWidthResult.lean": "981a56d8289ef1ebc950a8612b3031d7e23dc58e6fccecfac3983be4c80415c8",
+    "lean/lakefile.toml": "d2a5deb5f27afab4cd70ff3e80d5fba20c821f5b2f20de15874f8bf7f581a83a"
+  },
+  "proved": [
+    "Every stage frame is explicitly constructed from an admitted 124-bit post-leading secret list, with known prefix, full bits, canonical scalar and bounded prior field; the history-independent template family satisfies the two premises previously passed to the probability theorem.",
+    "For a uniform finite 125-bit raw-word tape and independent finite ideal fault-output function, the complete 123-stage sequential raw-word modeled result is wrong or missing with probability at most 2^-128, including bounded sampler exhaustion, stage exhaustion and terminal failure.",
+    "Any host result with the displayed sampler-abort and non-abort path agreements inherits that complete bound. Those host-path agreements are explicit premises, not Lean theorems about Python or C# interpreters."
+  ],
+  "remainingPremises": [
+    "The fixed SHA-256 predicate is treated as an ideal fresh-output function; this is a named model assumption, not a proven fact about deterministic SHA-256.",
+    "Uniform independent OS raw words and source-level Python/C# correspondence remain separate host evidence; malformed injected callbacks and arithmetic defects are outside the admitted default route.",
+    "The admitted secret is 125 bits with a leading one and canonical scalar; the theorem displays its bit encoding and public-point equations."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
