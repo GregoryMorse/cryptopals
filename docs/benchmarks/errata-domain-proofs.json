@@ -1,0 +1,116 @@
+{
+  "asOf": "2026-12-12",
+  "scope": "F22 local mathematics for 17, 28, 41 and 60. No assertion about a public edition, runtime, or undocumented hypotheses.",
+  "toolchain": "Lean 4.35.0-rc3",
+  "freshModules": [
+    "ErrataDomainChecks",
+    "AuditErrataDomainChecks"
+  ],
+  "sourceSha256LF": {
+    "lean/ErrataDomainChecks.lean": "0a065a421ac69c767c09a4c9cdcc9b045ba9769fecaeef0b652d848fbb823aec",
+    "lean/AuditErrataDomainChecks.lean": "fe0b73ba8e4639e8a79290aeacdae7552a548008bc89d97e455a6edbacb25001"
+  },
+  "theoremCount": 8,
+  "theorems": [
+    "Cryptopals.ErrataDomainChecks.valid_suffix_not_singleton",
+    "Cryptopals.ErrataDomainChecks.padded_word_strict",
+    "Cryptopals.ErrataDomainChecks.inverse_iff_coprime",
+    "Cryptopals.ErrataDomainChecks.prime_factor_has_no_inverse",
+    "Cryptopals.ErrataDomainChecks.residue_reflection",
+    "Cryptopals.ErrataDomainChecks.same_sign_other_period_iff",
+    "Cryptopals.ErrataDomainChecks.own_period_preserves_sign",
+    "Cryptopals.ErrataDomainChecks.different_periods_both_cases"
+  ],
+  "allowedAxioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "compilerOptions": [
+    "-M 2048",
+    "-DwarningAsError=true"
+  ],
+  "prebuiltSourceSha256LF": {
+    "lean/CanonicalResidueMultiplication.lean": "b781eb0aa47a5b1e3c15a0ea29400523be3eaee5c151d6d874660dc0f2675a8d",
+    "lean/BoundedCongruenceCounts.lean": "7395cec285696c3eb908946beb3d81138dd71382658cf8ac4034d515c9114e4a",
+    "lean/CrtJointResidueCounts.lean": "582c900236ee8e62b48da3b5367fbe67a4e24574410c294bbb7fff4b9aba50de",
+    "lean/ModularSignReflections.lean": "9d4f89deb4a16a60384ced2282cdb6bf66aaf4ae096e2d16090b028bc68fe5e3",
+    "lean/Solution3_17.lean": "e7ca11ec4958a0fa08a39e1a4f7157a540b76608424120b99397dd78e17470e5",
+    "lean/Solution4_29.lean": "01344270721bf38cc30a05b1e3c4f8046a3685e68a8bfbb8f4ba720b5207d3ea",
+    "lean/Solution8_60.lean": "1f68726c2e86b59bb7852c14e76287d059c1229f0384fba1934b09ae4012a2d0"
+  },
+  "freshCompile": {
+    "ErrataDomainChecks": {
+      "seconds": 7.533,
+      "peakWorkingSetBytes": 1137532928,
+      "exitCode": 0
+    },
+    "AuditErrataDomainChecks": {
+      "seconds": 9.113,
+      "peakWorkingSetBytes": 1127878656,
+      "exitCode": 0
+    }
+  },
+  "axiomDependencies": {
+    "Cryptopals.ErrataDomainChecks.valid_suffix_not_singleton": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ErrataDomainChecks.padded_word_strict": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ErrataDomainChecks.inverse_iff_coprime": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ErrataDomainChecks.prime_factor_has_no_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ErrataDomainChecks.residue_reflection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ErrataDomainChecks.same_sign_other_period_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ErrataDomainChecks.own_period_preserves_sign": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ErrataDomainChecks.different_periods_both_cases": [],
+    "Cryptopals.PaddingOracle.confirmation_iff_one": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SHA1Extension.actual_prefix_mac_extension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.MontgomeryTwist.published_base_signs_distinguished_by_twist": [],
+    "Cryptopals.MontgomeryTwist.twist_residue_selects_base_sign": [],
+    "Cryptopals.MontgomeryTwist.published_twist_resolves_base_sign": []
+  },
+  "supplementaryQueries": [
+    "Cryptopals.PaddingOracle.confirmation_iff_one",
+    "Cryptopals.SHA1Extension.actual_prefix_mac_extension",
+    "Cryptopals.MontgomeryTwist.published_base_signs_distinguished_by_twist",
+    "Cryptopals.MontgomeryTwist.twist_residue_selects_base_sign",
+    "Cryptopals.MontgomeryTwist.published_twist_resolves_base_sign"
+  ],
+  "scopeNote": "Existing dependencies, including the three earlier challenge modules. The supplementary queries use import ErrataDomainChecks and #print axioms for each named existing theorem.",
+  "supplementaryCompile": {
+    "seconds": 7.917,
+    "peakWorkingSetBytes": 1127145472,
+    "exitCode": 0
+  },
+  "passed": true
+}

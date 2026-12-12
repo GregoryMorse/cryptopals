@@ -1,0 +1,10 @@
+import ErrataDomainChecks
+
+#print axioms Cryptopals.ErrataDomainChecks.valid_suffix_not_singleton
+#print axioms Cryptopals.ErrataDomainChecks.padded_word_strict
+#print axioms Cryptopals.ErrataDomainChecks.inverse_iff_coprime
+#print axioms Cryptopals.ErrataDomainChecks.prime_factor_has_no_inverse
+#print axioms Cryptopals.ErrataDomainChecks.residue_reflection
+#print axioms Cryptopals.ErrataDomainChecks.same_sign_other_period_iff
+#print axioms Cryptopals.ErrataDomainChecks.own_period_preserves_sign
+#print axioms Cryptopals.ErrataDomainChecks.different_periods_both_cases
