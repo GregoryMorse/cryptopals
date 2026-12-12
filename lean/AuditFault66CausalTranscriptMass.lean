@@ -1,0 +1,19 @@
+import Fault66CausalTranscriptMass
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66CausalTranscriptMass.finite_requested_slots_val_eq_visits
+#print axioms Cryptopals.Fault66CausalTranscriptMass.finite_requested_slots_val_eq_visits
+
+#check Cryptopals.Fault66CausalTranscriptMass.finite_requested_slots_full_for_run
+#print axioms Cryptopals.Fault66CausalTranscriptMass.finite_requested_slots_full_for_run
+
+#check Cryptopals.Fault66CausalTranscriptMass.finite_requested_slots_nodup
+#print axioms Cryptopals.Fault66CausalTranscriptMass.finite_requested_slots_nodup
+
+#check Cryptopals.Fault66CausalTranscriptMass.raw_run_transcript_has_indexed_assignment
+#print axioms Cryptopals.Fault66CausalTranscriptMass.raw_run_transcript_has_indexed_assignment
+
+#check Cryptopals.Fault66CausalTranscriptMass.raw_run_transcript_indexed_source_count
+#print axioms Cryptopals.Fault66CausalTranscriptMass.raw_run_transcript_indexed_source_count

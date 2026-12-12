@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 concrete causal controller specialization of exact uniform indexed-table transcript cardinality",
+  "theoremNames": [
+    "Cryptopals.Fault66CausalTranscriptMass.finite_requested_slots_val_eq_visits",
+    "Cryptopals.Fault66CausalTranscriptMass.finite_requested_slots_full_for_run",
+    "Cryptopals.Fault66CausalTranscriptMass.finite_requested_slots_nodup",
+    "Cryptopals.Fault66CausalTranscriptMass.raw_run_transcript_has_indexed_assignment",
+    "Cryptopals.Fault66CausalTranscriptMass.raw_run_transcript_indexed_source_count"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66CausalTranscriptMass.lean": "7aa4f0682e26ce135e5e8f62ef2a1b51f93740beca7bd22facd572228042b21c",
+    "lean/AuditFault66CausalTranscriptMass.lean": "96fd60e852277c8729686512b2c39d2b8520cf0740d90629cf56f54ad2055431",
+    "lean/lakefile.toml": "7d9b001563ef1fca830199dac3aa71702fe2272ef46d520d1294e983ca1c793d"
+  },
+  "proved": [
+    "The concrete Challenge 66 table controller's reserved finite slots project exactly to its natural-number visit list.",
+    "Every table transcript emitted by the online raw-word parser visits all its entries at distinct reserved slots and admits an indexed assignment with those exact table values.",
+    "Under an independent uniform full indexed-table source, the exact mass of any such fixed transcript is 1/card(RawTable)^its length, expressed as a finite cardinality identity."
+  ],
+  "notProvedByThisReceipt": [
+    "The sequential raw-word run has the same transcript law: its 256-word lookahead tables overlap after early acceptance, so the exact full-table product law is false for those tables.",
+    "A fresh-filler or lazy stopped-word coupling, the literal Python/C# host joins, and Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

@@ -66,7 +66,9 @@ fixture run would not establish its `2^-128` guarantee.
    first table's second word; the two represented tables overlap and cannot
    themselves have an independent product law. The [generic transcript count](benchmarks/fault66-adaptive-transcript-count-proofs.json)
    gives the exact `1/|RawTable|^m` mass for a fixed full, distinct transcript
-   *when the indexed tables are independent*. The remaining coupling must
+   *when the indexed tables are independent*. The [Challenge 66 specialization](benchmarks/fault66-causal-transcript-mass-proofs.json)
+   now applies that count to every concrete parser transcript at its actual
+   finite reserved slots. The remaining coupling must
    replace unread lookahead with independent filler, or work directly with a
    lazy stopped-word source, and then establish the host source premise.
 
