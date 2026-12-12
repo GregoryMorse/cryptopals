@@ -175,7 +175,7 @@
       ],
       "status": "open",
       "dependsOn": [],
-      "exit": "Choose one practical public-input controller and prove total query, bit-operation and retained-state caps including fallback and exhaustion. Early public readout bypasses the two-candidate plateau; the current no-trace hosts use a paired Euclidean fast quotient selector that bypasses the local four-candidate empty-window gap. Prove the complete host/Lean selector mapping and bound interval-refinement, tracing and remaining state costs. Exhaustive fallback remains impractical."
+      "exit": "Choose one practical public-input no-trace controller and prove total query, bit-operation and retained-state caps including exhaustion. Early public readout bypasses the two-candidate plateau; the current no-trace hosts use a paired Euclidean fast quotient selector that bypasses the local four-candidate empty-window gap. Prove the complete host/Lean selector mapping and bound interval-refinement and remaining state costs. Optional per-window diagnostic tracing intentionally expands skipped windows and is outside this production resource contract; its output correctness remains checked on fixtures. Exhaustive fallback remains impractical."
     },
     {
       "id": "F07-B2",

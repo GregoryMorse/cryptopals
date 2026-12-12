@@ -38,8 +38,11 @@ counts logarithmically, proves the eight-window hybrid equals full bisection,
 and proves the compact selector preserves answers and query counts. The local
 gap is therefore removed from the normal single-interval
 host route. The constructed modulus is not certified as an RSA semiprime or
-reachable; full refinement, optional trace retention, and budget-exhaustion
-bounds remain open.
+reachable; full refinement and budget-exhaustion
+bounds remain open. The production resource claim concerns `trace=None`;
+optional diagnostic tracing expands skipped windows and can emit exponentially
+many bands on the local abstract gap family, while fixture trace correctness is
+still checked.
 The [Lean no-result theorem](benchmarks/padding-public-early-exhaustion47-proofs.json)
 rules out silent early failure on an honest reachable interval state; all
 modeled no-result outcomes consume the supplied query budget. It does not
