@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-12",
-  "proofEvidenceCutoffCommit": "e55df4d5e024d2ec4c6e566b1b3c31d69abd87d0",
+  "proofEvidenceCutoffCommit": "ce49ac97bb537d3f03cf18bea68cbb265791246e",
   "proofEvidenceCutoffMeaning": "Only committed exact-name/axiom-audited proof receipts through this commit count. It includes the canonical Challenge 66 result and the F07 early-plateau clarification. The separate scoped Challenge 66 acceptance/source review is committed. Uncommitted Lean drafts and cached oleans are excluded; no fresh combined build has passed.",
   "authority": "docs/CURRENT_STATUS.md",
   "accountingCheck": "python scripts/check_live_closure_ledger.py",
@@ -289,7 +289,7 @@
     }
   ],
   "exactRemainingWorkUnitCount": 11,
-  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates; they are not 11 additional gates or equally sized rounds. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 100 checked component receipts below are inputs, not passed work units.",
+  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates; they are not 11 additional gates or equally sized rounds. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 101 checked component receipts below are inputs, not passed work units.",
   "conditionalResult56": {
     "status": "accepted-under-H_RC4",
     "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law",
@@ -1221,6 +1221,14 @@
       ],
       "receipt": "docs/benchmarks/padding-early-plateau-discharge47-proofs.json",
       "claim": "Three audited standard-axiom Lean theorems show that the known two-candidate linear-selector plateau state has no singleton readout but the existing early public-check controller uses zero further oracle calls from it at any fuel. This does not establish a practical global cap from states with more than three candidates."
+    },
+    {
+      "id": "F07-C-fixture-early-public48",
+      "challenges": [
+        48
+      ],
+      "receipt": "docs/benchmarks/padding-oracle-early-fixture48-proofs.json",
+      "claim": "Eight audited standard-axiom Lean theorems validate the 735-step certified fixture prefix at 124069 private-oracle queries, its three candidates, the first public match against the actual blinded ciphertext, and unblinding to the original plaintext. This fixed-fixture proof does not give a practical global cap, total failure law, or literal host semantics."
     }
   ],
   "openAcceptanceGates": [
