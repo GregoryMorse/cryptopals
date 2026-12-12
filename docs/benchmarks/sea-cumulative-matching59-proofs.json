@@ -1,0 +1,128 @@
+{
+  "asOf": "2026-12-12",
+  "scope": "F23. Repeated SEA matching charges across collection, exact refinements and final certification.",
+  "toolchain": "Lean 4.35.0-rc3",
+  "freshModules": [
+    "SEAResolveCapacity59",
+    "SEARefinementCapacity59",
+    "SEACollectionCapacity59",
+    "SEACumulativeMatching59",
+    "AuditSEACumulativeMatching59"
+  ],
+  "theoremCount": 21,
+  "theorems": [
+    "Cryptopals.SEAResolveCapacity59.volume_positive",
+    "Cryptopals.SEAResolveCapacity59.restrictions_volume",
+    "Cryptopals.SEAResolveCapacity59.groups_volume",
+    "Cryptopals.SEAResolveCapacity59.admitted_size",
+    "Cryptopals.SEAResolveCapacity59.rejected_zero",
+    "Cryptopals.SEAResolveCapacity59.positive_guards",
+    "Cryptopals.SEARefinementCapacity59.volume_set",
+    "Cryptopals.SEARefinementCapacity59.size_drop",
+    "Cryptopals.SEARefinementCapacity59.charge_step",
+    "Cryptopals.SEARefinementCapacity59.loop_capacity",
+    "Cryptopals.SEARefinementCapacity59.start_capacity",
+    "Cryptopals.SEACollectionCapacity59.selector_loop",
+    "Cryptopals.SEACollectionCapacity59.generated_prefix",
+    "Cryptopals.SEACollectionCapacity59.advanced_product",
+    "Cryptopals.SEACollectionCapacity59.loop_capacity",
+    "Cryptopals.SEACollectionCapacity59.collection_capacity",
+    "Cryptopals.SEACumulativeMatching59.refinement_bound",
+    "Cryptopals.SEACumulativeMatching59.cumulative_bound",
+    "Cryptopals.SEACumulativeMatching59.verified_zero",
+    "Cryptopals.SEACumulativeMatching59.generated_int64",
+    "Cryptopals.SEACumulativeMatching59.intermediate_int64"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256LF": {
+    "lean/SEAResolveCapacity59.lean": "53e373adebe8671d321ee3a01d86f11ad7d8b5a51a121cc502b578f60d41aad9",
+    "lean/SEARefinementCapacity59.lean": "b9d2bd1855f7af4d7ac9d23471018114b7e8c18023bd3ac148a7a329929bdb2e",
+    "lean/SEACollectionCapacity59.lean": "9ffceba7b440b533d16485fed55a6d1b6870fe0b9f0e93f4561e4ec23bda5959",
+    "lean/SEACumulativeMatching59.lean": "e3f89041a37756b4bd34fc3ba8a96994bc26805276becb5f362c4c12e102c60d",
+    "lean/AuditSEACumulativeMatching59.lean": "6ecc91019eba1c9ab5a6989bcd1b288a5e33edeac96663deab4c27f3153fe890"
+  },
+  "hostSourceSha256LF": {
+    "CSharp/Set8/SeaPointCount.cs": "8c9adb52729a729aa7550768ad6b88c55ae04de6f366a9710a154c1e318e1062",
+    "CSharp/Set8/SeaRefinement.cs": "3d35b951f6909464b60562f163dc80b02e6fab8d42b76d151837aca94dbae81c",
+    "CSharp/Set8/SeaAtkin.cs": "0db17229fcc042e45540ff902dfa89e1c3e4cc45b9617e677c946c3ba7b956a1",
+    "CSharp/Set8/SchoofPrimes.cs": "a21ad1df0447da3b61b1ba988f6b8a1be488e648cbf393dd63a8e3a3db5f1db0",
+    "Python/Set8/sea.py": "dc40385f9870b740ee08df7b8866f4bcd1e856c9fd82a60e99901e5da30cde5d",
+    "Python/Set8/sea_refinement.py": "f9a5cdd6a7a4aa53613fad53007b178bbc7e56c9e1a5c57b127de8838787b147",
+    "Python/Set8/schoof.py": "ad30d6d79c4fcc6a795b00b2b3ab02389e403672abbf4e019151fadd8374fbbb",
+    "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
+    "Python/Set8/sea_atkin.py": "2c32fdbda541a2df041f2d0f0ba0668ca0afc1801b74ab866f709269a71739d3",
+    "scripts/check_sea_matching_capacity.py": "128dcfebcfbd38b89cc0a32dcfc0fe0e0438186f026bb457a05cc5f2352e3cd4",
+    "scripts/check_lean_components.py": "2a9a5e88a447a3becb36ffa720cd599582975e7561d64e5187ace5ff9697ee20",
+    "Python/Set8/sea_candidates.py": "bd57a331793847a5405a75ea7a40b3f0fd467aa8e08ceb8128e2145aede91429",
+    "tests/test_sea_count.py": "9d48384116194009c3241d04d4331b4ef226c78b70546eb5fb0b46194d77e0c3",
+    "scripts/check_proofs.py": "b3e33408806825e2fec95f945fc8d0149fcd5e3a1c296482d08d80e608d94dba"
+  },
+  "result": "The accumulated diagnostic counter on the generated prefix is at most 64 * number of prepared points * matching budget, and vanishes on the verified route. Every partial sum fits Int64 on the shared supported field and budget domain.",
+  "argument": [
+    "The exact odd selector stops at the first sufficient modulus. All earlier partial prefixes have zero matching charge.",
+    "Positive counter increments require passing the two-list precheck, so the product of all remaining candidate counts has at most 62 bits.",
+    "Each reached refinement replaces an ambiguous slot by a singleton, dropping at least one bit. Capping the remaining bit count at 63 pays for every positive charge from the refinement loop, even if an attempt aborts.",
+    "The last certified pass charges zero. The refinement report already includes the collection subtotal."
+  ],
+  "limits": [
+    "The field is genuinely prime and the original accepted curve and supported width conditions apply. An unsupported or rejected entry is outside the returned-count theorem.",
+    "This proof projects the source-shaped Lean program. Host correspondence is reviewed and tested separately. The diagnostic count excludes general arithmetic, preparation and storage costs.",
+    "Existing dependency objects are required. No final combined build or physical randomness law is certified here."
+  ],
+  "replay": "python scripts/check_lean_components.py --memory-mib 3072 docs/benchmarks/sea-cumulative-matching59-proofs.json",
+  "nativeResult": {
+    "order": 97,
+    "csharpCases": 144,
+    "pythonCases": 288,
+    "transcriptSha256": "2d015c5fdc0aafb157df8a89a75dc758322415ed338aeac4615b173995ae3216"
+  },
+  "nativeReplay": "python scripts/check_sea_matching_capacity.py",
+  "nativeCase": "y^2 = x^3+x+1 over F_97, order 97 by full enumeration. At budget eight on the fast path, Python spends eight on a declined attempt and five on the next attempt. Both hosts return 13 and one refinement. Verified mode returns zero matching work.",
+  "freshCompile": {
+    "SEAResolveCapacity59": {
+      "exitCode": 0,
+      "seconds": 11.44,
+      "peakWorkingSetBytes": 1893687296
+    },
+    "SEARefinementCapacity59": {
+      "exitCode": 0,
+      "seconds": 11.95,
+      "peakWorkingSetBytes": 2483871744
+    },
+    "SEACollectionCapacity59": {
+      "exitCode": 0,
+      "seconds": 11.84,
+      "peakWorkingSetBytes": 2496143360
+    },
+    "SEACumulativeMatching59": {
+      "exitCode": 0,
+      "seconds": 11.75,
+      "peakWorkingSetBytes": 2493894656
+    },
+    "AuditSEACumulativeMatching59": {
+      "exitCode": 0,
+      "seconds": 11.48,
+      "peakWorkingSetBytes": 2478170112
+    }
+  },
+  "passed": true,
+  "compilerOptions": [
+    "-M 3072",
+    "-DwarningAsError=true",
+    "LEAN_NUM_THREADS=1"
+  ],
+  "memoryNote": "An earlier -M 2048 refinement attempt hit the Lean memory limit. Direct imports were narrowed, and the complete serial group passed at -M 3072. Windows peak working set is per process. Other dependencies were prebuilt.",
+  "peakWorkingSetBytes": 2496143360,
+  "exactNameAxiomAuditPassed": true,
+  "completeF23": false,
+  "additionalTests": {
+    "command": "python -m pytest -q tests/test_sea_count.py tests/test_sea_atkin.py tests/test_sea_elkies.py tests/test_sea_small_prime.py",
+    "passed": 130,
+    "failed": 0,
+    "note": "The pytest node ID cache was not writable. All tests executed."
+  }
+}

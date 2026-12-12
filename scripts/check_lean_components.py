@@ -12,6 +12,7 @@ import os
 import re
 import subprocess
 import tempfile
+import time
 import tomllib
 from pathlib import Path
 
@@ -59,11 +60,35 @@ def inspect_receipt(path, defaults):
     return modules, audits
 
 
+def peak_working_set(process):
+    """Read the Windows peak while the completed child's handle is still open."""
+    if os.name != "nt" or not hasattr(process, "_handle"):
+        return None
+    import ctypes
+
+    class ProcessMemoryCounters(ctypes.Structure):
+        _fields_ = [
+            ("size", ctypes.c_uint32), ("page_faults", ctypes.c_uint32),
+            ("peak_working_set", ctypes.c_size_t), ("working_set", ctypes.c_size_t),
+            ("quota_and_pagefile", ctypes.c_size_t * 6),
+        ]
+
+    counters = ProcessMemoryCounters()
+    counters.size = ctypes.sizeof(counters)
+    if ctypes.windll.psapi.GetProcessMemoryInfo(
+        ctypes.c_void_p(int(process._handle)), ctypes.byref(counters), counters.size
+    ):
+        return counters.peak_working_set
+    return None
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("receipts", nargs="+", type=Path)
     parser.add_argument("--lean", default="lean", help="Path to the pinned Lean executable")
+    parser.add_argument("--memory-mib", type=int, default=2048, help="Lean -M limit per compiler")
     args = parser.parse_args()
+    require(args.memory_mib > 0, "The compiler memory limit must be positive")
     config = tomllib.loads((LEAN / "lakefile.toml").read_text(encoding="utf-8"))
     defaults = set(config["defaultTargets"]) & {entry["name"] for entry in config["lean_lib"]}
     batches = [inspect_receipt(path, defaults) for path in args.receipts]
@@ -78,14 +103,19 @@ def main():
             reports = []
             for name in modules:
                 if name not in checked:
-                    command = [args.lean, "-M", "2048", "-DwarningAsError=true",
+                    command = [args.lean, "-M", str(args.memory_mib), "-DwarningAsError=true",
                                f"--root={LEAN}", "-o", str(Path(work) / f"{name}.olean"),
                                str(LEAN / f"{name}.lean")]
-                    run = subprocess.run(command, cwd=LEAN, env=env, text=True,
-                                         capture_output=True, encoding="utf-8")
-                    require(run.returncode == 0 and not run.stderr.strip(),
-                            f"{name}: {run.stdout}{run.stderr}")
-                    checked[name] = DEPENDENCIES.findall(run.stdout)
+                    start = time.monotonic()
+                    with subprocess.Popen(command, cwd=LEAN, env=env, text=True,
+                                          stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                                          encoding="utf-8") as run:
+                        stdout, stderr = run.communicate()
+                        peak = peak_working_set(run)
+                    detail = f", peak working set {peak} bytes" if peak else ""
+                    print(f"{name}: {time.monotonic() - start:.2f} s{detail}", flush=True)
+                    require(run.returncode == 0 and not stderr.strip(), f"{name}: {stdout}{stderr}")
+                    checked[name] = DEPENDENCIES.findall(stdout)
                 for theorem, axioms in checked[name]:
                     used = {a.strip() for a in axioms.split(",") if a.strip()}
                     require(used <= ALLOWED_AXIOMS, f"{theorem}: unexpected axioms {used}")

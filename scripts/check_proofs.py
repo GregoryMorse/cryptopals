@@ -6,6 +6,8 @@ import tomllib
 
 from _common import ROOT, entrypoint, tool_environment
 from check_proof_coverage import (
+    EXCEPTION_MEMORY_MIB,
+    LEAN_MEMORY_MIB,
     audit_batch,
     batches,
     build_batch_modules,
@@ -16,7 +18,6 @@ from check_proof_coverage import (
 )
 
 ALLOWED_AXIOMS = frozenset({"propext", "Classical.choice", "Quot.sound"})
-LEAN_MEMORY_MIB = 2048
 DEPENDENCIES = re.compile(
     r"'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])"
 )
@@ -54,6 +55,28 @@ def build_targets(*, env):
     print(f"Lean: {len(targets)} build targets checked after grouped stale builds")
 
 
+def query_axioms(path, env):
+    """Keep normal audits small. Retry only a reported Lean memory failure."""
+    for cap in (LEAN_MEMORY_MIB, EXCEPTION_MEMORY_MIB):
+        result = subprocess.run(
+            ["lean", "-M", str(cap), str(path)],
+            cwd=ROOT / "lean",
+            env=env,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+        if result.returncode == 0:
+            return result.stdout
+        if cap == LEAN_MEMORY_MIB and "excessive memory consumption" in result.stderr:
+            print(f"{path.name} exhausted {cap} MiB, retrying at {EXCEPTION_MEMORY_MIB} MiB",
+                  flush=True)
+            continue
+        result.check_returncode()
+    raise RuntimeError(f"No successful axiom report for {path.name}")
+
+
 def audit(path, *, env):
     source = path.read_text(encoding="utf-8")
     for module in re.findall(r"^import ([\w.]+)$", source, re.MULTILINE):
@@ -65,16 +88,7 @@ def audit(path, *, env):
     )
     lean_env = env.copy()
     lean_env["LEAN_PATH"] = lean_path()
-    result = subprocess.run(
-        ["lean", "-M", str(LEAN_MEMORY_MIB), str(path)],
-        cwd=ROOT / "lean",
-        env=lean_env,
-        check=True,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-    )
-    found = DEPENDENCIES.findall(result.stdout)
+    found = DEPENDENCIES.findall(query_axioms(path, lean_env))
     if not expected or [name for name, _ in found] != expected:
         raise RuntimeError(f"Missing or unexpected axiom audit output: {path.name}")
     for name, dependencies in found:

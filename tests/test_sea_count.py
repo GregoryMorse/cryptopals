@@ -53,7 +53,8 @@ def test_full_count_on_small_smooth_curves(p):
 
 
 @pytest.mark.parametrize("multiple", (None, 1, 2, 3, 7))
-def test_signed_two_list_matches_equal_all_brute_force_lifts(multiple):
+@pytest.mark.parametrize("manual_tables", (False, True))
+def test_signed_two_list_matches_equal_all_brute_force_lifts(multiple, manual_tables):
     curve = WeierstrassCurve(101, 1, 1)
     point = None if multiple is None else curve.scale((0, 1), multiple)
     cases = (
@@ -73,23 +74,42 @@ def test_signed_two_list_matches_equal_all_brute_force_lifts(multiple):
             and curve.scale(point, curve.prime + 1 - t) is None
         }
         actual, work = _two_list_matches(
-            curve, point, base, modulus, restrictions, bound, 20000
+            curve, point, base, modulus, restrictions, bound, 20000,
+            manual_tables=manual_tables,
         )
-        assert actual == expected
+        assert actual is not None
+        assert sorted(actual) == sorted(expected)
         assert work <= 20000
 
 
-def test_budget_exhaustion_discards_partial_matches_including_collision_buckets():
+@pytest.mark.parametrize("manual_tables", (False, True))
+def test_budget_exhaustion_discards_partial_matches_including_collision_buckets(manual_tables):
     curve = WeierstrassCurve(101, 1, 1)
     restrictions = [
         PrimeObservation(ell, "atkin", tuple(range(ell))) for ell in (3, 5, 7)
     ]
     for budget in (0, 1, 10, 37, 40):
-        result, work = _two_list_matches(curve, None, 0, 1, restrictions, 20, budget)
+        result, work = _two_list_matches(
+            curve, None, 0, 1, restrictions, 20, budget, manual_tables=manual_tables
+        )
         assert result is None
         assert work <= budget
-    complete, _ = _two_list_matches(curve, None, 0, 1, restrictions, 20, 20000)
-    assert complete == set(range(-20, 21))
+    complete, _ = _two_list_matches(
+        curve, None, 0, 1, restrictions, 20, 20000, manual_tables=manual_tables
+    )
+    assert complete is not None
+    assert sorted(complete) == list(range(-20, 21))
+
+
+@pytest.mark.parametrize("manual", (False, True))
+def test_matching_work_retains_charges_from_declined_passes(manual):
+    result = count_points_sea(
+        1, 1, 97, verify_observations=False, matching_budget=8,
+        manual_ordering=manual, manual_tables=manual, manual_group=manual,
+    )
+    assert result.order == _exhaustive_order(97, 1, 1)
+    assert result.schoof_refinements == 1
+    assert result.matching_work == 8 + 5
 
 
 @pytest.mark.parametrize("integer", (False, True))

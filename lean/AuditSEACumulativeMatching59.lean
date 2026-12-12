@@ -1,0 +1,26 @@
+import SEACumulativeMatching59
+
+#print axioms Cryptopals.SEAResolveCapacity59.volume_positive
+#print axioms Cryptopals.SEAResolveCapacity59.restrictions_volume
+#print axioms Cryptopals.SEAResolveCapacity59.groups_volume
+#print axioms Cryptopals.SEAResolveCapacity59.admitted_size
+#print axioms Cryptopals.SEAResolveCapacity59.rejected_zero
+#print axioms Cryptopals.SEAResolveCapacity59.positive_guards
+
+#print axioms Cryptopals.SEARefinementCapacity59.volume_set
+#print axioms Cryptopals.SEARefinementCapacity59.size_drop
+#print axioms Cryptopals.SEARefinementCapacity59.charge_step
+#print axioms Cryptopals.SEARefinementCapacity59.loop_capacity
+#print axioms Cryptopals.SEARefinementCapacity59.start_capacity
+
+#print axioms Cryptopals.SEACollectionCapacity59.selector_loop
+#print axioms Cryptopals.SEACollectionCapacity59.generated_prefix
+#print axioms Cryptopals.SEACollectionCapacity59.advanced_product
+#print axioms Cryptopals.SEACollectionCapacity59.loop_capacity
+#print axioms Cryptopals.SEACollectionCapacity59.collection_capacity
+
+#print axioms Cryptopals.SEACumulativeMatching59.refinement_bound
+#print axioms Cryptopals.SEACumulativeMatching59.cumulative_bound
+#print axioms Cryptopals.SEACumulativeMatching59.verified_zero
+#print axioms Cryptopals.SEACumulativeMatching59.generated_int64
+#print axioms Cryptopals.SEACumulativeMatching59.intermediate_int64
