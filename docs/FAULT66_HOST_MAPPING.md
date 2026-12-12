@@ -74,9 +74,16 @@ fixture run would not establish its `2^-128` guarantee.
    reason and visited points. The remaining source-law theorem must show that
    independent uniform raw words plus independent filler induce independent
    uniform indexed tables at the adaptive visited slots. The [stopped-word swap](benchmarks/fault66-stopped-word-swap-proofs.json)
-   is an involution for one full request and preserves the uniform pair law;
-   composition across the whole adaptive schedule remains to be proved. The
-   overlapping lookahead tables cannot be taken as independent.
+   is an involution for one full request and preserves the uniform pair law.
+   The [variable splice sequence](benchmarks/fault66-variable-splice-sequence-proofs.json)
+   strengthens this to a bijection for any fixed number of requests: an
+   independent tape plus a vector of fresh filler blocks maps to a vector of
+   full tables plus a residual tape, with exact finite uniform-measure
+   transport despite each data-dependent stopping position. What remains is
+   the deterministic correspondence between the spliced sequence and the
+   causal host run on its actually read prefix, including assignment of its
+   table vector to distinct adaptive slots. The overlapping lookahead tables
+   cannot be taken as independent.
 
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,

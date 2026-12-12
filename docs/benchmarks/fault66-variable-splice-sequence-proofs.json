@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Finite variable-length stopped-word splice and full-sequence uniform source transport for Challenge 66",
+  "theoremNames": [
+    "Cryptopals.FirstAcceptedVariableSplice.consume_remaining_eq_drop",
+    "Cryptopals.FirstAcceptedVariableSplice.splice_first_good",
+    "Cryptopals.FirstAcceptedVariableSplice.splice_residual",
+    "Cryptopals.FirstAcceptedVariableSplice.spliceEquiv",
+    "Cryptopals.FirstAcceptedVariableSplice.uniform_splice_pair",
+    "Cryptopals.FirstAcceptedSpliceSequence.stepEquiv",
+    "Cryptopals.FirstAcceptedSpliceSequence.sequenceEquiv",
+    "Cryptopals.FirstAcceptedSpliceSequence.boundedSequenceEquiv",
+    "Cryptopals.FirstAcceptedSpliceSequence.uniform_bounded_sequence"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FirstAcceptedVariableSplice.lean": "f0dc39e5ea44024df17eefea6ad225617e27e685593acc7eec519d39f09cf3d1",
+    "lean/FirstAcceptedSpliceSequence.lean": "38df912ff84682e47dc82989e4304f0660db331d07c7218e31928498e91753e8",
+    "lean/AuditFirstAcceptedSpliceSequence.lean": "25fb24c656971a0e1a479f90a318f94bc40072078f3fb138ea4961b8e954735d",
+    "lean/lakefile.toml": "6904239a7462aae033ab3f77af49376c5d4de9edee7196de6cbde8ecb2c59539"
+  },
+  "proved": [
+    "A cap-sized independent filler block and a tape of any fixed length at least cap can be bijectively spliced at the data-dependent first-accepted stopping point into one full table and a same-length residual tape.",
+    "The spliced first table selects exactly the raw host?s first accepted word or exhaustion result, and the residual tape begins with precisely the host?s unread words.",
+    "The forward and inverse splices preserve their fixed lengths; the one-step finite uniform counting law is invariant under the coordinate equivalence.",
+    "Iterating across any fixed number of fresh fillers is a bijection from an independent tape and filler vector to a full table vector and residual tape; uniform finite source measure transports exactly to uniform finite output measure.",
+    "The fixed-length vector types have concrete Fintype instances, checked in the audit."
+  ],
+  "notProvedByThisReceipt": [
+    "The whole Challenge 66 raw-run observation/counter equivalence with this spliced table-vector representation and adaptive indexed slots.",
+    "Literal Python/C# 125-bit terminal and counter correspondence, physical OS randomness, fixed SHA-256 ideal-function law, or Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
