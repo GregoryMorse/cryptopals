@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 indexed stage points, actual visited raw tables and concrete causal table replay",
+  "theoremNames": [
+    "Cryptopals.Fault66IndexedPointTape.path_points_host_trace_eq_sampled",
+    "Cryptopals.Fault66IndexedPointTape.indexed_points_eq_sampled_table_map",
+    "Cryptopals.Fault66CausalPointTableBridge.native_point_stream_eq_visit_map",
+    "Cryptopals.Fault66CausalPointTableBridge.actual_lazy_stage_is_slot_map",
+    "Cryptopals.Fault66CausalPointTableBridge.actual_point_stream_eq_visited_table_points",
+    "Cryptopals.Fault66CausalPointTableBridge.visits_from_tables_eq_points",
+    "Cryptopals.Fault66CausalPointTableBridge.actual_causal_table_visits_eq_native",
+    "Cryptopals.Fault66CausalPointTableBridge.actual_visited_tables_admit_causal_indexed_replay"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66IndexedPointTape.lean": "e7812f6c1926380333b7ba05e41a617f8b48631290d6b4716a3d35fb7bcdc0c8",
+    "lean/Fault66CausalPointTableBridge.lean": "1f24b9910c860675b640edaf35b52268ee5daf481e41bd63816bb99480e6599e",
+    "lean/AuditFault66CausalPointTableBridge.lean": "5d0dc5c250ad33d9b41105fec3b7be3307c7c7656c7744afa52158ba1a119ac2",
+    "lean/lakefile.toml": "bec857b38c687cbe7ff111ce67260aa87f71577a5bec4c8195c0de569ff0f070"
+  },
+  "proved": [
+    "Every point of a bounded indexed stage tape is the scalar point selected by its chronological reserved raw table, regardless of choice-tree path labels.",
+    "The actual lazy stage tape is exactly the corresponding prefix of those reserved table points.",
+    "The full source-dependent consumed point stream equals the mapped actualVisitedTables list.",
+    "The concrete online raw-table controller visits exactly actualNativeVisits and admits finite indexed replay of those exact tables, leaving unvisited slots at fallback values."
+  ],
+  "notProvedByThisReceipt": [
+    "One sequential raw-word stream induces this table transcript through every rejection and the first sampler abort.",
+    "Literal Python/C# integer/field, observation, abort, terminal result and counter correspondence to the checked model.",
+    "Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
