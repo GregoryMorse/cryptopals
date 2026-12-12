@@ -102,6 +102,9 @@ semantics or certify their primitive field implementations on every input.
 
 ## Reproducible local checks
 
+The paired source hashes and command are pinned in the
+[full-width native-path receipt](benchmarks/fault66-full-width-native-paths.json).
+
 On 2026-12-12, Lean 4.35.0-rc3 compiled the thirteen point/result names and
 ten new joint-bound names in their linked receipts at `-M 2048
 -DwarningAsError=true`; their axiom output contained only
@@ -116,8 +119,11 @@ classified success, an unclassified candidate, a classified but faulted
 query, two sequential stages with a rejected raw word, stage exhaustion,
 sampler exhaustion, malformed raw input, and four controlled full 123-stage,
 125-bit runs: zero or alternating interior bits, each with both terminal-bit
-values. Each full-width check uses one deterministic candidate per stage; it
-is not a statistical failure test.
+values. The mixed-bit runs reject one raw word before acceptance at every
+stage, charging 246 draws for 123 candidates; the zero-bit runs charge 123.
+For each interior pattern, an additional controlled run exhausts the sampler
+after 60 completed stages and confirms 316 draws and no further oracle query.
+These are deterministic path checks, not statistical failure tests.
 
 These are functional checks of the generic loop and source handling, not a
 proof of the physical source law. The full-width route has a deliberately

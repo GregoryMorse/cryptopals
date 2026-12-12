@@ -5,7 +5,7 @@ import subprocess
 
 import pytest
 
-from Python.Set8.elliptic_curve import BASE_POINT, WEIERSTRASS
+from Python.Set8.elliptic_curve import BASE_ORDER, BASE_POINT, WEIERSTRASS
 from Python.Set8.Solution8_66 import (
     FULL_WIDTH_BITS,
     FaultOracle,
@@ -163,11 +163,14 @@ def full_width_controlled_vector(*, manual: bool = False) -> list[str]:
             secret = (1 << 124) | (interior << 1) | final_bit
             public = WEIERSTRASS.scale(BASE_POINT, secret)
             raw_draws = 0
+            reject_first = interior != 0
 
             def raw_draw(bits: int) -> int:
                 nonlocal raw_draws
                 assert bits == FULL_WIDTH_BITS
                 raw_draws += 1
+                if reject_first and raw_draws & 1:
+                    return BASE_ORDER - 1
                 return 0
 
             result = recover_with_scalar_candidates(
@@ -178,11 +181,36 @@ def full_width_controlled_vector(*, manual: bool = False) -> list[str]:
                 trials_per_stage=1,
                 manual=manual,
             )
+            expected_raw_draws = 246 if reject_first else 123
             assert (result.recovered, result.oracle_queries,
                     result.candidate_points, raw_draws,
-                    result.used_offline_fallback) == (secret, 123, 123, 123, False)
+                    result.used_offline_fallback) == (
+                        secret, 123, 123, expected_raw_draws, False
+                    )
             vector.extend(map(str, (result.recovered, result.oracle_queries,
                                     result.candidate_points, raw_draws)))
+        abort_secret = (1 << 124) | (interior << 1)
+        abort_public = WEIERSTRASS.scale(BASE_POINT, abort_secret)
+        abort_oracle = FaultOracle(abort_secret, FULL_WIDTH_BITS,
+                                   fault=controlled_fault,
+                                   manual_arithmetic=manual)
+        abort_draws = 0
+
+        def abort_raw_draw(bits: int) -> int:
+            nonlocal abort_draws
+            assert bits == FULL_WIDTH_BITS
+            abort_draws += 1
+            return 0 if abort_draws <= 60 else BASE_ORDER - 1
+
+        with pytest.raises(RuntimeError, match="bounded nonzero-scalar sampler exhausted"):
+            recover_with_scalar_candidates(
+                abort_oracle, abort_public,
+                raw_draw=abort_raw_draw,
+                trials_per_stage=1,
+                manual=manual,
+            )
+        assert (abort_oracle.queries, abort_draws) == (60, 60 + 256)
+        vector.extend(map(str, (abort_oracle.queries, abort_draws)))
     return vector
 
 

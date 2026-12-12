@@ -342,8 +342,8 @@ internal static class Solution8_66
     internal static string FullWidthControlledVector()
     {
         // Every wrong branch faults at its next doubling; the secret's true
-        // prefix never does. One accepted raw word therefore advances each
-        // of the 123 stages, exercising the literal 125-bit loop end to end.
+        // prefix never does. The mixed-bit case rejects one raw word before
+        // each acceptance, exercising all 123 stage source boundaries.
         List<string> vector = [];
         BigInteger mixed = BigInteger.Zero;
         for (int position = 0; position < 121; position += 2)
@@ -367,18 +367,49 @@ internal static class Solution8_66
                 BigInteger secret = (BigInteger.One << 124) | (interior << 1) | finalBit;
                 EcPoint publicPoint = Curves.Weierstrass.Scale(Curves.BasePoint, secret)!.Value;
                 int rawDraws = 0;
+                bool rejectFirst = interior != BigInteger.Zero;
                 FaultAttackResult result = RecoverWithScalarCandidates(
                     new FaultOracle(secret, FullWidthBits, fixedFraming: true,
                         fault: controlledFault), publicPoint,
-                    rawDraw: () => { rawDraws++; return BigInteger.Zero; },
+                    rawDraw: () =>
+                    {
+                        rawDraws++;
+                        return rejectFirst && (rawDraws & 1) == 1
+                            ? Curves.BaseOrder - 1 : BigInteger.Zero;
+                    },
                     trialsPerStage: 1);
+                int expectedRawDraws = rejectFirst ? 246 : 123;
                 if (result.Recovered != secret || result.OracleQueries != 123 ||
-                    result.CandidatePoints != 123 || rawDraws != 123 ||
+                    result.CandidatePoints != 123 || rawDraws != expectedRawDraws ||
                     result.UsedOfflineFallback)
                     throw new InvalidOperationException("Controlled full-width route failed.");
                 vector.AddRange([result.Recovered.ToString(),
                     result.OracleQueries.ToString(),
                     result.CandidatePoints.ToString(), rawDraws.ToString()]);
+            }
+            BigInteger abortSecret = (BigInteger.One << 124) | (interior << 1);
+            EcPoint abortPublic = Curves.Weierstrass.Scale(Curves.BasePoint, abortSecret)!.Value;
+            FaultOracle abortOracle = new(abortSecret, FullWidthBits,
+                fixedFraming: true, fault: controlledFault);
+            int abortDraws = 0;
+            try
+            {
+                RecoverWithScalarCandidates(abortOracle, abortPublic,
+                    rawDraw: () =>
+                    {
+                        abortDraws++;
+                        return abortDraws <= 60
+                            ? BigInteger.Zero : Curves.BaseOrder - 1;
+                    },
+                    trialsPerStage: 1);
+                throw new InvalidOperationException("Controlled sampler abort was not reached.");
+            }
+            catch (InvalidOperationException error) when
+                (error.Message == "Bounded nonzero-scalar sampler exhausted.")
+            {
+                if (abortOracle.Queries != 60 || abortDraws != 60 + RawDrawsPerTrial)
+                    throw new InvalidOperationException("Controlled sampler abort counted incorrectly.");
+                vector.AddRange([abortOracle.Queries.ToString(), abortDraws.ToString()]);
             }
         }
         return string.Join("\n", vector);
