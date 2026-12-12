@@ -293,7 +293,7 @@
     }
   ],
   "exactRemainingWorkUnitCount": 11,
-  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates; they are not 11 additional gates or equally sized rounds. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 102 checked component receipts below are inputs, not passed work units.",
+  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates; they are not 11 additional gates or equally sized rounds. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 103 checked component receipts below are inputs, not passed work units.",
   "conditionalResult56": {
     "status": "accepted-under-H_RC4",
     "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law",
@@ -728,6 +728,14 @@
       ],
       "receipt": "docs/benchmarks/curve-entry-paired-complexity-family-proofs.json",
       "claim": "Five audited Lean names apply the original paired source contract's finite bad-report count <=2^-128 and canonical default O(n^58) full work/retention to the same input family, deriving the default matching sign. Prime, admitted-curve, bounded-setting, canonical-width and finite independent-draw premises remain explicit; F23 paper/domain/edge/physical-source/native/build joins remain open."
+    },
+    {
+      "id": "F23-single-native-matching-counter-capacity",
+      "challenges": [
+        59
+      ],
+      "receipt": "docs/benchmarks/curve-native-matching-counter59-proofs.json",
+      "claim": "Three exact-name Lean checks at -M 2048 bound one C# two-list matching call plus its following point-filter charges below Int64.MaxValue on the supported field-width and budget domain. The host accumulates matching_work over repeated Resolve calls; whole-run counter capacity and equality to complete Lean work/retention remain open."
     },
     {
       "id": "F21-A-indexed-output-prefix-causality",

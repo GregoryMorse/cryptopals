@@ -1,0 +1,10 @@
+import CurveNativeMatchingCounter59
+
+#check Cryptopals.CurveNativeMatchingCounter59.filter_sum_le_length_mul
+#print axioms Cryptopals.CurveNativeMatchingCounter59.filter_sum_le_length_mul
+
+#check Cryptopals.CurveNativeMatchingCounter59.point_attempts_fit_int32
+#print axioms Cryptopals.CurveNativeMatchingCounter59.point_attempts_fit_int32
+
+#check Cryptopals.CurveNativeMatchingCounter59.matching_work_fits_int64
+#print axioms Cryptopals.CurveNativeMatchingCounter59.matching_work_fits_int64

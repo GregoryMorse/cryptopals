@@ -24,6 +24,14 @@ fresh [paired host checks](benchmarks/schoof-host-routes.json) and
 reported route metadata on selected curves; they do not prove an equality for
 every admitted host execution.
 
+The [native counter capacity proof](benchmarks/curve-native-matching-counter59-proofs.json)
+checks that **one** C# `TwoListMatches` call plus its following point-filter loop
+fits `long` under the admitted `bits <= 33550335` and `budget <= Int32.MaxValue`
+limits. Its candidate-count charges are each `int`-sized and there are at most
+`bits` attempted points. `Count` can call `Resolve` repeatedly and adds each
+call's work to the same diagnostic field. A whole-run overflow bound for that
+accumulation is still open; the one-call theorem does not establish it.
+
 The prime-field mathematical theorem applies after a genuine prime premise.
 For `field >= 2^64`, its finite failure law assumes uniform independent raw
 bytes. The host default constants are 80 rounds and 256 draws, which satisfy

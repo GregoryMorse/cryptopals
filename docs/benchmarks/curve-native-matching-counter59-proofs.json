@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "One C# SEA TwoListMatches invocation plus its immediately following candidate-filter point loop on the supported field-width domain",
+  "theoremNames": [
+    "Cryptopals.CurveNativeMatchingCounter59.filter_sum_le_length_mul",
+    "Cryptopals.CurveNativeMatchingCounter59.point_attempts_fit_int32",
+    "Cryptopals.CurveNativeMatchingCounter59.matching_work_fits_int64"
+  ],
+  "observedAxioms": ["propext", "Quot.sound"],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/CurveNativeMatchingCounter59.lean": "8f37530ef346e4f548d743010507712d6e96c36a34cdb3e39b85ff0f806b74f7",
+    "lean/AuditCurveNativeMatchingCounter59.lean": "994ce143112dc8c250c399a8a38aee96c5071dcd8c0cce6dddb56e76748cdad7",
+    "lean/CurveCounterEntryDomains.lean": "0fe71567436a34a49c7760301026df4c4a97425184ec01d2ab10ab735050eaa8",
+    "CSharp/Set8/SeaPointCount.cs": "8c9adb52729a729aa7550768ad6b88c55ae04de6f366a9710a154c1e318e1062"
+  },
+  "premises": [
+    "field bit width <= 33550335 and nonnegative matching budget <= Int32.MaxValue",
+    "one two-list search spends at most its matching budget",
+    "the following candidate-filter loop visits at most field bit width points and each candidate count fits Int32"
+  ],
+  "proved": [
+    "Each admitted point-attempt count fits Int32",
+    "For one matching invocation, its two-list work plus the candidate-count charges in the immediately following filter loop fits Int64"
+  ],
+  "notProvedByThisReceipt": [
+    "Capacity of the host's accumulated matching_work field across repeated Resolve invocations",
+    "Literal C# execution or checked-overflow behavior",
+    "Equality of diagnostic matching_work to the full Lean work and retained-state charge",
+    "Physical random-source behavior or a fresh combined all-66 build"
+  ],
+  "completeF23": false,
+  "completeGoal": false
+}

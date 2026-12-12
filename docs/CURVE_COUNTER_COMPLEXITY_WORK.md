@@ -82,4 +82,10 @@ diagnostic native counters with the full Lean charge. F23 still needs the
 deduplicated final-build forecast and frozen-source reconciliation before its
 gate can pass.
 
+A [2 GiB Lean native-counter check](benchmarks/curve-native-matching-counter59-proofs.json)
+now bounds one C# matching invocation and its following candidate-filter loop
+below signed 64-bit capacity on the supported width/budget domain. It does not
+bound the accumulated `matching_work` field across repeated `Resolve` calls,
+and it does not identify that diagnostic counter with complete charged work.
+
 The [joint complexity receipt](benchmarks/curve-counter-complexity-source-checkpoint.json) pins both source receipts, the exact finite and asymptotic endpoints, and the completed paper map. F23-T2 tracks the full A6e.2 reconciliation. F23-T3 tracks the deduplicated final-build forecast.
