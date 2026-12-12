@@ -10,7 +10,7 @@ The currently identified queue is **11 work units in 9 gates**. Four units in F0
 
 **Challenge 56 / RC4 is also conditional.** Its complete operational `<= 2^-128` result, including calibration rejection, uses explicit unproved `H_RC4` uniform-key population moments and fresh-key sampling. The empirical study does not prove that population law. An unconditional population theorem is optional stronger research under the adopted premise-aware standard; no impossibility or P-versus-NP comparison has been established.
 
-**Evidence cutoff:** `332235f98070c0da81b7811ee65f0c4e3ccee99e` includes the committed F07 fast-selector component. The 105 component receipts are inputs to the scoped results and remaining audits, not 105 completed gates. Other uncommitted drafts and cached `.olean` files are excluded. The separate scoped Challenge 66 acceptance receipt is committed and will be frozen by F24/F25.
+**Evidence cutoff:** `8bfb19863e2aa8215b7a79a79362291929207ec1` includes the committed F07 fast-selector and hybrid branch proof component. The 105 component receipts are inputs to the scoped results and remaining audits, not 105 completed gates. Other uncommitted drafts and cached `.olean` files are excluded. The separate scoped Challenge 66 acceptance receipt is committed and will be frozen by F24/F25.
 
 The [machine ledger](LIVE_CLOSURE_LEDGER.json) is the authoritative count mirror. `python scripts/check_live_closure_ledger.py` checks accounting and document pointers; it does not establish theorem truth or source laws. The details below this snapshot are dated proof checkpoints and can mention older counts.
 
