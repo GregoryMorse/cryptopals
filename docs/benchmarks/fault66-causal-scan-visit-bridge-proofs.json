@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Online Challenge 66 point-controller visit sequence equals the source-dependent native scanner visit list",
+  "theoremNames": [
+    "Cryptopals.Fault66CausalScanBridge.fold_consumed_stage",
+    "Cryptopals.Fault66CausalScanBridge.visits_consumed_stage",
+    "Cryptopals.Fault66CausalScanBridge.visits_append_of_full",
+    "Cryptopals.Fault66CausalScanBridge.native_point_stream_visits",
+    "Cryptopals.Fault66CausalScanBridge.initial_native_point_stream_visits",
+    "Cryptopals.Fault66CausalActualVisitBridge.actual_causal_point_visits_eq_native"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66CausalScanBridge.lean": "aca0f3cfb0a3c50ad5ffa5079942027bbbe7faeb7dc1f1af174e3dae88000f13",
+    "lean/Fault66CausalActualVisitBridge.lean": "cbc63f14aac9df18398dfebcdd61cf159088733a876c0ccd6d467f6b03801278",
+    "lean/AuditFault66CausalScanBridge.lean": "c744fddc127d0b7f31e6aadfabbe251b7fa7b99634c7d4d0ec8aadace057bd8a",
+    "lean/lakefile.toml": "59f738216c19ace5ddec8a4778f1ad06343f9fb2465ba913e296df71a8d7c523"
+  },
+  "proved": [
+    "For any bounded stage tape, folding exactly the short-circuit scanner consumed prefix updates the online controller to the next stage on success or the consumed trial count on failure.",
+    "The online controller visits precisely the chronological stage/trial positions of each consumed stage prefix; full visited prefixes compose across successful stages.",
+    "For the actual source-dependent 123-stage Challenge 66 point scanner, causal controller visits equal actualNativeVisits."
+  ],
+  "notProvedByThisReceipt": [
+    "Equality of raw-table sampled-point transcript and the point stream used by the scanner.",
+    "Sequential raw-word source, rejection/abort and literal Python/C# terminal and counter correspondence.",
+    "Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

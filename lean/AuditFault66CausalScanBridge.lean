@@ -1,0 +1,23 @@
+import Fault66CausalScanBridge
+import Fault66CausalActualVisitBridge
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66CausalScanBridge.fold_consumed_stage
+#print axioms Cryptopals.Fault66CausalScanBridge.fold_consumed_stage
+
+#check Cryptopals.Fault66CausalScanBridge.visits_consumed_stage
+#print axioms Cryptopals.Fault66CausalScanBridge.visits_consumed_stage
+
+#check Cryptopals.Fault66CausalScanBridge.visits_append_of_full
+#print axioms Cryptopals.Fault66CausalScanBridge.visits_append_of_full
+
+#check Cryptopals.Fault66CausalScanBridge.native_point_stream_visits
+#print axioms Cryptopals.Fault66CausalScanBridge.native_point_stream_visits
+
+#check Cryptopals.Fault66CausalScanBridge.initial_native_point_stream_visits
+#print axioms Cryptopals.Fault66CausalScanBridge.initial_native_point_stream_visits
+
+#check Cryptopals.Fault66CausalActualVisitBridge.actual_causal_point_visits_eq_native
+#print axioms Cryptopals.Fault66CausalActualVisitBridge.actual_causal_point_visits_eq_native
