@@ -232,7 +232,7 @@
       ],
       "status": "open",
       "dependsOn": [],
-      "exit": "Paired original-entry cost and same-source finite failure/work theorems now pass under explicit premises. Complete supported A6e.2 paper/domain attribution, edge inputs, physical source/native counter correspondence and deduplicated build forecast."
+      "exit": "Paired original-entry cost and same-source finite failure/work theorems pass under explicit premises. The primary-paper exponent and fast-case attribution is now recorded without transferring a sharper exponent to the host. Complete the supported A6e.2 domain/edge, physical-source/native-counter and deduplicated build-forecast joins."
     },
     {
       "id": "F24",
@@ -353,7 +353,7 @@
       "step": 4,
       "gate": "F23",
       "dependsOn": [],
-      "nextEvidence": "Join checked paired Schoof/SEA cost and same-source finite failure/work theorems to supported A6e.2 scope, edge inputs, source/counters and build forecast",
+      "nextEvidence": "Finish supported A6e.2 domain and edge joins against the checked paired work/failure theorems; audit physical source, native counters and build forecast. Primary-paper fast-case attribution is recorded separately.",
       "status": "open"
     },
     {
@@ -1258,7 +1258,7 @@
       "challenges": [
         59
       ],
-      "exit": "Use the checked paired original-entry cost and same-source finite failure/work bounds to close supported A6e.2 domain and paper scope without strengthening literature exponents; reconcile edge inputs, physical source/native counter mapping and deduplicated build forecast"
+      "exit": "Complete supported A6e.2 domain and edge joins using the checked paired original-entry cost and same-source finite failure/work bounds; reconcile physical-source/native-counter mapping and deduplicated build forecast. The primary-paper exponent and fast-case scope distinction is recorded."
     },
     {
       "id": "F24",

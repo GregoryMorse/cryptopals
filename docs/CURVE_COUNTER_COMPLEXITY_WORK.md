@@ -37,4 +37,26 @@ The original work theorems require a prime modulus, the stated sampler table-wor
 
 These are upper bounds in the checked arithmetic and retention model. The primary-paper comparisons retain their own arithmetic, auxiliary-prime, kernel-availability, and precomputation premises. The pending tighter implementation bounds and the full A6e.2 acceptance have separate entries. [Schoof family theorems](../lean/SchoofComplexityFamilies.lean) · [SEA family theorems](../lean/SEAComplexityFamilies.lean) · [Paper scope map](PAPER_SCOPE_ALL_43.md)
 
+## Primary-paper boundary for A6e.2
+
+The paper exponents and the checked implementation exponents describe different
+algorithms and accounting models. This attribution has been checked against the
+primary texts; it does not transfer a paper's tight exponent to our source.
+
+| Source claim | Scope in the primary text | Claim justified for this repository |
+| --- | --- | --- |
+| [Schoof 1985, introduction and Section 3](https://cr.yp.to/bib/1985/schoof.pdf) | Deterministic `O((log q)^9)` elementary operations for a nonsingular Weierstrass curve over a finite field of characteristic other than 2 or 3. The analysis assumes a supplied representation of the finite field and separately accounts for auxiliary primes and polynomial work. | The original Schoof source-price theorem proves the more conservative `O(n^14)` on its displayed prime-field, canonical-coefficient and bounded-setting family. It does not claim the 1985 exponent for the host. |
+| [Schoof 1995, Section 5, printed pp. 233-235](https://www.numdam.org/item/JTNB_1995__7_1_219_0.pdf) | A later division-polynomial analysis gives deterministic `O((log p)^8)` for the abstract prime-field algorithm. Its auxiliary-prime argument and quadratic multiplication cost are part of that analysis. | The checked `O(n^14)` is an upper bound for the actual charged original-input route; it is neither the sharper paper bound nor evidence of an error in the paper. |
+| [Schoof 1995, Sections 6-8, printed pp. 241-244](https://www.numdam.org/item/JTNB_1995__7_1_219_0.pdf) | Atkin's modular-polynomial step is polynomial but its final baby-step-giant-step search is explicitly not polynomial. The displayed `O((log p)^5)` Elkies calculation is local to a suitable split auxiliary prime with the required isogeny kernel. Sections 7-8 assume an ordinary curve with `j` different from 0 and 1728. | Neither an unconditional fast-SEA `O(n^5)` bound nor a universal useful-prime supply follows. The checked complete SEA route charges construction, failed fast attempts, candidate matching and its exact Schoof fallback; its canonical default bound is `O(n^58)` under the stated settings. |
+
+The [small-field and auxiliary-boundary theorem](../lean/CurveCounterBoundaryCases.lean)
+shows that rejected fast-kernel attempts use the paid exact observation route.
+This is a route fact, separate from the primary paper's fast-case analysis.
+The [paired original-entry proof](benchmarks/curve-counter-paired-original-complexity-proofs.json)
+and [same-source failure proof](benchmarks/curve-entry-paired-complexity-family-proofs.json)
+give the repository's supported joint `O(n^58)` and finite `2^-128`
+conditional-source statements on matching admitted curves. F23 still requires
+the native edge-domain/counter and physical-source review, plus a deduplicated
+build forecast. No faster SEA expectation is promoted to a worst-case theorem.
+
 The [joint complexity receipt](benchmarks/curve-counter-complexity-source-checkpoint.json) pins both source receipts, the exact finite and asymptotic endpoints, and the completed paper map. F23-T2 tracks the full A6e.2 reconciliation. F23-T3 tracks the deduplicated final-build forecast.
