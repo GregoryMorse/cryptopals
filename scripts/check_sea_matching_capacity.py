@@ -9,7 +9,6 @@ from unittest.mock import patch
 
 from _common import ROOT, build_csharp_harness, entrypoint
 
-
 HARNESS = r"""
 using System.Text.Json;
 using Cryptopals.Set8;
@@ -27,7 +26,8 @@ foreach (bool tables in new[] {false, true})
         manualTables: tables);
     rows.Add(new { budget, integer, verify, ordering, tables, order = (int)report.Order,
         work = report.MatchingWork, attempts = report.PointAttempts,
-        refinements = report.SchoofRefinements, crossChecks = report.SchoofCrossChecks });
+        refinements = report.SchoofRefinements,
+        crossChecks = report.SchoofCrossChecks });
 }
 Console.WriteLine(JsonSerializer.Serialize(rows));
 """
@@ -51,14 +51,18 @@ def main():
     sys.path.insert(0, str(ROOT))
     from Python.Set8 import sea
 
-    receipt = json.loads((ROOT / "docs/benchmarks/sea-cumulative-matching59-proofs.json")
-                         .read_text(encoding="utf-8"))
+    receipt = json.loads(
+        (ROOT / "docs/benchmarks/sea-cumulative-matching59-proofs.json").read_text(
+            encoding="utf-8"
+        )
+    )
     for path, digest in receipt["hostSourceSha256LF"].items():
         source = (ROOT / path).read_text(encoding="utf-8")
         if hashlib.sha256(source.encode()).hexdigest() != digest:
             raise ValueError(f"{path} differs from the reviewed source")
-    order = 1 + sum((y * y - x**3 - x - 1) % 97 == 0
-                    for x in range(97) for y in range(97))
+    order = 1 + sum(
+        (y * y - x**3 - x - 1) % 97 == 0 for x in range(97) for y in range(97)
+    )
     dll, environment = build_csharp_harness("sea-matching-capacity", HARNESS)
     budgets = ["default" if b is None else str(b) for b in PASSES]
     output = subprocess.check_output(
@@ -75,7 +79,9 @@ def main():
         return matches, spent
 
     for row in rows:
-        key = tuple(row[k] for k in ("budget", "integer", "verify", "ordering", "tables"))
+        key = tuple(
+            row[k] for k in ("budget", "integer", "verify", "ordering", "tables")
+        )
         expected.remove(key)
         budget, integer, verify, ordering, tables = key
         charges = [] if verify else PASSES[budget]
@@ -88,9 +94,15 @@ def main():
             passes.clear()
             with patch.object(sea, "_two_list_matches", observe):
                 result = sea.count_points_sea(
-                    1, 1, 97, matching_budget=budget, integer_relation=integer,
-                    verify_observations=verify, manual_ordering=ordering,
-                    manual_tables=tables, manual_group=manual_group,
+                    1,
+                    1,
+                    97,
+                    matching_budget=budget,
+                    integer_relation=integer,
+                    verify_observations=verify,
+                    manual_ordering=ordering,
+                    manual_tables=tables,
+                    manual_group=manual_group,
                 )
             assert passes == charges, (key, passes)
             assert result.order == order and result.matching_work == row["work"]
@@ -99,8 +111,12 @@ def main():
             assert result.schoof_cross_checks == row["crossChecks"]
     assert not expected
     canonical = json.dumps(rows, sort_keys=True, separators=(",", ":")).encode()
-    summary = {"order": order, "csharpCases": len(rows), "pythonCases": 2 * len(rows),
-               "transcriptSha256": hashlib.sha256(canonical).hexdigest()}
+    summary = {
+        "order": order,
+        "csharpCases": len(rows),
+        "pythonCases": 2 * len(rows),
+        "transcriptSha256": hashlib.sha256(canonical).hexdigest(),
+    }
     if summary != receipt["nativeResult"]:
         raise ValueError(f"Native transcript differs from the receipt, got {summary}")
     print(json.dumps(summary))

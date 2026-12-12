@@ -48,7 +48,7 @@
     "Python/Set5/arithmetic.py": "2ea69982456881e92ae74ec32b4fa9de3bbe003016985c397bdd0bdb765e8c2b",
     "Python/Set8/schoof.py": "ad30d6d79c4fcc6a795b00b2b3ab02389e403672abbf4e019151fadd8374fbbb",
     "Python/Set8/sea.py": "dc40385f9870b740ee08df7b8866f4bcd1e856c9fd82a60e99901e5da30cde5d",
-    "scripts/check_curve_paired_tape.py": "14f9c1457e3f53e52e90836953de6c8f4be3acb299820f02770f98e837244290"
+    "scripts/check_curve_paired_tape.py": "979e796be15c614d5920e3a056647f505406a109a5111d0da600ae09f57ad834"
   },
   "passed": true,
   "nativeResult": {

@@ -10,7 +10,6 @@ import json
 import re
 from pathlib import Path
 
-
 ROOT = Path(__file__).resolve().parents[1]
 LEDGER = ROOT / "docs" / "LIVE_CLOSURE_LEDGER.json"
 
@@ -26,24 +25,36 @@ def check_live_summaries(name: str, content: str, data: dict) -> None:
     for line in content.splitlines()[:12]:
         if line.startswith("## Historical"):
             break
-        if not line.startswith(("> **Live verdict", "**Live ", "**Current index",
-                                "**Reconciled live index")):
+        if not line.startswith(
+            (
+                "> **Live verdict",
+                "**Live ",
+                "**Current index",
+                "**Reconciled live index",
+            )
+        ):
             continue
         require(line not in seen, f"Duplicate live summary in {name}")
         seen.add(line)
         plain = line.replace("**", "")
         for count, kind in re.findall(
             r"\b(\d+)[ -](?:(?:exact|remaining|acceptance) )*"
-            r"(gates?|work units?|units?|identified exit tests?)\b", plain
+            r"(gates?|work units?|units?|identified exit tests?)\b",
+            plain,
         ):
-            expected = (data["openGateCount"] if kind.startswith("gate")
-                        else data["exactRemainingWorkUnitCount"])
+            expected = (
+                data["openGateCount"]
+                if kind.startswith("gate")
+                else data["exactRemainingWorkUnitCount"]
+            )
             require(int(count) == expected, f"Stale {kind} count in {name}")
         for challenge in re.findall(
             r"\b(\d{1,2}) (?:is|remains|remains separately) open\b", plain
         ):
-            require(int(challenge) in data["openChallengeIds"],
-                    f"Stale open challenge {challenge} in {name}")
+            require(
+                int(challenge) in data["openChallengeIds"],
+                f"Stale open challenge {challenge} in {name}",
+            )
 
 
 def check_build_accounting(data: dict, front: str) -> None:
@@ -51,22 +62,39 @@ def check_build_accounting(data: dict, front: str) -> None:
     plan = json.loads((ROOT / data["trackedBuildPlanningReceipt"]).read_bytes())
     graph, scanner = plan["graph"], plan["scanner"]
     total = graph["modules"]
-    require(total == graph["registered"] == plan["allTracked"]["modules"]
-            and not graph["missingRegistrations"], "Tracked registration counts differ")
-    require(total == plan["defaultClosure"]["modules"] + plan["outsideDefaults"]["modules"],
-            "Default and additional module counts differ")
-    require(total == plan["defaultAndAllAuditClosures"]["modules"]
-            + len(graph["outsideDefaultsAndAllAuditImports"]), "Audit closure counts differ")
-    require(total == plan["allTracked"]["timed"] + plan["allTracked"]["untimed"],
-            "Build timing counts differ")
+    require(
+        total == graph["registered"] == plan["allTracked"]["modules"]
+        and not graph["missingRegistrations"],
+        "Tracked registration counts differ",
+    )
+    require(
+        total == plan["defaultClosure"]["modules"] + plan["outsideDefaults"]["modules"],
+        "Default and additional module counts differ",
+    )
+    require(
+        total
+        == plan["defaultAndAllAuditClosures"]["modules"]
+        + len(graph["outsideDefaultsAndAllAuditImports"]),
+        "Audit closure counts differ",
+    )
+    require(
+        total == plan["allTracked"]["timed"] + plan["allTracked"]["untimed"],
+        "Build timing counts differ",
+    )
     public = scanner["publicNamesAtProjectRoot"]
-    require(public == scanner["distinctStaticQueries"]
-            - scanner["staticQueriesOutsideScannedDeclarations"]
-            + scanner["requiringGeneratedQueries"], "Theorem inventory counts differ")
+    require(
+        public
+        == scanner["distinctStaticQueries"]
+        - scanner["staticQueriesOutsideScannedDeclarations"]
+        + scanner["requiringGeneratedQueries"],
+        "Theorem inventory counts differ",
+    )
     coverage = (ROOT / "docs/PROOF_COVERAGE.md").read_text(encoding="utf-8")
     for count in (total, public):
-        require(f"{count:,}" in front and f"{count:,}" in coverage,
-                f"Stale planning count in live summary or coverage document: {count}")
+        require(
+            f"{count:,}" in front and f"{count:,}" in coverage,
+            f"Stale planning count in live summary or coverage document: {count}",
+        )
 
 
 def main() -> None:
@@ -76,134 +104,228 @@ def main() -> None:
     deferred = data["deferredChallengeIds"]
     all_ids = accepted + opened + deferred
     require(len(all_ids) == len(set(all_ids)), "Challenge dispositions overlap")
-    require(set(all_ids) == set(range(1, 67)), "Challenge dispositions do not cover 1–66")
+    require(
+        set(all_ids) == set(range(1, 67)), "Challenge dispositions do not cover 1–66"
+    )
     require(len(accepted) == data["acceptedCount"], "Accepted count differs from IDs")
     require(len(opened) == data["openCount"], "Open count differs from IDs")
     require(not deferred, "The live ledger unexpectedly has deferred challenges")
-    require(set(map(int, data["challengeResultWork"])) == set(opened),
-            "Open challenge detail differs from open challenge IDs")
+    require(
+        set(map(int, data["challengeResultWork"])) == set(opened),
+        "Open challenge detail differs from open challenge IDs",
+    )
 
     gates = data["openAcceptanceGates"]
     gate_ids = [entry["id"] for entry in gates]
     require(len(gate_ids) == len(set(gate_ids)), "Duplicate open gate")
-    require(len(gate_ids) == data["openGateCount"], "Open gate count differs from entries")
-    require(data["openChallengeAcceptanceGateCount"] +
-            data["openCrossChallengeReleaseGateCount"] == len(gate_ids),
-            "Challenge and cross-challenge gate counts do not add up")
-    require(set(data["substantiveOpenGateIds"] +
-                data["registrationAndPublicationGateIds"]) == set(gate_ids),
-            "Substantive and publication gate lists do not cover the open gates")
+    require(
+        len(gate_ids) == data["openGateCount"], "Open gate count differs from entries"
+    )
+    require(
+        data["openChallengeAcceptanceGateCount"]
+        + data["openCrossChallengeReleaseGateCount"]
+        == len(gate_ids),
+        "Challenge and cross-challenge gate counts do not add up",
+    )
+    require(
+        set(data["substantiveOpenGateIds"] + data["registrationAndPublicationGateIds"])
+        == set(gate_ids),
+        "Substantive and publication gate lists do not cover the open gates",
+    )
     units = data["exactRemainingWorkUnits"]
     unit_ids = [entry["id"] for entry in units]
     require(len(unit_ids) == len(set(unit_ids)), "Duplicate work unit")
-    require(len(unit_ids) == data["exactRemainingWorkUnitCount"],
-            "Work-unit count differs from entries")
-    require({entry["gate"] for entry in units} == set(gate_ids),
-            "Work units do not cover exactly the open gates")
+    require(
+        len(unit_ids) == data["exactRemainingWorkUnitCount"],
+        "Work-unit count differs from entries",
+    )
+    require(
+        {entry["gate"] for entry in units} == set(gate_ids),
+        "Work units do not cover exactly the open gates",
+    )
     for entry in units:
         require(entry["status"] == "open", f"{entry['id']} is not open")
-        require(set(entry["dependsOn"]) <= set(unit_ids),
-                f"Unknown unit dependency in {entry['id']}")
+        require(
+            set(entry["dependsOn"]) <= set(unit_ids),
+            f"Unknown unit dependency in {entry['id']}",
+        )
 
     plan = data["gateExecutionPlan"]
-    require([entry["step"] for entry in plan] == list(range(1, len(plan) + 1)),
-            "Gate execution steps are not consecutive")
-    require({entry["gate"] for entry in plan} == set(gate_ids) and
-            len(plan) == len(gate_ids),
-            "Gate execution plan does not cover every open gate exactly once")
+    require(
+        [entry["step"] for entry in plan] == list(range(1, len(plan) + 1)),
+        "Gate execution steps are not consecutive",
+    )
+    require(
+        {entry["gate"] for entry in plan} == set(gate_ids)
+        and len(plan) == len(gate_ids),
+        "Gate execution plan does not cover every open gate exactly once",
+    )
     scheduled = set()
     for entry in plan:
-        require(entry["status"] == "open", f"Scheduled gate {entry['gate']} is not open")
-        require(set(entry["dependsOn"]) <= scheduled,
-                f"Gate {entry['gate']} is scheduled before a prerequisite")
+        require(
+            entry["status"] == "open", f"Scheduled gate {entry['gate']} is not open"
+        )
+        require(
+            set(entry["dependsOn"]) <= scheduled,
+            f"Gate {entry['gate']} is scheduled before a prerequisite",
+        )
         scheduled.add(entry["gate"])
 
     layers = data["remainingByLayer"]
-    layer_names = ("challengeResults", "substantiveCrossChallenge", "inventoryBuildHandoff")
+    layer_names = (
+        "challengeResults",
+        "substantiveCrossChallenge",
+        "inventoryBuildHandoff",
+    )
     layer_gates = [gate for name in layer_names for gate in layers[name]["gateIds"]]
-    require(len(layer_gates) == len(set(layer_gates)) and set(layer_gates) == set(gate_ids),
-            "Remaining layers do not partition the open gates")
+    require(
+        len(layer_gates) == len(set(layer_gates)) and set(layer_gates) == set(gate_ids),
+        "Remaining layers do not partition the open gates",
+    )
     for name in layer_names:
         count = sum(unit["gate"] in layers[name]["gateIds"] for unit in units)
-        require(count == layers[name]["workUnitCount"],
-                f"{name} work-unit count differs from detailed entries")
-    require(layers["challengeResults"]["challengeIds"] == opened,
-            "Challenge-result layer differs from open IDs")
-    require(len(layers["challengeResults"]["gateIds"]) ==
-            data["openChallengeAcceptanceGateCount"],
-            "Challenge-result gate count differs from layer")
-    require(len(gate_ids) - len(layers["challengeResults"]["gateIds"]) ==
-            data["openCrossChallengeReleaseGateCount"],
-            "Cross-challenge gate count differs from layer")
-    require(layers["optionalStrongerRC4"]["challengeId"] in accepted,
-            "RC4 optional upgrade is not an accepted conditional result")
-    require(layers["optionalStrongerRC4"]["gateCount"] == 0,
-            "Optional RC4 upgrade was accidentally made a release gate")
+        require(
+            count == layers[name]["workUnitCount"],
+            f"{name} work-unit count differs from detailed entries",
+        )
+    require(
+        layers["challengeResults"]["challengeIds"] == opened,
+        "Challenge-result layer differs from open IDs",
+    )
+    require(
+        len(layers["challengeResults"]["gateIds"])
+        == data["openChallengeAcceptanceGateCount"],
+        "Challenge-result gate count differs from layer",
+    )
+    require(
+        len(gate_ids) - len(layers["challengeResults"]["gateIds"])
+        == data["openCrossChallengeReleaseGateCount"],
+        "Cross-challenge gate count differs from layer",
+    )
+    require(
+        layers["optionalStrongerRC4"]["challengeId"] in accepted,
+        "RC4 optional upgrade is not an accepted conditional result",
+    )
+    require(
+        layers["optionalStrongerRC4"]["gateCount"] == 0,
+        "Optional RC4 upgrade was accidentally made a release gate",
+    )
     result66 = data["conditionalResult66"]
-    require(66 in accepted and result66["status"].startswith("accepted-under-"),
-            "Challenge 66 conditional disposition is inconsistent")
-    require((ROOT / result66["receipt"]).is_file(),
-            "Missing Challenge 66 scoped acceptance receipt")
-    require(data["finalReleaseStatus"].startswith("open"),
-            "Final release was marked closed without the release gates")
-    require(re.fullmatch(r"[0-9a-f]{40}", data["proofEvidenceCutoffCommit"]) is not None,
-            "Proof evidence cutoff is not a full commit ID")
-    require("Uncommitted" in data["proofEvidenceCutoffMeaning"],
-            "Machine ledger does not exclude uncommitted drafts")
+    require(
+        66 in accepted and result66["status"].startswith("accepted-under-"),
+        "Challenge 66 conditional disposition is inconsistent",
+    )
+    require(
+        (ROOT / result66["receipt"]).is_file(),
+        "Missing Challenge 66 scoped acceptance receipt",
+    )
+    require(
+        data["finalReleaseStatus"].startswith("open"),
+        "Final release was marked closed without the release gates",
+    )
+    require(
+        re.fullmatch(r"[0-9a-f]{40}", data["proofEvidenceCutoffCommit"]) is not None,
+        "Proof evidence cutoff is not a full commit ID",
+    )
+    require(
+        "Uncommitted" in data["proofEvidenceCutoffMeaning"],
+        "Machine ledger does not exclude uncommitted drafts",
+    )
 
     classes = data["ledgerDocumentClasses"]
-    for name in classes["liveAuthorities"] + classes["topicLedgersWithLivePointerAndHistoricalBody"] + classes["historicalSnapshots"]:
+    for name in (
+        classes["liveAuthorities"]
+        + classes["topicLedgersWithLivePointerAndHistoricalBody"]
+        + classes["historicalSnapshots"]
+    ):
         path = ROOT / name
         require(path.is_file(), f"Missing status document: {name}")
         if name != "docs/LIVE_CLOSURE_LEDGER.json":
             content = path.read_text(encoding="utf-8")
-            require("CURRENT_STATUS.md" in content or name == "docs/CURRENT_STATUS.md",
-                    f"Status document lacks canonical pointer: {name}")
+            require(
+                "CURRENT_STATUS.md" in content or name == "docs/CURRENT_STATUS.md",
+                f"Status document lacks canonical pointer: {name}",
+            )
             if name in classes["topicLedgersWithLivePointerAndHistoricalBody"]:
                 check_live_summaries(name, content, data)
                 opening = "\n".join(content.splitlines()[:8])
-                require("CURRENT_STATUS.md" in opening and
-                        "LIVE_CLOSURE_LEDGER.json" in opening,
-                        f"Topic ledger lacks both live pointers near top: {name}")
-                for token in (data["asOf"], data["proofEvidenceCutoffCommit"][:8],
-                              f"{data['acceptedCount']}/66", "47", "48", "66",
-                              str(data["exactRemainingWorkUnitCount"]), str(data["openGateCount"]), "H_RC4",
-                              "F22/F23/F27", "OPEN"):
-                    require(token in opening,
-                            f"Topic ledger opening lacks {token}: {name}")
-                require("**Live closure index" not in opening,
-                        f"Topic ledger retains a duplicate generic banner: {name}")
+                require(
+                    "CURRENT_STATUS.md" in opening
+                    and "LIVE_CLOSURE_LEDGER.json" in opening,
+                    f"Topic ledger lacks both live pointers near top: {name}",
+                )
+                for token in (
+                    data["asOf"],
+                    data["proofEvidenceCutoffCommit"][:8],
+                    f"{data['acceptedCount']}/66",
+                    "47",
+                    "48",
+                    "66",
+                    str(data["exactRemainingWorkUnitCount"]),
+                    str(data["openGateCount"]),
+                    "H_RC4",
+                    "F22/F23/F27",
+                    "OPEN",
+                ):
+                    require(
+                        token in opening, f"Topic ledger opening lacks {token}: {name}"
+                    )
+                require(
+                    "**Live closure index" not in opening,
+                    f"Topic ledger retains a duplicate generic banner: {name}",
+                )
 
     status = (ROOT / data["authority"]).read_text(encoding="utf-8")
-    require("## Snapshot: what remains" in status,
-            "Canonical status has no short live snapshot")
+    require(
+        "## Snapshot: what remains" in status,
+        "Canonical status has no short live snapshot",
+    )
     front = status.split("## Evidence and gate detail", 1)[0]
     check_build_accounting(data, front)
-    for token in (str(data["acceptedCount"]), "47", "48", "66",
-                  str(data["exactRemainingWorkUnitCount"]), str(data["openGateCount"]), "H_RC4",
-                  data["proofEvidenceCutoffCommit"],
-                  "unassessed"):
+    for token in (
+        str(data["acceptedCount"]),
+        "47",
+        "48",
+        "66",
+        str(data["exactRemainingWorkUnitCount"]),
+        str(data["openGateCount"]),
+        "H_RC4",
+        data["proofEvidenceCutoffCommit"],
+        "unassessed",
+    ):
         require(token in front, f"Canonical status front lacks {token}")
     for unit_id in unit_ids:
         require(f"**{unit_id}**" in front, f"Canonical status lacks unit {unit_id}")
 
     receipts = data["checkedComponentsWithoutChallengeAcceptance"]
-    require(len({entry["id"] for entry in receipts}) == len(receipts),
-            "Duplicate checked-component ID")
-    require(len({entry["receipt"] for entry in receipts}) == len(receipts),
-            "Duplicate checked-component receipt")
-    require(f"The {len(receipts)} checked component receipts" in
-            data["workUnitCountingRule"],
-            "Published component-receipt count differs from entries")
-    require(f"The {len(receipts)} component receipts" in front,
-            "Canonical status has a stale component-receipt count")
+    require(
+        len({entry["id"] for entry in receipts}) == len(receipts),
+        "Duplicate checked-component ID",
+    )
+    require(
+        len({entry["receipt"] for entry in receipts}) == len(receipts),
+        "Duplicate checked-component receipt",
+    )
+    require(
+        f"The {len(receipts)} checked component receipts"
+        in data["workUnitCountingRule"],
+        "Published component-receipt count differs from entries",
+    )
+    require(
+        f"The {len(receipts)} component receipts" in front,
+        "Canonical status has a stale component-receipt count",
+    )
     for entry in receipts:
-        require((ROOT / entry["receipt"]).is_file(),
-                f"Missing checked-component receipt: {entry['receipt']}")
+        require(
+            (ROOT / entry["receipt"]).is_file(),
+            f"Missing checked-component receipt: {entry['receipt']}",
+        )
 
-    print(f"Live ledger consistent: {len(accepted)} scoped accepted, "
-          f"{len(opened)} open, {len(gates)} gates, {len(units)} work units; "
-          f"{len(receipts)} component receipts present.")
+    print(
+        f"Live ledger consistent: {len(accepted)} scoped accepted, "
+        f"{len(opened)} open, {len(gates)} gates, {len(units)} work units; "
+        f"{len(receipts)} component receipts present."
+    )
 
 
 if __name__ == "__main__":

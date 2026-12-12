@@ -3,13 +3,12 @@
 import hashlib
 import itertools
 import json
-from pathlib import Path
 import subprocess
 import sys
 import tempfile
+from pathlib import Path
 
 from _common import ROOT, build_csharp_harness, entrypoint
-
 
 # Only the two predicates are called here. Even when the first reports
 # exhaustion, the harness runs the second at the next unread word.
@@ -22,7 +21,8 @@ using Cryptopals.Set5;
 var records = new List<object>();
 foreach (var entry in JsonSerializer.Deserialize<Case[]>(File.ReadAllText(args[0]))!)
 {
-    var data = File.ReadAllBytes(Path.Combine(Path.GetDirectoryName(args[0])!, entry.File));
+    var data = File.ReadAllBytes(
+        Path.Combine(Path.GetDirectoryName(args[0])!, entry.File));
     foreach (bool manual in new[] {false, true})
     {
         var stream = new Tape(data, entry.Width);
@@ -31,16 +31,20 @@ foreach (var entry in JsonSerializer.Deserialize<Case[]>(File.ReadAllText(args[0
             string result;
             try
             {
-                result = Arithmetic.IsProbablePrime(BigInteger.Parse(entry.P), entropy: stream,
+                result = Arithmetic.IsProbablePrime(
+                    BigInteger.Parse(entry.P), entropy: stream,
                     manual: route) ? "accept" : "reject";
             }
-            catch (InvalidOperationException ex) when (ex.Message.Contains("reliability budget"))
+            catch (InvalidOperationException ex)
+                when (ex.Message.Contains("reliability budget"))
             {
                 result = "exhausted";
             }
-            records.Add(new { name = entry.File, manual, result, offset = stream.Offset });
+            records.Add(new { name = entry.File, manual, result,
+                offset = stream.Offset });
         }
-        if (stream.Offset != data.Length) throw new InvalidOperationException("Unread words");
+        if (stream.Offset != data.Length)
+            throw new InvalidOperationException("Unread words");
     }
 }
 Console.WriteLine(JsonSerializer.Serialize(records));
@@ -53,13 +57,15 @@ sealed class Tape(byte[] data, int width) : IEntropy
 
     public byte[] Bytes(int count)
     {
-        if (count != width) throw new InvalidOperationException("Unexpected word width");
+        if (count != width)
+            throw new InvalidOperationException("Unexpected word width");
         var word = data.AsSpan(Offset, count).ToArray();
         Offset += count;
         return word;
     }
 
-    public int Below(int bound) => throw new InvalidOperationException("Unexpected sampler");
+    public int Below(int bound) =>
+        throw new InvalidOperationException("Unexpected sampler");
 }
 """
 
@@ -114,7 +120,7 @@ class Tape:
         if count != self.width or self.offset + count > len(self.data):
             raise ValueError("Unexpected byte request")
         self.offset += count
-        return bytes(self.data[self.offset - count:self.offset])
+        return bytes(self.data[self.offset - count : self.offset])
 
 
 def check():
@@ -140,23 +146,41 @@ def check():
                         if "reliability budget" not in str(error):
                             raise
                         result = "exhausted"
-                    expected.append(dict(name=name, manual=manual, result=answer, offset=offset))
-                    records.append(dict(name=name, manual=manual, result=result, offset=stream.offset))
+                    expected.append(
+                        dict(name=name, manual=manual, result=answer, offset=offset)
+                    )
+                    records.append(
+                        dict(
+                            name=name,
+                            manual=manual,
+                            result=result,
+                            offset=stream.offset,
+                        )
+                    )
         path = folder / "cases.json"
         path.write_text(json.dumps(manifest), encoding="utf-8")
-        csharp = json.loads(subprocess.check_output(["dotnet", str(dll), str(path)], env=env))
+        csharp = json.loads(
+            subprocess.check_output(["dotnet", str(dll), str(path)], env=env)
+        )
     for host, rows in (("Python", records), ("C#", csharp)):
         for wanted, got in itertools.zip_longest(expected, rows):
             if wanted != got:
                 raise ValueError(f"{host} mismatch {wanted!r} versus {got!r}")
     digest = hashlib.sha256(json.dumps(expected, sort_keys=True).encode()).hexdigest()
-    return {"tapes": len(manifest), "pairsPerHost": len(expected) // 2,
-            "decisionsPerHost": len(expected), "transcriptSha256": digest}
+    return {
+        "tapes": len(manifest),
+        "pairsPerHost": len(expected) // 2,
+        "decisionsPerHost": len(expected),
+        "transcriptSha256": digest,
+    }
 
 
 def main():
-    receipt = json.loads((ROOT / "docs/benchmarks/curve-paired-admission59-proofs.json")
-                         .read_text(encoding="utf-8"))
+    receipt = json.loads(
+        (ROOT / "docs/benchmarks/curve-paired-admission59-proofs.json").read_text(
+            encoding="utf-8"
+        )
+    )
     for path, digest in receipt["hostSourceSha256LF"].items():
         raw = (ROOT / path).read_bytes().replace(b"\r\n", b"\n")
         if hashlib.sha256(raw).hexdigest() != digest:

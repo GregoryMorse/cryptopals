@@ -70,8 +70,11 @@ def query_axioms(path, env):
         if result.returncode == 0:
             return result.stdout
         if cap == LEAN_MEMORY_MIB and "excessive memory consumption" in result.stderr:
-            print(f"{path.name} exhausted {cap} MiB, retrying at {EXCEPTION_MEMORY_MIB} MiB",
-                  flush=True)
+            print(
+                f"{path.name} exhausted {cap} MiB, retrying at "
+                f"{EXCEPTION_MEMORY_MIB} MiB",
+                flush=True,
+            )
             continue
         result.check_returncode()
     raise RuntimeError(f"No successful axiom report for {path.name}")
@@ -83,9 +86,7 @@ def audit(path, *, env):
         module_source = ROOT / "lean" / f"{module.replace('.', '/')}.lean"
         if module_source.is_file() and module_needs_build(module):
             build_module(module, env)
-    expected = re.findall(
-        r"^#print axioms (\S+)$", source, re.MULTILINE
-    )
+    expected = re.findall(r"^#print axioms (\S+)$", source, re.MULTILINE)
     lean_env = env.copy()
     lean_env["LEAN_PATH"] = lean_path()
     found = DEPENDENCIES.findall(query_axioms(path, lean_env))

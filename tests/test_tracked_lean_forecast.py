@@ -1,8 +1,8 @@
 """Regression tests for the all-source build estimate."""
 
+import sys
 from graphlib import CycleError
 from pathlib import Path
-import sys
 
 import pytest
 
@@ -26,16 +26,22 @@ def small_graph(tmp_path, monkeypatch, *, cycle=False):
     monkeypatch.setattr(forecast, "LEAN", tmp_path)
     config = {
         "defaultTargets": ["Join"],
-        "lean_lib": [{"name": name, "needs": ["Right"] if name == "Join" else []}
-                     for name in imports],
+        "lean_lib": [
+            {"name": name, "needs": ["Right"] if name == "Join" else []}
+            for name in imports
+        ],
     }
     return forecast.dependency_graph(
-        tmp_path / "lean", {name: name + ".lean" for name in imports}, config,
+        tmp_path / "lean",
+        {name: name + ".lean" for name in imports},
+        config,
         {"packagesDir": ".", "packages": []},
     )
 
 
-def test_shared_import_and_extra_lake_dependency_are_charged_once(tmp_path, monkeypatch):
+def test_shared_import_and_extra_lake_dependency_are_charged_once(
+    tmp_path, monkeypatch
+):
     graph, order, summary = small_graph(tmp_path, monkeypatch)
     assert order == ["Base", "Left", "Right", "Join"]
     assert summary["lakeNeedsEdgesBeyondImports"] == 1

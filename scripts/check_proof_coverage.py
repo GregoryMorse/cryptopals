@@ -104,9 +104,13 @@ def model_namespace(source: str, filename: str) -> str:
         return namespaces[0]
     if len(set(namespaces)) == 1:
         name = namespaces[0]
-        boundary = re.compile(rf"^(namespace|end)[ \t]+{re.escape(name)}[ \t]*$", re.MULTILINE)
+        boundary = re.compile(
+            rf"^(namespace|end)[ \t]+{re.escape(name)}[ \t]*$", re.MULTILINE
+        )
         events = [(item.start(), item[1]) for item in boundary.finditer(source)]
-        events.extend((item.start(), "declaration") for item in THEOREM.finditer(source))
+        events.extend(
+            (item.start(), "declaration") for item in THEOREM.finditer(source)
+        )
         inside = False
         opened = 0
         for _, event in sorted(events):
