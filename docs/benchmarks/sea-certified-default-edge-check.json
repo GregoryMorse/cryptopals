@@ -1,0 +1,21 @@
+{
+  "asOf": "2026-12-12",
+  "component": "F23 default SEA host edge and transcript rejection check",
+  "command": "python scripts/check_sea_certified_default.py",
+  "passed": true,
+  "sourceGitBlobSha256": {
+    "scripts/check_sea_certified_default.py": "005fc5f930d6d76e1087a6fc9142ad450667b99448e48fca4cab5a7a9a1dd849",
+    "Python/Set8/sea.py": "dc40385f9870b740ee08df7b8866f4bcd1e856c9fd82a60e99901e5da30cde5d",
+    "CSharp/Set8/SeaPointCount.cs": "8c9adb52729a729aa7550768ad6b88c55ae04de6f366a9710a154c1e318e1062",
+    "CSharp/Runner.cs": "33effbcb993c70378d8f595bfba39a2e8be88c80626f654528aa8b0d38d075a3"
+  },
+  "checks": [
+    "python -m ruff check scripts/check_sea_certified_default.py passed.",
+    "Both hosts reject fields 2 and 3, composite field 9, a singular curve over field 5, and a negative matching budget.",
+    "Both hosts return order 1068 for the default certified route over field 1009; each selected observation is cross-checked, with zero point attempts and zero matching work.",
+    "Both hosts reject certified transcripts with a changed trace, changed order, or emptied first candidate set.",
+    "Both hosts return the same order on the explicitly selected fast route, with zero Schoof cross-checks.",
+    "Python and C# CLIs agree on the complete report in default, fast, integer-relation, and fast integer-relation modes."
+  ],
+  "boundary": "This is reproducible native behavior on selected inputs. It does not prove literal source semantics, full supported-domain equivalence, the physical random-source law, or a Lean equality for every host counter. F23 remains open."
+}

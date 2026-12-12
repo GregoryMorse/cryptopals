@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import subprocess
 import sys
+from dataclasses import replace
 
 from _common import ROOT, build_csharp_harness, entrypoint
 
@@ -14,6 +15,20 @@ try { SeaPointCount.Count(1, 1, 9); }
 catch (ArgumentException) { rejectedComposite = true; }
 if (!rejectedComposite)
     throw new ArithmeticException("Composite characteristic was accepted.");
+foreach (int field in new[] { 2, 3 }) {
+    bool rejected = false;
+    try { SeaPointCount.Count(1, 1, field); }
+    catch (ArgumentException) { rejected = true; }
+    if (!rejected)
+        throw new ArithmeticException("Unsupported small characteristic was accepted.");
+}
+bool rejectedSingular = false, rejectedBudget = false;
+try { SeaPointCount.Count(0, 0, 5); }
+catch (ArgumentException) { rejectedSingular = true; }
+try { SeaPointCount.Count(2, 3, 1009, matchingBudget: -1); }
+catch (ArgumentException) { rejectedBudget = true; }
+if (!rejectedSingular || !rejectedBudget)
+    throw new ArithmeticException("Invalid curve or matching budget was accepted.");
 var result = SeaPointCount.Count(2, 3, 1009);
 if (result.Order != 1068 ||
     result.SchoofCrossChecks != result.Observations.Length ||
@@ -35,7 +50,23 @@ Console.WriteLine("C# certified default and explicit fast SEA passed.");
 
 def main() -> None:
     sys.path.insert(0, str(ROOT))
-    from Python.Set8.sea import count_points_sea
+    from Python.Set8.sea import count_points_sea, verify_certified_count
+
+    for field, a, b, budget in (
+        (2, 1, 1, None),
+        (3, 1, 1, None),
+        (9, 1, 1, None),
+        (5, 0, 0, None),
+        (1009, 2, 3, -1),
+    ):
+        try:
+            count_points_sea(a, b, field, matching_budget=budget)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError(
+                f"Invalid SEA input was accepted: {field, a, b, budget}"
+            )
 
     certified = count_points_sea(2, 3, 1009)
     fast = count_points_sea(2, 3, 1009, verify_observations=False)
@@ -43,6 +74,14 @@ def main() -> None:
     assert certified.schoof_cross_checks == len(certified.observations)
     assert certified.point_attempts == certified.matching_work == 0
     assert fast.schoof_cross_checks == 0
+    assert verify_certified_count(certified)
+    damaged = replace(certified.observations[0], candidates=())
+    for altered in (
+        replace(certified, trace=certified.trace + 1),
+        replace(certified, order=certified.order + 1),
+        replace(certified, observations=(damaged, *certified.observations[1:])),
+    ):
+        assert not verify_certified_count(altered)
     assembly, environment = build_csharp_harness("sea-certified-default", CSHARP)
     subprocess.run(["dotnet", str(assembly)], cwd=ROOT, env=environment, check=True)
     project = ROOT / "CSharp/Cryptopals.Education.csproj"

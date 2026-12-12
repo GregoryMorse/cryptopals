@@ -69,4 +69,13 @@ agree. Both receipts pin the source hashes they executed. These runtime
 checks support the displayed edge routes, but they do not prove source-level
 equivalence to Lean counters or a physical entropy law. F23 remains open.
 
+The [default-route edge receipt](benchmarks/sea-certified-default-edge-check.json)
+also checks that both hosts reject fields 2 and 3, composite characteristic,
+singular curves and negative matching budgets. On a certified field-1009 run,
+both hosts reject three tampered transcripts and agree across four CLI modes.
+The host's `matching_work` counts only matching operations; the Lean
+`SEAOriginalComplexity.work` is a broader charged work-and-retention model.
+F23 must map each reported host counter to its corresponding modeled event or
+charge before using native counts as evidence for a theorem bound.
+
 The [joint complexity receipt](benchmarks/curve-counter-complexity-source-checkpoint.json) pins both source receipts, the exact finite and asymptotic endpoints, and the completed paper map. F23-T2 tracks the full A6e.2 reconciliation. F23-T3 tracks the deduplicated final-build forecast.
