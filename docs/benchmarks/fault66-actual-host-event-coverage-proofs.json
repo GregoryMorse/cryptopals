@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 concrete ideal modeled-host wrong-or-missing event coverage and total bound",
+  "theoremNames": [
+    "Cryptopals.Fault66FirstMissingStage.first_missing_if_run_missing",
+    "Cryptopals.Fault66FirstMissingStage.wrong_or_missing_requires_first_empty_stage",
+    "Cryptopals.Fault66FirstMissingReached.empty_scan_counts_entire_tape",
+    "Cryptopals.Fault66FirstMissingReached.indexed_first_empty_reaches_full_trace",
+    "Cryptopals.Fault66FirstMissingActual.first_empty_reaches_actual_full_trace",
+    "Cryptopals.Fault66FirstMissingActual.bad_actual_scanner_has_reached_first_empty_stage",
+    "Cryptopals.Fault66FirstMissingObservedFrame.first_empty_trace_prefix_reached",
+    "Cryptopals.Fault66FirstMissingObservedFrame.observed_frame_eq_actual_at_first_empty_prefix",
+    "Cryptopals.Fault66ValidPathFrameTransfer.valid_path_transfer",
+    "Cryptopals.Fault66ActualEmptyValidPath.consumed_eq_full_of_equal_length",
+    "Cryptopals.Fault66ActualEmptyValidPath.actual_empty_scan_valid_path",
+    "Cryptopals.Fault66ActualHostEventCoverage.ideal_host_failure_covered",
+    "Cryptopals.Fault66ActualHostEventCoverage.ideal_host_wrong_or_missing_at_most_target"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66FirstMissingStage.lean": "fa1bfa01d0bf7da9c94ad8d09b8e2e000edf79ae88d0906de43507246449f9ba",
+    "lean/AuditFault66FirstMissingStage.lean": "b97de58dd183591c59607cb5ba61309dc1e9604b6a1fbefc244615dfa224f760",
+    "lean/Fault66FirstMissingReached.lean": "528692cabd3e202acba0bc8df2cb3e6c7fe22cccc46c462a9ea362ab89ce0f31",
+    "lean/AuditFault66FirstMissingReached.lean": "b9e4dd1d3678733f1aa5c4ffd776f343bcf362678dd96a4fb0a2738fe40d8898",
+    "lean/Fault66FirstMissingActual.lean": "974df6ddddabc5e1121aba9a915f37c5e93cbf3f1ea094a0d5dba8a9fcb05559",
+    "lean/AuditFault66FirstMissingActual.lean": "8959087364f898f3c5c83f97445466a24f4c843602118182930abb0c389543d6",
+    "lean/Fault66FirstMissingObservedFrame.lean": "d5a54a27ac799395c3b49e92f4fc3b90ba74939e0a2427afd1ad9c724637953f",
+    "lean/Fault66ValidPathFrameTransfer.lean": "0795dcad1a82b6e5bc4c90598f4c61107208afe66c19f57593ee5887ad30b99f",
+    "lean/Fault66ActualEmptyValidPath.lean": "18793544f1b5f0bcccf479d39205857f9d83f0b9d277c9b79d8db65e43d94e74",
+    "lean/Fault66ActualHostEventCoverage.lean": "cdc2512dd904cf0d46efdadbd55afe6f6ab0f59656b0e307c5ae97a9b87f1b21",
+    "lean/AuditFault66ActualHostEventCoverage.lean": "310bd2e99041b8a0372da4c5531357811d8568cfec028c70081a456d005fc896",
+    "lean/lakefile.toml": "4b692358fca58c1aae1706e472e55a67bc570314fc890a71629433fffdded881"
+  },
+  "proved": [
+    "A wrong or missing result from the modeled 123-stage scanner has a first empty stage whose earlier stages succeeded.",
+    "The first empty stage consumed its entire indexed tape and is actually reached under the run-specific global-prior frame.",
+    "Every proper prefix of that trace is reached and has the observed-state frame equal to the run-specific actual frame.",
+    "An empty scan yields a full valid continuation path, which transfers to the observed-state frame; its terminal source lies in the same observed reached-stage failure event used by the direct weighted law.",
+    "If sampler abort implies an exhausted represented raw-table request, every modeled wrong-or-missing result lies in the 123-stage failure union or sampler exhaustion.",
+    "Under the displayed ideal raw-table draw law, fullBits/template/curve-key conditions and one-sided sampler-abort premise, the concrete ideal modeled-host wrong-or-missing mass is at most 2^-128."
+  ],
+  "premises": [
+    "full bit list has length 124",
+    "template known and full bits match the fixed secret",
+    "base is nonzero and publicPoint equals secret times base",
+    "secret has the stated leading-bit encoding",
+    "each raw-table coordinate has uniform law under the finite ideal source",
+    "modeled sampler abort is covered by represented raw-table exhaustion"
+  ],
+  "notProvedByThisReceipt": [
+    "The raw-table marginal law is still a displayed premise rather than derived from the finite product source.",
+    "Physical OS randomness or deterministic SHA-256 ideal-function equivalence.",
+    "Literal Python and C# sequential source/point/observation/terminal/counter correspondence to this modeled host.",
+    "Challenge 66 acceptance or a fresh combined all-project build."
+  ],
+  "completeF21A3ForIdealModeledHost": true,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

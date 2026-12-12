@@ -1,0 +1,7 @@
+import Fault66FirstMissingReached
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66FirstMissingReached.empty_scan_counts_entire_tape
+#print axioms Cryptopals.Fault66FirstMissingReached.indexed_first_empty_reaches_full_trace

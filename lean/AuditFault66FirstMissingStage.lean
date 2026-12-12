@@ -1,0 +1,7 @@
+import Fault66FirstMissingStage
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66FirstMissingStage.first_missing_if_run_missing
+#print axioms Cryptopals.Fault66FirstMissingStage.wrong_or_missing_requires_first_empty_stage

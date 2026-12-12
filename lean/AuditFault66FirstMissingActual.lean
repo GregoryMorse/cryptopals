@@ -1,0 +1,7 @@
+import Fault66FirstMissingActual
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66FirstMissingActual.first_empty_reaches_actual_full_trace
+#print axioms Cryptopals.Fault66FirstMissingActual.bad_actual_scanner_has_reached_first_empty_stage
