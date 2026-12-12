@@ -32,7 +32,7 @@ The [machine ledger](LIVE_CLOSURE_LEDGER.json) is the authoritative count mirror
 | --- | --- |
 | **F07-B1** | Choose one computable practical public-input 47-48 controller; prove total query, bit-operation and retained-state caps including fallback and exhaustion. The [known two-candidate plateau](benchmarks/padding-early-plateau-discharge47-proofs.json) is bypassed by the early public check with zero further oracle calls; a practical cap from all admitted states with more than three candidates is still missing. The exhaustive fallback remains impractical. |
 | **F07-B2** | Prove that same route's complete wrong-or-no-result event `<= 2^-128` on its exact admitted input/source domain. |
-| **F07-C1** | Map both Python/C# manual routes' inputs, service replies, arithmetic, interval/factor/nonunit branches, termination and counters to the final Lean controller. |
+| **F07-C1** | Map both Python/C# manual routes' inputs, service replies, arithmetic, interval/factor/nonunit branches, termination and counters to the final Lean controller. The [source review](PADDING_47_48_SOURCE_MAP.md) pins current bytes and branch obligations; it is not the final correspondence proof. |
 | **F07-C2** | Pass paired checks and publish *separate* exact-name, allowed-axiom and source receipts for 47 and 48. |
 | **F22** | Audit primary Naito English/ICISC and P18 editions, Wang/Naito `P20-T1`-`P20-T4`, challenge-text/errata matches, and all 43 papers/256 clauses against actual theorem scope. Mark unsupported claims unverified. |
 | **F23** | Complete A6e.2: the [primary-paper scope comparison](CURVE_COUNTER_COMPLEXITY_WORK.md#primary-paper-boundary-for-a6e2) separates the papers' fast-case claims from the checked original-route `O(n^58)` and joint failure theorem. [Fresh paired edge checks](CURVE_COUNTER_COMPLEXITY_WORK.md#primary-paper-boundary-for-a6e2) pass; source-level edge/counter correspondence, host entropy and the deduplicated build forecast remain. |
@@ -135,9 +135,11 @@ These dated component receipts are evidence for the open F21-A units. They do no
 
 **F21-A1 finite prior-state index, 2026-12-11:** [Four exact-name Lean checks](benchmarks/fault66-actual-prior-state-index-proofs.json) prove finiteness of the bounded raw-prefix/masked-output state and show that equal indices give the exact raw/output agreement needed by the complete reached-history theorem. The actual reached event is a pullback of a predicate on that index. The index-conditioned fresh-output law, counted successful-child event, admitted-table/zero-mass/abort mixture and both literal hosts remain open; 66 and all gate counts are unchanged.
 
-## What the counts mean
+## Historical 2026-12-11 count snapshot (superseded)
 
-| Measure | Current value | Boundary |
+This table preserves the pre-acceptance Challenge 66 state for its proof chronology. It is not a current count or worklist; use the [snapshot above](#snapshot-what-remains) for the live 64/66, 11-unit, 9-gate status.
+
+| Measure | Value at that checkpoint | Boundary at that checkpoint |
 | --- | ---: | --- |
 | Challenge results accepted in Lean | **63/66** | Challenges **1–46 and 49–65**, on each theorem's stated domain and source law. “Accepted” is a scoped mathematical/algorithmic result, not a proof of every Python/C# execution or physical random source. |
 | Challenge results open | **3/66** | **47, 48, 66**. None is deferred. 47 and 48 share F07, but each still needs its own accepted result. |

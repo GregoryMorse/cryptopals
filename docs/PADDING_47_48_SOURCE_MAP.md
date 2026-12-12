@@ -1,0 +1,35 @@
+# Challenges 47–48: current source-to-Lean map
+
+This is a source review of the Python and C# manual routes. It identifies the
+exact correspondence obligations for F07-C1; it is **not** an interpreter
+semantics proof or acceptance of F07-B/C. The general practical completion
+bound for states representing more than three candidates remains open.
+
+| Source operation | Python / C# | Checked mathematical model | Remaining join |
+| --- | --- | --- | --- |
+| Public input, key width and initial query budget | [`recover_plaintext`](../Python/Set6/bleichenbacher.py), [`RecoverPlaintext`](../CSharp/Set6/Bleichenbacher.cs) reject zero or noncanonical ciphertext, a width below 11 bytes, and a nonpositive limit. Both default to 2,000,000 queries. | `PaddingSourceController.enter` takes an already admitted modulus and prefix width; `PaddingPublicEarlyController47.runPublic` takes a public ciphertext. | Prove the host width and validation branches imply the Lean domain, including the C# checked integer conversion. An exception at the query cap must correspond to modeled no-result, not a successful return. |
+| Honest callback and accounting | `Pkcs1PrefixOracle` decrypts a canonical ciphertext, tests only the leading `00 02`, and increments its own count. `Ask`/`ask` increments the controller count before each callback and refuses the next call at the cap. | `PaddingOracleRsa47.crt_oracle_equiv`, `PaddingOracleSourceTrace.SourceExecution`, `PaddingSourceController.entry_accounting`. | Join callback argument reduction, every refusal and both counters for **all** reached calls. The fixture traces verify this only for pinned runs. |
+| Initial conforming and blinding branches | Challenge 47 probes the supplied ciphertext once with factor 1. Challenge 48 scans factors from 2, skips nonunits without querying, and stops on a conforming blinded ciphertext. | `PaddingSourceController.enter`, `PaddingBlindingSource48` and `PaddingPublicEarlySelectedSource48`. | Connect the native factor-selection order, nonunit skips, query count, selected ciphertext and inverse to one joint source. The existing finite bad-factor bound uses a different explicit source law from the deterministic fixture stream. |
+| Linear and single-interval search | Both hosts scan consecutive multipliers for the initial and multiple-interval branches. The single-interval branch enumerates quotient windows and candidates with one shared query cap. | `PaddingSourceSingle.search`, `PaddingSourceController.choose`, `PaddingFastSourceChoice47`. | Prove branch-by-branch equality, including empty quotient windows and the partially queried terminal window, for the current host bytes. No independent-draw premise may be assigned to these deterministic scans. |
+| Exact interval update | Both hosts enumerate quotient values, intersect each candidate with `[2B,3B-1]`, sort and merge touching ranges. Manual variants use insertion sorting; reference variants use collection sorting. | `PaddingOracleHostRefine.rawRefine`, `PaddingOracleHostMerge.refine`, `PaddingOracleSourceTrace.nextState`. | Map signed division and empty ranges, the manual sort and reference sort, simultaneous interval maximum and per-round counter. The model's source trace retains histories; the host retains them only when optional tracing is enabled. |
+| Early public finish | After every refinement both hosts count represented integers and test at most three against the public ciphertext. They then invert the blinding factor and check re-encryption of the returned representative. | `PaddingPublicEarlyController47.runPublic`, `PaddingPublicIntervalReadout47`, `PaddingOracleEarlyFixture48`. | Join the public check's selected candidate, inverse, zero further oracle calls and failure branch. The Challenge 48 fixture certifies the 124,069-query prefix and public result; it is not a universal termination theorem. |
+| Output and challenge checks | Both challenge modules compare the manual and reference routes and verify the decoded message and counters. | `PaddingOracleRsa47.fixture_attack_completes`, `PaddingOracleEarlyFixture48.early_unblinds_to_plaintext`, and general soundness theorems. | Give 47 and 48 separate receipts for the final native mapping. Soundness of a returned value does not bound no-result probability or all resource use. |
+
+The Python and C# code agree on the relevant branch order and arithmetic in
+this review. Their executable paired fixture evidence is
+[`padding-public-early-host-alignment.json`](benchmarks/padding-public-early-host-alignment.json).
+The precise gap for F07-B1/B2 is a **practical, same-route** query, bit-work
+and retained-state cap plus a whole wrong-or-missing probability bound from
+every admitted state with more than three candidates. The existing finite
+exhaustive fallback has a mathematical failure bound but is not practical.
+
+## Reviewed source SHA-256 (worktree bytes)
+
+| File | SHA-256 |
+| --- | --- |
+| `Python/Set6/bleichenbacher.py` | `78b72863015eccad2f35d1710e6c5e5dd52e0272205206e292a6f3d0f8b90ae9` |
+| `Python/Set6/Solution6_47.py` | `cd5eb5fc35524a87e5236b520ee685edff94f5060a1289bc68bdee8e53ccd309` |
+| `Python/Set6/Solution6_48.py` | `40232a3271ee7194ddffb96462e4c0ecafc7366805a43e9c11e90cbc9ea39d0c` |
+| `CSharp/Set6/Bleichenbacher.cs` | `972f96094d825fe599b032ce62bbaf41b836ce4e89d511dda18af35bb6d187ea` |
+| `CSharp/Set6/Solution6_47.cs` | `6029da792cf6f55c1d19a3bf73a381525ce953a60472e9868241e6bfd05f3404` |
+| `CSharp/Set6/Solution6_48.cs` | `36211696ac29a770be8270439e7ad47fd0f301c073885dd4b3b3d2d3bfb25590` |
