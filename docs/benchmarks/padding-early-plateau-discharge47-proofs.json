@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "F07-B1: classify the known two-candidate long plateau against the early public-check controller",
+  "theoremNames": [
+    "Cryptopals.PaddingEarlyPlateauDischarge47.pair_state_has_two_candidates",
+    "Cryptopals.PaddingEarlyPlateauDischarge47.pair_state_has_no_singleton_readout",
+    "Cryptopals.PaddingEarlyPlateauDischarge47.pair_state_early_controller_uses_no_oracle_calls"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/PaddingEarlyPlateauDischarge47.lean": "63bb5f37853b3b622ab9f29ddec7ed2bb014f9a1758d349069e3788ed0987bcb",
+    "lean/AuditPaddingEarlyPlateauDischarge47.lean": "2eb6a99384de5cda4ccc89a9967902f002854188b09fdec644a6ae9a369ee1df",
+    "lean/lakefile.toml": "8a7d2f98a5bcf9d06103d6391a7b6861b902ea53423dc62b116a81e2acf733d0"
+  },
+  "proved": "The two-candidate pair state used by the published linear-selector plateau family has interval population exactly two and no singleton readout, but the already checked early public controller performs zero further oracle calls from that state at any fuel. Thus the 128-million-call plateau does not lower-bound this early-check route.",
+  "remaining": "This does not prove a practical global cap from every admitted initial public input. F07-B1 still needs a bound for reached states with more than three candidates, or a different practical controller; F07-B2/C1/C2 remain open.",
+  "challenge47Accepted": false,
+  "challenge48Accepted": false
+}

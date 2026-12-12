@@ -5,6 +5,8 @@
 
 The [11 exact open units](CURRENT_STATUS.md#work-units-inside-the-open-gates) are the current queue: four units for results 47 and 48; F22/F23/F27 for substantive paper, curve-order and host evidence; F24-F26/F28 for frozen inventory, premise audit, combined build and final reconciliation. The scoped conditional 66 result is accepted; fixed SHA-256, OS entropy and literal runtime semantics remain outside its Lean theorem. Earlier component receipts below are dated evidence.
 
+**F07-B1 refinement:** [Three audited theorems](benchmarks/padding-early-plateau-discharge47-proofs.json) prove the known two-candidate 128-million-call plateau is bypassed with zero further oracle calls by the already checked early public controller. This removes that fixture as a lower bound for the adopted early route. A practical work cap from all admitted states with more than three candidates, or a new selector, is still required; F07-B1/B2/C1/C2 remain open.
+
 ## Dated component evidence
 
 **F21-A1 exact-fiber receipt (2026-12-11):** [Four exact-name Lean proofs](benchmarks/fault66-actual-prior-index-fiber-iff-proofs.json) show that equality of actual prior indices is equivalent to agreement on the reached raw prefix and the previously queried shared outputs. A nonempty reached cell is exactly that fixed fiber for any witness of its index. The conditional law of fresh outputs and the counted-child event are still open; this receipt does not accept Challenge 66.

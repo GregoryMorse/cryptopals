@@ -11,7 +11,7 @@
 
 ## Current ledger reconciliation
 
-**Current index:** [Live status](CURRENT_STATUS.md#snapshot-what-remains) ? [machine ledger](LIVE_CLOSURE_LEDGER.json). **64 scoped results accepted; 47 and 48 open; 66 accepted conditionally under its ideal source model.** The full release remains open with 11 identified work units in 9 gates; F22/F23/F27 are substantive. Dated detail below preserves its original conclusions.
+**Current index:** [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json). **64 scoped results accepted; 47 and 48 open; 66 accepted conditionally under its ideal source model.** The full release remains open with 11 identified work units in 9 gates; F22/F23/F27 are substantive. Dated detail below preserves its original conclusions.
 
 - **Challenge 55.** The Wang and Naito ledger records 14 edition-specific dispositions, including four unresolved observations about layout or transcription. The deterministic completion theorem gives an empty whole failure event for every finite starting-block prefix. The historical paper probabilities keep their stated model premises. [MD4 errata](MD4_ERRATA.md)
 - **Challenge 56.** `H_RC4` remains an explicit premise, together with the stated sampling law. Under those premises the whole-cookie bound is `3 * 2^-130`, including calibration rejection, wrong output and no release. The retained empirical evidence supports the population premise. [Probability ledger](benchmarks/mathematical-probability-ledger.json)

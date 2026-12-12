@@ -1,4 +1,4 @@
-# Cryptopals 1?66: live closure ledger
+# Cryptopals 1-66: live closure ledger
 
 ## Snapshot: what remains
 
@@ -8,7 +8,7 @@ The currently identified queue is **11 work units in 9 gates**. Four units in F0
 
 **Challenge 66 is accepted only as a scoped, conditional result.** The [canonical full-width proof](benchmarks/fault66-canonical-full-width-result-proofs.json) derives the 125-bit scalar from its 124 post-leading bits and proves the *whole* wrong-or-missing probability is at most `2^-128` for the sequential 123-stage modeled route. The [clean-run join](benchmarks/fault66-raw-native-whole-join-proofs.json) matches the source-shaped native loop's scalar and both counters; the [abort join](benchmarks/fault66-raw-native-abort-proofs.json) charges a reached sampler exhaustion. The [source review](FAULT66_HOST_MAPPING.md) and [paired host checks](benchmarks/fault66-full-width-native-paths.json) support the Python/C# algorithmic mapping. The theorem assumes uniform independent 125-bit raw words and a finite ideal fault-output function. It does **not** prove that physical OS entropy or fixed deterministic SHA-256 satisfies those laws, or formalize Python/C# interpreter semantics. F27 must recheck the native route on frozen bytes. The [scoped acceptance receipt](benchmarks/challenge66-scoped-result.json) records this exact boundary.
 
-**Challenge 56 / RC4 is also conditional.** Its complete operational `? 2^-128` result, including calibration rejection, uses explicit unproved `H_RC4` uniform-key population moments and fresh-key sampling. The empirical study does not prove that population law. An unconditional population theorem is optional stronger research under the adopted premise-aware standard; no impossibility or P-versus-NP comparison has been established.
+**Challenge 56 / RC4 is also conditional.** Its complete operational `<= 2^-128` result, including calibration rejection, uses explicit unproved `H_RC4` uniform-key population moments and fresh-key sampling. The empirical study does not prove that population law. An unconditional population theorem is optional stronger research under the adopted premise-aware standard; no impossibility or P-versus-NP comparison has been established.
 
 **Evidence cutoff:** `dc9e1c44eed3955f47aa08b9d72cd219bb7cb34a` is the latest committed component proof. The 99 component receipts are inputs to the scoped results and remaining audits, not 99 completed gates. Uncommitted drafts and cached `.olean` files are excluded. The separate scoped Challenge 66 acceptance receipt postdates this proof cutoff and will be frozen by F24/F25.
 
@@ -18,23 +18,23 @@ The [machine ledger](LIVE_CLOSURE_LEDGER.json) is the authoritative count mirror
 
 | Challenge | Current disposition | Exact result work |
 | --- | --- | --- |
-| **1?46, 49?55, 57?65** | 62 scoped results accepted | F22/F23/F27 and final inventory/build audits still apply. |
+| **1-46, 49-55, 57-65** | 62 scoped results accepted | F22/F23/F27 and final inventory/build audits still apply. |
 | **56** | Accepted under `H_RC4` and stated fresh-key law | Unconditional RC4 population proof is optional research, outside the adopted release gate. |
 | **66** | Accepted under the ideal fault-output and uniform raw-word model | F27 repeats Python/C# source and computational checks; physical OS/SHA guarantees are not claimed. |
-| **47** | Open | F07-B/C: practical bounded public-input route, total `? 2^-128` wrong-or-missing proof, both host mappings, separate receipt. |
+| **47** | Open | F07-B/C: practical bounded public-input route, total `<= 2^-128` wrong-or-missing proof, both host mappings, separate receipt. |
 | **48** | Open | Same F07-B/C route, including factor/nonunit/terminal behavior, its own total bound and separate receipt. |
 
 ### Work units inside the open gates
 
 | Unit | Required exit |
 | --- | --- |
-| **F07-B1** | Choose one computable practical public-input 47?48 controller; prove total query, bit-operation and retained-state caps including fallback and exhaustion. Existing compact selector has a proved long-running counterexample; exhaustive fallback is finite but impractical. |
-| **F07-B2** | Prove that same route's complete wrong-or-no-result event `? 2^-128` on its exact admitted input/source domain. |
+| **F07-B1** | Choose one computable practical public-input 47-48 controller; prove total query, bit-operation and retained-state caps including fallback and exhaustion. The [known two-candidate plateau](benchmarks/padding-early-plateau-discharge47-proofs.json) is bypassed by the early public check with zero further oracle calls; a practical cap from all admitted states with more than three candidates is still missing. The exhaustive fallback remains impractical. |
+| **F07-B2** | Prove that same route's complete wrong-or-no-result event `<= 2^-128` on its exact admitted input/source domain. |
 | **F07-C1** | Map both Python/C# manual routes' inputs, service replies, arithmetic, interval/factor/nonunit branches, termination and counters to the final Lean controller. |
 | **F07-C2** | Pass paired checks and publish *separate* exact-name, allowed-axiom and source receipts for 47 and 48. |
-| **F22** | Audit primary Naito English/ICISC and P18 editions, Wang/Naito `P20-T1`?`P20-T4`, challenge-text/errata matches, and all 43 papers/256 clauses against actual theorem scope. Mark unsupported claims unverified. |
+| **F22** | Audit primary Naito English/ICISC and P18 editions, Wang/Naito `P20-T1`-`P20-T4`, challenge-text/errata matches, and all 43 papers/256 clauses against actual theorem scope. Mark unsupported claims unverified. |
 | **F23** | Join checked paired Schoof/SEA work/failure theorems to the supported A6e.2 paper/domain claim; reconcile edge inputs, host entropy and counters, and build forecast. |
-| **F24** | Freeze source, exact-name and import inventory, including F15?F20 receipts, with serial build registration and source/configuration pins. Depends on accepted 47/48. |
+| **F24** | Freeze source, exact-name and import inventory, including F15-F20 receipts, with serial build registration and source/configuration pins. Depends on accepted 47/48. |
 | **F25** | Audit clean-checkout bytes/transport, all source-law and algorithmic premises, exact theorem names and allowed axioms. Depends on F24. |
 | **F26** | Run one fresh combined Lean 4.35.0-rc3 build and exact-name/axiom audit; report measured physical memory separately from Lean `-M`. Depends on F25. |
 | **F27** | Reproduce adopted manual/reference Python/C# routes and pinned computational evidence, including 66 source mapping, against the same built state. Depends on final 47/48 routes. |
@@ -44,17 +44,17 @@ The [machine ledger](LIVE_CLOSURE_LEDGER.json) is the authoritative count mirror
 
 | Gate | State and dependency |
 | --- | --- |
-| **F07-B ? 47?48** | Open: practical route, complete work/state cap and whole failure probability. |
-| **F07-C ? 47?48** | Open after F07-B: both hosts and separate receipts. |
-| **F22 ? research** | Open: paper and errata attribution. |
-| **F23 ? Schoof/SEA** | Open: supported original-entry domain/cost/source join. |
-| **F24 ? inventory** | Open after 47/48 acceptance. |
-| **F25 ? premises** | Open after F24. |
-| **F26 ? build** | Open after F25. |
-| **F27 ? native** | Open after final 47/48 routes. |
-| **F28 ? handoff** | Open after F22/F23/F26/F27. |
+| **F07-B / 47-48** | Open: practical route, complete work/state cap and whole failure probability. |
+| **F07-C / 47-48** | Open after F07-B: both hosts and separate receipts. |
+| **F22 / research** | Open: paper and errata attribution. |
+| **F23 / Schoof/SEA** | Open: supported original-entry domain/cost/source join. |
+| **F24 / inventory** | Open after 47/48 acceptance. |
+| **F25 / premises** | Open after F24. |
+| **F26 / build** | Open after F25. |
+| **F27 / native** | Open after final 47/48 routes. |
+| **F28 / handoff** | Open after F22/F23/F26/F27. |
 
-No old 15-round schedule or provisional 17,687-name inventory is a final proof count. The ~2 GiB Lean target is a preference; F26 must report actual peaks. The final-release status of the 64 scoped results is **unassessed** pending F22?F28.
+No old 15-round schedule or provisional 17,687-name inventory is a final proof count. The ~2 GiB Lean target is a preference; F26 must report actual peaks. The final-release status of the 64 scoped results is **unassessed** pending F22-F28.
 
 ## Evidence and gate detail
 

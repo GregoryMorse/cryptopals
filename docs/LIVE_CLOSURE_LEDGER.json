@@ -145,7 +145,7 @@
         "F07-B",
         "F07-C"
       ],
-      "checked": "Compact controller, public readout and a finite-source <=2^-128 hybrid are checked separately",
+      "checked": "Compact controller, public readout and a finite-source <=2^-128 hybrid are checked separately; the known two-candidate plateau is discharged by the early public check with zero further oracle calls",
       "remaining": [
         "Choose and prove one practical public-input route with total query, bit-work and retained-state bounds",
         "Bound that same route's entire wrong-or-missing event, including exhaustion, by 2^-128",
@@ -158,7 +158,7 @@
         "F07-B",
         "F07-C"
       ],
-      "checked": "Shares the checked F07 components with 47",
+      "checked": "Shares the checked F07 components with 47; the same early public-check observation applies to the shared selector",
       "remaining": [
         "Apply the final practical bounded route and whole-event theorem to the challenge-48 result",
         "Prove and pair-check both hosts on that same route; accept 48 separately from 47"
@@ -175,7 +175,7 @@
       ],
       "status": "open",
       "dependsOn": [],
-      "exit": "Choose a practical computable public-input controller and prove total query, bit-operation and retained-state caps including fallback and exhaustion. Existing compact selector has a long-running counterexample; exhaustive fallback is impractical."
+      "exit": "Choose one practical public-input controller and prove total query, bit-operation and retained-state caps including fallback and exhaustion. The known two-candidate 128-million-call plateau is bypassed by the early public check; prove a bound for admitted reached states with more than three candidates or adopt a different selector. Exhaustive fallback remains impractical."
     },
     {
       "id": "F07-B2",
@@ -289,7 +289,7 @@
     }
   ],
   "exactRemainingWorkUnitCount": 11,
-  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates; they are not 11 additional gates or equally sized rounds. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 99 checked component receipts below are inputs, not passed work units.",
+  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates; they are not 11 additional gates or equally sized rounds. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 100 checked component receipts below are inputs, not passed work units.",
   "conditionalResult56": {
     "status": "accepted-under-H_RC4",
     "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law",
@@ -1212,6 +1212,15 @@
       ],
       "receipt": "docs/benchmarks/fault66-canonical-full-width-result-proofs.json",
       "claim": "Four audited standard-axiom Lean theorems derive the terminal bit encoding from the 124 post-leading bits and specialize the complete <=2^-128 ideal modeled and host-contract results to the canonical 125-bit scalar. Literal host semantics and physical OS/SHA laws remain outside the theorem."
+    },
+    {
+      "id": "F07-B1-early-plateau-discharge",
+      "challenges": [
+        47,
+        48
+      ],
+      "receipt": "docs/benchmarks/padding-early-plateau-discharge47-proofs.json",
+      "claim": "Three audited standard-axiom Lean theorems show that the known two-candidate linear-selector plateau state has no singleton readout but the existing early public-check controller uses zero further oracle calls from it at any fuel. This does not establish a practical global cap from states with more than three candidates."
     }
   ],
   "openAcceptanceGates": [

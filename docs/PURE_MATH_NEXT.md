@@ -5,7 +5,7 @@
 
 **Reconciled live index:** [Exact remaining work](CURRENT_STATUS.md#read-this-first-exact-remaining-work). F07-B/C are the two open gates shared by **47 and 48**; **66** remains separately open at F21-A/B. F22 and F23 also contain substantive mathematical/evidence work. The old nine-row queue and later “next” directions below are historical, not extra live obligations.
 
-**Current index:** [Live status](CURRENT_STATUS.md#snapshot-what-remains) ? [machine ledger](LIVE_CLOSURE_LEDGER.json). **64 scoped results accepted; 47 and 48 open; 66 accepted conditionally under its ideal source model.** The full release remains open with 11 identified work units in 9 gates; F22/F23/F27 are substantive. Dated detail below preserves its original conclusions.
+**Current index:** [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json). **64 scoped results accepted; 47 and 48 open; 66 accepted conditionally under its ideal source model.** The full release remains open with 11 identified work units in 9 gates; F22/F23/F27 are substantive. Dated detail below preserves its original conclusions.
 
 **Modeled visit freshness:** [Eight audited names](benchmarks/fault66-native-visit-freshness-proofs.json) prove strict chronological index order and no repeated raw-table slot in the bounded indexed loop. This does not establish a conditional source law; F21-A/B and challenge 66 remain open.
 
