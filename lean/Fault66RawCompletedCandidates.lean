@@ -108,6 +108,49 @@ theorem completed_points_match_outputs
   exact lift (run_successful_prefix_matches_outputs
     world full fuel history stream)
 
+private theorem step_candidate_count
+    (target : Nat → Point → Option Bool)
+    (observe : Nat → Point → Bool)
+    (state : PointAccum) (point : Point) :
+    (step target observe state point).candidates = state.candidates + 1 := by
+  cases classified : target state.stage point with
+  | none => simp [step, classified]
+  | some bit =>
+      cases accepted : observe state.stage point <;>
+        simp [step, classified, accepted]
+
+private theorem folded_candidate_count
+    (target : Nat → Point → Option Bool)
+    (observe : Nat → Point → Bool)
+    (points : List Point) (state : PointAccum) :
+    (points.foldl (step target observe) state).candidates =
+      state.candidates + points.length := by
+  induction points generalizing state with
+  | nil => simp
+  | cons point rest ih =>
+      simp only [List.foldl_cons, List.length_cons]
+      rw [ih, step_candidate_count]
+      omega
+
+theorem completed_candidate_count_eq_outputs
+    (world : World) (full : List Bool) (fuel : Nat)
+    (history : List RawTable) (stream : List Raw)
+    (base publicPoint : Point) :
+    (streamScalarResult
+      (Cryptopals.Fault66FirstMissingActual.actualTarget world full)
+      (Cryptopals.Fault66FirstMissingActual.actualObserve world full)
+      base publicPoint
+      (completedPoints (run world full fuel history stream))).2.1 =
+      (run world full fuel history stream).outputs.length := by
+  have count := run_tables_eq_outputs_plus_abort
+    world full fuel history stream
+  have bounded : (run world full fuel history stream).outputs.length ≤
+      (run world full fuel history stream).tables.length := by omega
+  simp only [streamScalarResult]
+  rw [folded_candidate_count]
+  simpa using completed_points_length
+    (run world full fuel history stream) bounded
+
 theorem completed_points_eq_raw_points_of_no_sampler
     (world : World) (full : List Bool) (fuel : Nat)
     (history : List RawTable) (stream : List Raw)
