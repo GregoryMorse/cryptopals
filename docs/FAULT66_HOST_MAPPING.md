@@ -48,9 +48,12 @@ fixture run would not establish its `2^-128` guarantee.
 1. Construct the converse on-demand coupling: for **each** admissible
    sequential host raw stream and shared fault world, assign its consumed
    candidate words to distinct reserved stage/trial tables while preserving
-   the adaptive 123-stage visit schedule. Existing checked stream theorems
-   establish the modeled-to-stream direction and fixed-schedule assignments;
-   they do not prove this converse for a literal host run.
+   the adaptive 123-stage visit schedule. The [causal replay proof](benchmarks/fault66-causal-stream-replay-proofs.json)
+   supplies the finite assignment and proves the actual modeled visits are
+   distinct and in range. It still needs a concrete next-slot controller
+   whose value-based schedule equals those actual visits, plus the raw-word
+   rejection sampler to value-transcript bridge. The earlier stream theorems
+   prove the modeled-to-stream direction and fixed-schedule assignments.
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,
    including every exceptional branch that can occur on admitted inputs.

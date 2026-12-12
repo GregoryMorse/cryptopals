@@ -1,0 +1,13 @@
+import Fault66ActualNativeVisitFreshness
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66ActualNativeVisitFreshness.actual_native_visits_nodup
+#print axioms Cryptopals.Fault66ActualNativeVisitFreshness.actual_native_visits_nodup
+
+#check Cryptopals.Fault66ActualNativeVisitFreshness.actual_native_visits_in_allocated_range
+#print axioms Cryptopals.Fault66ActualNativeVisitFreshness.actual_native_visits_in_allocated_range
+
+#check Cryptopals.Fault66ActualNativeVisitFreshness.actual_schedule_admits_causal_replay
+#print axioms Cryptopals.Fault66ActualNativeVisitFreshness.actual_schedule_admits_causal_replay

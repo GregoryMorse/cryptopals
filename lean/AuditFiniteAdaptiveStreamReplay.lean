@@ -1,0 +1,16 @@
+import FiniteAdaptiveStreamReplay
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.FiniteAdaptiveStreamReplay.visits_from_values_length_le
+#print axioms Cryptopals.FiniteAdaptiveStreamReplay.visits_from_values_length_le
+
+#check Cryptopals.FiniteAdaptiveStreamReplay.replay_of_matching_values
+#print axioms Cryptopals.FiniteAdaptiveStreamReplay.replay_of_matching_values
+
+#check Cryptopals.FiniteAdaptiveStreamReplay.sequential_values_admit_indexed_replay
+#print axioms Cryptopals.FiniteAdaptiveStreamReplay.sequential_values_admit_indexed_replay
+
+#check Cryptopals.FiniteAdaptiveStreamReplay.sequential_values_admit_finite_indexed_replay
+#print axioms Cryptopals.FiniteAdaptiveStreamReplay.sequential_values_admit_finite_indexed_replay

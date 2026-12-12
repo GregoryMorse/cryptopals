@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Generic finite causal stream replay and Challenge 66 actual-frame visit freshness",
+  "theoremNames": [
+    "Cryptopals.FiniteAdaptiveStreamReplay.visits_from_values_length_le",
+    "Cryptopals.FiniteAdaptiveStreamReplay.replay_of_matching_values",
+    "Cryptopals.FiniteAdaptiveStreamReplay.sequential_values_admit_indexed_replay",
+    "Cryptopals.FiniteAdaptiveStreamReplay.sequential_values_admit_finite_indexed_replay",
+    "Cryptopals.Fault66ActualNativeVisitFreshness.actual_native_visits_nodup",
+    "Cryptopals.Fault66ActualNativeVisitFreshness.actual_native_visits_in_allocated_range",
+    "Cryptopals.Fault66ActualNativeVisitFreshness.actual_schedule_admits_causal_replay"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteAdaptiveStreamReplay.lean": "fe819fd1d7a501a242e01b8df01441472f95201da935b23ca03a6a8f8a574bca",
+    "lean/AuditFiniteAdaptiveStreamReplay.lean": "82c15511afb1b48216746bdc3e2e957f601ae289ed627e1417c88d7e1d997821",
+    "lean/Fault66ActualNativeVisitFreshness.lean": "58006e9ade604898d2f68ff36f5ed1b65f44512736c3ad30647f95e1d81234bc",
+    "lean/AuditFault66ActualNativeVisitFreshness.lean": "a59c3bbd9290609572d4e9e7d10cb8bd82e946a630d9b4581ca30915c54a31c2",
+    "lean/lakefile.toml": "8dc6c05970e569500eed23ff678929f2267c0806d305e15349a743dea1d2544a"
+  },
+  "proved": [
+    "A controller whose next slot depends only on previously consumed values can replay its sequential visit list exactly from an indexed assignment when those visits are distinct.",
+    "The replay construction works for a finite slot space, agrees with all consumed values, and preserves fallback values at unvisited slots.",
+    "The actual observed-history Challenge 66 model visits distinct allocated stage/trial slots.",
+    "If a causal next-slot controller is shown to generate that actual visit list, its consumed table values admit a finite indexed replay with the same visits."
+  ],
+  "premises": [
+    "The generic controller chooses its next slot from its prior value transcript.",
+    "The Challenge 66 specialization assumes the causal controller's value-based visit list equals the actual modeled visit list. This equality is not established by this receipt."
+  ],
+  "notProvedByThisReceipt": [
+    "A concrete causal next-slot function for the full Challenge 66 scanner or its equality with actualNativeVisits.",
+    "Conversion of the literal Python/C# sequential raw-word stream, including bounded rejection and first abort, to the value transcript.",
+    "Literal host agreement, an OS source law, or Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
