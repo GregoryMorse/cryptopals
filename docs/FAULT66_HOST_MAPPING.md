@@ -123,6 +123,10 @@ values. The mixed-bit runs reject one raw word before acceptance at every
 stage, charging 246 draws for 123 candidates; the zero-bit runs charge 123.
 For each interior pattern, an additional controlled run exhausts the sampler
 after 60 completed stages and confirms 316 draws and no further oracle query.
+Two further runs exhaust the candidate stage after 60 completions, checking
+61 draws and 60 queries. Two final-bit runs complete all 123 stages against
+a deliberately mismatched valid public point and check the unresolved-result
+exception after 123 draws and queries.
 These are deterministic path checks, not statistical failure tests.
 
 These are functional checks of the generic loop and source handling, not a

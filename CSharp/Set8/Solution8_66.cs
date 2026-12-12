@@ -351,13 +351,16 @@ internal static class Solution8_66
         foreach (BigInteger interior in new[] { BigInteger.Zero, mixed })
         {
             HashSet<EcPoint> wrongBranches = [];
+            HashSet<EcPoint> earlyWrongBranches = [];
             EcPoint prefixPoint = Curves.BasePoint;
             for (int stage = 0; stage < FullWidthBits - 2; stage++)
             {
                 EcPoint doubled = Curves.Weierstrass.Add(prefixPoint, prefixPoint)!.Value;
                 EcPoint added = Curves.Weierstrass.Add(doubled, Curves.BasePoint)!.Value;
                 int bit = (int)((interior >> (122 - stage)) & BigInteger.One);
-                wrongBranches.Add(bit == 0 ? added : doubled);
+                EcPoint wrong = bit == 0 ? added : doubled;
+                wrongBranches.Add(wrong);
+                if (stage < 60) earlyWrongBranches.Add(wrong);
                 prefixPoint = bit == 0 ? doubled : added;
             }
             bool controlledFault(EcPoint? left, EcPoint? right) =>
@@ -410,6 +413,44 @@ internal static class Solution8_66
                 if (abortOracle.Queries != 60 || abortDraws != 60 + RawDrawsPerTrial)
                     throw new InvalidOperationException("Controlled sampler abort counted incorrectly.");
                 vector.AddRange([abortOracle.Queries.ToString(), abortDraws.ToString()]);
+            }
+            bool earlyFault(EcPoint? left, EcPoint? right) =>
+                left.HasValue && left == right && earlyWrongBranches.Contains(left.Value);
+            FaultOracle exhaustedOracle = new(abortSecret, FullWidthBits,
+                fixedFraming: true, fault: earlyFault);
+            int exhaustedDraws = 0;
+            try
+            {
+                RecoverWithScalarCandidates(exhaustedOracle, abortPublic,
+                    rawDraw: () => { exhaustedDraws++; return BigInteger.Zero; },
+                    trialsPerStage: 1);
+                throw new InvalidOperationException("Controlled stage exhaustion was not reached.");
+            }
+            catch (InvalidOperationException error) when
+                (error.Message == "Bounded scalar-candidate stage exhausted.")
+            {
+                if (exhaustedOracle.Queries != 60 || exhaustedDraws != 61)
+                    throw new InvalidOperationException("Controlled stage exhaustion counted incorrectly.");
+                vector.AddRange([exhaustedOracle.Queries.ToString(), exhaustedDraws.ToString()]);
+            }
+            EcPoint wrongPublic = Curves.Weierstrass.Scale(Curves.BasePoint,
+                abortSecret + 2)!.Value;
+            FaultOracle finalOracle = new(abortSecret, FullWidthBits,
+                fixedFraming: true, fault: controlledFault);
+            int finalDraws = 0;
+            try
+            {
+                RecoverWithScalarCandidates(finalOracle, wrongPublic,
+                    rawDraw: () => { finalDraws++; return BigInteger.Zero; },
+                    trialsPerStage: 1);
+                throw new InvalidOperationException("Controlled final-bit failure was not reached.");
+            }
+            catch (InvalidOperationException error) when
+                (error.Message == "Public key did not resolve last bit.")
+            {
+                if (finalOracle.Queries != 123 || finalDraws != 123)
+                    throw new InvalidOperationException("Controlled final-bit failure counted incorrectly.");
+                vector.AddRange([finalOracle.Queries.ToString(), finalDraws.ToString()]);
             }
         }
         return string.Join("\n", vector);

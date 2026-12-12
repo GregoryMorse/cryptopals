@@ -148,12 +148,16 @@ def full_width_controlled_vector(*, manual: bool = False) -> list[str]:
     mixed = sum(1 << position for position in range(0, 121, 2))
     for interior in (0, mixed):
         wrong_branches = set()
+        early_wrong_branches = set()
         prefix_point = BASE_POINT
         for stage in range(FULL_WIDTH_BITS - 2):
             doubled = WEIERSTRASS.add(prefix_point, prefix_point)
             added = WEIERSTRASS.add(doubled, BASE_POINT)
             bit = interior >> (122 - stage) & 1
-            wrong_branches.add(added if bit == 0 else doubled)
+            wrong = added if bit == 0 else doubled
+            wrong_branches.add(wrong)
+            if stage < 60:
+                early_wrong_branches.add(wrong)
             prefix_point = doubled if bit == 0 else added
 
         def controlled_fault(left, right) -> bool:
@@ -211,6 +215,52 @@ def full_width_controlled_vector(*, manual: bool = False) -> list[str]:
             )
         assert (abort_oracle.queries, abort_draws) == (60, 60 + 256)
         vector.extend(map(str, (abort_oracle.queries, abort_draws)))
+
+        def early_fault(left, right) -> bool:
+            return left == right and left in early_wrong_branches
+
+        exhausted_oracle = FaultOracle(abort_secret, FULL_WIDTH_BITS,
+                                       fault=early_fault,
+                                       manual_arithmetic=manual)
+        exhausted_draws = 0
+
+        def exhausted_raw_draw(bits: int) -> int:
+            nonlocal exhausted_draws
+            assert bits == FULL_WIDTH_BITS
+            exhausted_draws += 1
+            return 0
+
+        with pytest.raises(RuntimeError, match="bounded scalar-candidate stage exhausted"):
+            recover_with_scalar_candidates(
+                exhausted_oracle, abort_public,
+                raw_draw=exhausted_raw_draw,
+                trials_per_stage=1,
+                manual=manual,
+            )
+        assert (exhausted_oracle.queries, exhausted_draws) == (60, 61)
+        vector.extend(map(str, (exhausted_oracle.queries, exhausted_draws)))
+
+        wrong_public = WEIERSTRASS.scale(BASE_POINT, abort_secret + 2)
+        final_oracle = FaultOracle(abort_secret, FULL_WIDTH_BITS,
+                                   fault=controlled_fault,
+                                   manual_arithmetic=manual)
+        final_draws = 0
+
+        def final_raw_draw(bits: int) -> int:
+            nonlocal final_draws
+            assert bits == FULL_WIDTH_BITS
+            final_draws += 1
+            return 0
+
+        with pytest.raises(RuntimeError, match="public key did not resolve the final scalar bit"):
+            recover_with_scalar_candidates(
+                final_oracle, wrong_public,
+                raw_draw=final_raw_draw,
+                trials_per_stage=1,
+                manual=manual,
+            )
+        assert (final_oracle.queries, final_draws) == (123, 123)
+        vector.extend(map(str, (final_oracle.queries, final_draws)))
     return vector
 
 

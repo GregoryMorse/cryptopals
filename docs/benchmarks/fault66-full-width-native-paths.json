@@ -10,14 +10,16 @@
   ],
   "sourceSha256": {
     "Python/Set8/Solution8_66.py": "70a2e268621038bcf3c528ed0233e6f2c8d324b4f81dd827ac08a479eeb2e3a5",
-    "CSharp/Set8/Solution8_66.cs": "847f3f962e07e8987660bbc764fb5e047a9235ad79d125cfe8d4aad2da06f78a",
+    "CSharp/Set8/Solution8_66.cs": "64961a845305c8f06103d46ef50eea08e533ad1fd7f847ecef0c0ee5164c1bc2",
     "CSharp/Runner.cs": "33effbcb993c70378d8f595bfba39a2e8be88c80626f654528aa8b0d38d075a3",
-    "tests/test_fault66_sampled.py": "46151c04fbe1e94b20038a7727019d7b9896f0fce7b5a8ba5531f26659b9c615"
+    "tests/test_fault66_sampled.py": "dd72bd0e99bc758f8eb22002b079d93a29a7cfafeac05cbff47f35d921a08fe7"
   },
   "cases": [
     "Four 125-bit, 123-stage successes: zero or alternating interior bits, each with final bit 0 or 1. Python reference/manual and C# scalar, candidate, oracle-query and raw-draw vectors agree.",
     "Mixed interior-bit runs reject the first raw word at each of 123 stages, then accept the second: 246 raw draws, 123 candidates and 123 oracle queries.",
     "Two 125-bit reached-sampler-abort runs stop after 60 completed stages and 256 rejected words at the next stage: 316 raw draws and 60 oracle queries; Python reference/manual and C# vectors agree.",
+    "Two reached candidate-stage-exhaustion runs stop after 60 completed stages: 61 raw draws and 60 oracle queries; Python reference/manual and C# exception paths agree.",
+    "Two unresolved-final-bit runs complete all 123 stages against a mismatched valid public point: 123 raw draws and 123 oracle queries; Python reference/manual and C# exception paths agree.",
     "Earlier bounded-route tests cover unclassified candidates, classified victim faults, stage exhaustion and malformed raw input."
   ],
   "limitations": [
