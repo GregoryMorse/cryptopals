@@ -14,7 +14,7 @@ The review supersedes inherited summaries in the [historical map](benchmarks/pap
 - **59 separates counting from admission.** P29-07 is a statement on an already admissible smooth prime-field domain. The [paired admission result](benchmarks/curve-paired-admission59-proofs.json) has its own source assumptions.
 - **61 uses different algebraic domains.** The inherited P32 prime-field module description cannot be carried across P32-04 through P32-07. In particular P32-04 only needs a monoid for the local transfer, and P32-06 quantifies over natural numbers.
 - **62 separates the instance from the general theory.** P34-04 checks one reduction, P34-06 rules out one proposed sufficient gap on that instance, and P35-01 is only a numerical comparison. P36 bounds reduction work and quality under the individual rank, coefficient and parameter hypotheses.
-- **66 has distinct models.** P41-14 and P41-15 use the adaptive `AlongLaw` hypothesis on the signed P-256 model. The [accepted 123-stage result](benchmarks/challenge66-scoped-result.json) instead has uniform independent raw words and a finite ideal output function as premises. The fixed SHA-256 and OS source laws are unproved. A primitive-pair rate cannot replace either source law.
+- **66 has distinct models.** P41-14 and P41-15 use the adaptive `AlongLaw` hypothesis on the signed P-256 model. The [accepted 123-stage result](benchmarks/challenge66-scoped-result.json) covers each scalar in `[2^124, challenge60Order)` with its corresponding public point. The bound includes both kinds of exhaustion and terminal failure under independent uniform raw words and a uniformly sampled finite output function. The fixed SHA-256 and OS source laws are unproved. A primitive-pair rate cannot replace either source law.
 
 ## Limits of the citations
 
@@ -129,7 +129,7 @@ P16–P18 have edition-level section lists for 19 rows. Exact clause locations r
 | P13.3 | Normalized refinement preserves representation of the surviving finite set. | [`refine_represents`](../lean/PaddingOracleHostMerge.lean#L175) |
 | P13.4 | A completed execution implies the result and supports query accounting. Completion itself is a premise. | [`completed_trace_recovers`](../lean/PaddingOracleSourceTrace.lean#L279) |
 | P13.5 | One fixed instance has 223 steps and 81,474 queries. This gives no population upper bound for 47. | [`fixture_attack_completes`](../lean/PaddingOracleRsa47.lean#L109) |
-| P13.6 | The separate fixed instance has 737 steps and 124,074 queries. This gives no population upper bound for 48. | [`fixture_attack_completes_certified`](../lean/PaddingOracleRsa48.lean#L120) |
+| P13.6 | The original fixture has 737 steps and 124,074 queries. The [later certificate](benchmarks/padding-oracle-early-fixture48-proofs.json) has 735 steps and 124,069 queries. Neither gives a population upper bound for 48. | [`fixture_attack_completes_certified`](../lean/PaddingOracleRsa48.lean#L120) |
 | P13.7 | Conformance places a representative in the initial interval. | [`conforming_initial_interval`](../lean/Solution6_47.lean#L8) |
 | P13.8 | The inverse identity needs its arithmetic hypotheses. A concrete convex hull admits an extra point. | [`convex_hull_includes_false_candidate`](../lean/Solution6_48.lean#L42) |
 | P13.9 | A represented singleton determines the value. The invariant alone gives no time to reach that singleton. | [`singleton_representation_recovers`](../lean/PaddingOracleHistory.lean#L94) |

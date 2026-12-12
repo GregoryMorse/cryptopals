@@ -41,9 +41,9 @@
   "sha256": {
     "historicalMapLf": "807ebefaf728f3ba90742f15eade966bada4f346859d2498621eb9a9a69c21d3",
     "sourceComparisonPlan": "adacb9e8cad11f4d72eacfbd1a9a3c2886a969fda56007ae38a005de1bffa22c",
-    "reviewLf": "22beb9bba6147cf0b5a1afc21fa493d7912786a6e6adceb888cda39aef00757d",
+    "reviewLf": "2df7707351e1054f947f16ce9117458e8492426ca824c68f9d21a1fb66bc34be",
     "citedSourcesLf": "f97be711f8d47d3d66933371dec436231c9ad6eb62a08acc60979891d1b536a4",
-    "reviewToDeclarations": "28aadf4b6ae5d15895208e94dfea4116502d3d5be0bbc33c3ee1c5d24b48e4af"
+    "reviewToDeclarations": "078f5407048dfaaf913c2fca783f1d3c85a9844826c5cf69cf59feb82d6ab95d"
   },
   "newLeanReplay": false,
   "editorialInterpretationsMechanicallyProved": false,

@@ -10,7 +10,7 @@
     "docs/benchmarks/curve-entry-paired-complexity-family-proofs.json": "e87f90f05e39e00dfc83bd932174b26d0ade656a2b7c72dc65c02c741908f05d",
     "docs/benchmarks/curve-edge-orders-proofs.json": "2937a961826d2f8c1a69d17ea08f3fd081c84d69cf634d783a7fb5fb55f218e1",
     "docs/benchmarks/curve-native-matching-counter59-proofs.json": "f47eaec4cf8f2e1e2f6b6a85806c2d668eec82dbb26e79a0c16a2a5ba5720c1d",
-    "docs/benchmarks/sea-cumulative-matching59-proofs.json": "9dddfbccc5032b46fcd06bad0a77f0df00cf345fd0ca1f8ad663f0388d24c265",
+    "docs/benchmarks/sea-cumulative-matching59-proofs.json": "4290f4d5e75c1f95591e02b95738d6c4cf7e991a668041cacadb5ebfafdafab2",
     "docs/benchmarks/curve-paired-admission59-proofs.json": "0735f3f10e7431530e02354e2a971d5faabbc1b418f085c2009b38d5e90310f2",
     "docs/benchmarks/schoof-host-routes.json": "64abf2fad5078a5f4fa12964a04b8fe5efed6b72246b399dd21852a5c6f0c8e8",
     "docs/benchmarks/curve-edge-orders-native.json": "4c0cdf3361d2254220c85b345fb8c34012799c1a723d9322e0b39316aa2bcddf",
@@ -19,11 +19,14 @@
     "docs/benchmarks/sea-entry-arithmetic-routes.json": "8e951e1b90f2847e495e81e078d74755f8907ef60690b2719c6799cc56a214d0"
   },
   "parserCheck": {
-    "queryReplaySha256Lf": "3ecd5725cb1b053e8b76cd168fb9b05d04f400afe479829909ccece185470eff",
+    "queryReplaySha256Lf": "f7610a9c786116d18ef7b926d88b5bbac472a878fd7b6223034b41c7455c31e4",
+    "priorQueryCommit": "ea8c7ba096daaa70102529510dde408cb5e87bc2",
+    "priorCapacityReceiptSha256Lf": "9dddfbccc5032b46fcd06bad0a77f0df00cf345fd0ca1f8ad663f0388d24c265",
+    "priorQuerySha256Lf": "3ecd5725cb1b053e8b76cd168fb9b05d04f400afe479829909ccece185470eff",
     "priorParserCommit": "c325277ad6b95a9d952b8d73157bacff4a2b0439",
     "previousParserSha256Lf": "f13b1968ded87b53548dde38f9ee7da977edb1fd84c3b19e0fef9364ee113cc4",
     "updatedParserSha256Lf": "c20314d865243988c1edda24a963b9530def82d906e4bb5bced06adbc98b1215",
-    "updatedSharedPatternSha256Lf": "a4a493e1abf1b063d5d21438b07e792760f3d98bb9648ca423e2b4eaeb695807",
+    "updatedSharedPatternSha256Lf": "94aa445bfa6b28b6f14bdf3250039b3e76447db1fd881f6a491b2448c64789dd",
     "newDefinitionQueries": 6,
     "verifiedSourceArrayNames": 6
   },
@@ -53,7 +56,7 @@
       "lean/AuditSEAElkiesScanProgram.lean"
     ]
   },
-  "sourceBlobsSha256": "7a5cb5d626968fb042d7a3c09f78f591b18bca3cc4daffe9407fdc5becf0fffa",
+  "sourceBlobsSha256": "755335565818c75cf8363685919ea3e469688c7848dd479d1c0bb43805722248",
   "distinctPinnedFiles": 2933,
   "leanFiles": 2751,
   "configurationSha256Lf": "145e24b992f6f1cd3e0b44c7b5776a30948fb7ecca0f5a314ec451c1562a4326",
