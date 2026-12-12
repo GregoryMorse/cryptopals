@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-12",
-  "proofEvidenceCutoffCommit": "7a8c3df00ff23839b86f5b9a3a07a689f3e32870",
-  "proofEvidenceCutoffMeaning": "Only committed exact-name/axiom-audited proof receipts through this commit count. It includes the canonical Challenge 66 result, F07 early public fixture and no-result budget-exhaustion theorem, the scoped F23 one-invocation native counter capacity proof, the F07 four-candidate local quotient-window obstruction, and the F07 eight-name full hybrid quotient mathematics with paired current-host checks. The separate scoped Challenge 66 acceptance/source review is committed. Uncommitted Lean drafts and cached oleans are excluded; no fresh combined build has passed.",
+  "proofEvidenceCutoffCommit": "c39fbd5a219a187e3fb72cdae5c24c7f3e6c6bcf",
+  "proofEvidenceCutoffMeaning": "Only committed exact-name/axiom-audited proof receipts through this commit count. It includes the canonical Challenge 66 result, F07 early public fixture and no-result budget-exhaustion theorem, the scoped F23 one-invocation native counter capacity proof, the F07 four-candidate local quotient-window obstruction, and the F07 nine-name hybrid quotient/source-seek mathematics with paired current-host checks. The separate scoped Challenge 66 acceptance/source review is committed. Uncommitted Lean drafts and cached oleans are excluded; no fresh combined build has passed.",
   "authority": "docs/CURRENT_STATUS.md",
   "accountingCheck": "python scripts/check_live_closure_ledger.py",
   "status": "partial",
