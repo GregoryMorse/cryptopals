@@ -1,0 +1,4 @@
+import Fault66RawNativeAbortWitness
+
+#check Cryptopals.Fault66RawNativeAbortWitness.sampler_raw_run_has_exhausted_indexed_witness
+#print axioms Cryptopals.Fault66RawNativeAbortWitness.sampler_raw_run_has_exhausted_indexed_witness

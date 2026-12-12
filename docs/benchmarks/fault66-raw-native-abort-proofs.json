@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 sequential raw sampler-abort representation and source-shaped native no-result path",
+  "theoremNames": [
+    "Cryptopals.Fault66RawNativeAbortWitness.sampler_raw_run_has_exhausted_indexed_witness",
+    "Cryptopals.Fault66RawNativeAbortResult.sampler_raw_run_has_native_abort_result_witness"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66RawNativeAbortWitness.lean": "f44a150af2bb708b1a7a96265f9c481bcbe40abab8c66b55449dc5fb1adc14fb",
+    "lean/AuditFault66RawNativeAbortWitness.lean": "090c6588bc638f90d7fc46cf4e3907f171ed5d321836f8f3d04952dc02e40648",
+    "lean/Fault66RawNativeAbortResult.lean": "472d109e042461cd1e4b8f79dc0e3e114cf92eeab448b2a026db3dcfe5eca402",
+    "lean/AuditFault66RawNativeAbortResult.lean": "4a6d26fbb81ad4944d736af968338fa566319d4b75c30dc766f4e0dd366b07c5",
+    "lean/lakefile.toml": "9dfb7d0db4da24f3ed87d457f6c1dbc02d32c030cbb7fafd55dc2ddf13b91b7c"
+  },
+  "proved": [
+    "Every sampler-terminated causal raw-word run has a finite indexed assignment reproducing its visited raw tables and containing the reached exhausted table at a represented reserved slot.",
+    "That exhausted slot belongs to the modeled sampler-exhaustion event, and the source-shaped native host returns no scalar on the assigned source. This includes the reached rejected table but does not count it as a completed candidate."
+  ],
+  "pairedHostChecks": {
+    "command": "DOTNET_CLI_HOME=<workspace> python -m pytest -q -p no:cacheprovider tests/test_fault66_sampled.py",
+    "result": "3 passed, 1 pytest configuration warning",
+    "dotnetBuild": "Release --no-restore succeeded with 0 warnings and 0 errors"
+  },
+  "remainingPremises": [
+    "These are Lean modeled-path theorems; source review and paired tests are separate evidence for literal Python/C# correspondence.",
+    "The physical OS raw-word distribution and fixed SHA-256 ideal-function law are not proved here."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

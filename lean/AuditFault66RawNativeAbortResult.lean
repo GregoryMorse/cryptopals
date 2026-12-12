@@ -1,0 +1,4 @@
+import Fault66RawNativeAbortResult
+
+#check Cryptopals.Fault66RawNativeAbortResult.sampler_raw_run_has_native_abort_result_witness
+#print axioms Cryptopals.Fault66RawNativeAbortResult.sampler_raw_run_has_native_abort_result_witness

@@ -20,6 +20,13 @@ point stream. This closes the missing *modeled* clean-run composition;
 mapping the literal Python/C# loops and their primitive source laws remains
 the F21-B exit.
 
+The [abort-side join](benchmarks/fault66-raw-native-abort-proofs.json) supplies
+the corresponding pathwise witness for every sampler-terminated raw run. Its
+reached rejected table occupies a reserved indexed slot, belongs to the
+budgeted sampler-exhaustion event, and makes the source-shaped native host
+return no scalar. The clean and sampler-abort terminal paths are now both
+covered by checked modeled joins.
+
 **Live status:** Challenge 66 remains open. The finite ideal-source modeled host
 has a Lean-checked whole wrong-or-missing bound of at most `2^-128`. The
 [actual-frame transfer receipt](benchmarks/fault66-actual-source-host-transfer-proofs.json)
