@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 sequential raw-host transfer contract",
+  "theoremNames": [
+    "Cryptopals.Fault66RawHostTransfer.raw_host_wrong_or_missing_at_most_target"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66RawHostTransfer.lean": "1cdc5c1913ed6b613d18268adeffec8198a1892f69d3200942c1fca2f8837721",
+    "lean/AuditFault66RawHostTransfer.lean": "21f3d26de10c0b6e1ecd9bb6668ed67f819d26bf936264f5135f731dd1089ffc",
+    "lean/lakefile.toml": "2ed4c642a79914dd1994cac9a4f2a272348aa86d22980d540243883d4d79cc41"
+  },
+  "proved": [
+    "For any host result function over the joint finite raw-tape/ideal-world source, if reached sampler exhaustion returns no scalar and every other terminal result equals the causal point-stream scalar, its whole wrong-or-missing probability is at most 2^-128 under the displayed source, frame and curve premises."
+  ],
+  "notProvedByThisReceipt": [
+    "Either literal Python/C# implementation satisfies both host-result correspondence premises for every full-width input and raw word stream.",
+    "Physical OS source uniformity or fixed SHA-256 ideal-function law.",
+    "Final Challenge 66 or all-project release acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

@@ -22,14 +22,22 @@ outcome world under the theorem's displayed coordinate and curve premises.
 It is a theorem about the model, not a proof of the physical OS random source,
 fixed SHA-256 fault predicate, or literal Python/C# program semantics.
 
+The [raw-host transfer contract](benchmarks/fault66-raw-host-transfer-proofs.json)
+states the remaining algorithmic obligation exactly. A host returns no scalar
+when its reached bounded sampler exhausts; on every other terminal path it
+returns the causal point-stream scalar. Under those two conditions, its
+wrong-or-missing probability inherits the checked `2^-128` bound. The theorem
+proves that implication, not that either language implementation satisfies
+its two premises.
+
 ## Source review
 
 | Host action | Python | C# | Lean evidence | Boundary |
 | --- | --- | --- | --- | --- |
-| Draw a 125-bit raw word and reject values outside `[0, BASE_ORDER-2]`, at most 256 times per candidate | `Solution8_66.py`, `sample_nonzero_scalar`, line 256 | `Solution8_66.cs`, `DrawRawScalar` and `SampleNonzeroScalar`, lines 196 and 210 | `Fault66UniformScalarSampler`, `Fault66NativeStreamWindows`, `Fault66ActualNativeStreamCoupling` | The physical `secrets.randbits` and `RandomNumberGenerator.Fill` distributions are not proved by Lean. The ideal raw-table law is a displayed premise. |
-| Build a candidate point and count each visited candidate, including an unclassified one | `recover_with_scalar_candidates`, line 277 | `RecoverWithScalarCandidates`, line 227 | `Fault66NativeConcreteAffineScalar`, `Fault66NativeConcreteManualAffineScale`, `Fault66ActualNativeResult.actual_native_candidate_count_eq_visited_tables` | The host integer/field implementations are source reviewed and small-route tested; a literal language-semantics proof is not present. |
-| Classify the branch, then query the victim only for a classified candidate; append the complement on a no-fault response | `_advance`, `_discriminating_branch`, `FaultOracle.multiply`, lines 117, 134, 100 | `Advance`, `Discriminating`, `FaultOracle.Multiply`, lines 129, 144, 32 | `Fault66NativeConcreteObservationBridge`, `Fault66NativeLoopSchedule`, `Fault66ActualNativeResult.actual_native_host_eq_ideal` | The classifier/victim functions are modeled over a shared ideal fault function. Fixed SHA-256 behavior is not proved to have that ideal law. |
-| Stop after 123 recovered stages and resolve the final bit against the public point; return result and counters, or fail on stage exhaustion | `recover_with_scalar_candidates`, lines 277–315 | `RecoverWithScalarCandidates`, lines 227–263 | `Fault66NativeLoopSchedule`, `Fault66ActualHostEventCoverage`, `Fault66ActualSourceResultTransfer` | The actual host to indexed-source clean-run equality and all exceptional-path charging remain the F21-B exit. |
+| Draw a 125-bit raw word and reject values outside `[0, BASE_ORDER-2]`, at most 256 times per candidate | `Solution8_66.py`, `sample_nonzero_scalar`, line 266 | `Solution8_66.cs`, `DrawRawScalar` and `SampleNonzeroScalar`, lines 196 and 210 | `Fault66UniformScalarSampler`, `Fault66NativeStreamWindows`, `Fault66ActualNativeStreamCoupling` | The physical `secrets.randbits` and `RandomNumberGenerator.Fill` distributions are not proved by Lean. The ideal raw-table law is a displayed premise. |
+| Build a candidate point and count each visited candidate, including an unclassified one | `recover_with_scalar_candidates`, line 287 | `RecoverWithScalarCandidates`, line 227 | `Fault66NativeConcreteAffineScalar`, `Fault66NativeConcreteManualAffineScale`, `Fault66ActualNativeResult.actual_native_candidate_count_eq_visited_tables` | The host integer/field implementations are source reviewed and paired-route tested; a literal language-semantics proof is not present. |
+| Classify the branch, then query the victim only for a classified candidate; append the complement on a no-fault response | `_advance`, `_discriminating_branch`, `FaultOracle.multiply`, lines 121, 141, 104 | `Advance`, `Discriminating`, `FaultOracle.Multiply`, lines 129, 144, 32 | `Fault66NativeConcreteObservationBridge`, `Fault66NativeLoopSchedule`, `Fault66ActualNativeResult.actual_native_host_eq_ideal` | The classifier/victim functions are modeled over a shared ideal fault function. Fixed SHA-256 behavior is not proved to have that ideal law. |
+| Stop after 123 recovered stages and resolve the final bit against the public point; return result and counters, or fail on stage exhaustion | `recover_with_scalar_candidates`, lines 287–329 | `RecoverWithScalarCandidates`, lines 227–263 | `Fault66NativeLoopSchedule`, `Fault66ActualHostEventCoverage`, `Fault66ActualSourceResultTransfer` | The actual host to indexed-source clean-run equality and all exceptional-path charging remain the F21-B exit. |
 
 The host constants agree: `FULL_WIDTH_BITS = 125`, `TRIALS_PER_STAGE =
 430080`, and `RAW_DRAWS_PER_TRIAL = 256` in Python; the C# constants have the
@@ -87,7 +95,7 @@ uniform raw-word laws.
 2. Match both hosts' integer and field point construction, classifier and
    victim observations, 123-stage control, final public-point bit, outputs,
    exceptional branches and exact candidate/query counters to that same run.
-3. Join those correspondences to the checked indexed whole-event theorem;
+3. Join those correspondences to the checked raw-host transfer theorem;
    state its physical-source and ideal-function premises, audit exact names
    and allowed axioms, and publish the final Challenge 66 receipt. Until that
    receipt passes, Challenge 66 remains open.
