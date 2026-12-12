@@ -1,7 +1,7 @@
 """Challenge 66: recover a scalar through a deterministic carry-fault oracle."""
 
 from collections.abc import Callable
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from hashlib import sha256
 from secrets import randbits
 
@@ -17,6 +17,7 @@ MAX_CANDIDATE_X = 1 << 23
 FULL_WIDTH_BITS = 125
 TRIALS_PER_STAGE = 430_080
 RAW_DRAWS_PER_TRIAL = 256
+MANUAL_WEIERSTRASS = replace(WEIERSTRASS, manual=True)
 
 
 def coefficient_trace(scalar: int, bits: int) -> tuple[tuple[int, int], ...]:
@@ -80,6 +81,8 @@ class FaultOracle:
         secret: int,
         bits: int,
         fault: Callable[[Point, Point], bool] = deterministic_fault,
+        *,
+        manual_arithmetic: bool = False,
     ) -> None:
         if (
             bits < 2
@@ -92,6 +95,7 @@ class FaultOracle:
         self.bits = bits
         self.queries = 0
         self.__fault = fault
+        self.__curve = MANUAL_WEIERSTRASS if manual_arithmetic else WEIERSTRASS
 
     @property
     def fault_model(self) -> Callable[[Point, Point], bool]:
@@ -106,11 +110,11 @@ class FaultOracle:
         for index in reversed(range(self.bits - 1)):
             if self.__fault(accumulator, accumulator):
                 return False
-            accumulator = WEIERSTRASS.add(accumulator, accumulator)
+            accumulator = self.__curve.add(accumulator, accumulator)
             if self.__secret >> index & 1:
                 if self.__fault(accumulator, point):
                     return False
-                accumulator = WEIERSTRASS.add(accumulator, point)
+                accumulator = self.__curve.add(accumulator, point)
         return True
 
 
@@ -118,16 +122,19 @@ def _advance(
     point: Point,
     bits: tuple[int, ...],
     fault: Callable[[Point, Point], bool] = deterministic_fault,
+    *,
+    manual: bool = False,
 ) -> Point:
+    curve = MANUAL_WEIERSTRASS if manual else WEIERSTRASS
     accumulator = point
     for bit in bits[1:]:
         if fault(accumulator, accumulator):
             raise ArithmeticError("known prefix already faults")
-        accumulator = WEIERSTRASS.add(accumulator, accumulator)
+        accumulator = curve.add(accumulator, accumulator)
         if bit:
             if fault(accumulator, point):
                 raise ArithmeticError("known prefix already faults")
-            accumulator = WEIERSTRASS.add(accumulator, point)
+            accumulator = curve.add(accumulator, point)
     return accumulator
 
 
@@ -135,18 +142,21 @@ def _discriminating_branch(
     point: Point,
     prefix: tuple[int, ...],
     fault: Callable[[Point, Point], bool] = deterministic_fault,
+    *,
+    manual: bool = False,
 ) -> int | None:
     """Return the branch whose next doubling faults, if exactly one does."""
     try:
-        accumulator = _advance(point, prefix, fault)
+        accumulator = _advance(point, prefix, fault, manual=manual)
     except ArithmeticError:
         return None
     if fault(accumulator, accumulator):
         return None
-    doubled = WEIERSTRASS.add(accumulator, accumulator)
+    curve = MANUAL_WEIERSTRASS if manual else WEIERSTRASS
+    doubled = curve.add(accumulator, accumulator)
     if fault(doubled, point):
         return None
-    branches = (doubled, WEIERSTRASS.add(doubled, point))
+    branches = (doubled, curve.add(doubled, point))
     faults = tuple(fault(value, value) for value in branches)
     return faults.index(True) if faults.count(True) == 1 else None
 
@@ -280,6 +290,7 @@ def recover_with_scalar_candidates(
     *,
     raw_draw: Callable[[int], int] = randbits,
     trials_per_stage: int = TRIALS_PER_STAGE,
+    manual: bool = False,
 ) -> FaultAttackResult:
     """Bound every stage; report exhaustion instead of an unbounded fallback."""
     if public is None or not WEIERSTRASS.contains(public):
@@ -288,14 +299,17 @@ def recover_with_scalar_candidates(
         raise ValueError("stage trial cap must be positive")
     prefix = [1]
     candidates = 0
+    curve = MANUAL_WEIERSTRASS if manual else WEIERSTRASS
     while len(prefix) < oracle.bits - 1:
         for _ in range(trials_per_stage):
             scalar = sample_nonzero_scalar(raw_draw)
-            point = WEIERSTRASS.scale(BASE_POINT, scalar)
+            point = curve.scale(BASE_POINT, scalar)
             if point is None:
                 raise ArithmeticError("nonzero base scalar produced infinity")
             candidates += 1
-            targeted = _discriminating_branch(point, tuple(prefix), oracle.fault_model)
+            targeted = _discriminating_branch(
+                point, tuple(prefix), oracle.fault_model, manual=manual
+            )
             if targeted is not None and oracle.multiply(point):
                 prefix.append(1 - targeted)
                 break
@@ -306,9 +320,9 @@ def recover_with_scalar_candidates(
         prefix_value = (prefix_value << 1) | bit
     zero = prefix_value << 1
     one = zero | 1
-    if WEIERSTRASS.scale(BASE_POINT, zero) == public:
+    if curve.scale(BASE_POINT, zero) == public:
         recovered = zero
-    elif WEIERSTRASS.scale(BASE_POINT, one) == public:
+    elif curve.scale(BASE_POINT, one) == public:
         recovered = one
     else:
         raise RuntimeError("public key did not resolve the final scalar bit")
@@ -318,11 +332,14 @@ def recover_with_scalar_candidates(
 def solve_full_width(secret: int, *, manual: bool = False) -> FaultAttackResult:
     """Run the 125-bit, no-fallback candidate route under the stated laws."""
     fault = deterministic_fault_fixed_manual if manual else deterministic_fault_fixed
-    oracle = FaultOracle(secret, FULL_WIDTH_BITS, fault=fault)
-    public = WEIERSTRASS.scale(BASE_POINT, secret)
+    oracle = FaultOracle(
+        secret, FULL_WIDTH_BITS, fault=fault, manual_arithmetic=manual
+    )
+    curve = MANUAL_WEIERSTRASS if manual else WEIERSTRASS
+    public = curve.scale(BASE_POINT, secret)
     if public is None:
         raise ArithmeticError("nonzero base scalar produced infinity")
-    return recover_with_scalar_candidates(oracle, public)
+    return recover_with_scalar_candidates(oracle, public, manual=manual)
 
 
 def solve(*, manual: bool = False) -> FaultAttackResult:

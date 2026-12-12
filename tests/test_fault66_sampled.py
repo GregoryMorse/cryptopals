@@ -14,7 +14,7 @@ from Python.Set8.Solution8_66 import (
 )
 
 
-def small_route_vector() -> list[str]:
+def small_route_vector(*, manual: bool = False) -> list[str]:
     point = BASE_POINT
     three = WEIERSTRASS.scale(point, 3)
 
@@ -30,10 +30,11 @@ def small_route_vector() -> list[str]:
         return 0
 
     result = recover_with_scalar_candidates(
-        FaultOracle(5, 3, fault=controlled_fault),
+        FaultOracle(5, 3, fault=controlled_fault, manual_arithmetic=manual),
         public,
         raw_draw=early_draw,
         trials_per_stage=3,
+        manual=manual,
     )
     exhausted_draws = 0
 
@@ -44,10 +45,12 @@ def small_route_vector() -> list[str]:
 
     with pytest.raises(RuntimeError, match="stage exhausted"):
         recover_with_scalar_candidates(
-            FaultOracle(5, 3, fault=lambda left, right: False),
+            FaultOracle(5, 3, fault=lambda left, right: False,
+                        manual_arithmetic=manual),
             public,
             raw_draw=exhausted_draw,
             trials_per_stage=2,
+            manual=manual,
         )
     with pytest.raises(RuntimeError, match="sampler exhausted"):
         sample_nonzero_scalar(lambda bits: (1 << FULL_WIDTH_BITS) - 1)
@@ -61,10 +64,11 @@ def small_route_vector() -> list[str]:
     # An unclassified candidate is counted without calling the victim.
     skipped_words = iter((1, 0))
     skipped = recover_with_scalar_candidates(
-        FaultOracle(5, 3, fault=controlled_fault),
+        FaultOracle(5, 3, fault=controlled_fault, manual_arithmetic=manual),
         public,
         raw_draw=lambda bits: next(skipped_words),
         trials_per_stage=2,
+        manual=manual,
     )
     assert (skipped.recovered, skipped.oracle_queries, skipped.candidate_points) == (
         5, 1, 2
@@ -78,10 +82,11 @@ def small_route_vector() -> list[str]:
 
     faulted_words = iter((1, 2))
     faulted = recover_with_scalar_candidates(
-        FaultOracle(6, 3, fault=fault_at_six),
+        FaultOracle(6, 3, fault=fault_at_six, manual_arithmetic=manual),
         six,
         raw_draw=lambda bits: next(faulted_words),
         trials_per_stage=2,
+        manual=manual,
     )
     assert (faulted.recovered, faulted.oracle_queries, faulted.candidate_points) == (
         6, 2, 2
@@ -105,10 +110,11 @@ def small_route_vector() -> list[str]:
         return next(two_stage_words)
 
     two_stage = recover_with_scalar_candidates(
-        FaultOracle(9, 4, fault=two_stage_fault),
+        FaultOracle(9, 4, fault=two_stage_fault, manual_arithmetic=manual),
         public_nine,
         raw_draw=two_stage_draw,
         trials_per_stage=3,
+        manual=manual,
     )
     assert (two_stage.recovered, two_stage.oracle_queries,
             two_stage.candidate_points, two_stage_draws) == (9, 2, 2, 3)
@@ -162,3 +168,4 @@ def test_bounded_scalar_route_matches_csharp() -> None:
         text=True,
     ).stdout.strip().splitlines()
     assert actual == small_route_vector()
+    assert actual == small_route_vector(manual=True)

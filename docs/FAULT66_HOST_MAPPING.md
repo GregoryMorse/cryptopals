@@ -23,6 +23,13 @@ same values. Python's `randbits(125)` and C#'s mask of the high three bits of
 assumptions. Both full-width entry points use fixed 66-byte point-pair framing.
 Neither full-width route has an offline fallback.
 
+Python's `manual=True` full-width route now selects the project's manual
+Euclidean-inverse affine curve for victim multiplication, candidate scaling,
+branch classification and final-bit checks, as well as manual SHA-256. Its
+reference route retains the standard Python modular inverse. C# uses its
+project-owned `WeierstrassCurve.Add` and `Scale` implementation on both routes;
+its `manual` switch chooses the project's SHA-256 implementation.
+
 ## Reproducible local checks
 
 On 2026-12-12, Lean 4.35.0-rc3 compiled the nine exact names in the linked
@@ -32,7 +39,8 @@ receipt at `-M 2048 -DwarningAsError=true`; their axiom output contained only
 With `DOTNET_CLI_HOME` set to the workspace for the sandboxed run, `dotnet
 build CSharp/Cryptopals.Education.csproj -c Release --no-restore` succeeded
 with zero warnings and errors. `python -m pytest -q -p no:cacheprovider
-tests/test_fault66_sampled.py` passed **2/2**. The paired fixture covers a
+tests/test_fault66_sampled.py` passed **2/2**, including Python's manual curve
+route against the same C# result vector. The paired fixture covers a
 classified success, an unclassified candidate, a classified but faulted
 query, two sequential stages with a rejected raw word, stage exhaustion,
 sampler exhaustion, and malformed raw input. The workspace-local .NET
