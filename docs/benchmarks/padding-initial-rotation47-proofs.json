@@ -1,0 +1,75 @@
+{
+  "scope": "F07-B2, Challenge 47. A lower bound for the initial interval search.",
+  "freshModules": [
+    "ThreeUnitGap",
+    "AuditThreeUnitGap",
+    "PaddingInitialRotation47",
+    "AuditPaddingInitialRotation47",
+    "PaddingRotationPrimes47",
+    "AuditPaddingRotationPrimes47",
+    "PaddingRotationBudget47",
+    "AuditPaddingRotationBudget47"
+  ],
+  "result": "On a specified 256-bit modulus with two kernel-certified prime factors and exponent three, every fixed one-byte payload has more than 2^-96 missing probability under independent uniform nonzero padding bytes. This holds for any remaining fuel through 2^31 after the entry query. The counted event requires a positive canonical unit ciphertext, successful entry and no answer from the actual Lean early controller.",
+  "evidence": [
+    "The rotation identity gives an empty initial search throughout the entire budget, without iterating 2^31 times.",
+    "For each of 255^16 middle strings, fix eleven high bytes and choose one low byte that makes the block a unit. The images are distinct samples in a space of 255^28. The resulting fraction is at least 255^-12, strictly above 2^-96."
+  ],
+  "limits": [
+    "One admissible key disproves the uniform per-key claim. There is no lower bound here for a distribution over random keys or the fixed Challenge 47 fixture.",
+    "The probability refers to the specified encoding and exact prefix law. A host-level correspondence proof and a positive whole-result guarantee remain open."
+  ],
+  "asOf": "2026-12-12",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": [
+    "-M 2048",
+    "-DwarningAsError=true",
+    "LEAN_NUM_THREADS=1"
+  ],
+  "measuredPeakPhysicalMemoryMiB": null,
+  "buildScope": "Fresh listed modules in an isolated output directory with prebuilt dependencies. Local Mathlib includes the project rc3 TypeTags compatibility edit. No combined clean build is claimed.",
+  "replay": "python scripts/check_lean_components.py docs/benchmarks/padding-initial-rotation47-proofs.json",
+  "theorems": [
+    "Cryptopals.ThreeUnitGap.three_spaced_have_unit",
+    "Cryptopals.PaddingInitialRotation47.width_and_exponent",
+    "Cryptopals.PaddingInitialRotation47.misses",
+    "Cryptopals.PaddingInitialRotation47.initial_scan_absent",
+    "Cryptopals.PaddingRotationPrimes47.primeP",
+    "Cryptopals.PaddingRotationPrimes47.primeQ",
+    "Cryptopals.PaddingInitialRotation47.initial_run_exhausts",
+    "Cryptopals.PaddingInitialRotation47.digits_lt",
+    "Cryptopals.PaddingInitialRotation47.high_bytes_in_range",
+    "Cryptopals.PaddingInitialRotation47.unit_low_byte",
+    "Cryptopals.PaddingInitialRotation47.entry_then_missing",
+    "Cryptopals.PaddingInitialRotation47.missing_card_lower",
+    "Cryptopals.PaddingInitialRotation47.padding_budget_obstruction"
+  ],
+  "theoremCount": 13,
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256LF": {
+    "lean/ThreeUnitGap.lean": "be1f9e5fc34b1c20e7c9dd47da9a8d4406dbd3aeec505b28fd835397b47ce087",
+    "lean/AuditThreeUnitGap.lean": "dc121143ea6ff9249ec670523748b135812ecd7d6503332029843afd08800d26",
+    "lean/PaddingInitialRotation47.lean": "0080541f4a348fe7bdf853baa2ff2db626c654ea55988879315273154e6b187c",
+    "lean/AuditPaddingInitialRotation47.lean": "b97f9b4a773df3d9a937fad6bbf3bdce3d7dc0da534186e2dc8ee7b6fee8f5df",
+    "lean/PaddingRotationPrimes47.lean": "0f3b6412b3b0a4bb5a00399fe868bb23e72c2ec9cf040d7ccff243ab2915e641",
+    "lean/AuditPaddingRotationPrimes47.lean": "efd9ba6b61bc54cb1a8e304f3a11ab388fe2e8cc690387771a750fbcf5ebd653",
+    "lean/PaddingRotationBudget47.lean": "95415ac7c2f4b0af209fd6e055e89186872f85b0622f5e4740a4955939ff1882",
+    "lean/AuditPaddingRotationBudget47.lean": "469c2abd6040cddd3affd4d26333a72f82105b49cab88b074275dd7839afcd14"
+  },
+  "passed": true,
+  "freshExitCodes": {
+    "ThreeUnitGap": 0,
+    "AuditThreeUnitGap": 0,
+    "PaddingInitialRotation47": 0,
+    "AuditPaddingInitialRotation47": 0,
+    "PaddingRotationPrimes47": 0,
+    "AuditPaddingRotationPrimes47": 0,
+    "PaddingRotationBudget47": 0,
+    "AuditPaddingRotationBudget47": 0
+  },
+  "audit": "Every public theorem in the listed modules appeared exactly once in the audit output with only the allowed axioms."
+}

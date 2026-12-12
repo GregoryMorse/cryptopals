@@ -1,0 +1,5 @@
+import PaddingInitialRotation47
+
+#print axioms Cryptopals.PaddingInitialRotation47.width_and_exponent
+#print axioms Cryptopals.PaddingInitialRotation47.misses
+#print axioms Cryptopals.PaddingInitialRotation47.initial_scan_absent

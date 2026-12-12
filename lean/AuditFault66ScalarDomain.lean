@@ -1,0 +1,8 @@
+import Fault66ScalarDomain
+
+#print axioms Cryptopals.Fault66ScalarDomain.suffix_length
+#print axioms Cryptopals.Fault66ScalarDomain.suffix_roundtrip
+#print axioms Cryptopals.Fault66ScalarDomain.canonical_scalar
+#print axioms Cryptopals.Fault66ScalarDomain.source_mass_one
+#print axioms Cryptopals.Fault66ScalarDomain.scalar_wrong_or_missing_at_most_target
+#print axioms Cryptopals.Fault66ScalarDomain.scalar_host_wrong_or_missing_at_most_target

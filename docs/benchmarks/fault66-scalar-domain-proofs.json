@@ -1,0 +1,51 @@
+{
+  "scope": "Challenge 66. Numeric specialization of the accepted full-width ideal-model result.",
+  "freshModules": [
+    "Fault66ScalarDomain",
+    "AuditFault66ScalarDomain"
+  ],
+  "result": "For every natural scalar in [2^124, challenge60Order), the concrete base and matching public point give modeled wrong-or-missing probability at most 2^-128 on the normalized finite ideal source. The theorem supplies the suffix, the base-point nonzero proof, and all ambient probability instances.",
+  "evidence": [
+    "The suffix round-trip theorem works at any width. The concrete order bound supplies the upper 125-bit width check.",
+    "The specialized host theorem transfers this bound under its sampler-refusal and remaining return contracts.",
+    "The uniform measure on the explicit product space has mass one."
+  ],
+  "limits": [
+    "The uniform raw tape and ideal fault-output function remain explicit modeling assumptions. No physical entropy or fixed-hash law is proved.",
+    "The source contracts are not Python or C# interpreter semantics. Final frozen-source native replay is still required."
+  ],
+  "asOf": "2026-12-12",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": [
+    "-M 2048",
+    "-DwarningAsError=true",
+    "LEAN_NUM_THREADS=1"
+  ],
+  "measuredPeakPhysicalMemoryMiB": null,
+  "buildScope": "Fresh listed modules in an isolated output directory with prebuilt dependencies. Local Mathlib includes the project rc3 TypeTags compatibility edit. No combined clean build is claimed.",
+  "replay": "python scripts/check_lean_components.py docs/benchmarks/fault66-scalar-domain-proofs.json",
+  "theorems": [
+    "Cryptopals.Fault66ScalarDomain.suffix_length",
+    "Cryptopals.Fault66ScalarDomain.suffix_roundtrip",
+    "Cryptopals.Fault66ScalarDomain.canonical_scalar",
+    "Cryptopals.Fault66ScalarDomain.source_mass_one",
+    "Cryptopals.Fault66ScalarDomain.scalar_wrong_or_missing_at_most_target",
+    "Cryptopals.Fault66ScalarDomain.scalar_host_wrong_or_missing_at_most_target"
+  ],
+  "theoremCount": 6,
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256LF": {
+    "lean/Fault66ScalarDomain.lean": "3081c207424c17288a8363fef45039a9c765741f4bf4bed3a628f733dacbeccc",
+    "lean/AuditFault66ScalarDomain.lean": "d9e8acbf8677b1b5c8fe1acd09c3bf4668c64ffc8f175cef2aa4af4ccec04504"
+  },
+  "passed": true,
+  "freshExitCodes": {
+    "Fault66ScalarDomain": 0,
+    "AuditFault66ScalarDomain": 0
+  },
+  "audit": "Every public theorem in the listed modules appeared exactly once in the audit output with only the allowed axioms."
+}

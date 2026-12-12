@@ -1,0 +1,65 @@
+{
+  "scope": "F07-B1/B2, Challenge 48. Consecutive scan costs and a necessary query budget.",
+  "freshModules": [
+    "ThreeUnitGap",
+    "AuditThreeUnitGap",
+    "PaddingBlindingUnitGap48",
+    "AuditPaddingBlindingUnitGap48"
+  ],
+  "result": "For odd primes p,q and 3B <= pq < 65536B, the uniform canonical-unit fraction already outside the window and exhausting the scan from two exceeds 2^-(e+20) when Q < 2^e and B >= 2^(e+3). The count even exceeds pq / 2^(e+20). No extra entry query is charged.",
+  "evidence": [
+    "For B >= 2^72 the lower bounds exceed 2^-41 at 2000000 queries and 2^-51 for every Q < 2^31.",
+    "If exhaustion returns no answer and B >= 2^111, a total error at most 2^-128 on uniform units requires Q >= 2^108. This necessary budget is not a sufficiency claim.",
+    "The unique consecutive execution uses at most Q queries and at most 3(Q+1) coprimality checks including a refused next call."
+  ],
+  "limits": [
+    "The uniform law is on representatives, not the fixed fixture, arbitrary encoded messages or successive independent replies.",
+    "These are bounds for the deterministic consecutive first stage. No whole-route bit-work or native-language equivalence claim is made."
+  ],
+  "asOf": "2026-12-12",
+  "toolchain": "Lean 4.35.0-rc3",
+  "compilerOptions": [
+    "-M 2048",
+    "-DwarningAsError=true",
+    "LEAN_NUM_THREADS=1"
+  ],
+  "measuredPeakPhysicalMemoryMiB": null,
+  "buildScope": "Fresh listed modules in an isolated output directory with prebuilt dependencies. Local Mathlib includes the project rc3 TypeTags compatibility edit. No combined clean build is claimed.",
+  "replay": "python scripts/check_lean_components.py docs/benchmarks/padding-consecutive-budget48-proofs.json",
+  "theorems": [
+    "Cryptopals.ThreeUnitGap.three_spaced_have_unit",
+    "Cryptopals.PaddingBlindingUnitGap48.three_consecutive_have_unit",
+    "Cryptopals.PaddingBlindingUnitGap48.nextUnit_spec",
+    "Cryptopals.PaddingBlindingUnitGap48.scan_consecutive",
+    "Cryptopals.PaddingBlindingUnitGap48.scan_resources",
+    "Cryptopals.PaddingBlindingUnitGap48.Consecutive.unique",
+    "Cryptopals.PaddingBlindingUnitGap48.Consecutive.sound",
+    "Cryptopals.PaddingBlindingUnitGap48.small_input_exhausts",
+    "Cryptopals.PaddingBlindingUnitGap48.exhausted_card_lower",
+    "Cryptopals.PaddingBlindingUnitGap48.exhausted_fraction_lower",
+    "Cryptopals.PaddingBlindingUnitGap48.failure_fraction_lower",
+    "Cryptopals.PaddingBlindingUnitGap48.default_budget_obstruction",
+    "Cryptopals.PaddingBlindingUnitGap48.int32_budget_obstruction",
+    "Cryptopals.PaddingBlindingUnitGap48.necessary_budget"
+  ],
+  "theoremCount": 14,
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceSha256LF": {
+    "lean/ThreeUnitGap.lean": "be1f9e5fc34b1c20e7c9dd47da9a8d4406dbd3aeec505b28fd835397b47ce087",
+    "lean/AuditThreeUnitGap.lean": "dc121143ea6ff9249ec670523748b135812ecd7d6503332029843afd08800d26",
+    "lean/PaddingBlindingUnitGap48.lean": "90eb6eefc6f50aa04aad650120fa3dd0600e30ae8bd5851bccdb283e278d081d",
+    "lean/AuditPaddingBlindingUnitGap48.lean": "05404bd07ecc3ed8b5554f3f52ebfa8bf9174cb0193b784c6b499b36c2a20a8a"
+  },
+  "passed": true,
+  "freshExitCodes": {
+    "ThreeUnitGap": 0,
+    "AuditThreeUnitGap": 0,
+    "PaddingBlindingUnitGap48": 0,
+    "AuditPaddingBlindingUnitGap48": 0
+  },
+  "audit": "Every public theorem in the listed modules appeared exactly once in the audit output with only the allowed axioms."
+}
