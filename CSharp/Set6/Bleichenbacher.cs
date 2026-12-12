@@ -99,6 +99,22 @@ public static class Bleichenbacher
         }
         if (width < 11) throw new ArgumentException("RSA modulus is too short for PKCS#1 v1.5 encryption.");
         BigInteger b = BigInteger.One << (8 * (width - 2));
+
+        // A nonunit ciphertext publicly reveals one RSA factor. No oracle
+        // call or interval search is needed on this branch.
+        BigInteger factor = manual ? Arithmetic.ExtendedGcd(ciphertext, n).Gcd
+            : BigInteger.GreatestCommonDivisor(ciphertext, n);
+        if (factor != 1)
+        {
+            BigInteger period = (factor - 1) * (n / factor - 1);
+            BigInteger plaintext = Arithmetic.ModExp(ciphertext,
+                Arithmetic.InvMod(publicKey.Exponent, period), n);
+            if (publicKey.EncryptInt(plaintext) != ciphertext)
+                throw new ArgumentException("The public RSA key is not a two-prime key.");
+            if (trace is not null) trace.BlindingFactor = 1;
+            return new(plaintext, 0, 0, 0, 1);
+        }
+
         int queries = 0;
         bool Ask(BigInteger candidate)
         {

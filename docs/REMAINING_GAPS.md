@@ -13,7 +13,9 @@ The [11 exact open units](CURRENT_STATUS.md#work-units-inside-the-open-gates) ar
 
 **F07-B2 no-result event:** The [audited early-controller theorem](benchmarks/padding-public-early-exhaustion47-proofs.json) proves every honest reachable no-result consumes all query fuel, including the public three-candidate branch. This removes uncharged early exits from the modeled route; it does not prove a practical budget or bound the probability of exhausting it.
 
-**F07-C1 full fixture traces:** The [current paired receipt](benchmarks/padding-public-transcript-current-hosts.json) checks four complete Python/C# routes per challenge and independently verifies all search bands, quotient gaps, interval states, the first public terminal state and counters. The 48 trace ends with three candidates at 124,069 queries; the 47 trace ends with one at 81,474. These finite fixtures do not establish correspondence for arbitrary admitted inputs or close F07-C1.
+**F07-C1 full fixture traces:** The [earlier paired receipt](benchmarks/padding-public-transcript-current-hosts.json) checked four complete Python/C# routes per challenge on its pinned prior source bytes and independently verified all search bands, quotient gaps, interval states, the first public terminal state and counters. The 48 trace ended with three candidates at 124,069 queries; the 47 trace ended with one at 81,474. These finite fixtures do not establish correspondence for arbitrary admitted inputs or close F07-C1.
+
+**F07-C1 public nonunit branch:** [Current source and host evidence](benchmarks/padding-nonunit-public-factor-hosts.json) now aligns Python and C# with the existing Lean factor-recovery theorem. A nonzero nonunit ciphertext yields a public factor and is recovered with zero oracle queries; manual and reference paths pass their edge checks, and the C# Set 6 regression passes. The earlier complete fixture transcript receipt pins the host bytes before this branch was added; a new four-route pin and the unit-route general proof remain open. No gate count changes.
 
 ## Dated component evidence
 

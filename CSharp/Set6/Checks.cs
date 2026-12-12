@@ -101,6 +101,19 @@ internal static class Set6Checks
         Check(Solution6_47.Challenge47(), "256-bit padding oracle");
         Check(Solution6_47.Solve().Message.SequenceEqual(Solution6_47.SolveManual().Message), "Manual simple padding oracle");
         Check(Solution6_48.Challenge48(), "768-bit complete padding oracle");
+        BigInteger nonunitP = 2305843009213693951, nonunitQ = 2147483647;
+        var nonunitPublic = new RsaPublicKey(nonunitP * nonunitQ, 65537);
+        BigInteger nonunitCiphertext = nonunitPublic.EncryptInt(nonunitP);
+        foreach (bool manual in new[] { false, true })
+        {
+            var trace = new BleichenbacherTrace();
+            var recoveredNonunit = Bleichenbacher.RecoverPlaintext(nonunitPublic,
+                nonunitCiphertext, _ => throw new InvalidOperationException("Oracle called"),
+                assumeConforming: false, manual: manual, trace: trace);
+            Check(recoveredNonunit == new BleichenbacherResult(nonunitP, 0, 0, 0, 1)
+                && trace.BlindingFactor == 1 && trace.Bands.Count == 0
+                && trace.Rounds.Count == 0, "Public nonunit factor recovery without oracle");
+        }
         Check(Bleichenbacher.MergeIntervals([new(10, 12), new(1, 2), new(3, 8), new(7, 11)]).SequenceEqual([new Interval(1, 12)]), "Interval union");
         Check(Bleichenbacher.MergeIntervalsManual([new(10, 12), new(1, 2), new(3, 8), new(7, 11)]).SequenceEqual([new Interval(1, 12)]), "Manual interval union");
         Reject(() => RsaEncoding.Unpad([0, 2, 1, 0]));

@@ -125,7 +125,11 @@ def _search(
 
 
 def _refine(
-    intervals: list[Interval], multiplier: int, modulus: int, b: int, *,
+    intervals: list[Interval],
+    multiplier: int,
+    modulus: int,
+    b: int,
+    *,
     manual: bool = False,
 ):
     narrowed: list[Interval] = []
@@ -170,6 +174,21 @@ def recover_plaintext(
     if width < 11:
         raise ValueError("RSA modulus is too short for PKCS#1 v1.5 encryption")
     b = 1 << (8 * (width - 2))
+
+    # A nonunit ciphertext publicly reveals one RSA factor. This branch is
+    # outside the interval attack and needs no private-key service query.
+    factor = (
+        extended_gcd(ciphertext, modulus)[0] if manual else gcd(ciphertext, modulus)
+    )
+    if factor != 1:
+        period = (factor - 1) * (modulus // factor - 1)
+        plaintext = modexp(ciphertext, invmod(public.exponent, period), modulus)
+        if modexp(plaintext, public.exponent, modulus) != ciphertext:
+            raise ValueError("The public RSA key is not a two-prime key")
+        if trace is not None:
+            trace.blinding_factor = 1
+        return BleichenbacherResult(plaintext, 0, 0, 0, 1)
+
     queries = 0
 
     def ask(candidate: int) -> bool:
@@ -186,8 +205,11 @@ def recover_plaintext(
     else:
         blinding_factor = 2
         while True:
-            coprime = (extended_gcd(blinding_factor, modulus)[0] if manual
-                       else gcd(blinding_factor, modulus)) == 1
+            coprime = (
+                extended_gcd(blinding_factor, modulus)[0]
+                if manual
+                else gcd(blinding_factor, modulus)
+            ) == 1
             if coprime:
                 blinded = (
                     ciphertext
@@ -211,7 +233,9 @@ def recover_plaintext(
         before = tuple(intervals) if trace is not None else ()
         intervals = _refine(intervals, multiplier, modulus, b, manual=manual)
         if trace is not None:
-            trace.rounds.append(RefinementStep(multiplier, before, tuple(intervals), queries))
+            trace.rounds.append(
+                RefinementStep(multiplier, before, tuple(intervals), queries)
+            )
         if not intervals:
             raise ValueError("A conforming response eliminated every interval")
         maximum_intervals = max(maximum_intervals, len(intervals))
@@ -223,9 +247,7 @@ def recover_plaintext(
                 for candidate in range(lower, upper + 1):
                     if modexp(candidate, public.exponent, modulus) != blinded:
                         continue
-                    unblinded = (
-                        candidate * invmod(blinding_factor, modulus) % modulus
-                    )
+                    unblinded = candidate * invmod(blinding_factor, modulus) % modulus
                     if modexp(unblinded, public.exponent, modulus) != ciphertext:
                         raise ValueError(
                             "Recovered representative does not re-encrypt correctly"
@@ -236,7 +258,14 @@ def recover_plaintext(
             raise ValueError("No represented plaintext re-encrypts to the ciphertext")
 
         if len(intervals) > 1:
-            multiplier = _search(public, blinded, ask, multiplier + 1, phase="multiple", trace=trace)
+            multiplier = _search(
+                public,
+                blinded,
+                ask,
+                multiplier + 1,
+                phase="multiple",
+                trace=trace,
+            )
             continue
 
         lower, upper = intervals[0]
@@ -248,23 +277,36 @@ def recover_plaintext(
                 chosen = blinded * modexp(candidate, public.exponent, modulus) % modulus
                 if ask(chosen):
                     if trace is not None:
-                        trace.bands.append(SearchBand("single", first, last, candidate, quotient))
+                        trace.bands.append(
+                            SearchBand("single", first, last, candidate, quotient)
+                        )
                     multiplier = candidate
                     break
             else:
                 if trace is not None:
-                    trace.bands.append(SearchBand("single", first, last, None, quotient))
+                    trace.bands.append(
+                        SearchBand("single", first, last, None, quotient)
+                    )
                 quotient += 1
                 continue
             break
 
 
 def recover_plaintext_manual(
-    public: RsaPublicKey, ciphertext: int, is_conforming: Callable[[int], bool],
-    *, assume_conforming: bool, max_queries: int = 2_000_000,
+    public: RsaPublicKey,
+    ciphertext: int,
+    is_conforming: Callable[[int], bool],
+    *,
+    assume_conforming: bool,
+    max_queries: int = 2_000_000,
     trace: BleichenbacherTrace | None = None,
 ) -> BleichenbacherResult:
     return recover_plaintext(
-        public, ciphertext, is_conforming, assume_conforming=assume_conforming,
-        max_queries=max_queries, manual=True, trace=trace,
+        public,
+        ciphertext,
+        is_conforming,
+        assume_conforming=assume_conforming,
+        max_queries=max_queries,
+        manual=True,
+        trace=trace,
     )

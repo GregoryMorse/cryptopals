@@ -1,0 +1,29 @@
+{
+  "asOf": "2026-12-12",
+  "scope": "F07-C1 partial: public nonunit ciphertext branch in both host implementations",
+  "passed": true,
+  "mathematicalEvidence": {
+    "receipt": "docs/benchmarks/padding-nonunit-recovery48-proofs.json",
+    "theorem": "Cryptopals.PaddingNonunitRecovery48.nonunit_recovers_including_zero",
+    "domain": "Distinct prime factors, positive exponent, invertible exponent modulo the Euler product and canonical plaintext; hosts admit only nonzero ciphertexts of at least 11-byte width"
+  },
+  "hostBehavior": "For a nonzero canonical ciphertext with nontrivial gcd against a two-prime RSA modulus, both hosts recover the plaintext from the public factor and exponent, check public re-encryption and return zero oracle queries, zero rounds and zero retained intervals.",
+  "checks": [
+    "Python reference and manual e=3 and e=65537 nonunit cases: 2 passed; the supplied oracle raises if called.",
+    "C# full Set 6 self-check: passed; its e=65537 nonunit reference/manual case uses an oracle that throws if called, and it also exercises the existing 47/48 unit fixtures.",
+    "C# Release build: zero warnings and zero errors.",
+    "Ruff check passed for both edited Python files; Ruff format check passed for the implementation module."
+  ],
+  "sourceSha256Worktree": {
+    "Python/Set6/bleichenbacher.py": "3b5e8cf692be9408924bcb96e6aa8cb3c429c68df9433f7009134c54dccdbcb3",
+    "CSharp/Set6/Bleichenbacher.cs": "064f8d6eebc58b685eba9bf9dcd4b5cbf4832e28a65be01097ec3ae23e704497",
+    "tests/test_set6.py": "899b85c7250ebe8bb9e5d459a3c42251d4a75e61a4fa08bcb1fd8556f0ac6bcb",
+    "CSharp/Set6/Checks.cs": "f8b87e6f84de247a708d5cc30d92dc737b9b7864e68cb171ad1fd61fc36b21be",
+    "lean/PaddingNonunitRecovery48.lean": "d3dc962a2de30121eba48a47b17a93124c3ac2764c7e172b4921658a7595b42a"
+  },
+  "limits": [
+    "This aligns the host nonunit branch with an existing Lean arithmetic theorem; it does not prove literal Python/C# interpreter semantics.",
+    "The previous four-route fixture transcript receipt predates the new pre-entry gcd branch and has old host source hashes. The unit search bodies are unchanged apart from formatting, and the C# full Set 6 check passed on current bytes; a new four-route transcript pin remains for F07-C1.",
+    "The general unit-ciphertext selector's practical work cap and at-most-2^-128 total failure probability remain open."
+  ]
+}

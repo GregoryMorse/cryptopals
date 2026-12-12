@@ -445,9 +445,12 @@ def test_complete_case_exercises_blinding_and_multiple_intervals():
 
 def test_complete_case_pratt_certificate_rejects_modified_factor():
     import json
+
     from Python.data import DATA
 
-    entry = json.loads((DATA / "rsa-set6-fixtures.json").read_text(encoding="utf-8"))["keys"]["768"]
+    entry = json.loads((DATA / "rsa-set6-fixtures.json").read_text(encoding="utf-8"))[
+        "keys"
+    ]["768"]
     p, q = int(entry["p_hex"], 16), int(entry["q_hex"], 16)
     assert rsa.verify_padding48_pratt(p, q)
     assert rsa.verify_padding48_pratt(p, q, manual=True)
@@ -483,6 +486,37 @@ def test_padding_oracle_rejects_invalid_inputs_and_limits_false_oracle():
         )
     with pytest.raises(ValueError, match="not PKCS"):
         bb.recover_plaintext(public, 1, lambda _: False, assume_conforming=True)
+
+
+@pytest.mark.parametrize(
+    ("p", "q", "exponent"),
+    [
+        (35184372088907, 35184372088961, 3),
+        (2305843009213693951, 2147483647, 65537),
+    ],
+)
+def test_padding_oracle_nonunit_ciphertext_recovers_without_query(
+    p: int, q: int, exponent: int,
+):
+    public = rsa.RsaPublicKey(p * q, exponent)
+    ciphertext = public.encrypt_int(p)
+
+    def forbidden_oracle(_ciphertext: int) -> bool:
+        raise AssertionError("Public factor recovery must not query the oracle")
+
+    for manual in (False, True):
+        trace = bb.BleichenbacherTrace()
+        result = bb.recover_plaintext(
+            public,
+            ciphertext,
+            forbidden_oracle,
+            assume_conforming=False,
+            manual=manual,
+            trace=trace,
+        )
+        assert result == bb.BleichenbacherResult(p, 0, 0, 0, 1)
+        assert trace.blinding_factor == 1
+        assert not trace.bands and not trace.rounds
 
 
 @pytest.fixture(scope="module")
