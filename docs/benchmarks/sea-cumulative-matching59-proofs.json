@@ -56,10 +56,10 @@
     "Python/Set8/schoof_primes.py": "188ac65e2dc41d985d8abfca1e4dbe68d2afe557826c4f2cb60c5edff3d73f80",
     "Python/Set8/sea_atkin.py": "2c32fdbda541a2df041f2d0f0ba0668ca0afc1801b74ab866f709269a71739d3",
     "scripts/check_sea_matching_capacity.py": "6a5e9a2320ed852065673b1a1609045ce1ede69c414d129934873f890b0e375d",
-    "scripts/check_lean_components.py": "b47d6d51ac986302eae76e0257f0ac5c1ce55be8becefa6ae55872c7f967667c",
+    "scripts/check_lean_components.py": "4ce71d6a0224572120ff9a543b7115e55b4aac6782c4293547722b335c1243d2",
     "Python/Set8/sea_candidates.py": "bd57a331793847a5405a75ea7a40b3f0fd467aa8e08ceb8128e2145aede91429",
     "tests/test_sea_count.py": "cea9d9ba5175a636238d78e718b060642cab13db27f5055c78944407f0f3b117",
-    "scripts/check_proofs.py": "f13b1968ded87b53548dde38f9ee7da977edb1fd84c3b19e0fef9364ee113cc4"
+    "scripts/check_proofs.py": "c20314d865243988c1edda24a963b9530def82d906e4bb5bced06adbc98b1215"
   },
   "result": "The accumulated diagnostic counter on the generated prefix is at most 64 * number of prepared points * matching budget, and vanishes on the verified route. Every partial sum fits Int64 on the shared supported field and budget domain.",
   "argument": [

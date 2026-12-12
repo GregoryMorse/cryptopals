@@ -111,6 +111,18 @@ def compare_query_replays(baseline, replay):
         )
 
 
+def verify_capacity_refresh(archived, current):
+    """Preserve the proof, timings and host transcript across harness revisions."""
+    pins = dict(archived["hostSourceSha256LF"])
+    for path in (PARSER, "scripts/check_lean_components.py"):
+        require(path in pins, f"Missing historical pin for {path}")
+        pins[path] = sha256(normalize_lf(git("show", "HEAD:" + path))).hexdigest()
+    require(
+        archived | {"hostSourceSha256LF": pins} == current,
+        "Capacity replay changed beyond the two reviewed harness inputs",
+    )
+
+
 def verify_query_replay(pins):
     path = BENCH / "sea-axiom-query-coverage.json"
     raw = normalize_lf(path.read_bytes())
@@ -126,10 +138,15 @@ def verify_query_replay(pins):
     baseline = normalize_lf(git("show", QUERY_BASELINE + ":" + relative(path)))
     compare_query_replays(baseline, data)
     before = normalize_lf(git("show", HISTORICAL_PARSER + ":" + PARSER))
+    capacity = BENCH / "sea-cumulative-matching59-proofs.json"
+    archived = normalize_lf(git("show", QUERY_BASELINE + ":" + relative(capacity)))
+    previous = json.loads(archived)
     require(
-        pins[PARSER] == {sha256(before).hexdigest()},
-        "Original verification script changed",
+        previous["hostSourceSha256LF"][PARSER] == sha256(before).hexdigest()
+        and pins[PARSER] == {data["sourceSha256LF"][PARSER]},
+        "Unexpected historical or current verification script",
     )
+    verify_capacity_refresh(previous, json.loads(capacity.read_bytes()))
     for source, expected in data["sourceSha256LF"].items():
         actual = normalize_lf(git("show", "HEAD:" + source))
         require(
@@ -169,6 +186,7 @@ def verify_query_replay(pins):
     return {
         "queryReplaySha256Lf": sha256(raw).hexdigest(),
         "priorQueryCommit": QUERY_BASELINE,
+        "priorCapacityReceiptSha256Lf": sha256(archived).hexdigest(),
         "priorQuerySha256Lf": data["replayOfSha256LF"],
         "priorParserCommit": HISTORICAL_PARSER,
         "previousParserSha256Lf": sha256(before).hexdigest(),
@@ -430,9 +448,6 @@ def snapshot():
     layouts = json.loads(MIXED.read_bytes()) | json.loads(LAYOUTS.read_bytes())
     require(pins.keys() <= tree.keys(), "Uncommitted curve input")
     for path, lf in git_sources(sorted(pins), tree):
-        if path == PARSER:
-            # Both versions are independently pinned in verify_query_replay.
-            continue
         if path in program_history:
             # check_program_audits verified every added byte against HEAD.
             lf = program_history[path]

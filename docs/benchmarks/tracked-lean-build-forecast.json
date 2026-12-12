@@ -53,7 +53,7 @@
     "historicalTimingsStillMatching": 1525,
     "historicalTimingsDropped": 3,
     "recentReceiptsSha256Lf": {
-      "docs/benchmarks/sea-cumulative-matching59-proofs.json": "9dddfbccc5032b46fcd06bad0a77f0df00cf345fd0ca1f8ad663f0388d24c265",
+      "docs/benchmarks/sea-cumulative-matching59-proofs.json": "4290f4d5e75c1f95591e02b95738d6c4cf7e991a668041cacadb5ebfafdafab2",
       "docs/benchmarks/curve-paired-admission59-proofs.json": "0735f3f10e7431530e02354e2a971d5faabbc1b418f085c2009b38d5e90310f2",
       "docs/benchmarks/errata-domain-proofs.json": "c1b664cd34046395c57619cf15ade15411dbe9de148bbc4861e4351b214c62be",
       "docs/benchmarks/fault66-scoped-replay-proofs.json": "070108b0f6bdfeb5e6632c860c78dfb354cf37fe6c662026e7d9d9ce2d5ef5fa",

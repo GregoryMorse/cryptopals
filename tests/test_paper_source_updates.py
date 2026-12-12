@@ -169,3 +169,16 @@ def test_sea_replay_requires_identical_query_outputs():
     changed["sourceSha256LF"]["scripts/check_proofs.py"] = "0" * 64
     with pytest.raises(ValueError, match="inputs"):
         curves.compare_query_replays(baseline, changed)
+
+
+def test_capacity_refresh_cannot_substitute_a_different_result():
+    path = "docs/benchmarks/sea-cumulative-matching59-proofs.json"
+    previous = json.loads(curves.git("show", curves.QUERY_BASELINE + ":" + path))
+    current = json.loads((papers.ROOT / path).read_bytes())
+    curves.verify_capacity_refresh(previous, current)
+    for field in ("nativeResult", "sourceSha256LF", "freshCompile"):
+        with pytest.raises(ValueError, match="beyond the two"):
+            curves.verify_capacity_refresh(previous, current | {field: {}})
+    current["hostSourceSha256LF"]["scripts/check_lean_components.py"] = "0" * 64
+    with pytest.raises(ValueError, match="beyond the two"):
+        curves.verify_capacity_refresh(previous, current)
