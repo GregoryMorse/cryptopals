@@ -92,10 +92,12 @@ fixture run would not establish its `2^-128` guarantee.
    overlength transcripts have zero mass on both sides; early controller
    stops are included. The [terminal event transport](benchmarks/fault66-terminal-event-transport-proofs.json)
    sums those fibers and proves equal rational source fractions for **any**
-   predicate of the terminal table transcript. The remaining join identifies
-   the sequential host's early-stop result and first sampler abort with such
-   a predicate, then joins both literal hosts. The overlapping lookahead
-   tables cannot be taken as independent.
+   predicate of the terminal table transcript. The [full-table agreement](benchmarks/fault66-splice-table-agreement-proofs.json)
+   identifies the entire measure-preserving spliced table vector with lazy
+   filled tables drawn from the actual sequential raw-prefix requests. The
+   remaining join identifies the causal host's early-stop result and first
+   sampler abort with a predicate of those tables, then joins both literal
+   hosts. The overlapping lookahead tables cannot be taken as independent.
 
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,

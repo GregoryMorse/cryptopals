@@ -1,0 +1,9 @@
+import FirstAcceptedSpliceTableAgreement
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.FirstAcceptedSpliceTableAgreement.splice_table_append_eq
+#print axioms Cryptopals.FirstAcceptedSpliceTableAgreement.splice_table_append_eq
+#check Cryptopals.FirstAcceptedSpliceTableAgreement.sequence_tables_eq_raw_filled
+#print axioms Cryptopals.FirstAcceptedSpliceTableAgreement.sequence_tables_eq_raw_filled

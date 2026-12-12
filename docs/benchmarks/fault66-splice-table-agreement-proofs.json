@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Full finite stopped-splice table vector equals lazy sequential raw-prefix filled tables on the complete preallocated request budget",
+  "theoremNames": [
+    "Cryptopals.FirstAcceptedSpliceTableAgreement.splice_table_append_eq",
+    "Cryptopals.FirstAcceptedSpliceTableAgreement.sequence_tables_eq_raw_filled"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FirstAcceptedSpliceTableAgreement.lean": "dd0cc55321df06db820ef26f4592925b15733546c8385795b7309a622647b649",
+    "lean/AuditFirstAcceptedSpliceTableAgreement.lean": "69436ee9faab38d408480cf2277b6cd878110639c7d525b9934f025d5f20cafe",
+    "lean/lakefile.toml": "9b2fd86b3434d3f6b4fff98c03092f306d7a3d9bdd82bbd74265e150c831bc28"
+  },
+  "proved": [
+    "Adding synthetic leftover words after a sufficiently long original raw prefix cannot change the cap-sized full filled table produced from that request.",
+    "For every preallocated finite sequence of requests, the full table vector from the measure-preserving splice bijection is exactly the list produced by lazily applying one fresh filler to each sequential raw-prefix request; not merely its selected output list."
+  ],
+  "notProvedByThisReceipt": [
+    "The concrete Challenge 66 early-stop controller and first sampler-abort result/counter correspondence with this full lazy filled-table list.",
+    "Literal Python/C# 125-bit result/counter correspondence or Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
