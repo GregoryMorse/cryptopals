@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 deterministic online sequential raw-word parser, exact consumption and first abort, bounded cost, and causal finite indexed replay",
+  "theoremNames": [
+    "Cryptopals.Fault66CausalRawRun.run_visits_every_table",
+    "Cryptopals.Fault66CausalRawRun.run_stream_accounting",
+    "Cryptopals.Fault66CausalRawRun.run_words_le_fuel",
+    "Cryptopals.Fault66CausalRawRun.run_no_short_of_enough",
+    "Cryptopals.Fault66CausalRawRun.full_visits_force_ordinal_growth",
+    "Cryptopals.Fault66CausalRawRun.run_fuel_requires_next_slot",
+    "Cryptopals.Fault66CausalRawRun.full_budget_cannot_stop_for_fuel",
+    "Cryptopals.Fault66CausalRawRun.full_run_is_controller_or_sampler",
+    "Cryptopals.Fault66CausalRawRun.full_run_raw_word_budget",
+    "Cryptopals.Fault66CausalRawRun.run_successful_prefix_matches_outputs",
+    "Cryptopals.Fault66CausalRawRun.run_sampler_has_first_exhausted_table",
+    "Cryptopals.Fault66CausalRawRun.run_admits_exact_indexed_replay",
+    "Cryptopals.Fault66CausalRawRun.controller_stop_matches_sequential_consume",
+    "Cryptopals.Fault66CausalRawRun.sampler_stop_matches_sequential_failure"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66CausalRawRun.lean": "3d544b3afd63205c74c291bbe85d8ccc3b9e482f9c0613acb89ceb98c7d43508",
+    "lean/AuditFault66CausalRawRun.lean": "0d4a8a8f64dd23ae7e2ae0b7c845cfa8b7d1755fd830e928d922f6c4c0386fc5",
+    "lean/lakefile.toml": "a6816f903d69ff0f4a6fd6f287f2fcf2433e8639edb06e4505d8eac2adcc6465"
+  },
+  "proved": [
+    "The online controller consumes sequential 256-word raw windows, retains each requested table and its accepted output, and records the first exhausted table when sampling aborts.",
+    "At the complete request budget, sufficiently long finite streams stop at the controller or the first sampler failure; they cannot stop for fuel or a short stream, and consume at most 256 times the reserved request count in raw words.",
+    "The resulting finite table transcript admits a causal assignment to distinct in-range indexed slots with all unvisited slots unchanged.",
+    "Controller and sampler stops match exact sequential consumeMany results and charged raw-word counts."
+  ],
+  "notProvedByThisReceipt": [
+    "The adaptive probability-law transport from a sequential i.i.d. raw-word stream to a uniform full indexed raw-table source.",
+    "The literal Python and C# host result/counter correspondence and Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

@@ -1,0 +1,46 @@
+import Fault66CausalRawRun
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66CausalRawRun.run_visits_every_table
+#print axioms Cryptopals.Fault66CausalRawRun.run_visits_every_table
+
+#check Cryptopals.Fault66CausalRawRun.run_stream_accounting
+#print axioms Cryptopals.Fault66CausalRawRun.run_stream_accounting
+
+#check Cryptopals.Fault66CausalRawRun.run_words_le_fuel
+#print axioms Cryptopals.Fault66CausalRawRun.run_words_le_fuel
+
+#check Cryptopals.Fault66CausalRawRun.run_no_short_of_enough
+#print axioms Cryptopals.Fault66CausalRawRun.run_no_short_of_enough
+
+#check Cryptopals.Fault66CausalRawRun.full_visits_force_ordinal_growth
+#print axioms Cryptopals.Fault66CausalRawRun.full_visits_force_ordinal_growth
+
+#check Cryptopals.Fault66CausalRawRun.run_fuel_requires_next_slot
+#print axioms Cryptopals.Fault66CausalRawRun.run_fuel_requires_next_slot
+
+#check Cryptopals.Fault66CausalRawRun.full_budget_cannot_stop_for_fuel
+#print axioms Cryptopals.Fault66CausalRawRun.full_budget_cannot_stop_for_fuel
+
+#check Cryptopals.Fault66CausalRawRun.full_run_is_controller_or_sampler
+#print axioms Cryptopals.Fault66CausalRawRun.full_run_is_controller_or_sampler
+
+#check Cryptopals.Fault66CausalRawRun.full_run_raw_word_budget
+#print axioms Cryptopals.Fault66CausalRawRun.full_run_raw_word_budget
+
+#check Cryptopals.Fault66CausalRawRun.run_successful_prefix_matches_outputs
+#print axioms Cryptopals.Fault66CausalRawRun.run_successful_prefix_matches_outputs
+
+#check Cryptopals.Fault66CausalRawRun.run_sampler_has_first_exhausted_table
+#print axioms Cryptopals.Fault66CausalRawRun.run_sampler_has_first_exhausted_table
+
+#check Cryptopals.Fault66CausalRawRun.run_admits_exact_indexed_replay
+#print axioms Cryptopals.Fault66CausalRawRun.run_admits_exact_indexed_replay
+
+#check Cryptopals.Fault66CausalRawRun.controller_stop_matches_sequential_consume
+#print axioms Cryptopals.Fault66CausalRawRun.controller_stop_matches_sequential_consume
+
+#check Cryptopals.Fault66CausalRawRun.sampler_stop_matches_sequential_failure
+#print axioms Cryptopals.Fault66CausalRawRun.sampler_stop_matches_sequential_failure

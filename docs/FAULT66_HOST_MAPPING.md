@@ -45,16 +45,15 @@ fixture run would not establish its `2^-128` guarantee.
 
 ## Exact remaining F21-B work
 
-1. Complete the sequential raw-word-to-table parser, including the first
-   sampler abort. The [causal scanner bridge](benchmarks/fault66-causal-scan-visit-bridge-proofs.json)
-   proves the online point controller visits exactly the actual scanner's slots.
-   The [point/table bridge](benchmarks/fault66-causal-point-table-bridge-proofs.json)
-   identifies the actual point transcript with visited raw tables and replays
-   those tables causally. The [freshness proof](benchmarks/fault66-causal-controller-freshness-proofs.json)
-   proves every table transcript visits distinct reserved slots and admits a
-   finite indexed replay. The existing one-window raw parser and fixed-schedule
-   stream assignment still need a dynamic value-transcript and first-abort
-   composition for an arbitrary sequential host raw stream.
+1. Transport the source law from sequential raw words to the adaptive indexed
+   table model. The [causal raw-run proof](benchmarks/fault66-causal-raw-run-proofs.json)
+   now gives a deterministic online parser for an arbitrary finite raw-word
+   stream, including exact sequential consumption, first sampler abort,
+   controller stop, raw-word accounting, and finite replay of every visited
+   table at a distinct reserved slot. It does not show that the replayed
+   indexed source has the required uniform product distribution under an
+   i.i.d. raw-word stream. The adaptive distribution transport and the exact
+   source premise for both hosts remain open.
 
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,
