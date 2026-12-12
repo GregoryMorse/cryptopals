@@ -20,8 +20,9 @@ open Cryptopals.Fault66CausalOrderedFill
 open Cryptopals.Fault66CausalRawBoundUniform
 open Cryptopals.Fault66PointStreamResult
 open Cryptopals.Fault66CausalTableController
+open Cryptopals.Fault66CurveInputInjective (scalarPoint)
+open Cryptopals.Fault66DirectSampledTrace
 open Cryptopals.Fault66NativeRawStreamWindow
-open Cryptopals.Fault66DirectSampledTrace (good)
 open Cryptopals.FirstAcceptedStreamCoupling
 open Cryptopals.FirstAcceptedStreamWindows
 
@@ -71,6 +72,41 @@ theorem completed_points_length (report : Report)
     (bounded : report.outputs.length ≤ report.tables.length) :
     (completedPoints report).length = report.outputs.length := by
   simp [completedPoints, List.length_take, Nat.min_eq_left bounded]
+
+noncomputable def pointOfAcceptedRaw (raw : Raw) : Point :=
+  if h : raw.val < Cryptopals.Fault66UniformScalarSampler.scalarBound then
+    scalarPoint ⟨raw.val, h⟩
+  else 0
+
+theorem sampled_point_eq_of_selected (table : RawTable) (raw : Raw)
+    (selected : chosenRaw table = some raw) :
+    sampledPoint table = pointOfAcceptedRaw raw := by
+  have good := chosen_raw_good table raw selected
+  unfold pointOfAcceptedRaw
+  split_ifs with h
+  · have keyEq : sampledKey table =
+        (⟨raw.val, h⟩ : Fin Cryptopals.Fault66UniformScalarSampler.scalarBound) :=
+      Fin.ext (sampled_key_matches_first_good table raw selected)
+    exact congrArg scalarPoint keyEq
+  · exact False.elim (h good)
+
+theorem completed_points_match_outputs
+    (world : World) (full : List Bool) (fuel : Nat)
+    (history : List RawTable) (stream : List Raw) :
+    List.Forall₂ (fun point raw => point = pointOfAcceptedRaw raw)
+      (completedPoints (run world full fuel history stream))
+      (run world full fuel history stream).outputs := by
+  have lift {tables : List RawTable} {outputs : List Raw}
+      (paired : List.Forall₂
+        (fun table raw => chosenRaw table = some raw) tables outputs) :
+      List.Forall₂ (fun point raw => point = pointOfAcceptedRaw raw)
+        (tables.map sampledPoint) outputs := by
+    induction paired with
+    | nil => exact .nil
+    | @cons table raw tables outputs selected _ ih =>
+        exact .cons (sampled_point_eq_of_selected table raw selected) ih
+  exact lift (run_successful_prefix_matches_outputs
+    world full fuel history stream)
 
 theorem completed_points_eq_raw_points_of_no_sampler
     (world : World) (full : List Bool) (fuel : Nat)

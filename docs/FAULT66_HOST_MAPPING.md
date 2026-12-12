@@ -3,7 +3,8 @@
 The [completed-candidate receipt](benchmarks/fault66-raw-completed-candidates-proofs.json)
 proves that a reached sampler-abort table is recorded for source accounting
 but is not a completed candidate. The accepted-output prefix supplies the
-completed points, has the same modeled terminal result, and inherits the
+completed points, paired in order with each accepted raw output and its
+scalar label, has the same modeled terminal result, and inherits the
 whole `2^-128` bound. Literal Python/C# source and counter joins remain open.
 
 **Live status:** Challenge 66 remains open. The finite ideal-source modeled host
