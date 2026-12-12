@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Exact full-budget sequential raw-tape to indexed-table causal-summary source law for Challenge 66",
+  "theoremNames": [
+    "Cryptopals.FiniteEquivProductMarginal.event_fraction_eq",
+    "Cryptopals.Fault66FullRawSourceEquiv.full_source_tables_eq_spliced",
+    "Cryptopals.Fault66FullRawSourceEquiv.raw_summary_eq_full_source_transcript",
+    "Cryptopals.Fault66FullRawSourceEquiv.uniform_full_source",
+    "Cryptopals.Fault66FullRawSourceEquiv.raw_summary_bad_event_fraction_eq_indexed",
+    "Cryptopals.Fault66FullRawSourceEquiv.raw_only_summary_bad_event_fraction_eq_indexed"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteEquivProductMarginal.lean": "2d84c9eb79431acb5b82ad8d6af9565cd8bfe8b79756d9c9528fa9b19231052b",
+    "lean/AuditFiniteEquivProductMarginal.lean": "3f0f71dc127eddf17cb43b0c3feb89253f8e7b67c5b819817c9666de022216af",
+    "lean/Fault66FullRawSourceEquiv.lean": "417fae8027b6d30345492b3b6255e7dd049ea271a40fb235dcd0238ded675f38",
+    "lean/AuditFault66FullRawSourceEquiv.lean": "136ab425af8899cf47bc4ca620e61eff25390ce390ca997bfa77a728114c53f8",
+    "lean/Fault66CausalOrderedFill.lean": "47acd03137f07d398cf145e5ea437f56935b6824a66c9b56e850acea32d2da7b",
+    "lean/Fault66CausalSummaryLaw.lean": "927addcf3aa17c2e91269abd0144537862bd3111f36052442666fe5af535a7dd",
+    "lean/lakefile.toml": "f22f87c4477983a69741f1bcb23427c38a67cc1c365ec5e1457dbcf9f2869e6c"
+  },
+  "proved": [
+    "The exact full-budget raw tape plus one table-shaped filler per reserved request is bijective with a full uniform table vector plus residual tape, preserving the uniform measure under finite measurable-space instances.",
+    "The raw parser causal summary is pathwise equal to the stopped-transcript summary under that equivalence.",
+    "Every predicate of the summary has exactly the same finite rational probability under a uniform raw tape alone and the concrete controller over distinct uniform indexed tables, for each fixed ideal world. Synthetic filler cancels from the raw-only marginal."
+  ],
+  "notProvedByThisReceipt": [
+    "Recovered bits, oracle-query count and final 125-bit result as functions of the causal summary, and full literal Python/C# source/field/observation/exceptional-path correspondence.",
+    "The physical OS raw-source law, fixed SHA-256 ideal-function law, final whole-result <=2^-128 theorem for both literal hosts, or a fresh combined project build."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

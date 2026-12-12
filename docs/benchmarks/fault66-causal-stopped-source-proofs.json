@@ -23,7 +23,8 @@
     "Cryptopals.Fault66CausalOrderedFill.ordered_run_raw_words_eq_transcript",
     "Cryptopals.Fault66CausalOrderedFill.ordered_run_reason_eq_transcript",
     "Cryptopals.Fault66CausalOrderedFill.raw_outputs_and_cost_eq_spliced_stopped",
-    "Cryptopals.Fault66CausalOrderedFill.raw_summary_eq_spliced_stopped"
+    "Cryptopals.Fault66CausalOrderedFill.raw_summary_eq_spliced_stopped",
+    "Cryptopals.Fault66CausalOrderedFill.full_raw_tape_summary_eq_spliced_stopped"
   ],
   "allowedAxioms": [
     "propext",
@@ -38,9 +39,9 @@
     "lean/AuditFiniteSequentialStopOnValue.lean": "372783280aa230bf99315387d747e94a8ab64ee026ec18146d213c239c60c165",
     "lean/Fault66CausalStopEventTransport.lean": "c2bde3954e8854386819d1471a68044814fd192ebe20a679bdf603d5c8903f3f",
     "lean/AuditFault66CausalStopEventTransport.lean": "1b021f6ee105da9c38641189f170324363857338241be54d1d2497f5bc4795a6",
-    "lean/Fault66CausalOrderedFill.lean": "b3d1b74b5cb8b2f76a5008f5b4abb66256dd3bfb1f71f410242b4408f0193c78",
-    "lean/AuditFault66CausalOrderedFill.lean": "e05d127375e806a217ba2410e18ef6a4ae629b70436e74f7ccd55fb8036dd0d3",
-    "lean/lakefile.toml": "fe798d6c1bc1df77fad7bc2df5bc8a98ac2b793e02400b94997ea06b4c5c9f47"
+    "lean/Fault66CausalOrderedFill.lean": "47acd03137f07d398cf145e5ea437f56935b6824a66c9b56e850acea32d2da7b",
+    "lean/AuditFault66CausalOrderedFill.lean": "6e2474673ef4e4274a44232ae1cbe4e6aaa71719d9d4e27f0a590e3adf7a7ac8",
+    "lean/lakefile.toml": "f22f87c4477983a69741f1bcb23427c38a67cc1c365ec5e1457dbcf9f2869e6c"
   },
   "proved": [
     "A generic stop-on-first-bad reader is exactly the prefix through that first bad value of the controller terminal transcript, both for request-ordered sequences and indexed oracles.",
@@ -48,7 +49,8 @@
     "For a sequential raw stream with at least 256 words per reserved request, ordered lazy filled tables equal the full measure-preserving spliced table vector, including every unread suffix.",
     "The causal ordered-fill run visits exactly the prefix through its first exhausted table; the original sequential raw parser has the same outputs, remaining stream, charged raw words, stop reason and visited candidate points.",
     "Consequently the sequential raw parser visited points equal the stopped transcript of the measure-preserving full table vector pathwise.",
-    "The entire causal summary, including points, accepted outputs, charged raw-word count and stop reason, is a deterministic function of the stopped spliced transcript and equals the sequential raw parser summary pathwise."
+    "The entire causal summary, including points, accepted outputs, charged raw-word count and stop reason, is a deterministic function of the stopped spliced transcript and equals the sequential raw parser summary pathwise.",
+    "At the exact 256 times allocated-trials raw tape length, the complete raw-parser causal summary equals the stopped transcript of the full spliced table vector for any vector of independent filler blocks."
   ],
   "notProvedByThisReceipt": [
     "Recovered bits, oracle-query count and terminal result as deterministic functions of the stopped candidate-point transcript; exact clean-source result join to the existing indexed modeled-host bound.",

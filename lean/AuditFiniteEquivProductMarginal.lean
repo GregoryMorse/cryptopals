@@ -1,0 +1,7 @@
+import FiniteEquivProductMarginal
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.FiniteEquivProductMarginal.event_fraction_eq
+#print axioms Cryptopals.FiniteEquivProductMarginal.event_fraction_eq

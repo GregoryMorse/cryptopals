@@ -32,6 +32,8 @@ private abbrev World := Point × Point →
   Cryptopals.Fault66IdealOutcomeCount.Sample
 private abbrev Raw := Fin (2 * 2 ^ 124)
 private abbrev RawTable := Fin 256 → Raw
+private abbrev requests :=
+  Cryptopals.Fault66AdaptiveHazardBudget.allocatedTrials
 
 noncomputable def orderedFilledTables : List Raw → List RawTable →
     List RawTable
@@ -43,7 +45,11 @@ noncomputable def orderedFilledTables : List Raw → List RawTable →
       else []
 
 def blockOfTable (table : RawTable) : Block Raw 256 :=
-  ⟨List.ofFn table, List.length_ofFn⟩
+  List.Vector.ofFn table
+
+private theorem block_of_table_get (block : Block Raw 256) :
+    blockOfTable block.get = block := by
+  exact List.Vector.ofFn_get block
 
 private theorem block_ofFn_get (block : Block Raw 256) :
     List.ofFn block.get = block.val := by
@@ -74,8 +80,10 @@ theorem ordered_filled_as_spliced_lists
       have head : List.ofFn (freshFilledTable raw enoughFirst filler) =
           (splice good 256 raw (blockOfTable filler).val).1 := by
         rw [fresh_filled_table_as_list]
+        have blockVal : (blockOfTable filler).val = List.ofFn filler :=
+          List.Vector.toList_ofFn filler
         simp only [Cryptopals.FirstAcceptedFreshFiller.filledWindow,
-          splice, stoppedCost, blockOfTable]
+          splice, stoppedCost, blockVal]
       have tail := ih draw.2.1 enoughTail
       simp only [orderedFilledTables, dite_eq_left enoughFirst, List.map_cons,
         rawFilledTables]
@@ -549,5 +557,28 @@ theorem raw_summary_eq_spliced_stopped
   | intro outputEq costEq =>
       simp only [rawSummary, transcriptSummary,
         points, outputEq, costEq, reasonEq]
+
+private theorem full_tape_cap_bound : 256 ≤ 256 * requests := by
+  unfold requests
+  rw [Cryptopals.Fault66AdaptiveHazardBudget.allocated_trials_exact]
+  decide
+
+theorem full_raw_tape_summary_eq_spliced_stopped
+    (world : World) (full : List Bool)
+    (rawTape : Tape Raw (256 * requests))
+    (fillers : List.Vector RawTable requests) :
+    rawSummary
+      (Fault66CausalRawRun.run world full requests [] rawTape.val) =
+    transcriptSummary world full
+      (observedFromSequence (stopAtExhaustion world full) [] requests
+        ((run good 256 (256 * requests) full_tape_cap_bound rawTape
+          (fillers.val.map blockOfTable)).1.map
+            (fun block => block.get))) := by
+  have enough : 256 * fillers.val.length ≤ rawTape.val.length := by
+    rw [fillers.property, rawTape.property]
+  have pathwise := raw_summary_eq_spliced_stopped
+    world full (256 * requests) full_tape_cap_bound
+    rawTape.val [] rawTape (by simp) fillers.val enough
+  simpa only [fillers.property] using pathwise
 
 end Cryptopals.Fault66CausalOrderedFill

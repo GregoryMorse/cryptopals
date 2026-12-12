@@ -106,8 +106,12 @@ fixture run would not establish its `2^-128` guarantee.
    complete causal summary is a deterministic function of the stopped
    transcript. The [summary law](benchmarks/fault66-causal-summary-law-proofs.json)
    gives exact equal finite fractions for every predicate of that summary.
-   The remaining join reconstructs recovered bits, oracle-query count and
-   terminal result from visited points and connects both literal hosts. The overlapping
+   The [full raw-source equivalence](benchmarks/fault66-full-raw-source-equivalence-proofs.json)
+   now gives exact equal finite probabilities for every such summary event
+   between a uniform raw tape alone and indexed uniform tables at the full
+   reserved budget, for each fixed world. The remaining join reconstructs
+   recovered bits, oracle-query count and terminal result from visited
+   points and connects both literal hosts. The overlapping
    lookahead tables cannot be taken as independent.
 
 2. Show that Python and C# candidate point, classifier, victim, stage stop,

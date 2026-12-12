@@ -29,3 +29,5 @@ set_option Elab.async false
 #print axioms Cryptopals.Fault66CausalOrderedFill.raw_outputs_and_cost_eq_spliced_stopped
 #check Cryptopals.Fault66CausalOrderedFill.raw_summary_eq_spliced_stopped
 #print axioms Cryptopals.Fault66CausalOrderedFill.raw_summary_eq_spliced_stopped
+#check Cryptopals.Fault66CausalOrderedFill.full_raw_tape_summary_eq_spliced_stopped
+#print axioms Cryptopals.Fault66CausalOrderedFill.full_raw_tape_summary_eq_spliced_stopped
