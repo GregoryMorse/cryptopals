@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 joint sequential raw-word modeled-host wrong-or-missing bound, including sampler exhaustion",
+  "theoremNames": [
+    "Cryptopals.FiniteConditionalEventFraction.product_fraction_eq",
+    "Cryptopals.Fault66CausalResultLaw.raw_only_stopped_host_bad_event_fraction_eq_indexed",
+    "Cryptopals.Fault66IndexedSummaryJoin.indexed_stopped_reason_controller_of_clean",
+    "Cryptopals.Fault66IndexedSummaryJoin.indexed_stopped_host_eq_native_of_no_exhaustion",
+    "Cryptopals.Fault66IndexedSummaryJoin.indexed_stopped_bad_subset_native_bad",
+    "Cryptopals.Fault66JointRawResultLaw.joint_raw_replayed_result_bad_event_fraction_eq_indexed",
+    "Cryptopals.Fault66JointRawResultLaw.joint_raw_stopped_host_bad_event_fraction_eq_indexed",
+    "Cryptopals.Fault66IndexedNativeBound.indexed_native_wrong_or_missing_at_most_target",
+    "Cryptopals.FiniteUniformCardReal.uniform_real_eq_card_ratio",
+    "Cryptopals.Fault66CausalRawBound.causal_raw_wrong_or_missing_at_most_target"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/AuditFault66CausalRawBound.lean": "0dc1463946f899b758116c2946124686673a47cd43fefb67258c903b6d1c6e79",
+    "lean/AuditFault66CausalResultLaw.lean": "64746a8fbd160c4aaac98d5bffcd541cec38f02ae824b543ac139ac97aaa25c9",
+    "lean/AuditFault66IndexedNativeBound.lean": "1f8fa584eb089aa6a0c6ce6bfbbdcc6036d50796cff5cd7551f212234e142819",
+    "lean/AuditFault66IndexedSummaryJoin.lean": "4e7bfdb980b679981270012cc768112ce4c16878db315d773b5e9291f636d5ff",
+    "lean/AuditFault66JointRawResultLaw.lean": "3c6578f1f64063e6808aa8289379371845b708cf820d255c1b5c496d9c9aa904",
+    "lean/AuditFiniteConditionalEventFraction.lean": "5fcd3207760fa7911591a4dbd7f6a1139c579ee4d3427666f96eb0a803fb5ada",
+    "lean/AuditFiniteUniformCardReal.lean": "33b20b30939853542e5caa93558018fdad31598dafd5b5e155da55bd18c3e5d7",
+    "lean/Fault66CausalRawBound.lean": "cd62a07c8edfb5501e2cd13a6b3c5be27c9bed59da768a515247a53f0d6c8c5b",
+    "lean/Fault66CausalResultLaw.lean": "d2c14e162c441fa67145942f3d9b39394545bf93dbf867565f00e01bd9ca785c",
+    "lean/Fault66IndexedNativeBound.lean": "24ba722160149ca1c1dcc802edb6ab117e7b7d28ef1fcd48ade7295587c5ed3a",
+    "lean/Fault66IndexedSummaryJoin.lean": "35818b40b75a4553627466295fa67e6747eda742752d7ced80a4dcf61ef9e01c",
+    "lean/Fault66JointRawResultLaw.lean": "dd25f866b9d0742237313ebd46433467ea3729f6026a1b33cbb26a62d6ed730b",
+    "lean/FiniteConditionalEventFraction.lean": "a0a2f76b9a4d26da555aa7226e9e585f509fd7782fa2d7ba26aceb1c12bc614d",
+    "lean/FiniteUniformCardReal.lean": "fa660c530beb9b733eeece66a924ed593eaaa682d7f72ab32434b5b0056f8084",
+    "lean/lakefile.toml": "349efaa86b349f0bd6aea528ae18de44663c5de8d64cde5cd79a169f5345ba4c"
+  },
+  "proved": [
+    "For every fixed finite ideal world, the complete replayed/stopped-result event fractions under a uniform sequential raw tape and indexed uniform tables coincide; a finite uniform world can be adjoined without changing that equality.",
+    "On a clean indexed source, the stopped causal summary gives the complete indexed native result; with sampler exhaustion, stopped-host failure is included in the indexed native bad event.",
+    "The indexed native wrong-or-missing event has real probability at most 2^-128 under the displayed coordinate, frame, curve and ideal-world premises.",
+    "The joint uniform raw-tape/ideal-world sequential modeled host has wrong-or-missing probability at most 2^-128, including bounded sampler exhaustion. The exact-name audit showed only standard axioms."
+  ],
+  "pairedNativeCheck": "tests/test_fault66_sampled.py: 3 passed; includes Python reference/manual and C# controlled full 123-stage 125-bit runs with both terminal bits.",
+  "notProvedByThisReceipt": [
+    "Literal Python/C# source semantics and their exhaustive clean/abort correspondence to the Lean modeled host.",
+    "Physical OS random source uniformity or the fixed SHA-256 fault predicate's ideal-world law.",
+    "Fresh combined 1-66 release build or final Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

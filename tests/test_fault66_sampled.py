@@ -143,6 +143,45 @@ def small_route_vector(*, manual: bool = False) -> list[str]:
     ]
 
 
+def full_width_controlled_vector(*, manual: bool = False) -> list[str]:
+    wrong_branches = set()
+    prefix_point = BASE_POINT
+    for _ in range(FULL_WIDTH_BITS - 2):
+        doubled = WEIERSTRASS.add(prefix_point, prefix_point)
+        wrong_branches.add(WEIERSTRASS.add(doubled, BASE_POINT))
+        prefix_point = doubled
+
+    def controlled_fault(left, right) -> bool:
+        return left == right and left in wrong_branches
+
+    vector = []
+    for final_bit in (0, 1):
+        secret = (1 << 124) | final_bit
+        public = WEIERSTRASS.scale(BASE_POINT, secret)
+        raw_draws = 0
+
+        def raw_draw(bits: int) -> int:
+            nonlocal raw_draws
+            assert bits == FULL_WIDTH_BITS
+            raw_draws += 1
+            return 0
+
+        result = recover_with_scalar_candidates(
+            FaultOracle(secret, FULL_WIDTH_BITS, fault=controlled_fault,
+                        manual_arithmetic=manual),
+            public,
+            raw_draw=raw_draw,
+            trials_per_stage=1,
+            manual=manual,
+        )
+        assert (result.recovered, result.oracle_queries,
+                result.candidate_points, raw_draws,
+                result.used_offline_fallback) == (secret, 123, 123, 123, False)
+        vector.extend(map(str, (result.recovered, result.oracle_queries,
+                                result.candidate_points, raw_draws)))
+    return vector
+
+
 def test_bounded_scalar_sampler_rejects_malformed_input() -> None:
     with pytest.raises(ValueError, match="125-bit"):
         sample_nonzero_scalar(lambda bits: 1 << bits)
@@ -169,3 +208,24 @@ def test_bounded_scalar_route_matches_csharp() -> None:
     ).stdout.strip().splitlines()
     assert actual == small_route_vector()
     assert actual == small_route_vector(manual=True)
+
+
+def test_full_width_controlled_route_matches_csharp() -> None:
+    root = Path(__file__).resolve().parents[1]
+    project = root / "CSharp" / "Cryptopals.Education.csproj"
+    subprocess.run(
+        ["dotnet", "build", str(project), "-c", "Release", "--no-restore"],
+        cwd=root,
+        check=True,
+        capture_output=True,
+    )
+    binary = root / "CSharp" / "bin" / "Release" / "net10.0" / "Cryptopals.Education.dll"
+    actual = subprocess.run(
+        ["dotnet", str(binary), "--fault66-full-width-controlled"],
+        cwd=root,
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout.strip().splitlines()
+    assert actual == full_width_controlled_vector()
+    assert actual == full_width_controlled_vector(manual=True)

@@ -1,0 +1,7 @@
+import FiniteUniformCardReal
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.FiniteUniformCardReal.uniform_real_eq_card_ratio
+#print axioms Cryptopals.FiniteUniformCardReal.uniform_real_eq_card_ratio

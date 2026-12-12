@@ -1,0 +1,7 @@
+import Fault66IndexedNativeBound
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66IndexedNativeBound.indexed_native_wrong_or_missing_at_most_target
+#print axioms Cryptopals.Fault66IndexedNativeBound.indexed_native_wrong_or_missing_at_most_target

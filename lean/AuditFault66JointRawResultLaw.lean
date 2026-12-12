@@ -1,0 +1,9 @@
+import Fault66JointRawResultLaw
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66JointRawResultLaw.joint_raw_replayed_result_bad_event_fraction_eq_indexed
+#print axioms Cryptopals.Fault66JointRawResultLaw.joint_raw_replayed_result_bad_event_fraction_eq_indexed
+#check Cryptopals.Fault66JointRawResultLaw.joint_raw_stopped_host_bad_event_fraction_eq_indexed
+#print axioms Cryptopals.Fault66JointRawResultLaw.joint_raw_stopped_host_bad_event_fraction_eq_indexed

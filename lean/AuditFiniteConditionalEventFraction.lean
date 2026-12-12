@@ -1,0 +1,7 @@
+import FiniteConditionalEventFraction
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.FiniteConditionalEventFraction.product_fraction_eq
+#print axioms Cryptopals.FiniteConditionalEventFraction.product_fraction_eq

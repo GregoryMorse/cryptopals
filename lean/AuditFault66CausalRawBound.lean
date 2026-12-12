@@ -1,0 +1,7 @@
+import Fault66CausalRawBound
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66CausalRawBound.causal_raw_wrong_or_missing_at_most_target
+#print axioms Cryptopals.Fault66CausalRawBound.causal_raw_wrong_or_missing_at_most_target

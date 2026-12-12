@@ -30,6 +30,12 @@ noncomputable def replayedResult (world : World) (full : List Bool)
   streamScalarResult (actualTarget world full) (actualObserve world full)
     base publicPoint summary.points
 
+noncomputable def stoppedHostResult (world : World) (full : List Bool)
+    (base publicPoint : Point) (summary : CausalSummary) : Option Nat :=
+  if summary.reason = Cryptopals.Fault66CausalRawRun.StopReason.sampler
+  then none
+  else (replayedResult world full base publicPoint summary).1
+
 theorem raw_only_replayed_result_bad_event_fraction_eq_indexed
     (world : World) (full : List Bool) (base publicPoint : Point)
     (fallback : Nat → RawTable)
@@ -52,5 +58,28 @@ theorem raw_only_replayed_result_bad_event_fraction_eq_indexed
   exact raw_only_summary_bad_event_fraction_eq_indexed
     world full fallback
     (fun summary => bad (replayedResult world full base publicPoint summary))
+
+theorem raw_only_stopped_host_bad_event_fraction_eq_indexed
+    (world : World) (full : List Bool) (base publicPoint : Point)
+    (fallback : Nat → RawTable)
+    (bad : Option Nat → Prop) [DecidablePred bad] :
+    (Fintype.card {rawTape :
+        Cryptopals.FirstAcceptedSpliceSequence.Tape Raw (256 * requests) //
+      bad (stoppedHostResult world full base publicPoint
+        (rawSummary (Cryptopals.Fault66CausalRawRun.run world full
+          requests [] rawTape.val)))} : ℚ) /
+        Fintype.card
+          (Cryptopals.FirstAcceptedSpliceSequence.Tape Raw
+            (256 * requests)) =
+      (Fintype.card {source : Fin requests → RawTable //
+        bad (stoppedHostResult world full base publicPoint
+          (transcriptSummary world full
+            (observedFromOracle (stopAtExhaustion world full) source []
+              requests)))} : ℚ) /
+        Fintype.card (Fin requests → RawTable) := by
+  classical
+  exact raw_only_summary_bad_event_fraction_eq_indexed
+    world full fallback
+    (fun summary => bad (stoppedHostResult world full base publicPoint summary))
 
 end Cryptopals.Fault66CausalResultLaw

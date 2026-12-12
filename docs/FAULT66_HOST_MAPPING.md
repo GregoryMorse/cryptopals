@@ -15,6 +15,13 @@ the stopped causal summary. The full raw-tape source law transports every
 event of that replayed result for each fixed ideal world. The literal Python
 and C# implementation joins remain open.
 
+The [joint raw-source result bound](benchmarks/fault66-joint-raw-result-bound-proofs.json)
+now checks the whole sequential raw-word modeled host event at `≤ 2^-128`,
+including bounded sampler exhaustion, for a uniform raw tape and finite ideal
+outcome world under the theorem's displayed coordinate and curve premises.
+It is a theorem about the model, not a proof of the physical OS random source,
+fixed SHA-256 fault predicate, or literal Python/C# program semantics.
+
 ## Source review
 
 | Host action | Python | C# | Lean evidence | Boundary |
@@ -40,31 +47,35 @@ its `manual` switch chooses the project's SHA-256 implementation.
 
 ## Reproducible local checks
 
-On 2026-12-12, Lean 4.35.0-rc3 compiled the nine exact names in the linked
-receipt at `-M 2048 -DwarningAsError=true`; their axiom output contained only
+On 2026-12-12, Lean 4.35.0-rc3 compiled the thirteen point/result names and
+ten new joint-bound names in their linked receipts at `-M 2048
+-DwarningAsError=true`; their axiom output contained only
 `propext`, `Classical.choice`, and `Quot.sound`.
 
 With `DOTNET_CLI_HOME` set to the workspace for the sandboxed run, `dotnet
 build CSharp/Cryptopals.Education.csproj -c Release --no-restore` succeeded
 with zero warnings and errors. `python -m pytest -q -p no:cacheprovider
-tests/test_fault66_sampled.py` passed **2/2**, including Python's manual curve
-route against the same C# result vector. The paired fixture covers a
+tests/test_fault66_sampled.py` passed **3/3**, including Python's manual curve
+route against the same C# result vector. The paired fixtures cover a
 classified success, an unclassified candidate, a classified but faulted
 query, two sequential stages with a rejected raw word, stage exhaustion,
-sampler exhaustion, and malformed raw input. The workspace-local .NET
-first-run directory created for this check was removed afterward.
+sampler exhaustion, malformed raw input, and a controlled full 123-stage,
+125-bit route with both values of the terminal bit. That full-width check uses
+one deterministic candidate per stage; it is not a statistical failure test.
 
 These are functional checks of the generic loop and source handling, not a
-125-bit full execution or a proof of the physical source law. The full-width
-route has a deliberately enormous certified worst-case budget, so a single
-fixture run would not establish its `2^-128` guarantee.
+proof of the physical source law. The full-width route has a deliberately
+enormous certified worst-case budget, so a single fixture run would not
+establish its `2^-128` guarantee.
 
 ## Exact remaining F21-B work
 
-The full-budget uniform raw-tape law and the clean indexed modeled-result
-join now pass. The [source-law receipt](benchmarks/fault66-full-raw-source-equivalence-proofs.json)
-and [point-result receipt](benchmarks/fault66-point-result-summary-join-proofs.json)
-are separate checked components. Overlapping 256-word lookahead windows are
+The full-budget uniform raw-tape law, the clean indexed modeled-result join,
+and the complete raw-word modeled wrong-or-missing bound now pass. The
+[source-law receipt](benchmarks/fault66-full-raw-source-equivalence-proofs.json),
+[point-result receipt](benchmarks/fault66-point-result-summary-join-proofs.json),
+and [joint bound](benchmarks/fault66-joint-raw-result-bound-proofs.json) are
+separate checked components. Overlapping 256-word lookahead windows are
 handled by a measure-preserving splice; they are not treated as independent
 raw tables. These theorems are conditional on the displayed ideal-world and
 uniform raw-word laws.

@@ -339,6 +339,43 @@ internal static class Solution8_66
             DecodeMaskedRawScalar(allOnes), DecodeMaskedRawScalar(topAndLow));
     }
 
+    internal static string FullWidthControlledVector()
+    {
+        // Every wrong branch faults at its next doubling; the secret's true
+        // prefix never does. One accepted raw word therefore advances each
+        // of the 123 stages, exercising the literal 125-bit loop end to end.
+        HashSet<EcPoint> wrongBranches = [];
+        EcPoint prefixPoint = Curves.BasePoint;
+        for (int stage = 0; stage < FullWidthBits - 2; stage++)
+        {
+            EcPoint doubled = Curves.Weierstrass.Add(prefixPoint, prefixPoint)!.Value;
+            wrongBranches.Add(Curves.Weierstrass.Add(doubled, Curves.BasePoint)!.Value);
+            prefixPoint = doubled;
+        }
+        bool controlledFault(EcPoint? left, EcPoint? right) =>
+            left.HasValue && left == right && wrongBranches.Contains(left.Value);
+        List<string> vector = [];
+        foreach (int finalBit in new[] { 0, 1 })
+        {
+            BigInteger secret = (BigInteger.One << 124) + finalBit;
+            EcPoint publicPoint = Curves.Weierstrass.Scale(Curves.BasePoint, secret)!.Value;
+            int rawDraws = 0;
+            FaultAttackResult result = RecoverWithScalarCandidates(
+                new FaultOracle(secret, FullWidthBits, fixedFraming: true,
+                    fault: controlledFault), publicPoint,
+                rawDraw: () => { rawDraws++; return BigInteger.Zero; },
+                trialsPerStage: 1);
+            if (result.Recovered != secret || result.OracleQueries != 123 ||
+                result.CandidatePoints != 123 || rawDraws != 123 ||
+                result.UsedOfflineFallback)
+                throw new InvalidOperationException("Controlled full-width route failed.");
+            vector.AddRange([result.Recovered.ToString(),
+                result.OracleQueries.ToString(),
+                result.CandidatePoints.ToString(), rawDraws.ToString()]);
+        }
+        return string.Join("\n", vector);
+    }
+
     private static BigInteger CompleteSuffix(IReadOnlyList<int> prefix, int bits,
         EcPoint publicPoint, int maxUnknownBits, bool manual = false)
     {
