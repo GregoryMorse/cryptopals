@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 source-dependent visited-slot stream coupling, whole source-shaped native result and conditional actual-result transfer",
+  "theoremNames": [
+    "Cryptopals.Fault66ActualNativeStreamCoupling.actual_native_visits_eq_indexed",
+    "Cryptopals.Fault66ActualNativeStreamCoupling.actual_visited_tables_eq_indexed",
+    "Cryptopals.Fault66ActualNativeStreamCoupling.actual_visit_is_reserved_slot",
+    "Cryptopals.Fault66ActualNativeStreamCoupling.actual_visited_tables_on_sequential_stream",
+    "Cryptopals.Fault66ActualNativeStreamCoupling.actual_sequential_raw_draw_budget",
+    "Cryptopals.Fault66ActualSourceResultTransfer.synthetic_abort_covered",
+    "Cryptopals.Fault66ActualSourceResultTransfer.actual_result_wrong_or_missing_at_most_target",
+    "Cryptopals.Fault66ActualNativeResult.actual_native_host_eq_ideal",
+    "Cryptopals.Fault66ActualNativeResult.actual_native_candidate_count_eq_visited_tables"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66ActualNativeStreamCoupling.lean": "7d22173ba408ca60ba0e8a85ddf1fa860a28f3f92d986ab6dbe0157483b8a389",
+    "lean/AuditFault66ActualNativeStreamCoupling.lean": "3b942f44caa2d45c5447aa9daf55f5d23328d68d0e8ada85686d1d9ad153bcab",
+    "lean/Fault66ActualSourceResultTransfer.lean": "bb9df1345bd1170a079917a129e8d1da44d88172f541adff2233de5892a5b09f",
+    "lean/AuditFault66ActualSourceResultTransfer.lean": "98497584a1aeb58772ad933423f53f618d249c2c36d9a877a2d6aebe2eaaed9b",
+    "lean/Fault66ActualNativeResult.lean": "22668291e5fcd5a28997684b9a4c80e56d11d757947d44cd92a4c62c139bf6f2",
+    "lean/AuditFault66ActualNativeResult.lean": "5c7d30803167617cb9bcfab81c9017e2ebdb9234f5b8f911cc06c51e8fa1e688",
+    "lean/lakefile.toml": "d0b227511d897b8302acec44709c63977521a4c58d984d3fc4d2a3eaf94efb7f"
+  },
+  "proved": [
+    "The source-dependent actual-frame model visits the same chronological slots as the indexed native loop and every visited index is a reserved stage/trial slot.",
+    "On a nonexhausted finite ideal raw source, exactly the visited tables admit sequential consumed prefixes with identical accepted scalar labels; unvisited reserved slots use no stream words.",
+    "The total sequential raw-word cost of the modeled visited requests is at most 256 times 123 times the stage trial cap.",
+    "A synthetic abort on any reserved exhausted table enlarges the bad event; any actual result that agrees with the ideal modeled host on all clean finite sources has wrong-or-missing mass at most 2^-128 under the prior modeled-host premises.",
+    "The full source-shaped 123-stage native scalar loop on actual observed-history frames returns the ideal modeled result, and its candidate counter equals the number of visited reserved tables."
+  ],
+  "premises": [
+    "Finite ideal raw-table marginal law and fixed curve/secret/template premises from the modeled-host theorem.",
+    "The actual result agrees with the ideal modeled host on every finite source without an exhausted reserved table."
+  ],
+  "notProvedByThisReceipt": [
+    "An arbitrary Python or C# operating-system random stream has the displayed finite ideal law.",
+    "Literal Python/C# source calls, points, classifier/victim observations, aborts, terminal bit or counters agree with the source-dependent Lean model.",
+    "Challenge 66 acceptance or a fresh combined all-project build."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

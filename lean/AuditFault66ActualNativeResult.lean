@@ -1,0 +1,10 @@
+import Fault66ActualNativeResult
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66ActualNativeResult.actual_native_host_eq_ideal
+#print axioms Cryptopals.Fault66ActualNativeResult.actual_native_host_eq_ideal
+
+#check Cryptopals.Fault66ActualNativeResult.actual_native_candidate_count_eq_visited_tables
+#print axioms Cryptopals.Fault66ActualNativeResult.actual_native_candidate_count_eq_visited_tables

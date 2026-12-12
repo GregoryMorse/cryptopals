@@ -1,0 +1,10 @@
+import Fault66ActualSourceResultTransfer
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66ActualSourceResultTransfer.synthetic_abort_covered
+#print axioms Cryptopals.Fault66ActualSourceResultTransfer.synthetic_abort_covered
+
+#check Cryptopals.Fault66ActualSourceResultTransfer.actual_result_wrong_or_missing_at_most_target
+#print axioms Cryptopals.Fault66ActualSourceResultTransfer.actual_result_wrong_or_missing_at_most_target
