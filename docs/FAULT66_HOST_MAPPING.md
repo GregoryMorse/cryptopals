@@ -60,8 +60,15 @@ fixture run would not establish its `2^-128` guarantee.
    controller stop, raw-word accounting, and finite replay of every visited
    table at a distinct reserved slot. It does not show that the replayed
    indexed source has the required uniform product distribution under an
-   i.i.d. raw-word stream. The adaptive distribution transport and the exact
-   source premise for both hosts remain open.
+   i.i.d. raw-word stream. In fact, its `rawWindow` stores 256 words of
+   lookahead, while an accepted candidate consumes only through the first
+   accepted word. If that first word succeeds, the next table starts with the
+   first table's second word; the two represented tables overlap and cannot
+   themselves have an independent product law. The [generic transcript count](benchmarks/fault66-adaptive-transcript-count-proofs.json)
+   gives the exact `1/|RawTable|^m` mass for a fixed full, distinct transcript
+   *when the indexed tables are independent*. The remaining coupling must
+   replace unread lookahead with independent filler, or work directly with a
+   lazy stopped-word source, and then establish the host source premise.
 
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,

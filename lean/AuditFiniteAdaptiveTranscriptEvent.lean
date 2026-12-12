@@ -1,0 +1,19 @@
+import FiniteAdaptiveTranscriptEvent
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.FiniteAdaptiveTranscriptEvent.fixed_transcript_fiber_fraction
+#print axioms Cryptopals.FiniteAdaptiveTranscriptEvent.fixed_transcript_fiber_fraction
+
+#check Cryptopals.FiniteAdaptiveTranscriptEvent.observed_length_le
+#print axioms Cryptopals.FiniteAdaptiveTranscriptEvent.observed_length_le
+
+#check Cryptopals.FiniteAdaptiveTranscriptEvent.observed_exact_iff_fixed_slots
+#print axioms Cryptopals.FiniteAdaptiveTranscriptEvent.observed_exact_iff_fixed_slots
+
+#check Cryptopals.FiniteAdaptiveTranscriptEvent.adaptive_exact_transcript_fraction
+#print axioms Cryptopals.FiniteAdaptiveTranscriptEvent.adaptive_exact_transcript_fraction
+
+#check Cryptopals.FiniteAdaptiveTranscriptEvent.adaptive_exact_transcript_power
+#print axioms Cryptopals.FiniteAdaptiveTranscriptEvent.adaptive_exact_transcript_power

@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Generic finite causal transcript event identity and exact uniform indexed-source cardinality, used by Challenge 66",
+  "theoremNames": [
+    "Cryptopals.FiniteAdaptiveTranscriptEvent.fixed_transcript_fiber_fraction",
+    "Cryptopals.FiniteAdaptiveTranscriptEvent.observed_length_le",
+    "Cryptopals.FiniteAdaptiveTranscriptEvent.observed_exact_iff_fixed_slots",
+    "Cryptopals.FiniteAdaptiveTranscriptEvent.adaptive_exact_transcript_fraction",
+    "Cryptopals.FiniteAdaptiveTranscriptEvent.adaptive_exact_transcript_power"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteAdaptiveTranscriptEvent.lean": "4d2bc4551facad63610d0ce6a2f253893d08b74a105643b7cbe9bb2e0d44d45d",
+    "lean/AuditFiniteAdaptiveTranscriptEvent.lean": "dce25724a3e7338228d31cb37ac15ac06aa150cd05e657d83efdc96c4f205eac",
+    "lean/lakefile.toml": "a8d4457f345539c0b6958fe8f0f116d595eed9684eaf640011b42f33dc2ecf14"
+  },
+  "proved": [
+    "For a fixed full causal transcript, observing exactly its values is equivalent to agreeing with those values at precisely the slots the transcript itself requests.",
+    "All prescribed values on the visited finite slot set have equal source-fiber cardinality under the uniform full indexed source.",
+    "With distinct visited slots, the exact transcript fiber is 1/card(output alphabet)^transcript length of the full indexed source."
+  ],
+  "notProvedByThisReceipt": [
+    "Specialization of the generic theorem to Challenge 66's concrete finite controller.",
+    "Distributional equivalence between sequential lazy raw draws and independent full 256-word indexed tables: the current lookahead-table representation overlaps after early acceptance and is not an independent product source.",
+    "Literal Python/C# result and counter correspondence or Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
