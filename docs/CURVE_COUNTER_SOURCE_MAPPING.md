@@ -55,13 +55,45 @@ accumulation beyond a single call's budget. The general proof applies to the
 source-shaped Lean controller. Runtime semantics and full cost accounting
 remain separate checks.
 
-The prime-field mathematical theorem applies after a genuine prime premise.
-For `field >= 2^64`, its finite failure law assumes uniform independent raw
-bytes. The host default constants are 80 rounds and 256 draws, which satisfy
-the theorem's displayed 128-bit numerical allowance, but the OS entropy law
-is not proved. The seven-base sub-`2^64` host screen is a separate fixed
-algorithm; the scoped curve-order result does not certify every composite
-input it might receive. The signed C# width limits remain explicit.
+## Simultaneous reliability on a fixed field
+
+The [paired theorem](benchmarks/curve-paired-admission59-proofs.json) starts
+with a genuine prime p and the width restrictions in
+`CurveEntryPairedContract.Input`. Both reports must return the exact order
+and their combined work must fit the declared budget. At 80 rounds and
+256 draws per round, the `2^-128` requirement for this event holds exactly
+when all three input conditions hold.
+
+1. The characteristic is at least five.
+2. The signed discriminant expression 4a^3 + 27b^2 is nonzero modulo p.
+3. A supplied matching budget is nonnegative. The default is a square.
+
+These conditions follow from a successful SEA entry. They also imply both
+original curve guards. If any condition fails, every tape fails the paired
+result. If all hold and p is below 2^64, every tape succeeds. For larger
+primes, success depends only on whether each required draw returned in time.
+
+For a fixed field p >= 5 the curve with a = 1 and b = 0 provides a valid
+witness. On the **same tape** all admissible configurations succeed exactly
+when this witness succeeds. The model covers both separate uniform tables
+and a uniform stream whose second call begins at the actual stopped length
+of the first. In both cases the joint failure fraction is at most
+`2^-248`, since 80 <= 2^7 and 248 + 1 + 7 = 256. Comparing settings
+on different fresh tapes requires separate probability accounting.
+
+`python scripts/check_curve_paired_tape.py` drives both host field screens
+with 17 controlled binary tapes. The two classical modes and the manual SEA
+screen account for 68 decisions per language. The check compares outcomes
+and offsets after each call, including exact boundary words, success on draw
+256 and sampler exhaustion. A separate second invocation after an exhausted
+first call tests its starting offset. No assertion is made that an application
+continues after an exception.
+
+The OS byte law is assumed. The finite theorem supplies no false-positive
+guarantee on arbitrary composite inputs and does not model native allocation
+or language runtime failures. The [full SEA rerun](benchmarks/sea-host-routes.json)
+covered 18 cases per host and preserved all previous orders and control
+metadata.
 
 ## Current source SHA-256 (worktree bytes)
 

@@ -208,15 +208,18 @@ def timings(pins, object_format, toolchain):
         if pins.get(path) == then[path]:
             selected[module] = (row["seconds"], row["leanCapMiB"])
     historic_count = len(selected)
-    latest_path = BENCH / "sea-cumulative-matching59-proofs.json"
-    newest = normalize_lf(latest_path.read_bytes())
-    proof = json.loads(newest)
-    check(proof["toolchain"] == "Lean 4.35.0-rc3" and proof["passed"], "Invalid component receipt")
-    cap, = [int(s[3:]) for s in proof["compilerOptions"] if s.startswith("-M ")]
-    for module, run in proof["freshCompile"].items():
-        path = module_file(module)
-        if run["exitCode"] == 0 and pins.get(path, {}).get("sha256Lf") == proof["sourceSha256LF"][path]:
-            selected[module] = (run["seconds"], cap)
+    receipts = {}
+    for name in ("sea-cumulative-matching59", "curve-paired-admission59"):
+        latest_path = BENCH / f"{name}-proofs.json"
+        newest = normalize_lf(latest_path.read_bytes())
+        proof = json.loads(newest)
+        check(proof["toolchain"] == "Lean 4.35.0-rc3" and proof["passed"], "Invalid component receipt")
+        receipts[relative(latest_path)] = sha256(newest).hexdigest()
+        cap, = [int(s[3:]) for s in proof["compilerOptions"] if s.startswith("-M ")]
+        for module, run in proof["freshCompile"].items():
+            path = module_file(module)
+            if run["exitCode"] == 0 and pins.get(path, {}).get("sha256Lf") == proof["sourceSha256LF"][path]:
+                selected[module] = (run["seconds"], cap)
     check(all(seconds >= 0 and cap > 0 for seconds, cap in selected.values()), "Invalid timing")
     evidence = {
         "historicalCommit": HISTORY,
@@ -224,8 +227,7 @@ def timings(pins, object_format, toolchain):
         "historicalTrackedTargets": len(old["serialOrder"]),
         "historicalTimingsStillMatching": historic_count,
         "historicalTimingsDropped": len(old["selectedExactSourceTimings"]) - historic_count,
-        "recentReceipt": relative(latest_path),
-        "recentReceiptSha256Lf": sha256(newest).hexdigest(),
+        "recentReceiptsSha256Lf": receipts,
         "timingSha256": fingerprint(selected),
     }
     return selected, evidence
@@ -284,7 +286,8 @@ def forecast():
         "48-lower-bound": ["AuditPaddingBlindingUnitGap48", "AuditThreeUnitGap"],
         "66-numeric-domain": ["AuditFault66ScalarDomain"],
         "59-paired-and-capacity": ["AuditCurveCounterPairedOriginalComplexity",
-                                   "AuditCurveEntryPairedComplexityFamily", "AuditSEACumulativeMatching59"],
+                                   "AuditCurveEntryPairedComplexityFamily", "AuditSEACumulativeMatching59",
+                                   "AuditCurvePairedReliability59"],
     }
     groups = {name: closure(graph, roots) for name, roots in focused.items()}
     joined = set.union(*groups.values())

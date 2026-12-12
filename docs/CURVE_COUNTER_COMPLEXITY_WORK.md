@@ -1,6 +1,6 @@
 # Original-entry complexity of Schoof and SEA
 
-> **Live verdict (2026-12-12; checked proof cutoff 2840b741):** 64/66 scoped Lean challenge results are accepted on stated domains and source laws; 47 and 48 remain open, none deferred. The full 1-66 release is OPEN: 11 identified exit tests in 9 gates. F07-B/C cover the two open results; F22/F23/F27 still require substantive paper, curve/source and host review; F24-F26/F28 freeze, audit, build and reconcile. 56 is conditional on unproved `H_RC4`; 66 is conditional on a uniform raw source and ideal fault-output function, with fixed SHA-256 and physical OS laws unproved. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
+> **Live verdict (2026-12-12; checked proof cutoff 0c29374d):** 64/66 scoped Lean challenge results are accepted on stated domains and source laws; 47 and 48 remain open, none deferred. The full 1-66 release is OPEN: 11 identified exit tests in 9 gates. F07-B/C cover the two open results; F22/F23/F27 still require substantive paper, curve/source and host review; F24-F26/F28 freeze, audit, build and reconcile. 56 is conditional on unproved `H_RC4`; 66 is conditional on a uniform raw source and ideal fault-output function, with fixed SHA-256 and physical OS laws unproved. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
 > **This ledger:** Topic-specific paragraphs below record dated evidence or plans. Use the live status and machine ledger for the current gate disposition and exact remaining work.
 
 **Paired original-entry update, 2026-12-11:** [Six exact-name/standard-axiom Lean checks](benchmarks/curve-counter-paired-original-complexity-proofs.json) compose the two reports for one matching admitted prime-field curve. They prove equal exact cardinality, an explicit finite bound on the **sum** of full work and retention charges, canonical default `O(n^58)`, and supplied matching `O(n^(29d))` under stated family assumptions. This closes the missing algebraic composition of the two existing bound families. F23 remains open for its paper/domain/edge/native-source and build-forecast joins. The check used Lean `-M 4096`; physical peak was not measured, and the 2 GiB preference was exceeded.
@@ -94,4 +94,12 @@ host cases and all 130 SEA tests passed.
 
 `python scripts/check_lean_components.py --memory-mib 3072 docs/benchmarks/sea-cumulative-matching59-proofs.json`
 
-The [joint complexity receipt](benchmarks/curve-counter-complexity-source-checkpoint.json) pins both source receipts, the exact finite and asymptotic endpoints, and the completed paper map. F23-T2 tracks the full A6e.2 reconciliation. The [tracked-source forecast](PROOF_COVERAGE.md#tracked-lean-inventory) counts 2,776 distinct modules for the paired, shared-source family and cumulative-capacity audit roots. F23-T3 requires a final rerun on frozen sources.
+The [raw-domain proof](benchmarks/curve-paired-admission59-proofs.json)
+removes separate guard hypotheses for the probability statement. It covers
+the same two original-entry reports and combined work bound. The
+[fixed-field argument](CURVE_COUNTER_SOURCE_MAPPING.md#simultaneous-reliability-on-a-fixed-field)
+covers the default probability parameters and arbitrary supported matching
+choices. Lean checked 17 exact names at `-M 4096` after a 2 GiB memory
+failure. Peak process working set was 2,590,720,000 bytes.
+
+The [joint complexity receipt](benchmarks/curve-counter-complexity-source-checkpoint.json) pins both source receipts, the exact finite and asymptotic endpoints, and the completed paper map. F23-T2 tracks the full A6e.2 reconciliation. The [tracked-source forecast](PROOF_COVERAGE.md#tracked-lean-inventory) counts 2,790 distinct modules for the paired, shared-source family, admission and cumulative-capacity audit roots. F23-T3 requires a final rerun on frozen sources.
