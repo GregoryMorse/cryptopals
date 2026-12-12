@@ -1,0 +1,59 @@
+# Challenge 66 full-width host correspondence
+
+**Live status:** Challenge 66 remains open. The finite ideal-source modeled host
+has a Lean-checked whole wrong-or-missing bound of at most `2^-128`. The
+[actual-frame transfer receipt](benchmarks/fault66-actual-source-host-transfer-proofs.json)
+proves that the source-shaped 123-stage Lean loop returns the same result and
+counts the same visited candidates. It requires a clean-source agreement when
+applied to a separate host result.
+
+## Source review
+
+| Host action | Python | C# | Lean evidence | Boundary |
+| --- | --- | --- | --- | --- |
+| Draw a 125-bit raw word and reject values outside `[0, BASE_ORDER-2]`, at most 256 times per candidate | `Solution8_66.py`, `sample_nonzero_scalar`, line 256 | `Solution8_66.cs`, `DrawRawScalar` and `SampleNonzeroScalar`, lines 196 and 210 | `Fault66UniformScalarSampler`, `Fault66NativeStreamWindows`, `Fault66ActualNativeStreamCoupling` | The physical `secrets.randbits` and `RandomNumberGenerator.Fill` distributions are not proved by Lean. The ideal raw-table law is a displayed premise. |
+| Build a candidate point and count each visited candidate, including an unclassified one | `recover_with_scalar_candidates`, line 277 | `RecoverWithScalarCandidates`, line 227 | `Fault66NativeConcreteAffineScalar`, `Fault66NativeConcreteManualAffineScale`, `Fault66ActualNativeResult.actual_native_candidate_count_eq_visited_tables` | The host integer/field implementations are source reviewed and small-route tested; a literal language-semantics proof is not present. |
+| Classify the branch, then query the victim only for a classified candidate; append the complement on a no-fault response | `_advance`, `_discriminating_branch`, `FaultOracle.multiply`, lines 117, 134, 100 | `Advance`, `Discriminating`, `FaultOracle.Multiply`, lines 129, 144, 32 | `Fault66NativeConcreteObservationBridge`, `Fault66NativeLoopSchedule`, `Fault66ActualNativeResult.actual_native_host_eq_ideal` | The classifier/victim functions are modeled over a shared ideal fault function. Fixed SHA-256 behavior is not proved to have that ideal law. |
+| Stop after 123 recovered stages and resolve the final bit against the public point; return result and counters, or fail on stage exhaustion | `recover_with_scalar_candidates`, lines 277–315 | `RecoverWithScalarCandidates`, lines 227–263 | `Fault66NativeLoopSchedule`, `Fault66ActualHostEventCoverage`, `Fault66ActualSourceResultTransfer` | The actual host to indexed-source clean-run equality and all exceptional-path charging remain the F21-B exit. |
+
+The host constants agree: `FULL_WIDTH_BITS = 125`, `TRIALS_PER_STAGE =
+430080`, and `RAW_DRAWS_PER_TRIAL = 256` in Python; the C# constants have the
+same values. Python's `randbits(125)` and C#'s mask of the high three bits of
+16 random bytes both expose a 125-bit word under their stated uniform-source
+assumptions. Both full-width entry points use fixed 66-byte point-pair framing.
+Neither full-width route has an offline fallback.
+
+## Reproducible local checks
+
+On 2026-12-12, Lean 4.35.0-rc3 compiled the nine exact names in the linked
+receipt at `-M 2048 -DwarningAsError=true`; their axiom output contained only
+`propext`, `Classical.choice`, and `Quot.sound`.
+
+With `DOTNET_CLI_HOME` set to the workspace for the sandboxed run, `dotnet
+build CSharp/Cryptopals.Education.csproj -c Release --no-restore` succeeded
+with zero warnings and errors. `python -m pytest -q -p no:cacheprovider
+tests/test_fault66_sampled.py` passed **2/2**. The paired fixture covers a
+classified success, an unclassified candidate, a classified but faulted
+query, two sequential stages with a rejected raw word, stage exhaustion,
+sampler exhaustion, and malformed raw input. The workspace-local .NET
+first-run directory created for this check was removed afterward.
+
+These are functional checks of the generic loop and source handling, not a
+125-bit full execution or a proof of the physical source law. The full-width
+route has a deliberately enormous certified worst-case budget, so a single
+fixture run would not establish its `2^-128` guarantee.
+
+## Exact remaining F21-B work
+
+1. Construct the converse on-demand coupling: for **each** admissible
+   sequential host raw stream and shared fault world, assign its consumed
+   candidate words to distinct reserved stage/trial tables while preserving
+   the adaptive 123-stage visit schedule. Existing checked stream theorems
+   establish the modeled-to-stream direction and fixed-schedule assignments;
+   they do not prove this converse for a literal host run.
+2. Show that Python and C# candidate point, classifier, victim, stage stop,
+   final-bit, and counter behavior instantiate that same source-shaped loop,
+   including every exceptional branch that can occur on admitted inputs.
+3. Apply the checked `actual_result_wrong_or_missing_at_most_target` theorem
+   to both host results, record the exact source assumptions, and publish the
+   Challenge 66 acceptance receipt. Until then, the challenge remains open.
