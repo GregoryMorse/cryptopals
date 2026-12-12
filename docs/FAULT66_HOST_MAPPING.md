@@ -109,9 +109,10 @@ tests/test_fault66_sampled.py` passed **3/3**, including Python's manual curve
 route against the same C# result vector. The paired fixtures cover a
 classified success, an unclassified candidate, a classified but faulted
 query, two sequential stages with a rejected raw word, stage exhaustion,
-sampler exhaustion, malformed raw input, and a controlled full 123-stage,
-125-bit route with both values of the terminal bit. That full-width check uses
-one deterministic candidate per stage; it is not a statistical failure test.
+sampler exhaustion, malformed raw input, and four controlled full 123-stage,
+125-bit runs: zero or alternating interior bits, each with both terminal-bit
+values. Each full-width check uses one deterministic candidate per stage; it
+is not a statistical failure test.
 
 These are functional checks of the generic loop and source handling, not a
 proof of the physical source law. The full-width route has a deliberately

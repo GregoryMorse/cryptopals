@@ -144,41 +144,45 @@ def small_route_vector(*, manual: bool = False) -> list[str]:
 
 
 def full_width_controlled_vector(*, manual: bool = False) -> list[str]:
-    wrong_branches = set()
-    prefix_point = BASE_POINT
-    for _ in range(FULL_WIDTH_BITS - 2):
-        doubled = WEIERSTRASS.add(prefix_point, prefix_point)
-        wrong_branches.add(WEIERSTRASS.add(doubled, BASE_POINT))
-        prefix_point = doubled
-
-    def controlled_fault(left, right) -> bool:
-        return left == right and left in wrong_branches
-
     vector = []
-    for final_bit in (0, 1):
-        secret = (1 << 124) | final_bit
-        public = WEIERSTRASS.scale(BASE_POINT, secret)
-        raw_draws = 0
+    mixed = sum(1 << position for position in range(0, 121, 2))
+    for interior in (0, mixed):
+        wrong_branches = set()
+        prefix_point = BASE_POINT
+        for stage in range(FULL_WIDTH_BITS - 2):
+            doubled = WEIERSTRASS.add(prefix_point, prefix_point)
+            added = WEIERSTRASS.add(doubled, BASE_POINT)
+            bit = interior >> (122 - stage) & 1
+            wrong_branches.add(added if bit == 0 else doubled)
+            prefix_point = doubled if bit == 0 else added
 
-        def raw_draw(bits: int) -> int:
-            nonlocal raw_draws
-            assert bits == FULL_WIDTH_BITS
-            raw_draws += 1
-            return 0
+        def controlled_fault(left, right) -> bool:
+            return left == right and left in wrong_branches
 
-        result = recover_with_scalar_candidates(
-            FaultOracle(secret, FULL_WIDTH_BITS, fault=controlled_fault,
-                        manual_arithmetic=manual),
-            public,
-            raw_draw=raw_draw,
-            trials_per_stage=1,
-            manual=manual,
-        )
-        assert (result.recovered, result.oracle_queries,
-                result.candidate_points, raw_draws,
-                result.used_offline_fallback) == (secret, 123, 123, 123, False)
-        vector.extend(map(str, (result.recovered, result.oracle_queries,
-                                result.candidate_points, raw_draws)))
+        for final_bit in (0, 1):
+            secret = (1 << 124) | (interior << 1) | final_bit
+            public = WEIERSTRASS.scale(BASE_POINT, secret)
+            raw_draws = 0
+
+            def raw_draw(bits: int) -> int:
+                nonlocal raw_draws
+                assert bits == FULL_WIDTH_BITS
+                raw_draws += 1
+                return 0
+
+            result = recover_with_scalar_candidates(
+                FaultOracle(secret, FULL_WIDTH_BITS, fault=controlled_fault,
+                            manual_arithmetic=manual),
+                public,
+                raw_draw=raw_draw,
+                trials_per_stage=1,
+                manual=manual,
+            )
+            assert (result.recovered, result.oracle_queries,
+                    result.candidate_points, raw_draws,
+                    result.used_offline_fallback) == (secret, 123, 123, 123, False)
+            vector.extend(map(str, (result.recovered, result.oracle_queries,
+                                    result.candidate_points, raw_draws)))
     return vector
 
 
