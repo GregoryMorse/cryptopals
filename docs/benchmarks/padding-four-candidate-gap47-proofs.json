@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Local source-level single-interval quotient-window search from a four-value interval, independent of the oracle's Boolean replies",
+  "theoremNames": [
+    "Cryptopals.PaddingFourCandidateGap47.family_population_four",
+    "Cryptopals.PaddingFourCandidateGap47.four_candidate_windows_unbounded",
+    "Cryptopals.PaddingFourCandidateGap47.byte_power_four_candidate_gap"
+  ],
+  "observedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/PaddingFourCandidateGap47.lean": "cd31376a5ef8ca302f340b2e5c2142f9b553497549a1c910d150a03fc3dc79a2",
+    "lean/AuditPaddingFourCandidateGap47.lean": "b5eeb07c2998d8565b2db4009b64688678de50bb418f77e64f1f78a9bf2efb59",
+    "lean/PaddingSourceSingleWindowLower47.lean": "0310c897a98eee73dca42c4f265ebbcd543f00f8fd090298956c507d0936a921",
+    "lean/PaddingPublicIntervalReadout47.lean": "af65c563f47ad13851cbfd186d4c1a01bd6d1606ce08081772170f7d050883df"
+  },
+  "proved": [
+    "The constructed interval represents exactly four candidate integers, so the adopted at-most-three public readout does not apply to it",
+    "For every oracle and every requested bound, a valid positive-width interval family forces at least that many empty quotient windows before its first possible query",
+    "With B = 256^(index+2), modulus within the byte-width ratio, the search checks at least 128*256^index-2 empty windows; this lower bound grows exponentially in the width index"
+  ],
+  "notProvedByThisReceipt": [
+    "The constructed modulus is a product of two distinct primes",
+    "The four-value state is reachable from an admitted ciphertext by the full 47/48 controller",
+    "An actual 47/48 fixture or admitted RSA input exceeds the current query or work budget",
+    "A practical replacement selector, its <=2^-128 total failure result or host correspondence"
+  ],
+  "consequence": "A generic state-domain argument that ignores RSA reachability cannot give a polynomial window-work bound for the current three-value threshold; F07-B1 needs a stronger reachable-state invariant or a different selector.",
+  "completeF07B": false,
+  "completeGoal": false
+}

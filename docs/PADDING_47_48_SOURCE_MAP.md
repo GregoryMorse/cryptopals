@@ -29,6 +29,12 @@ The precise gap for F07-B1/B2 is a **practical, same-route** query, bit-work
 and retained-state cap plus a whole wrong-or-missing probability bound from
 every admitted state with more than three candidates. The existing finite
 exhaustive fallback has a mathematical failure bound but is not practical.
+The [four-candidate local Lean obstruction](benchmarks/padding-four-candidate-gap47-proofs.json)
+shows an exact byte-power interval family can require exponentially many empty
+quotient windows without consuming an oracle query. It does not certify RSA
+semiprimality or full-controller reachability. F07-B1 needs a stronger
+reachable-state invariant or a different selector; changing only the
+state-domain work estimate is insufficient.
 The [Lean no-result theorem](benchmarks/padding-public-early-exhaustion47-proofs.json)
 rules out silent early failure on an honest reachable interval state; all
 modeled no-result outcomes consume the supplied query budget. It does not

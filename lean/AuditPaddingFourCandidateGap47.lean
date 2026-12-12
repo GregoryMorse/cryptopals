@@ -1,0 +1,10 @@
+import PaddingFourCandidateGap47
+
+#check Cryptopals.PaddingFourCandidateGap47.family_population_four
+#print axioms Cryptopals.PaddingFourCandidateGap47.family_population_four
+
+#check Cryptopals.PaddingFourCandidateGap47.four_candidate_windows_unbounded
+#print axioms Cryptopals.PaddingFourCandidateGap47.four_candidate_windows_unbounded
+
+#check Cryptopals.PaddingFourCandidateGap47.byte_power_four_candidate_gap
+#print axioms Cryptopals.PaddingFourCandidateGap47.byte_power_four_candidate_gap
