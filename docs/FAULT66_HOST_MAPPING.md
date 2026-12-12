@@ -53,6 +53,48 @@ reference route retains the standard Python modular inverse. C# uses its
 project-owned `WeierstrassCurve.Add` and `Scale` implementation on both routes;
 its `manual` switch chooses the project's SHA-256 implementation.
 
+## Algorithmic host correspondence argument
+
+The public full-width entry points construct a 125-bit canonical secret,
+derive its public point, create an oracle with that same secret, and call the
+bounded scalar-candidate loop with the default 430,080 trials per stage. The
+C# full-width call has no progress callback. The Python and C# samplers take
+one raw 125-bit word at a time, accept precisely `raw < BASE_ORDER - 1`, return
+`raw + 1`, and fail after 256 rejections. Thus each completed candidate uses
+the first accepted raw word of its reached table; an exhausted candidate
+uses all 256 words. The default source callbacks do not produce invalid
+unsigned words under their displayed raw-word contracts.
+
+Induct on the stage number `s` from 0 to 123. Before stage `s`, both hosts'
+prefix is the leading bit `1` followed by the `s` recovered bits, the raw
+cursor has consumed exactly the words charged to earlier visited candidates,
+the candidate counter is the number of visited points, and the oracle-query
+counter is the number of classified candidates sent to the victim. A trial
+scales the base point by the accepted nonzero scalar, increments candidates,
+then classifies the two next branches. Both implementations query the victim
+only if classification returns a branch. A no-fault response appends the
+complement of that branch and ends the stage; all other responses continue to
+the next candidate. These are the `scanWithCounts` transitions proved by
+`Fault66NativeLoopSchedule`, with the point/observation inputs supplied by
+the concrete bridge modules. The loop guard is true for exactly 123 stages.
+
+After those stages, both hosts assemble the same prefix integer and try its
+two final-bit scalars against the public point, returning the matching scalar
+with the accumulated counters. A reached 256-word sampler exhaustion raises
+an exception, interpreted as no result; a full stage with no advancing
+candidate and an unresolved final bit do likewise. The current Lean
+point-stream and stopped-summary
+theorems cover those modeled terminal paths. Invalid public points, a
+nonpositive caller-supplied trial cap, malformed injected raw words, a thrown
+custom callback, or an arithmetic implementation defect fall outside the
+default full-width source contract and require a separate native audit. The
+fixed SHA-256 predicate equals the ideal random outcome function only under
+the explicitly stated ideal-function premise.
+
+This is a source-level inductive argument, supported by the paired branch
+fixtures below. It does not constitute a Lean proof of Python or C# language
+semantics or certify their primitive field implementations on every input.
+
 ## Reproducible local checks
 
 On 2026-12-12, Lean 4.35.0-rc3 compiled the thirteen point/result names and
