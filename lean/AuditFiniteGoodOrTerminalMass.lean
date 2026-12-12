@@ -1,0 +1,6 @@
+import FiniteGoodOrTerminalMass
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.FiniteGoodOrTerminalMass.continuing_mass_of_good_or_terminal

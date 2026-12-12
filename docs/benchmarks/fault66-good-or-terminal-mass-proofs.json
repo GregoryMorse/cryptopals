@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Generic good-or-terminal weighted probability bound for Challenge 66",
+  "theoremNames": [
+    "Cryptopals.FiniteGoodOrTerminalMass.continuing_mass_of_good_or_terminal"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteGoodOrTerminalMass.lean": "9b84cef9a6bbdd50b8b8871c63de3c7bf3569c61b013d63493055c497ccbd08a",
+    "lean/AuditFiniteGoodOrTerminalMass.lean": "ae09177bf6b51b616e6eb868a5e38092d0a9919a82b9f38dddf18e79d218fe8d",
+    "lean/lakefile.toml": "f407995f2b75cb7b6a03140b79f98fecbed5aa8403eb538967604ad7467eddd1"
+  },
+  "proved": [
+    "For disjoint visited children within a parent, if at least 1/4097 of parent mass lies in either a terminal parent or a successful visited child, continuing child mass is at most 4096/4097 of parent mass."
+  ],
+  "notProvedByThisReceipt": [
+    "The Challenge 66 selected-good event is not yet joined to the terminal-or-successful-visited-child cover.",
+    "The actual-reached WeightedLaw, conditional 123-stage result, both literal host correspondences, or Challenge 66 acceptance."
+  ],
+  "completeF21A2": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
