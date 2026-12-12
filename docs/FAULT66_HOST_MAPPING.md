@@ -90,10 +90,12 @@ fixture run would not establish its `2^-128` guarantee.
    now gives exact equal source proportions for **every** terminal table
    transcript at the concrete distinct indexed slots. Impossible and
    overlength transcripts have zero mass on both sides; early controller
-   stops are included. A Lean final bad-event measure transfer, first sampler
-   abort charging and both literal host joins are still required before
-   applying the `2^-128` result. The overlapping lookahead tables cannot be
-   taken as independent.
+   stops are included. The [terminal event transport](benchmarks/fault66-terminal-event-transport-proofs.json)
+   sums those fibers and proves equal rational source fractions for **any**
+   predicate of the terminal table transcript. The remaining join identifies
+   the sequential host's early-stop result and first sampler abort with such
+   a predicate, then joins both literal hosts. The overlapping lookahead
+   tables cannot be taken as independent.
 
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,

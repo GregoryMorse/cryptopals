@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Exact finite probability transfer for every bad event of the concrete Challenge 66 terminal table transcript",
+  "theoremNames": [
+    "Cryptopals.FiniteFiberEventAggregation.fiber_sum_bad_event",
+    "Cryptopals.FiniteFiberEventAggregation.fiber_sum_bad_event_on_superset",
+    "Cryptopals.FiniteFiberEventAggregation.cross_count_bad_event",
+    "Cryptopals.FiniteFiberEventAggregation.bad_event_fraction_eq",
+    "Cryptopals.Fault66TerminalEventTransport.concrete_terminal_bad_event_cross_count",
+    "Cryptopals.Fault66TerminalEventTransport.concrete_terminal_bad_event_fraction_eq"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteFiberEventAggregation.lean": "82895f9892e2126bd6b9b718a0998372fd47a83686a829b412f0153c23490f17",
+    "lean/Fault66TerminalEventTransport.lean": "e31035849f34e659780186ff1201270d4fbb5ede0bb5ce58810c262266d0779e",
+    "lean/AuditFault66TerminalEventTransport.lean": "df25845606a50dcd53faa20960bf6749bb46074bbdfa9c6a08c2d0152780810c",
+    "lean/lakefile.toml": "2de5b36e521267619f3500290631b79145e1d7cf774f43833ef57e15f9cf8198"
+  },
+  "proved": [
+    "A generic finite fiber aggregation theorem sums pointwise terminal-output cross-counts over any chosen bad-output predicate without enumerating the output type or evaluating giant source cardinalities.",
+    "For every predicate of the concrete Challenge 66 controller terminal table transcript, the uniform request-ordered vector source and uniform indexed-oracle source have exactly equal bad-event cardinal fractions in rational arithmetic.",
+    "The result includes early controller stops and impossible/overlength transcripts with zero fibers; it is valid for any fixed ideal fault world."
+  ],
+  "notProvedByThisReceipt": [
+    "Pathwise identification of the actual sequential host early-stop result and first sampler abort with the request-ordered table-controller event.",
+    "The literal Python/C# 125-bit point, observation, final-bit and counter joins; OS randomness and fixed SHA-256 ideal-function law; final Challenge 66 2^-128 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
