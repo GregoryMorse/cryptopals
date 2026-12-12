@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Concrete online Challenge 66 stage/trial controller and sampled-table point adapter",
+  "theoremNames": [
+    "Cryptopals.Fault66CausalPointController.state_after_append",
+    "Cryptopals.Fault66CausalPointController.next_slot_is_reserved",
+    "Cryptopals.Fault66CausalPointController.stopped_state_is_absorbing",
+    "Cryptopals.Fault66CausalPointController.accepted_point_advances_stage",
+    "Cryptopals.Fault66CausalPointController.other_point_advances_trial",
+    "Cryptopals.Fault66CausalTableController.sampled_point_eq_native_candidate",
+    "Cryptopals.Fault66CausalTableController.table_state_after_append",
+    "Cryptopals.Fault66CausalTableController.next_table_slot_is_reserved"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66CausalPointController.lean": "c0b73b64c3bae6ea2bd3be673b1928b4ad998705c9d1abf17732c2d3efe39ea2",
+    "lean/AuditFault66CausalPointController.lean": "4f6a9de5a3c2a06c94aaca4af5a7d25ad9deafd5bebe78b09a370ad11ba3a410",
+    "lean/Fault66CausalTableController.lean": "455cfb99ece2acc5818ada4b5535d9c6332d5c79f1b3d304f262de6399663de8",
+    "lean/AuditFault66CausalTableController.lean": "a108d9e2f592ef2d02a6ca6c637697852a76a675d97f170a689c89df1bc94f8c",
+    "lean/lakefile.toml": "0baf20e0498a150c70e209a026d305d1545ec61d63493503bc6e743a09b7cd52"
+  },
+  "proved": [
+    "The online controller computes its state and next reserved slot from only the already consumed candidate-point transcript.",
+    "Every returned slot lies inside the 52,899,840 allocated stage/trial positions.",
+    "A classified accepted point advances to the next stage; every other active point advances the trial; a stopped state is absorbing.",
+    "The table adapter maps each sampled 256-word table to the certified native scalar-candidate point and preserves the controller state across appended tables."
+  ],
+  "notProvedByThisReceipt": [
+    "Equality of the online controller visit list and the precomputed actualNativeVisits scanner list.",
+    "A raw sequential host stream to table-transcript coupling, including first sampler abort.",
+    "Literal Python/C# host agreement or Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

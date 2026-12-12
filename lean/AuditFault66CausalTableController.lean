@@ -1,0 +1,13 @@
+import Fault66CausalTableController
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66CausalTableController.sampled_point_eq_native_candidate
+#print axioms Cryptopals.Fault66CausalTableController.sampled_point_eq_native_candidate
+
+#check Cryptopals.Fault66CausalTableController.table_state_after_append
+#print axioms Cryptopals.Fault66CausalTableController.table_state_after_append
+
+#check Cryptopals.Fault66CausalTableController.next_table_slot_is_reserved
+#print axioms Cryptopals.Fault66CausalTableController.next_table_slot_is_reserved

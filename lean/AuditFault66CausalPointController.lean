@@ -1,0 +1,19 @@
+import Fault66CausalPointController
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66CausalPointController.state_after_append
+#print axioms Cryptopals.Fault66CausalPointController.state_after_append
+
+#check Cryptopals.Fault66CausalPointController.next_slot_is_reserved
+#print axioms Cryptopals.Fault66CausalPointController.next_slot_is_reserved
+
+#check Cryptopals.Fault66CausalPointController.stopped_state_is_absorbing
+#print axioms Cryptopals.Fault66CausalPointController.stopped_state_is_absorbing
+
+#check Cryptopals.Fault66CausalPointController.accepted_point_advances_stage
+#print axioms Cryptopals.Fault66CausalPointController.accepted_point_advances_stage
+
+#check Cryptopals.Fault66CausalPointController.other_point_advances_trial
+#print axioms Cryptopals.Fault66CausalPointController.other_point_advances_trial

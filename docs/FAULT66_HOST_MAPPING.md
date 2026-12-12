@@ -50,10 +50,13 @@ fixture run would not establish its `2^-128` guarantee.
    candidate words to distinct reserved stage/trial tables while preserving
    the adaptive 123-stage visit schedule. The [causal replay proof](benchmarks/fault66-causal-stream-replay-proofs.json)
    supplies the finite assignment and proves the actual modeled visits are
-   distinct and in range. It still needs a concrete next-slot controller
-   whose value-based schedule equals those actual visits, plus the raw-word
-   rejection sampler to value-transcript bridge. The earlier stream theorems
-   prove the modeled-to-stream direction and fixed-schedule assignments.
+   distinct and in range. The [concrete causal controller](benchmarks/fault66-concrete-causal-controller-proofs.json)
+   now computes the next reserved slot from consumed points and maps each
+   sampled table to its certified scalar-candidate point. Its value-based
+   schedule must still be proved equal to the precomputed actual scanner
+   visits, and the raw-word rejection sampler needs a value-transcript
+   bridge. The earlier stream theorems prove the modeled-to-stream direction
+   and fixed-schedule assignments.
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,
    including every exceptional branch that can occur on admitted inputs.
