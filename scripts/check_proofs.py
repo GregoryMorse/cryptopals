@@ -6,6 +6,8 @@ import tomllib
 
 from _common import ROOT, entrypoint, tool_environment
 from check_proof_coverage import (
+    ALLOWED_AXIOMS,
+    DEPENDENCIES,
     EXCEPTION_MEMORY_MIB,
     LEAN_MEMORY_MIB,
     audit_batch,
@@ -15,11 +17,6 @@ from check_proof_coverage import (
     inventory,
     lean_path,
     module_needs_build,
-)
-
-ALLOWED_AXIOMS = frozenset({"propext", "Classical.choice", "Quot.sound"})
-DEPENDENCIES = re.compile(
-    r"'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])"
 )
 
 

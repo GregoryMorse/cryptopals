@@ -13,6 +13,33 @@ import check_proof_coverage as coverage  # noqa: E402
 from check_proof_coverage import THEOREM, without_comments  # noqa: E402
 
 
+def test_lean_axioms_keep_the_apostrophe_in_primed_names() -> None:
+    # Lean 4.35.0-rc3 wraps these lists at newlines and puts the closing
+    # delimiter immediately after the declaration's own trailing apostrophe.
+    name = "Cryptopals.SEAVeluSourceArrayHead.source_array_target_eq_polynomial_target"
+    deps = "propext,\n Classical.choice,\n Quot.sound"
+    output = (
+        f"'{name}' depends on axioms: [{deps}]\n"
+        f"'{name}'' depends on axioms: [{deps}]\n"
+        "'Demo.left'right''' does not depend on any axioms\n"
+    )
+    assert coverage.DEPENDENCIES.findall(output) == [
+        (name, deps),
+        (name + "'", deps),
+        ("Demo.left'right''", ""),
+    ]
+
+
+def test_sea_primed_declaration_is_in_the_generated_inventory() -> None:
+    module = "SEAVeluSourceArrayHead"
+    code = without_comments((ROOT / "lean" / f"{module}.lean").read_text("utf-8"))
+    names = THEOREM.findall(code)
+    assert names[-2:] == [
+        "source_array_target_eq_polynomial_target",
+        "source_array_target_eq_polynomial_target'",
+    ]
+
+
 def test_inventory_accepts_reopened_model_namespace() -> None:
     source = (ROOT / "lean/GCM64SparsePacketPolynomial64.lean").read_text(
         encoding="utf-8"

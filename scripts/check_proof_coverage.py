@@ -19,7 +19,7 @@ from _common import ROOT, entrypoint, tool_environment
 
 ALLOWED_AXIOMS = frozenset({"propext", "Classical.choice", "Quot.sound"})
 DEPENDENCIES = re.compile(
-    r"'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])"
+    r"'(\S+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])"
 )
 PRINT = re.compile(r"^#print axioms (\S+)$", re.MULTILINE)
 THEOREM = re.compile(

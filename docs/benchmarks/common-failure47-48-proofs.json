@@ -1,0 +1,398 @@
+{
+  "asOf": "2026-12-12",
+  "scope": "F07-B2. Exact finite common failure events and joint sampling with a uniform marginal.",
+  "toolchain": "Lean 4.35.0-rc3",
+  "freshModules": [
+    "ThreeUnitGap",
+    "AuditThreeUnitGap",
+    "PaddingInitialRotation47",
+    "AuditPaddingInitialRotation47",
+    "PaddingRotationPrimes47",
+    "AuditPaddingRotationPrimes47",
+    "PaddingRotationBudget47",
+    "AuditPaddingRotationBudget47",
+    "PaddingBlindingUnitGap48",
+    "AuditPaddingBlindingUnitGap48",
+    "FiniteCommonFailure",
+    "CommonFailure47",
+    "CommonFailure48",
+    "AuditCommonFailure"
+  ],
+  "compilerOptions": [
+    "-M 2048",
+    "-DwarningAsError=true",
+    "LEAN_NUM_THREADS=1"
+  ],
+  "sourceSha256LF": {
+    "lean/ThreeUnitGap.lean": "be1f9e5fc34b1c20e7c9dd47da9a8d4406dbd3aeec505b28fd835397b47ce087",
+    "lean/AuditThreeUnitGap.lean": "dc121143ea6ff9249ec670523748b135812ecd7d6503332029843afd08800d26",
+    "lean/PaddingInitialRotation47.lean": "0080541f4a348fe7bdf853baa2ff2db626c654ea55988879315273154e6b187c",
+    "lean/AuditPaddingInitialRotation47.lean": "b97f9b4a773df3d9a937fad6bbf3bdce3d7dc0da534186e2dc8ee7b6fee8f5df",
+    "lean/PaddingRotationPrimes47.lean": "0f3b6412b3b0a4bb5a00399fe868bb23e72c2ec9cf040d7ccff243ab2915e641",
+    "lean/AuditPaddingRotationPrimes47.lean": "efd9ba6b61bc54cb1a8e304f3a11ab388fe2e8cc690387771a750fbcf5ebd653",
+    "lean/PaddingRotationBudget47.lean": "95415ac7c2f4b0af209fd6e055e89186872f85b0622f5e4740a4955939ff1882",
+    "lean/AuditPaddingRotationBudget47.lean": "469c2abd6040cddd3affd4d26333a72f82105b49cab88b074275dd7839afcd14",
+    "lean/PaddingBlindingUnitGap48.lean": "90eb6eefc6f50aa04aad650120fa3dd0600e30ae8bd5851bccdb283e278d081d",
+    "lean/AuditPaddingBlindingUnitGap48.lean": "05404bd07ecc3ed8b5554f3f52ebfa8bf9174cb0193b784c6b499b36c2a20a8a",
+    "lean/FiniteCommonFailure.lean": "5f64d75a982b3b2e65f0160e3c1640d45565291427f2a537ec29a2aa89258105",
+    "lean/CommonFailure47.lean": "4f023f3d7c300fd1957782c1e186b6fbd8978a24450fbd80ed206c44a1ea2118",
+    "lean/CommonFailure48.lean": "1a10f51216cab6e73056e5dca466234683c670bc0f60503331755f34a55304f7",
+    "lean/AuditCommonFailure.lean": "be6e60d2af944dba042e4596f35aae32a95c312b2e3dd43d1debb7dea78cd764"
+  },
+  "theorems": [
+    "Cryptopals.ThreeUnitGap.three_spaced_have_unit",
+    "Cryptopals.PaddingInitialRotation47.width_and_exponent",
+    "Cryptopals.PaddingInitialRotation47.misses",
+    "Cryptopals.PaddingInitialRotation47.initial_scan_absent",
+    "Cryptopals.PaddingRotationPrimes47.primeP",
+    "Cryptopals.PaddingRotationPrimes47.primeQ",
+    "Cryptopals.PaddingInitialRotation47.initial_run_exhausts",
+    "Cryptopals.PaddingInitialRotation47.digits_lt",
+    "Cryptopals.PaddingInitialRotation47.high_bytes_in_range",
+    "Cryptopals.PaddingInitialRotation47.unit_low_byte",
+    "Cryptopals.PaddingInitialRotation47.entry_then_missing",
+    "Cryptopals.PaddingInitialRotation47.missing_card_lower",
+    "Cryptopals.PaddingInitialRotation47.padding_budget_obstruction",
+    "Cryptopals.PaddingBlindingUnitGap48.three_consecutive_have_unit",
+    "Cryptopals.PaddingBlindingUnitGap48.nextUnit_spec",
+    "Cryptopals.PaddingBlindingUnitGap48.scan_consecutive",
+    "Cryptopals.PaddingBlindingUnitGap48.scan_resources",
+    "Cryptopals.PaddingBlindingUnitGap48.Consecutive.unique",
+    "Cryptopals.PaddingBlindingUnitGap48.Consecutive.sound",
+    "Cryptopals.PaddingBlindingUnitGap48.small_input_exhausts",
+    "Cryptopals.PaddingBlindingUnitGap48.exhausted_card_lower",
+    "Cryptopals.PaddingBlindingUnitGap48.exhausted_fraction_lower",
+    "Cryptopals.PaddingBlindingUnitGap48.failure_fraction_lower",
+    "Cryptopals.PaddingBlindingUnitGap48.default_budget_obstruction",
+    "Cryptopals.PaddingBlindingUnitGap48.int32_budget_obstruction",
+    "Cryptopals.PaddingBlindingUnitGap48.necessary_budget",
+    "Cryptopals.FiniteCommonFailure.mem_common",
+    "Cryptopals.FiniteCommonFailure.mem_selected",
+    "Cryptopals.FiniteCommonFailure.common_subset",
+    "Cryptopals.FiniteCommonFailure.attainable",
+    "Cryptopals.FiniteCommonFailure.exact_threshold",
+    "Cryptopals.FiniteCommonFailure.fibre_lower",
+    "Cryptopals.FiniteCommonFailure.common_fibre_lower",
+    "Cryptopals.FiniteCommonFailure.preimage_count",
+    "Cryptopals.FiniteCommonFailure.repeated_lower",
+    "Cryptopals.CommonFailure47.at_most_one",
+    "Cryptopals.CommonFailure47.regular_count",
+    "Cryptopals.CommonFailure47.regular_fails",
+    "Cryptopals.CommonFailure47.common_count",
+    "Cryptopals.CommonFailure47.simultaneous",
+    "Cryptopals.CommonFailure47.repeated",
+    "Cryptopals.CommonFailure48.absent_prefix",
+    "Cryptopals.CommonFailure48.exact_common",
+    "Cryptopals.CommonFailure48.simultaneous",
+    "Cryptopals.CommonFailure48.repeated"
+  ],
+  "theoremCount": 45,
+  "newTheorems": 19,
+  "axiomDependencies": {
+    "Cryptopals.ThreeUnitGap.three_spaced_have_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.width_and_exponent": [],
+    "Cryptopals.PaddingInitialRotation47.misses": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.initial_scan_absent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingRotationPrimes47.primeP": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingRotationPrimes47.primeQ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.initial_run_exhausts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.digits_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.high_bytes_in_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.unit_low_byte": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.entry_then_missing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.missing_card_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingInitialRotation47.padding_budget_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.three_consecutive_have_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.nextUnit_spec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.scan_consecutive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.scan_resources": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.Consecutive.unique": [
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.Consecutive.sound": [],
+    "Cryptopals.PaddingBlindingUnitGap48.small_input_exhausts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.exhausted_card_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.exhausted_fraction_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.failure_fraction_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.default_budget_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.int32_budget_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.PaddingBlindingUnitGap48.necessary_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.mem_common": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.mem_selected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.common_subset": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.attainable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.exact_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.fibre_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.common_fibre_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.preimage_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.FiniteCommonFailure.repeated_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure47.at_most_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure47.regular_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure47.regular_fails": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure47.common_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure47.simultaneous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure47.repeated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure48.absent_prefix": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure48.exact_common": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure48.simultaneous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailure48.repeated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "allowedAxioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "freshCompile": {
+    "ThreeUnitGap": {
+      "seconds": 10.621,
+      "exitCode": 0,
+      "peakWorkingSetBytes": 910036992
+    },
+    "AuditThreeUnitGap": {
+      "seconds": 12.188,
+      "exitCode": 0,
+      "peakWorkingSetBytes": 863731712
+    },
+    "PaddingInitialRotation47": {
+      "seconds": 1.382,
+      "exitCode": 0,
+      "peakWorkingSetBytes": 459653120
+    },
+    "AuditPaddingInitialRotation47": {
+      "seconds": 2.684,
+      "exitCode": 0,
+      "peakWorkingSetBytes": 432668672
+    },
+    "PaddingRotationPrimes47": {
+      "seconds": 8.097,
+      "exitCode": 0,
+      "peakWorkingSetBytes": 1263079424
+    },
+    "AuditPaddingRotationPrimes47": {
+      "seconds": 16.348,
+      "exitCode": 0,
+      "peakWorkingSetBytes": 1224667136
+    },
+    "PaddingRotationBudget47": {
+      "seconds": 8.348,
+      "exitCode": 0,
+      "peakWorkingSetBytes": 1449676800
+    },
+    "AuditPaddingRotationBudget47": {
+      "seconds": 17.324,
+      "exitCode": 0,
+      "peakWorkingSetBytes": 1407393792
+    },
+    "PaddingBlindingUnitGap48": {
+      "seconds": 6.169,
+      "exitCode": 0,
+      "peakWorkingSetBytes": 973418496
+    },
+    "AuditPaddingBlindingUnitGap48": {
+      "seconds": 12.384,
+      "exitCode": 0,
+      "peakWorkingSetBytes": 905568256
+    },
+    "FiniteCommonFailure": {
+      "seconds": 5.453,
+      "exitCode": 0,
+      "peakWorkingSetBytes": 966930432
+    },
+    "CommonFailure47": {
+      "seconds": 12.865,
+      "exitCode": 0,
+      "peakWorkingSetBytes": 1421664256
+    },
+    "CommonFailure48": {
+      "seconds": 13.204,
+      "exitCode": 0,
+      "peakWorkingSetBytes": 964726784
+    },
+    "AuditCommonFailure": {
+      "seconds": 18.581,
+      "exitCode": 0,
+      "peakWorkingSetBytes": 1411293184
+    }
+  },
+  "measuredPeakWorkingSetBytes": 1449676800,
+  "passed": true,
+  "results": [
+    "For nonempty choices, the least possible failure set over all input-dependent choices equals the common intersection. Repetition on a single input retains its probability lower bound under any finite coupling with that uniform marginal.",
+    "47: For the previously certified modulus, at least 253 * 255^16 samples out of 255^28 fail for EVERY one-byte payload and EVERY remaining budget through 2^31. The resulting simultaneous lower bound is strictly greater than 2^-88.",
+    "48: The intersection over every budget up to the cap is exactly the event at the cap. The lower bound for all attempts applies to uniform units, all canonical residues or any intermediate population, under the displayed width and cap hypotheses."
+  ],
+  "limits": [
+    "Events refer to repetitions on one input and identical policy family, with no new independent inputs. Changing the experiment needs its own law.",
+    "Failure of all listed attempts implies whole failure only if there is no separate way to return a result.",
+    "No assertion on random keys for 47. No positive probability or practical total cost result. Neither 47 nor 48 is accepted.",
+    "Fresh modules use prebuilt dependencies outside the list."
+  ],
+  "replay": "python scripts/check_lean_components.py docs/benchmarks/common-failure47-48-proofs.json"
+}
