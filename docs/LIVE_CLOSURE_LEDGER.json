@@ -1,5 +1,6 @@
 {
   "asOf": "2026-12-12",
+  "trackedBuildPlanningReceipt": "docs/benchmarks/tracked-lean-build-forecast.json",
   "proofEvidenceCutoffCommit": "2840b741ec27660c9b53b581f32cf529731f12ba",
   "proofEvidenceCutoffMeaning": "The committed proof sources include the cumulative SEA counter bound, the Challenge 66 scalar-domain result, both F07 budget obstructions and all earlier accepted components. Exact-name audits use prebuilt dependencies. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
   "authority": "docs/CURRENT_STATUS.md",
@@ -234,7 +235,7 @@
       ],
       "status": "open",
       "dependsOn": [],
-      "exit": "The paired original-entry cost, same-source failure/work and cumulative matching counter bounds pass on stated domains. Edge-route parity and primary-paper fast-case attribution are recorded. Reconcile all supported entries, native accounting and physical-source premises against frozen sources and finish the deduplicated build forecast.",
+      "exit": "The paired original-entry cost, same-source failure/work and cumulative matching counter bounds pass on stated domains. Edge-route parity and primary-paper fast-case attribution are recorded. Reconcile all supported entries, native accounting and physical-source premises against frozen sources and refresh the tracked forecast on the final inventory.",
       "sourceMap": "docs/CURVE_COUNTER_SOURCE_MAPPING.md"
     },
     {
@@ -245,7 +246,7 @@
       "dependsOn": [
         "F07-C2"
       ],
-      "exit": "Freeze accepted source, exact-name and import inventory including F15-F20, serial build registration and source/configuration pins."
+      "exit": "Freeze accepted source, exact-name and import inventory including F15-F20, serial build registration and source/configuration pins. All 15,250 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
     },
     {
       "id": "F25",
@@ -357,7 +358,7 @@
       "step": 4,
       "gate": "F23",
       "dependsOn": [],
-      "nextEvidence": "Recheck the A6e.2 supported domains, edges, source assumptions and native counters against frozen inputs. The cumulative matching counter fits signed 64 bits. Deduplicate release build estimates across the full import closure.",
+      "nextEvidence": "Recheck the A6e.2 supported domains, edges, source assumptions and native counters against frozen inputs. The cumulative matching counter fits signed 64 bits. Refresh the provisional tracked build forecast against frozen sources.",
       "status": "open"
     },
     {
@@ -375,7 +376,7 @@
       "dependsOn": [
         "F07-C"
       ],
-      "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration",
+      "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration. All 15,250 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims.",
       "status": "open"
     },
     {
@@ -1318,12 +1319,12 @@
       "challenges": [
         59
       ],
-      "exit": "Complete A6e.2 supported domain and edge reconciliation under the paired original-entry cost and same-source finite failure/work bounds. Freeze the reviewed source mapping and deduplicate the build forecast. The generated cumulative counter bound and primary-paper scope distinction are recorded."
+      "exit": "Complete A6e.2 supported domain and edge reconciliation under the paired original-entry cost and same-source finite failure/work bounds. Freeze the reviewed source mapping and rerun the deduplicated forecast. The generated cumulative counter bound and primary-paper scope distinction are recorded."
     },
     {
       "id": "F24",
       "challenges": [],
-      "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins"
+      "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins. All 15,250 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
     },
     {
       "id": "F25",

@@ -79,6 +79,4 @@ input it might receive. The signed C# width limits remain explicit.
 | `lean/SEAObservationEntryWork.lean` | `28cabef40a51ffa4f1514e10e8b7f193507f3eb7d8caf575a2746b43b13b5af2` |
 | `lean/CurveEntrySharedStreamContract.lean` | `8f8415c21e542c6bee93830203e33a41b71768fcd98bf455ceed879f41a908cf` |
 
-F23 still needs the final deduplicated build forecast and a frozen-source
-reconciliation. It must keep the prime-field, source-law and native-counter
-boundaries stated here; this map alone does not pass the gate.
+The [provisional forecast](PROOF_COVERAGE.md#tracked-lean-inventory) deduplicates all tracked modules. F23 still requires reconciliation of the supported entries, edge checks, source assumptions and counter semantics against the frozen bytes, followed by a final forecast.

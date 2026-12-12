@@ -3,7 +3,68 @@
 > **Live verdict (2026-12-12; checked proof cutoff 2840b741):** 64/66 scoped Lean challenge results are accepted on stated domains and source laws; 47 and 48 remain open, none deferred. The full 1-66 release is OPEN: 11 identified exit tests in 9 gates. F07-B/C cover the two open results; F22/F23/F27 still require substantive paper, curve/source and host review; F24-F26/F28 freeze, audit, build and reconcile. 56 is conditional on unproved `H_RC4`; 66 is conditional on a uniform raw source and ideal fault-output function, with fixed SHA-256 and physical OS laws unproved. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
 > **This ledger:** Topic-specific paragraphs below record dated evidence or plans. Use the live status and machine ledger for the current gate disposition and exact remaining work.
 
-The [new scoped replay](PADDING_47_48_SOURCE_MAP.md#replaying-the-mathematical-checks) verifies 32 distinct public theorems under Lean 4.35.0-rc3. All 26 newly registered roots have registered local imports. This covers the two budget obstructions and the numeric 66 result. F24 still requires the complete inventory.
+The [new scoped replay](PADDING_47_48_SOURCE_MAP.md#replaying-the-mathematical-checks) verifies 32 distinct public theorems under Lean 4.35.0-rc3. All 26 newly registered roots have registered local imports. This covers the two budget obstructions and the numeric 66 result. F24 still requires an accepted, frozen inventory.
+
+## Tracked Lean inventory
+
+The [planning receipt](benchmarks/tracked-lean-build-forecast.json) covers the
+committed source configuration at `71dc10aa`. All 15,250 Lean sources have
+Lake registrations. Adding 2,039 missing libraries left the 5,644 default
+targets unchanged. The pinned Lean header parser found 29,887 project edges,
+including 1,945 extra Lake prerequisites. A topological sort includes every
+tracked source once. Uncommitted files are excluded and a changed tracked
+file fails the source comparison, allowing for LF/CRLF checkout conversion.
+
+| Selection | Distinct modules | Matching timing records | Illustrative serial hours |
+| --- | ---: | ---: | ---: |
+| Imports and prerequisites of all default targets | 12,634 | 1,369 | 50.307 |
+| Default targets plus static and generated audit roots | 15,247 | 1,530 | 59.498 |
+| Every tracked module | 15,250 | 1,530 | 59.508 |
+
+The three remaining files are the separate `Runner.lean` entry point used
+by `scripts/check.py` and the export-only `SchoofPsi11PowerStages` and
+`SchoofPsi13PowerStages` modules. They appear in the all-source order.
+The clean all-source build must explicitly include these three if using the
+default and audit roots as its starting set.
+
+The root scanner identifies **56,244 candidate public theorem names**.
+The 3,750 static audit modules contain 38,469 distinct queries and 12,028
+repeated occurrences. Of those distinct queries, 38,276 match the root
+theorems. The remaining 193 include 178 definitions, two abbreviations,
+three instances and ten geometry queries in `AuditTauCetiSEAGeometry`.
+This leaves **17,968 generated queries** in 120 initial batches. The batcher
+keeps one module's declarations together, including groups larger than 128.
+These are source counts. Only Lean's exact-name and axiom checks on the final
+build can establish the release result.
+
+The timing comparison rechecks the historical source and graph fingerprints,
+keeps 1,525 observations with matching target bytes, drops three changed
+targets and adds five new measured runs. Their sum is 46,542.311 seconds.
+The other 13,720 targets use a common illustrative median of 12.222 seconds.
+This limited sample cannot predict the final wall time reliably. Machine
+and dependency costs can vary. The estimate excludes dependency build time
+outside the project, repeated axiom queries, retries, Lake overhead and host
+checks. Of the retained runs, 190 used a Lean cap above 2,048 MiB. Physical
+peak memory needs separate measurement.
+
+For the focused receipts, dependencies of the 47 and 48 lower bounds cover
+32 and four modules respectively. The numeric 66 result covers 310 and the
+paired 59 result with cumulative capacity covers 2,776. Their union has
+3,088 modules, removing 34 repeated occurrences. These four selections
+describe particular receipts, not every theorem for each challenge.
+
+Run the following command from a full checkout with the pinned compiler,
+manifest packages and historical Git objects available.
+
+```text
+python scripts/forecast_tracked_lean.py verify
+```
+
+Regenerate with `record` after the final 47/48 sources and acceptance
+receipts are frozen. F24 must still match each accepted claim to its exact
+names and source pins. F25 and F26 must reproduce and check those names on
+clean inputs. A local no-build probe reported stale dependencies including
+`Mathlib.Algebra.Ring.CompTypeclasses`. No combined build is claimed.
 
 **Coverage work still open:** [Exact units F24–F27 and their prerequisites](CURRENT_STATUS.md#work-units-inside-the-open-gates). Accepted scoped challenge receipts and cached imports cannot substitute for the clean combined 4.35.0-rc3 build, premise/axiom audit or native reproduction.
 

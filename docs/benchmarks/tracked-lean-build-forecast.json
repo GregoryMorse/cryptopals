@@ -1,0 +1,170 @@
+{
+  "scope": "Planning estimate across all committed Lean sources, including auxiliary modules.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "inspectorSha256Lf": "1e3ab4b31c67ac096cd35e88a00f8b47b6be84af1c8892ee35d5eadf9e50cf4b",
+  "sourceAndGitPinsSha256": "af30b039054a51462429d4149c8cc4178e396533f03783235b07cc9b020a9494",
+  "configurationSha256Lf": {
+    "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
+    "lean/lakefile.toml": "a181394217a1b69b03c1873da6fc88cc71641e19b0bd19252eca14579d446c53"
+  },
+  "graph": {
+    "registered": 15250,
+    "defaultTargets": 5644,
+    "missingRegistrations": [],
+    "modules": 15250,
+    "projectEdges": 29887,
+    "lakeNeedsEdgesBeyondImports": 1945,
+    "distinctExternalModulesByProvider": {
+      "Lean toolchain": 13,
+      "mathlib": 561
+    },
+    "headerSha256": "6ab2769ddee29b9f839ff312594550dd318c51ac610fdf89f9a67d19c33f49e1",
+    "graphSha256": "7ea6d92756e8ebe4038f97f45d75837c8d01484d00084e402522ac1848847963",
+    "serialOrderSha256": "e60b5a5f4d0ac8268c7b824b90d2cfb53e93f87e265b2a4ff5474a6b347f897d",
+    "staticAuditModules": 3750,
+    "outsideDefaultsAndStaticImports": 5,
+    "outsideDefaultsAndAllAuditImports": [
+      "Runner",
+      "SchoofPsi11PowerStages",
+      "SchoofPsi13PowerStages"
+    ]
+  },
+  "scanner": {
+    "publicNamesAtProjectRoot": 56244,
+    "declarationsSha256": "3f254b20eff03083fb8e7a3f1c6811f958a487712b55d6557065530f76943f5e",
+    "distinctStaticQueries": 38469,
+    "repeatedStaticQueries": 12028,
+    "staticQueriesOutsideScannedDeclarations": 193,
+    "requiringGeneratedQueries": 17968,
+    "generatedBatchTargetSize": 128,
+    "generatedBatches": 120,
+    "generatedAuditImports": 5710,
+    "staticQueriesSha256": "2fcde89b9fd8d723e440d270be129ccc8117e089fbbeb0f38d26c96e115ed460"
+  },
+  "timings": {
+    "historicalCommit": "13b1bb158ac0bfaf1cfd972e6568336d0b77421c",
+    "historicalForecastSha256Lf": "f28c47e8f9973468715d974b6f79e7c69e54fb9c9d74c94a23fb4268c74b00bc",
+    "historicalTrackedTargets": 5644,
+    "historicalTimingsStillMatching": 1525,
+    "historicalTimingsDropped": 3,
+    "recentReceipt": "docs/benchmarks/sea-cumulative-matching59-proofs.json",
+    "recentReceiptSha256Lf": "91d565c9c6467dc4bcb0797488c28d9f30164560ecab62fffbde681b6f6f6bbc",
+    "timingSha256": "fbfd808d48660f99e9d2c0d243b1c484667b4709e2fcc63f075521e4ccf5feab"
+  },
+  "commonMedianHighSeconds": 12.222,
+  "allTracked": {
+    "modules": 15250,
+    "moduleSetSha256": "dfaf591e38ec67810c4384ccfa3e6b730899e624f186f8f12f8500d35315ae28",
+    "timed": 1530,
+    "untimed": 13720,
+    "measuredTargetSeconds": 46542.311,
+    "timedWithLeanCapOver2048MiB": 190,
+    "illustrativeSerialHours": 59.508
+  },
+  "defaultClosure": {
+    "modules": 12634,
+    "moduleSetSha256": "63d4e2c07e89d9b2ee1232c18c1b52a79b806216032c743c7ca8150da8f3d3e2",
+    "timed": 1369,
+    "untimed": 11265,
+    "measuredTargetSeconds": 43423.795,
+    "timedWithLeanCapOver2048MiB": 164,
+    "illustrativeSerialHours": 50.307
+  },
+  "defaultAndAllAuditClosures": {
+    "modules": 15247,
+    "moduleSetSha256": "da73a6cc5319c486a70b4209b8e05bad0771553558bb65fe16e38a948c92fbfd",
+    "timed": 1530,
+    "untimed": 13717,
+    "measuredTargetSeconds": 46542.311,
+    "timedWithLeanCapOver2048MiB": 190,
+    "illustrativeSerialHours": 59.498
+  },
+  "outsideDefaults": {
+    "modules": 2616,
+    "moduleSetSha256": "02ee5a0d0a03b0f2cd8984f91c834f8bb90222b4d69efdd6d935d76171984c49",
+    "timed": 161,
+    "untimed": 2455,
+    "measuredTargetSeconds": 3118.516,
+    "timedWithLeanCapOver2048MiB": 26,
+    "illustrativeSerialHours": 9.201
+  },
+  "focusedRoots": {
+    "47-lower-bound": [
+      "AuditPaddingRotationBudget47",
+      "AuditPaddingRotationPrimes47",
+      "AuditPaddingInitialRotation47",
+      "AuditThreeUnitGap"
+    ],
+    "48-lower-bound": [
+      "AuditPaddingBlindingUnitGap48",
+      "AuditThreeUnitGap"
+    ],
+    "66-numeric-domain": [
+      "AuditFault66ScalarDomain"
+    ],
+    "59-paired-and-capacity": [
+      "AuditCurveCounterPairedOriginalComplexity",
+      "AuditCurveEntryPairedComplexityFamily",
+      "AuditSEACumulativeMatching59"
+    ]
+  },
+  "focusedClosures": {
+    "47-lower-bound": {
+      "modules": 32,
+      "moduleSetSha256": "eadab2cc5e7593bd897e944610b5e7801806f4ed8c1d824a0a03139274c98a4a",
+      "timed": 20,
+      "untimed": 12,
+      "measuredTargetSeconds": 80.013,
+      "timedWithLeanCapOver2048MiB": 0,
+      "illustrativeSerialHours": 0.063
+    },
+    "48-lower-bound": {
+      "modules": 4,
+      "moduleSetSha256": "9e25d7e524d18ec8f08847a995573c679224d1fbf5b99c7ae8b47e7f5b84e3d8",
+      "timed": 0,
+      "untimed": 4,
+      "measuredTargetSeconds": 0,
+      "timedWithLeanCapOver2048MiB": 0,
+      "illustrativeSerialHours": 0.014
+    },
+    "66-numeric-domain": {
+      "modules": 310,
+      "moduleSetSha256": "d0bc18ec091e8c8653e401cfd20ade54af0db20fcd7e87ee2fda3592307ed202",
+      "timed": 39,
+      "untimed": 271,
+      "measuredTargetSeconds": 569.773,
+      "timedWithLeanCapOver2048MiB": 0,
+      "illustrativeSerialHours": 1.078
+    },
+    "59-paired-and-capacity": {
+      "modules": 2776,
+      "moduleSetSha256": "4d21e420b8f1bb63f2a5e34c322099e957459154e4db34c53f63eaacf022c6de",
+      "timed": 810,
+      "untimed": 1966,
+      "measuredTargetSeconds": 34516.024,
+      "timedWithLeanCapOver2048MiB": 152,
+      "illustrativeSerialHours": 16.262
+    }
+  },
+  "focusedUnion": {
+    "modules": 3088,
+    "moduleSetSha256": "65b58118543c96443d3fbe0141ca1a678faf8da3f6743ad00d6a77615ffab174",
+    "timed": 860,
+    "untimed": 2228,
+    "measuredTargetSeconds": 35066.036,
+    "timedWithLeanCapOver2048MiB": 152,
+    "illustrativeSerialHours": 17.305
+  },
+  "duplicateOccurrencesRemovedFromFocusedSum": 34,
+  "limitations": [
+    "The scanner reports candidate root declarations and static queries, not checked proof results.",
+    "Only the individual timed source must match. Dependency, compiler options and machine costs may differ.",
+    "Untimed costs use a common median for illustration. This is neither a bound nor a measured ETA.",
+    "The estimate excludes external builds, separate axiom queries, retries, Lake overhead and native tests.",
+    "Lean caps are not measured physical memory. No clean combined build or frozen release is asserted."
+  ],
+  "freshCombinedSourceBuild": false,
+  "finalReleaseInventoryFrozen": false,
+  "completeF23T3": false
+}

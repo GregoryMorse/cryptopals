@@ -46,6 +46,29 @@ def check_live_summaries(name: str, content: str, data: dict) -> None:
                     f"Stale open challenge {challenge} in {name}")
 
 
+def check_build_accounting(data: dict, front: str) -> None:
+    """Keep the planning counts separate from accepted proof evidence."""
+    plan = json.loads((ROOT / data["trackedBuildPlanningReceipt"]).read_bytes())
+    graph, scanner = plan["graph"], plan["scanner"]
+    total = graph["modules"]
+    require(total == graph["registered"] == plan["allTracked"]["modules"]
+            and not graph["missingRegistrations"], "Tracked registration counts differ")
+    require(total == plan["defaultClosure"]["modules"] + plan["outsideDefaults"]["modules"],
+            "Default and additional module counts differ")
+    require(total == plan["defaultAndAllAuditClosures"]["modules"]
+            + len(graph["outsideDefaultsAndAllAuditImports"]), "Audit closure counts differ")
+    require(total == plan["allTracked"]["timed"] + plan["allTracked"]["untimed"],
+            "Build timing counts differ")
+    public = scanner["publicNamesAtProjectRoot"]
+    require(public == scanner["distinctStaticQueries"]
+            - scanner["staticQueriesOutsideScannedDeclarations"]
+            + scanner["requiringGeneratedQueries"], "Theorem inventory counts differ")
+    coverage = (ROOT / "docs/PROOF_COVERAGE.md").read_text(encoding="utf-8")
+    for count in (total, public):
+        require(f"{count:,}" in front and f"{count:,}" in coverage,
+                f"Stale planning count in live summary or coverage document: {count}")
+
+
 def main() -> None:
     data = json.loads(LEDGER.read_text(encoding="utf-8"))
     accepted = data["acceptedChallengeIds"]
@@ -155,6 +178,7 @@ def main() -> None:
     require("## Snapshot: what remains" in status,
             "Canonical status has no short live snapshot")
     front = status.split("## Evidence and gate detail", 1)[0]
+    check_build_accounting(data, front)
     for token in (str(data["acceptedCount"]), "47", "48", "66",
                   str(data["exactRemainingWorkUnitCount"]), str(data["openGateCount"]), "H_RC4",
                   data["proofEvidenceCutoffCommit"],

@@ -94,4 +94,4 @@ host cases and all 130 SEA tests passed.
 
 `python scripts/check_lean_components.py --memory-mib 3072 docs/benchmarks/sea-cumulative-matching59-proofs.json`
 
-The [joint complexity receipt](benchmarks/curve-counter-complexity-source-checkpoint.json) pins both source receipts, the exact finite and asymptotic endpoints, and the completed paper map. F23-T2 tracks the full A6e.2 reconciliation. F23-T3 tracks the deduplicated final-build forecast.
+The [joint complexity receipt](benchmarks/curve-counter-complexity-source-checkpoint.json) pins both source receipts, the exact finite and asymptotic endpoints, and the completed paper map. F23-T2 tracks the full A6e.2 reconciliation. The [tracked-source forecast](PROOF_COVERAGE.md#tracked-lean-inventory) counts 2,776 distinct modules for the paired, shared-source family and cumulative-capacity audit roots. F23-T3 requires a final rerun on frozen sources.

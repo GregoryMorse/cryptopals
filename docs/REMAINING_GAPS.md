@@ -5,7 +5,7 @@
 
 The [11 exact open units](CURRENT_STATUS.md#work-units-inside-the-open-gates) are the current queue: four units for results 47 and 48; F22/F23/F27 for substantive paper, curve-order and host evidence; F24-F26/F28 for frozen inventory, premise audit, combined build and final reconciliation. The scoped conditional 66 result is accepted; fixed SHA-256, OS entropy and literal runtime semantics remain outside its Lean theorem. Earlier component receipts below are dated evidence.
 
-**F23 update.** The [cumulative matching theorem](benchmarks/sea-cumulative-matching59-proofs.json) covers repeated calls and all nonnegative prefixes on the supported domain. The gate still requires frozen-source reconciliation and the deduplicated build forecast.
+**F23/F24 update.** The [cumulative matching theorem](benchmarks/sea-cumulative-matching59-proofs.json) covers repeated calls and all nonnegative prefixes on the supported domain. The [tracked-source inventory](PROOF_COVERAGE.md#tracked-lean-inventory) covers all 15,250 committed Lean modules and deduplicates their dependencies. Reconcile the supported curve-entry sources and refresh the projection on the final accepted inventory. The release still needs exact-name and axiom checks against a clean build.
 
 **F07-B1 refinement:** [Three audited theorems](benchmarks/padding-early-plateau-discharge47-proofs.json) prove the known two-candidate 128-million-call plateau is bypassed with zero further oracle calls by the already checked early public controller. This removes that fixture as a lower bound for the adopted early route. A practical work cap from all admitted states with more than three candidates, or a new selector, is still required; F07-B1/B2/C1/C2 remain open.
 
