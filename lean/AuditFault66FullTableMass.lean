@@ -1,0 +1,19 @@
+import Fault66FullReachedFiberMass
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.FiniteTwoLossFraction.accepted_rejected_partition
+#print axioms Cryptopals.FiniteTwoLossFraction.two_losses_fit_4097
+#print axioms Cryptopals.FiniteWeightedTwoLossFraction.weighted_good_count
+#print axioms Cryptopals.Fault66FullTableRoom.collision_room_8194
+#print axioms Cryptopals.Fault66FullTableRoom.rejected_tables_eq_complement
+#print axioms Cryptopals.Fault66FullTableRoom.rejected_table_room_8194
+#print axioms Cryptopals.Fault66FullTableRoom.full_table_ideal_fraction
+#print axioms Cryptopals.Rsa39UpperTablePartition.success_rejection_partition
+#print axioms Cryptopals.Fault66FullTableKeyWeight.full_table_key_weight
+#print axioms Cryptopals.Fault66FullTableCurveMass.full_table_curve_fiber_bound
+#print axioms Cryptopals.Fault66FullReachedFiberMass.raw_table_count
+#print axioms Cryptopals.Fault66FullReachedFiberMass.curve_fiber_good_count_all_tables
+#print axioms Cryptopals.Fault66FullReachedFiberMass.curve_fiber_good_subset_all_tables
+#print axioms Cryptopals.Fault66FullReachedFiberMass.full_reached_free_tail_mass

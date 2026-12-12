@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 full raw-table curve-fiber mass, including all 256-word sampler rejections",
+  "theoremNames": [
+    "Cryptopals.FiniteTwoLossFraction.accepted_rejected_partition",
+    "Cryptopals.FiniteTwoLossFraction.two_losses_fit_4097",
+    "Cryptopals.FiniteWeightedTwoLossFraction.weighted_good_count",
+    "Cryptopals.Fault66FullTableRoom.collision_room_8194",
+    "Cryptopals.Fault66FullTableRoom.rejected_tables_eq_complement",
+    "Cryptopals.Fault66FullTableRoom.rejected_table_room_8194",
+    "Cryptopals.Fault66FullTableRoom.full_table_ideal_fraction",
+    "Cryptopals.Rsa39UpperTablePartition.success_rejection_partition",
+    "Cryptopals.Fault66FullTableKeyWeight.full_table_key_weight",
+    "Cryptopals.Fault66FullTableCurveMass.full_table_curve_fiber_bound",
+    "Cryptopals.Fault66FullReachedFiberMass.raw_table_count",
+    "Cryptopals.Fault66FullReachedFiberMass.curve_fiber_good_count_all_tables",
+    "Cryptopals.Fault66FullReachedFiberMass.curve_fiber_good_subset_all_tables",
+    "Cryptopals.Fault66FullReachedFiberMass.full_reached_free_tail_mass"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteTwoLossFraction.lean": "2145b498e56831dffc08cd166e046f0d0f3c18d78009c5c90e885239f055d6cf",
+    "lean/FiniteWeightedTwoLossFraction.lean": "66675f96908b2709f9fee4bfbb6ec34f8da5ce7362c8df7145a6dbda6bd5a72d",
+    "lean/Fault66FullTableRoom.lean": "02acba299cb66f996bf065726d8e16aa84f8039d7fce716219b0567f97ee3b24",
+    "lean/Rsa39UpperTablePartition.lean": "549792299bdd979a3650d567fb2bd904dcdfe76fc03a241b863350331e528f9a",
+    "lean/Fault66FullTableKeyWeight.lean": "29dab7f50e6426ef1fc7216b14fe54e7ca0affa4d7def2190940348025658f4b",
+    "lean/Fault66FullTableCurveMass.lean": "672d1a2e90024addf784c72ba4065d2a5967f501e7360e1e550c2c6b6b442ada",
+    "lean/Fault66FullReachedFiberMass.lean": "be30de4af9ece9d822c469b658f47bd23883dd19a7bf1570469c5e799d935bf0",
+    "lean/AuditFault66FullTableMass.lean": "bc552d290cabf6b31d4e3f4b4205db57cea1bc0593c47eea806cb2d4ce1b14b9",
+    "lean/lakefile.toml": "1a52c653a4b4b81d74187df6f05574ad171319cb3e7af3c66cd62041f3e32966"
+  },
+  "proved": [
+    "A finite two-loss count admits prior-input collision and all-raw-table rejection losses simultaneously within the 1/4097 target.",
+    "The concrete prior collision and 256-word rejection counts each fit a 1/8194 allowance.",
+    "For every reached prior-output fiber of the concrete curve, at least 1/4097 of the full raw-table and ideal-output source is selected good; the denominator includes every rejected raw table.",
+    "The same bound holds after adjoining an arbitrary independent finite raw tail."
+  ],
+  "notProvedByThisReceipt": [
+    "The full reached source-cell mixture over actual observed prior transcripts and the complete LowerSourceLaw instance.",
+    "Actual 123-stage wrong-or-missing probability composition and Python/C# source correspondence.",
+    "Final Challenge 66 acceptance or final all-66 validation."
+  ],
+  "completeF21A1": true,
+  "completeF21A2": false,
+  "completeF21A3": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
