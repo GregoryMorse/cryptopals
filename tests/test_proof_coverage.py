@@ -143,7 +143,11 @@ def test_missing_and_stale_lean_objects_are_rebuilt(tmp_path, monkeypatch) -> No
     assert coverage.module_needs_build("Example")
 
 
-def test_changed_dependency_invalidates_importer(tmp_path, monkeypatch) -> None:
+@pytest.mark.parametrize(
+    "header",
+    ["import", "public import", "import all", "meta import", "public meta import"],
+)
+def test_changed_dependency_invalidates_importer(tmp_path, monkeypatch, header) -> None:
     monkeypatch.setattr(coverage, "ROOT", tmp_path)
     coverage.module_needs_build.cache_clear()
     root = tmp_path / "lean"
@@ -151,7 +155,9 @@ def test_changed_dependency_invalidates_importer(tmp_path, monkeypatch) -> None:
     objects.mkdir(parents=True)
     source = root / "Example.lean"
     dependency = root / "Dependency.lean"
-    source.write_text("import Dependency\n", encoding="utf-8")
+    source.write_text(
+        f"module\n/-\nimport Example\n-/\n{header} Dependency\n", encoding="utf-8"
+    )
     dependency.write_text("theorem value : True := trivial\n", encoding="utf-8")
     compiled = objects / "Example.olean"
     dependency_compiled = objects / "Dependency.olean"

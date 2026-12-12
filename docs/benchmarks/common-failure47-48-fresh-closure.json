@@ -6,10 +6,10 @@
     "modules": 33,
     "queries": 244,
     "distinctNames": 244,
-    "serialSeconds": 154.064,
+    "serialSeconds": 517.269,
     "warnings": 0,
     "memoryRetries": 0,
-    "peakWorkingSetBytes": 1459707904
+    "peakWorkingSetBytes": 1460654080
   },
   "freshProjectSources": true,
   "allTrackedProjectModules": false,
@@ -155,8 +155,8 @@
       "sha256Lf": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b"
     },
     "lean/lakefile.toml": {
-      "gitBlob": "30d71d6025c55039be583653d2e92d406772a19b",
-      "sha256Lf": "1553f46ab88f0b3ceb03c47fd730c89a490ab9d5d44b2d95a462839916f9de7b"
+      "gitBlob": "f09c9f021db4f8e88192cc995070c42979e087f5",
+      "sha256Lf": "145e24b992f6f1cd3e0b44c7b5776a30948fb7ecca0f5a314ec451c1562a4326"
     }
   },
   "serialOrder": [
@@ -1310,315 +1310,315 @@
   "compilations": {
     "ModularArithmetic": [
       {
-        "seconds": 1.348,
+        "seconds": 53.546,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 455245824,
+        "peakWorkingSetBytes": 454377472,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingIntervals": [
       {
-        "seconds": 1.153,
+        "seconds": 3.414,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 461541376,
+        "peakWorkingSetBytes": 463679488,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PrattField": [
       {
-        "seconds": 6.577,
+        "seconds": 102.343,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 1262190592,
+        "peakWorkingSetBytes": 1261948928,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "ThreeUnitGap": [
       {
-        "seconds": 9.523,
+        "seconds": 26.224,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 909795328,
+        "peakWorkingSetBytes": 911601664,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "FiniteCommonFailure": [
       {
-        "seconds": 6.165,
+        "seconds": 15.326,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 965455872,
+        "peakWorkingSetBytes": 967544832,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "IntegerRoots": [
       {
-        "seconds": 1.475,
+        "seconds": 13.579,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 465383424,
+        "peakWorkingSetBytes": 466853888,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "Solution5_39": [
       {
-        "seconds": 1.255,
+        "seconds": 3.363,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 465993728,
+        "peakWorkingSetBytes": 468230144,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "TwoPrimePowerRoundtrip": [
       {
-        "seconds": 7.647,
+        "seconds": 43.246,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 1419751424,
+        "peakWorkingSetBytes": 1418878976,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "Solution6_47": [
       {
-        "seconds": 1.211,
+        "seconds": 3.024,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 440451072,
+        "peakWorkingSetBytes": 439877632,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingRotationPrimes47": [
       {
-        "seconds": 7.581,
+        "seconds": 18.09,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 1262264320,
+        "peakWorkingSetBytes": 1262641152,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingBlindingUnitGap48": [
       {
-        "seconds": 6.742,
+        "seconds": 14.807,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 966656000,
+        "peakWorkingSetBytes": 967720960,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "Solution5_40": [
       {
-        "seconds": 1.28,
+        "seconds": 3.042,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 456990720,
+        "peakWorkingSetBytes": 455958528,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingPublicCandidateReadout47": [
       {
-        "seconds": 8.153,
+        "seconds": 18.231,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 1439625216,
+        "peakWorkingSetBytes": 1435607040,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingOracleHistory": [
       {
-        "seconds": 1.15,
+        "seconds": 2.707,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 450572288,
+        "peakWorkingSetBytes": 450580480,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "CommonFailure48": [
       {
-        "seconds": 5.635,
+        "seconds": 13.195,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 965357568,
+        "peakWorkingSetBytes": 964898816,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "Solution6_41": [
       {
-        "seconds": 1.101,
+        "seconds": 2.91,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 444903424,
+        "peakWorkingSetBytes": 444895232,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingOracleHostRefine": [
       {
-        "seconds": 1.164,
+        "seconds": 3.027,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 454594560,
+        "peakWorkingSetBytes": 455196672,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "Solution6_48": [
       {
-        "seconds": 1.178,
+        "seconds": 2.834,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 447787008,
+        "peakWorkingSetBytes": 447795200,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingBandProgress": [
       {
-        "seconds": 1.447,
+        "seconds": 2.907,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 452038656,
+        "peakWorkingSetBytes": 453099520,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingOracleSearchGap": [
       {
-        "seconds": 1.274,
+        "seconds": 2.891,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 452018176,
+        "peakWorkingSetBytes": 454545408,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingOracleHostMerge": [
       {
-        "seconds": 1.192,
+        "seconds": 2.924,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 462606336,
+        "peakWorkingSetBytes": 462860288,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingOracleSourceTrace": [
       {
-        "seconds": 1.593,
+        "seconds": 3.525,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 475062272,
+        "peakWorkingSetBytes": 476459008,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingSourceScan": [
       {
-        "seconds": 2.065,
+        "seconds": 3.586,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 482136064,
+        "peakWorkingSetBytes": 480870400,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingSourceSeek": [
       {
-        "seconds": 1.586,
+        "seconds": 3.202,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 473841664,
+        "peakWorkingSetBytes": 470175744,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingSourceSingle": [
       {
-        "seconds": 1.641,
+        "seconds": 3.579,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 486813696,
+        "peakWorkingSetBytes": 481599488,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingSourceController": [
       {
-        "seconds": 1.918,
+        "seconds": 3.992,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 514985984,
+        "peakWorkingSetBytes": 516739072,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingInitialRotation47": [
       {
-        "seconds": 1.388,
+        "seconds": 3.211,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 457449472,
+        "peakWorkingSetBytes": 461438976,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingPublicIntervalReadout47": [
       {
-        "seconds": 8.916,
+        "seconds": 17.917,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 1446748160,
+        "peakWorkingSetBytes": 1442062336,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingPublicTerminalController47": [
       {
-        "seconds": 11.798,
+        "seconds": 17.452,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 1435668480,
+        "peakWorkingSetBytes": 1437446144,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingPublicEarlyController47": [
       {
-        "seconds": 8.714,
+        "seconds": 17.699,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 1459707904,
+        "peakWorkingSetBytes": 1460654080,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "PaddingRotationBudget47": [
       {
-        "seconds": 7.727,
+        "seconds": 17.69,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 1449246720,
+        "peakWorkingSetBytes": 1449267200,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "CommonFailure47": [
       {
-        "seconds": 8.722,
+        "seconds": 18.778,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 1422348288,
+        "peakWorkingSetBytes": 1421381632,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "AuditCommonFailure": [
       {
-        "seconds": 8.047,
+        "seconds": 17.352,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 1412235264,
+        "peakWorkingSetBytes": 1410043904,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "GeneratedClosureQuery0000": [
       {
-        "seconds": 7.762,
+        "seconds": 18.965,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 1407119360,
+        "peakWorkingSetBytes": 1406279680,
         "exitCode": 0,
         "warnings": 0
       }
     ],
     "GeneratedClosureQuery0001": [
       {
-        "seconds": 7.936,
+        "seconds": 18.691,
         "leanCapMiB": 2048,
-        "peakWorkingSetBytes": 1403260928,
+        "peakWorkingSetBytes": 1402404864,
         "exitCode": 0,
         "warnings": 0
       }

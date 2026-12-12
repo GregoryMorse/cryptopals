@@ -28,7 +28,10 @@ THEOREM = re.compile(
     re.MULTILINE,
 )
 NAMESPACE = re.compile(r"^namespace (\S+)", re.MULTILINE)
-IMPORT = re.compile(r"^import ([\w.]+)", re.MULTILINE)
+IMPORT = re.compile(
+    r"^[ \t]*(?:(?:public|meta)[ \t]+)*import[ \t]+(?:all[ \t]+)?([\w.']+)",
+    re.MULTILINE,
+)
 UNPROVED = re.compile(r"\b(?:sorry|admit|axiom)\b")
 DEFAULT_BATCH_SIZE = 128
 LEAN_MEMORY_MIB = 2048
@@ -206,7 +209,8 @@ def module_needs_build(module: str) -> bool:
     compiled_at = object_file.stat().st_mtime_ns
     if source.stat().st_mtime_ns > compiled_at:
         return True
-    for dependency in IMPORT.findall(source.read_text(encoding="utf-8")):
+    code = without_comments(source.read_text(encoding="utf-8"))
+    for dependency in IMPORT.findall(code):
         dependency_source = ROOT / "lean" / f"{dependency.replace('.', '/')}.lean"
         if not dependency_source.is_file():
             continue

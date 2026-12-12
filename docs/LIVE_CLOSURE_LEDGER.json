@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "trackedBuildPlanningReceipt": "docs/benchmarks/tracked-lean-build-forecast.json",
-  "proofEvidenceCutoffCommit": "cbd1ab20986fc6e0f147d0112e05a75a67143d02",
-  "proofEvidenceCutoffMeaning": "The committed proof sources include the simultaneous 47/48 obstructions, the numeric 66 result, paired curve and errata theorems, and both SEA program audits. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
+  "proofEvidenceCutoffCommit": "38961076cb8edd8a1759f5111f84c33abd031bc2",
+  "proofEvidenceCutoffMeaning": "The committed proof sources include the simultaneous 47/48 obstructions, the numeric 66 result, the eight curve cardinalities, paired curve and errata theorems, and both SEA program audits. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
   "authority": "docs/CURRENT_STATUS.md",
   "accountingCheck": "python scripts/check_live_closure_ledger.py",
   "status": "partial",
@@ -235,7 +235,7 @@
       ],
       "status": "open",
       "dependsOn": [],
-      "exit": "The current snapshot reconciles 2,924 source pins and 408 proof names. Compare the supported paired curve route, paper cost scope and source assumptions to the final frozen inventory, then refresh the forecast.",
+      "exit": "The current snapshot reconciles 2,933 source pins and 421 proof names, including the eight independently proved curve orders. Compare the supported paired curve route, paper cost scope and source assumptions to the final frozen inventory, then refresh the forecast.",
       "sourceMap": "docs/CURVE_COUNTER_SOURCE_MAPPING.md"
     },
     {
@@ -246,7 +246,7 @@
       "dependsOn": [
         "F07-C2"
       ],
-      "exit": "Freeze accepted source, exact-name and import inventory including F15-F20, serial build registration and source/configuration pins. All 15,259 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
+      "exit": "Freeze accepted source, exact-name and import inventory including F15-F20, serial build registration and source/configuration pins. All 15,262 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
     },
     {
       "id": "F25",
@@ -294,7 +294,7 @@
     }
   ],
   "exactRemainingWorkUnitCount": 11,
-  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 112 checked component receipts below are evidence for these decisions. Some disprove a proposed bound.",
+  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 113 checked component receipts below are evidence for these decisions. Some disprove a proposed bound.",
   "conditionalResult56": {
     "status": "accepted-under-H_RC4",
     "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law",
@@ -376,7 +376,7 @@
       "dependsOn": [
         "F07-C"
       ],
-      "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration. All 15,259 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims.",
+      "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration. All 15,262 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims.",
       "status": "open"
     },
     {
@@ -1308,6 +1308,12 @@
       "challenges": [47, 48],
       "receipt": "docs/benchmarks/common-failure47-48-proofs.json",
       "claim": "The intersection of failure events is the minimum under unrestricted input-dependent selection. For 47 its mass exceeds 2^-88 simultaneously over all one-byte payloads and remaining budgets through 2^31 on the certified key. For 48 the common set equals the maximum-budget event. Both bounds lift to arbitrary repeated schedules with the stated uniform marginal on one unchanged sample. No positive end-to-end guarantee follows."
+    },
+    {
+      "id": "F23-curve-edge-orders",
+      "challenges": [59],
+      "receipt": "docs/benchmarks/curve-edge-orders-proofs.json",
+      "claim": "Thirteen Lean results establish all eight curve orders independently of the host calculations. Seven use point periods and Hasse isolation. The field of seven elements uses direct enumeration. A companion receipt checks 144 complete Python and C# result pairs."
     }
   ],
   "openAcceptanceGates": [
@@ -1342,7 +1348,7 @@
     {
       "id": "F24",
       "challenges": [],
-      "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins. All 15,259 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
+      "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins. All 15,262 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
     },
     {
       "id": "F25",

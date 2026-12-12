@@ -62,3 +62,23 @@ def test_rc3_patch_is_the_only_allowed_mathlib_change(tmp_path, monkeypatch):
     target.write_bytes(new + b"extra\n")
     with pytest.raises(ValueError, match="Unexpected TypeTags edit"):
         state.package_state(root, item)
+
+
+def test_replay_configuration_may_only_append_fresh_libraries():
+    original = (
+        b'weakLeanArgs = ["-M", "2048"]\ndefaultTargets = ["Original"]\n'
+        b'[[lean_lib]]\nname = "Original"\n'
+    )
+    extended = original.replace(b'["Original"]', b'["Original", "Edge"]')
+    extended += b'[[lean_lib]]\nname = "Edge"\n'
+    assert state.lake_additions(original, original) == []
+    assert state.lake_additions(original, extended) == ["Edge"]
+    for change in (
+        extended.replace(b"2048", b"3072"),
+        extended.replace(b"Edge", b"Original"),
+        extended.replace(b'["Original", "Edge"]', b'["Edge", "Original"]'),
+        extended.replace(b'["Original", "Edge"]', b'["Original"]'),
+        extended + b'roots = ["Original"]\n',
+    ):
+        with pytest.raises(ValueError, match="build setting"):
+            state.lake_additions(original, change)

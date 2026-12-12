@@ -81,6 +81,59 @@ def inspect_receipt(path, defaults):
     return modules, audits
 
 
+def supplementary_audit(path, modules, declarations):
+    """Build the additional exact-name checks declared in an archived receipt."""
+    receipt = json.loads(path.read_bytes())
+    extra = receipt.get("supplementaryQueries", [])
+    if not extra:
+        return [], ""
+    require(
+        len(extra) == len(set(extra))
+        and not set(extra).intersection(declarations)
+        and all(
+            re.fullmatch(r"[A-Za-z_][\w']*(?:\.[A-Za-z_][\w']*)+", q) for q in extra
+        ),
+        f"{path}: invalid supplementary queries",
+    )
+    pins = receipt.get("prebuiltSourceSha256LF", {})
+    require(pins, f"{path}: missing supplementary source pins")
+    for name, digest in pins.items():
+        require(re.fullmatch(r"lean/[\w/]+\.lean", name), "Invalid Lean source path")
+        raw = (ROOT / name).read_bytes().replace(b"\r\n", b"\n")
+        require(hashlib.sha256(raw).hexdigest() == digest, f"Changed input {name}")
+    imports = [f"import {m}" for m in modules]
+    queries = [f"#print axioms {name}" for name in extra]
+    return extra, "\n".join([*imports, "", *queries, ""])
+
+
+def check_axiom_reports(path, expected, reports):
+    """Match the exact dependency set whenever the evidence contains one."""
+    require(
+        [name for name, _ in reports] == expected,
+        f"{path}: missing or unexpected Lean audit output",
+    )
+    receipt = json.loads(path.read_bytes())
+    if "allowedAxioms" in receipt:
+        require(
+            set(receipt["allowedAxioms"]) == ALLOWED_AXIOMS,
+            f"{path}: changed axiom policy",
+        )
+    recorded = receipt.get("axiomDependencies")
+    if recorded is not None:
+        require(set(recorded) == set(expected), f"{path}: incomplete dependency map")
+    for theorem, axioms in reports:
+        used = {a.strip() for a in axioms.split(",") if a.strip()}
+        require(
+            used <= ALLOWED_AXIOMS,
+            f"{theorem}: unexpected axioms {used - ALLOWED_AXIOMS}",
+        )
+        if recorded is not None:
+            require(
+                used == set(recorded[theorem]),
+                f"{theorem}: axiom dependencies differ from the receipt",
+            )
+
+
 def peak_working_set(process):
     """Read the Windows peak while the completed child's handle is still open."""
     if os.name != "nt" or not hasattr(process, "_handle"):
@@ -132,19 +185,28 @@ def main():
             os.environ, LEAN_NUM_THREADS="1", LEAN_PATH=work + os.pathsep + lean_path()
         )
         checked = {}
-        for path, (modules, expected) in zip(args.receipts, batches, strict=True):
+        for index, (path, (modules, expected)) in enumerate(
+            zip(args.receipts, batches, strict=True)
+        ):
             reports = []
-            for name in modules:
+            jobs = {name: LEAN for name in modules}
+            extra, query = supplementary_audit(path, modules, expected)
+            if extra:
+                generated = f"GeneratedComponentQueries{index}"
+                require(generated not in defaults, "Supplementary module collision")
+                jobs[generated] = Path(work)
+                (Path(work) / f"{generated}.lean").write_text(query, encoding="utf-8")
+            for name, base in jobs.items():
                 if name not in checked:
                     command = [
                         args.lean,
                         "-M",
                         str(args.memory_mib),
                         "-DwarningAsError=true",
-                        f"--root={LEAN}",
+                        f"--root={base}",
                         "-o",
                         str(Path(work) / f"{name}.olean"),
-                        str(LEAN / f"{name}.lean"),
+                        str(base / f"{name}.lean"),
                     ]
                     start = time.monotonic()
                     with subprocess.Popen(
@@ -167,15 +229,8 @@ def main():
                         f"{name}: {stdout}{stderr}",
                     )
                     checked[name] = DEPENDENCIES.findall(stdout)
-                for theorem, axioms in checked[name]:
-                    used = {a.strip() for a in axioms.split(",") if a.strip()}
-                    require(
-                        used <= ALLOWED_AXIOMS, f"{theorem}: unexpected axioms {used}"
-                    )
-                    reports.append(theorem)
-            require(
-                reports == expected, f"{path}: missing or unexpected Lean audit output"
-            )
+                reports.extend(checked[name])
+            check_axiom_reports(path, expected + extra, reports)
             print(
                 f"{path.name}: {len(reports)} names and axiom lists verified",
                 flush=True,

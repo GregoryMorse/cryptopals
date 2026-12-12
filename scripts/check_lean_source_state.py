@@ -10,6 +10,7 @@ import argparse
 import json
 import os
 import subprocess
+import tomllib
 from hashlib import sha256
 from pathlib import Path
 
@@ -102,6 +103,54 @@ def packages():
     return {item["name"]: package_state(root, item) for item in manifest["packages"]}
 
 
+def lake_additions(previous, current):
+    """Allow only appending new single-file libraries as additional default roots."""
+    old, new = (tomllib.loads(data.decode("utf-8")) for data in (previous, current))
+    before = old.pop("lean_lib")
+    after = new.pop("lean_lib")
+    roots = old.pop("defaultTargets")
+    targets = new.pop("defaultTargets")
+    added = targets[len(roots) :]
+    require(
+        old == new
+        and targets == roots + added
+        and after == before + [{"name": name} for name in added]
+        and len(added) == len(set(added))
+        and not set(added).intersection(row["name"] for row in before)
+        and all(name.isidentifier() for name in added),
+        "Changed a recorded Lake target or build setting",
+    )
+    return added
+
+
+def replay_inputs(pins, receipt):
+    raw = receipt.read_bytes().replace(b"\r\n", b"\n")
+    recorded = json.loads(raw)
+    require(recorded["passed"] and recorded["freshProjectSources"], "Failed replay")
+    prior = recorded["sourcePins"]
+    require(
+        set(prior)
+        == {forecast.module_file(m) for m in recorded["serialOrder"]}
+        | set(forecast.CONFIG_FILES),
+        "Missing replay sources",
+    )
+    lake = "lean/lakefile.toml"
+    for path in prior.keys() - {lake}:
+        require(pins[path] == prior[path], f"Stale replay input {path}")
+    before = git(LEAN, "cat-file", "blob", prior[lake]["gitBlob"])
+    require(
+        sha256(before.replace(b"\r\n", b"\n")).hexdigest() == prior[lake]["sha256Lf"],
+        "Recorded Lake configuration hash mismatch",
+    )
+    added = lake_additions(before, (LEAN / "lakefile.toml").read_bytes())
+    require(all(f"lean/{name}.lean" in pins for name in added), "Untracked addition")
+    return {
+        "receiptSha256Lf": sha256(raw).hexdigest(),
+        "unchangedProjectModules": len(recorded["serialOrder"]),
+        "addedLakeRoots": added,
+    }
+
+
 def snapshot():
     if not __debug__:
         raise RuntimeError("The historical marker checker requires assertions")
@@ -124,6 +173,13 @@ def snapshot():
         "sourceAndGitPinsSha256": digest,
         "manifestSha256Lf": pins["lean/lake-manifest.json"]["sha256Lf"],
         "packages": pkg,
+        "scopedReplayInputs": {
+            name: replay_inputs(pins, forecast.BENCH / name)
+            for name in (
+                "common-failure47-48-fresh-closure.json",
+                "fault66-supported-fresh-closure.json",
+            )
+        },
         "excludedMarkers": list(SOURCE_MARKERS),
         **report,
         "limits": [

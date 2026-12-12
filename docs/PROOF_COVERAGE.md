@@ -1,6 +1,6 @@
 # Lean proof coverage
 
-> **Live verdict (2026-12-12; checked proof cutoff cbd1ab20):** 64/66 scoped Lean challenge results are accepted on stated domains and source laws; 47 and 48 remain open, none deferred. The full 1-66 release is OPEN: 11 identified exit tests in 9 gates. F07-B/C cover the two open results; F22/F23/F27 still require substantive paper, curve/source and host review; F24-F26/F28 freeze, audit, build and reconcile. 56 is conditional on unproved `H_RC4`; 66 is conditional on a uniform raw source and ideal fault-output function, with fixed SHA-256 and physical OS laws unproved. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
+> **Live verdict (2026-12-13; checked proof cutoff 38961076):** 64/66 scoped Lean challenge results are accepted on stated domains and source laws; 47 and 48 remain open, none deferred. The full 1-66 release is OPEN: 11 identified exit tests in 9 gates. F07-B/C cover the two open results; F22/F23/F27 still require substantive paper, curve/source and host review; F24-F26/F28 freeze, audit, build and reconcile. 56 is conditional on unproved `H_RC4`; 66 is conditional on a uniform raw source and ideal fault-output function, with fixed SHA-256 and physical OS laws unproved. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
 > **This ledger:** Topic-specific paragraphs below record dated evidence or plans. Use the live status and machine ledger for the current gate disposition and exact remaining work.
 
 The [same-input proof group](benchmarks/common-failure47-48-proofs.json) verifies 45 exact names, including 19 new results for finite choice and the simultaneous 47 and 48 bounds. The [earlier replay](PADDING_47_48_SOURCE_MAP.md#replaying-the-mathematical-checks) also includes the numeric 66 result. Some names overlap.
@@ -8,18 +8,18 @@ The [same-input proof group](benchmarks/common-failure47-48-proofs.json) verifie
 ## Tracked Lean inventory
 
 The [planning receipt](benchmarks/tracked-lean-build-forecast.json) covers the
-committed source configuration at `cbd1ab20`. All 15,259 Lean sources have
+committed source configuration at `38961076`. All 15,262 Lean sources have
 Lake registrations. The project has
-5,653 default targets. The pinned Lean header parser found 29,901 project edges,
+5,656 default targets. The pinned Lean header parser found 29,905 project edges,
 including 1,945 extra Lake prerequisites. A topological sort includes every
 tracked source once. Uncommitted files are excluded and a changed tracked
 file fails the source comparison, allowing for LF/CRLF checkout conversion.
 
 | Selection | Distinct modules | Matching timing records | Illustrative serial hours |
 | --- | ---: | ---: | ---: |
-| Imports and prerequisites of all default targets | 12,659 | 1,479 | 50.410 |
-| Default targets plus static and generated audit roots | 15,256 | 1,640 | 59.582 |
-| Every tracked module | 15,259 | 1,640 | 59.592 |
+| Imports and prerequisites of all default targets | 12,662 | 1,479 | 50.421 |
+| Default targets plus static and generated audit roots | 15,259 | 1,640 | 59.592 |
+| Every tracked module | 15,262 | 1,640 | 59.602 |
 
 The three remaining files are the separate `Runner.lean` entry point used
 by `scripts/check.py` and the export-only `SchoofPsi11PowerStages` and
@@ -27,9 +27,9 @@ by `scripts/check.py` and the export-only `SchoofPsi11PowerStages` and
 The clean all-source build must explicitly include these three if using the
 default and audit roots as its starting set.
 
-The root scanner identifies **56,288 candidate public theorem names**.
-The 3,753 static audit modules contain 38,519 distinct queries and 12,028
-repeated occurrences. Of those distinct queries, 38,320 match the root
+The root scanner identifies **56,301 candidate public theorem names**.
+The 3,754 static audit modules contain 38,532 distinct queries and 12,028
+repeated occurrences. Of those distinct queries, 38,333 match the root
 theorems. The remaining 199 include 184 definitions, two abbreviations,
 three instances and ten geometry queries in `AuditTauCetiSEAGeometry`.
 This leaves **17,968 generated queries** in 120 initial batches. The batcher
@@ -37,9 +37,9 @@ keeps one module's declarations together, including groups larger than 128.
 These are source counts. Only Lean's exact-name and axiom checks on the final
 build can establish the release result.
 
-The inventory checks the import paths of all 50,348 static references to
+The inventory checks the import paths of all 50,361 static references to
 root theorems, including repeats. Lake build prerequisites alone do not
-establish visibility. It also checks the parser on the 56,487 distinct
+establish visibility. It also checks the parser on the 56,500 distinct
 planned query names. [A separate Lean check](benchmarks/sea-axiom-query-coverage.json)
 covers six SEA definition queries added to two previously empty audits
 and six names from the source-array module. The parser now preserves the
@@ -49,7 +49,7 @@ The timing comparison rechecks the historical source and graph fingerprints,
 keeps 1,525 observations with matching target bytes, drops three changed
 targets and incorporates the paired curve, paper, errata, numeric 66 and
 joint 47/48 replays. The 1,640 retained timings total 48,434.113 seconds.
-The other 13,619 targets use an illustrative median of 12.196 seconds.
+The other 13,622 targets use an illustrative median of 12.196 seconds.
 Newer runs replace overlapping timings.
 This limited sample cannot predict the final wall time reliably. Machine
 and dependency costs can vary. The estimate excludes dependency build time
@@ -60,8 +60,8 @@ peak memory needs separate measurement.
 For the focused receipts, dependencies of the 47 and 48 lower bounds cover
 32 and four modules respectively. The joint 47/48 selection covers 33.
 The numeric 66 result covers 310 and the paired 59 result with cumulative
-capacity covers 2,790. Their union has
-3,106 modules, removing 63 repeated occurrences. These five selections
+capacity covers 2,790. The eight curve edge proofs cover 385 modules.
+Their union has 3,110 modules, removing 444 repeated occurrences. These six selections
 describe particular receipts, not every theorem for each challenge.
 
 Run these commands from a full checkout with the pinned compiler,
@@ -78,9 +78,9 @@ compiled all 33 project modules in that selection, with only external
 package objects on the search path alongside the fresh output directory.
 The static audit and two generated jobs checked 244 distinct names.
 All 45 names from the [joint proof receipt](benchmarks/common-failure47-48-proofs.json)
-had identical axiom lists. Peak compiler working set was 1,459,707,904
+had identical axiom lists. Peak compiler working set was 1,460,654,080
 bytes with no warnings or memory retries. The direct compilation took
-154.064 seconds in total on this machine.
+517.269 seconds in total on this machine.
 
 The [isolated 66 build](benchmarks/fault66-supported-fresh-closure.json)
 rebuilt the 310 numeric dependencies and 15 additional support modules.
@@ -89,7 +89,27 @@ before. The two phases checked 1,657 queries for 1,646 distinct names,
 with three warnings and no memory retries. See the [replay details](FAULT66_FULL_WIDTH_MATH.md#dependency-replay)
 for the scope, warning review and timings.
 
-The first command validates and emits a plan at
+The [edge cardinality proofs](benchmarks/curve-edge-orders-proofs.json)
+recompile three project modules with prebuilt prerequisites. The thirteen
+queries cover all eight orders plus the general isolation argument,
+the period check and the field primality proof. Peak working set was
+853,413,888 bytes. The larger `59-edge-orders` selection includes the
+Hasse proof and is listed separately in the schedule. The [native replay](benchmarks/curve-edge-orders-native.json)
+uses the eight closed equations as expected results.
+
+The component checker also compares each reported axiom set with the
+archived set when the receipt records it. An added or lost dependency
+fails that comparison even if both sets use only the permitted axioms.
+For the [local errata evidence](benchmarks/errata-domain-proofs.json)
+this includes eight direct declarations and five supplementary queries.
+The checker validates the additional source pins and regenerates the
+supplementary queries in its temporary build directory. Reproduce with
+`python scripts/check_lean_components.py docs/benchmarks/errata-domain-proofs.json`.
+
+The incremental build check now follows public imports and imports of
+private declarations when checking for stale objects.
+
+The forecast command validates and emits a plan at
 `outputs/proof-coverage/tracked-plan.json`. Each replay checks its graph,
 order, source and query fingerprints, then rebuilds the selected
 dependencies without the project's Lake object directory. It recalculates
@@ -100,6 +120,14 @@ roots and is a long build. The direct compiler check does not attest
 external package builds or replace the separate frozen release checks.
 
 ### External sources and project checks
+
+The source-state check compares both scoped replays with the current
+project files, toolchain and package manifest. The common 47/48 replay
+uses the current configuration. The 66 replay predates the three new
+edge libraries. Its 325 project inputs match and the only Lake change
+appends those libraries and their default targets. Any change to earlier
+targets or build options fails the check. The comparison needs the
+original Git blob for the earlier configuration.
 
 The [source-state receipt](benchmarks/tracked-lean-source-state.json) matches
 the nine local Git checkouts to the revisions in `lean/lake-manifest.json`.
@@ -112,7 +140,7 @@ revision, use `python scripts/repair_mathlib_typetags_rc3.py --apply`
 before building Mathlib.
 
 Run `python scripts/check_lean_source_state.py verify` for the offline
-comparison and marker scan. All 15,259 project files were checked.
+comparison and marker scan. All 15,262 project files were checked.
 Twenty-two files contain a raw match and none retained a match outside
 comments. The scan covers `sorry`, `admit`, `axiom`, `native_decide`,
 `sorryAx` and `ofReduceBool`. The external source check does not attest
