@@ -45,18 +45,17 @@ fixture run would not establish its `2^-128` guarantee.
 
 ## Exact remaining F21-B work
 
-1. Construct the converse on-demand coupling: for **each** admissible
-   sequential host raw stream and shared fault world, assign its consumed
-   candidate words to distinct reserved stage/trial tables while preserving
-   the adaptive 123-stage visit schedule. The [causal replay proof](benchmarks/fault66-causal-stream-replay-proofs.json)
-   supplies the finite assignment and proves the actual modeled visits are
-   distinct and in range. The [concrete causal controller](benchmarks/fault66-concrete-causal-controller-proofs.json)
-   now computes the next reserved slot from consumed points and maps each
-   sampled table to its certified scalar-candidate point. Its value-based
-   schedule must still be proved equal to the precomputed actual scanner
-   visits, and the raw-word rejection sampler needs a value-transcript
-   bridge. The earlier stream theorems prove the modeled-to-stream direction
-   and fixed-schedule assignments.
+1. Complete the sequential raw-word-to-table parser, including the first
+   sampler abort. The [causal scanner bridge](benchmarks/fault66-causal-scan-visit-bridge-proofs.json)
+   proves the online point controller visits exactly the actual scanner's slots.
+   The [point/table bridge](benchmarks/fault66-causal-point-table-bridge-proofs.json)
+   identifies the actual point transcript with visited raw tables and replays
+   those tables causally. The [freshness proof](benchmarks/fault66-causal-controller-freshness-proofs.json)
+   proves every table transcript visits distinct reserved slots and admits a
+   finite indexed replay. The existing one-window raw parser and fixed-schedule
+   stream assignment still need a dynamic value-transcript and first-abort
+   composition for an arbitrary sequential host raw stream.
+
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,
    including every exceptional branch that can occur on admitted inputs.

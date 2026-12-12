@@ -1,0 +1,22 @@
+import Fault66CausalControllerFreshness
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.Fault66CausalControllerFreshness.ordinal_advance_strict
+#print axioms Cryptopals.Fault66CausalControllerFreshness.ordinal_advance_strict
+
+#check Cryptopals.Fault66CausalControllerFreshness.chosen_slot_eq_ordinal
+#print axioms Cryptopals.Fault66CausalControllerFreshness.chosen_slot_eq_ordinal
+
+#check Cryptopals.Fault66CausalControllerFreshness.visits_lower_bound
+#print axioms Cryptopals.Fault66CausalControllerFreshness.visits_lower_bound
+
+#check Cryptopals.Fault66CausalControllerFreshness.visits_nodup
+#print axioms Cryptopals.Fault66CausalControllerFreshness.visits_nodup
+
+#check Cryptopals.Fault66CausalControllerFreshness.visits_in_allocated_range
+#print axioms Cryptopals.Fault66CausalControllerFreshness.visits_in_allocated_range
+
+#check Cryptopals.Fault66CausalControllerFreshness.arbitrary_tables_admit_causal_indexed_replay
+#print axioms Cryptopals.Fault66CausalControllerFreshness.arbitrary_tables_admit_causal_indexed_replay

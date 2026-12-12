@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 online table controller freshness, finite bounds and arbitrary-transcript indexed replay",
+  "theoremNames": [
+    "Cryptopals.Fault66CausalControllerFreshness.ordinal_advance_strict",
+    "Cryptopals.Fault66CausalControllerFreshness.chosen_slot_eq_ordinal",
+    "Cryptopals.Fault66CausalControllerFreshness.visits_lower_bound",
+    "Cryptopals.Fault66CausalControllerFreshness.visits_nodup",
+    "Cryptopals.Fault66CausalControllerFreshness.visits_in_allocated_range",
+    "Cryptopals.Fault66CausalControllerFreshness.arbitrary_tables_admit_causal_indexed_replay"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66CausalControllerFreshness.lean": "684b7c8b20f51b13e6a3c82de90013348499af72615a3db951ba959a78425170",
+    "lean/AuditFault66CausalControllerFreshness.lean": "da0484193318ada0e21604a5e3b8dfb6c6d3fa9270b908e92cf0723db1130f07",
+    "lean/lakefile.toml": "065f0b405f27e508c46bb6dcfc6492e2ab59c9b0f3aa61b824040660e35ea7dc"
+  },
+  "proved": [
+    "For every active point, the controller ordinal strictly increases, including stage transitions.",
+    "Every causal visit list generated from arbitrary table values has distinct reserved slots within the 52,899,840-slot allocation.",
+    "Any finite sequential table transcript admits an indexed raw-table assignment whose oracle replay follows the same causal visits and table values, with untouched unvisited slots."
+  ],
+  "notProvedByThisReceipt": [
+    "An arbitrary sequential raw-word stream is parsed into this causal table transcript through all accepted-word and first-abort branches.",
+    "The literal Python and C# host result/counter correspondence and Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
