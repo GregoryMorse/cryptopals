@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 full reached-source mass attached to the existing selected-good child event",
+  "theoremNames": [
+    "Cryptopals.Fault66FullCellCurrentReplacement.full_cell_replace_current",
+    "Cryptopals.Fault66FullCellAdmittedBridge.full_cell_admitted_eq_pullback",
+    "Cryptopals.Fault66FullCellAdmittedBridge.full_cell_has_admitted_witness",
+    "Cryptopals.Fault66FullCellExistingGoodMass.selected_old_good_subset_full_cell",
+    "Cryptopals.Fault66FullCellExistingGoodMass.full_cell_old_selected_good_card_bound",
+    "Cryptopals.Fault66FullCellExistingGoodMass.full_reached_old_good_filtered_mass",
+    "Cryptopals.Fault66FullCellExistingGoodMass.observed_full_reached_old_good_mass"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66FullCellCurrentReplacement.lean": "f4d0c7fa0bb4e9f9259f55800d5a1eaccee1b602314d8c6beb143484d88c1ceb",
+    "lean/Fault66FullCellAdmittedBridge.lean": "99d278a5d4c36e1065249f7cfd06692f4481158c220a439f75ccc77f8311b1f7",
+    "lean/Fault66FullCellExistingGoodMass.lean": "06ea24389b818e71b1892945f5d2f69ef32fe0fdef3b5e2b1f8d336629e2ebef",
+    "lean/AuditFault66FullCellExistingGoodMass.lean": "d2c43b0789200703387159d27a828c7b4658cd2bde7534f4b95ab89b2d1dd955",
+    "lean/lakefile.toml": "57739aa83de0680f87ad320bf3e581e183b3f66e0e18fb4b6edd06987377e0ba"
+  },
+  "proved": [
+    "Changing the current raw table through the actual source-coordinate equivalence preserves the reached prior cell and all its old source coordinates.",
+    "Every nonempty full reached prior cell has an admitted-current-table source, by the positive free-tail product count.",
+    "The previously selected admitted good cell is a subset of its full reached prior cell, and every full cell has at most 4097 times that selected good cardinal.",
+    "The zero-mass-safe 1/4097 lower bound over full actual reached states survives any finite prior-index filter and specializes to every actual observed bounded transcript state. The good cells are the same ones covered by the existing actual successful-child theorem."
+  ],
+  "notProvedByThisReceipt": [
+    "State-fixed SourceFrame factorization and exact LowerSourceLaw good-to-child packaging.",
+    "The final conditional 123-stage wrong-or-missing theorem on the actual source and both literal Python/C# host correspondences.",
+    "Final Challenge 66 or all-66 acceptance."
+  ],
+  "completeF21A1": true,
+  "completeF21A2": false,
+  "completeF21A3": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
