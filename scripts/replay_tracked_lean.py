@@ -114,12 +114,17 @@ def compile_one(exe, work, env, name, limits, generated=False):
         dest = work.joinpath(*name.split(".")).with_suffix(".olean")
         dest.parent.mkdir(parents=True, exist_ok=True)
         args.extend(["-o", str(dest)])
+    # Some curve price proofs emit relative diagnostic files during elaboration.
+    # Give those writes a fresh sibling directory, even for the full selection.
+    cwd = work / "compiler"
+    cwd.mkdir(exist_ok=True)
+    (work / "outputs/research/mathematics").mkdir(parents=True, exist_ok=True)
     attempts = []
     for limit in limits:
         start = time.monotonic()
         with subprocess.Popen(
             [str(exe), "-M", str(limit), *args, str(source)],
-            cwd=LEAN,
+            cwd=cwd,
             env=env,
             encoding="utf-8",
             stdout=subprocess.PIPE,
@@ -159,7 +164,7 @@ def isolated_env(work):
     )
 
 
-def execute(exe, work, modules, jobs, config):
+def execute(exe, work, modules, jobs, config, *, label="Closure"):
     libraries = {lib["name"]: lib for lib in config["lean_lib"]}
     env = isolated_env(work)
     runs, dependencies = {}, {}
@@ -183,7 +188,7 @@ def execute(exe, work, modules, jobs, config):
     for name in modules:
         audit(name, jobs["static"].get(name, []), caps(libraries[name], config))
     for i, job in enumerate(jobs["generated"]):
-        name = f"GeneratedClosureQuery{i:04d}"
+        name = f"Generated{label}Query{i:04d}"
         check(name not in libraries, "Generated name collision")
         lines = [f"import {m}" for m in job["imports"]] + [
             f"#print axioms {n}" for n in job["names"]
@@ -195,10 +200,75 @@ def execute(exe, work, modules, jobs, config):
     return runs, dependencies, checks
 
 
+def supplemental_scope(plan, reference, roots):
+    """Include every ancestor of the audited source groups in the numeric replay."""
+    base = checked_scope(plan, reference, "66-numeric-domain")
+    graph = plan["allPrerequisites"]
+    check(roots and set(roots) <= graph.keys(), "Missing supplemental proof modules")
+    wanted = forecast.closure(graph, roots)
+    check(set(base) <= wanted, "Supplement omits the numeric proof")
+    ready = set(base)
+    additional = wanted - ready
+    extension = [m for m in plan["serialOrder"] if m in additional]
+    for module in extension:
+        check(set(graph[module]) <= ready, f"Bad extension order at {module}")
+        ready.add(module)
+    return base, extension
+
+
+def merge_queries(base, extra):
+    """Shared imported theorems must give the same axiom list in both runs."""
+    merged = dict(base)
+    for name, used in extra.items():
+        check(merged.setdefault(name, used) == used, f"Changed dependencies for {name}")
+    return merged
+
+
+def verify_supported_names(proofs, axioms):
+    for name, expected in proofs["axiomDependencies"].items():
+        check(
+            axioms.get(name) == expected, f"Missing or changed supported result {name}"
+        )
+    check(
+        set(proofs["theorems"]) == set(proofs["axiomDependencies"]),
+        "Incomplete support receipt",
+    )
+
+
+def supported_groups(plan, reference):
+    support = json.loads(
+        (forecast.BENCH / "fault66-scoped-replay-proofs.json").read_bytes()
+    )
+    check(support["passed"], "Base support evidence failed")
+    base, extra = supplemental_scope(plan, reference, support["freshModules"])
+    for path, digest in support["sourceSha256LF"].items():
+        check(plan["sourcePins"][path]["sha256Lf"] == digest, f"Changed proof {path}")
+    return support, base, extra
+
+
+def run_phases(exe, work, phases, paths, plan, config):
+    runs, axioms, checks = {}, {}, 0
+    for group in phases:
+        selected = set(group)
+        current = {m: p for m, p in paths.items() if m in selected}
+        _, jobs, _ = forecast.proof_inventory(current, plan["projectImports"])
+        label = "Support" if runs else "Closure"
+        logs, deps, count = execute(exe, work, group, jobs, config, label=label)
+        check(runs.keys().isdisjoint(logs.keys()), "Repeated compiler task")
+        runs.update(logs)
+        axioms = merge_queries(axioms, deps)
+        checks += count
+    return runs, axioms, checks
+
+
 def run(group):
     plan = json.loads(PLAN.read_bytes())
     reference = json.loads(forecast.TARGET.read_bytes())
-    modules = checked_scope(plan, reference, group)
+    if group == "66-supported":
+        support, base, extra = supported_groups(plan, reference)
+        modules = base + extra
+    else:
+        modules = checked_scope(plan, reference, group)
     selected = set(modules)
     paths = {m: p for m, p in forecast.sources()[1].items() if m in selected}
     check(len(paths) == len(modules), "Absent tracked source")
@@ -214,10 +284,32 @@ def run(group):
         flush=True,
     )
     with tempfile.TemporaryDirectory(prefix="lean-closure-") as raw:
-        runs, axioms, checks = execute(exe, Path(raw), modules, jobs, config)
+        if group == "66-supported":
+            runs, axioms, checks = run_phases(
+                exe, Path(raw), (base, extra), paths, plan, config
+            )
+            verify_supported_names(support, axioms)
+        else:
+            runs, axioms, checks = execute(exe, Path(raw), modules, jobs, config)
     check_pins(paths, plan["sourcePins"])
+    return save_receipt(
+        group, plan, paths, modules, jobs, inventory, runs, axioms, checks
+    )
+
+
+def save_receipt(group, plan, paths, modules, jobs, inventory, runs, axioms, checks):
     check(
         len(axioms) == inventory["queryNamesRoundTripped"], "Inconsistent query count"
+    )
+    expected = {name for row in jobs["static"].values() for name in row}
+    expected.update(name for row in jobs["generated"] for name in row["names"])
+    check(
+        set(axioms) == expected and checks >= len(expected), "Missing query in replay"
+    )
+    check(
+        set(modules) <= runs.keys()
+        and all(series[-1]["exitCode"] == 0 for series in runs.values()),
+        "Incomplete compilation",
     )
     rows = [attempt for series in runs.values() for attempt in series]
     peaks = [
@@ -255,6 +347,12 @@ def run(group):
             "Vendored declarations outside static audits are not enumerated.",
         ],
     }
+    if group == "66-supported":
+        receipt["phases"] = ["numeric dependency closure", "remaining support modules"]
+        receipt["limits"].append(
+            "The schedule digest describes the union. Each phase generates its own "
+            "supplemental queries and checks any repeated names for consistency."
+        )
     target = OUTPUT / f"clean-closure-{group}.json"
     target.write_text(
         json.dumps(receipt, indent=2) + "\n", encoding="utf-8", newline="\n"
@@ -265,7 +363,7 @@ def run(group):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     scopes = json.loads(forecast.TARGET.read_bytes())["focusedRoots"]
-    parser.add_argument("group", choices=[*scopes, "all"])
+    parser.add_argument("group", choices=[*scopes, "66-supported", "all"])
     args = parser.parse_args()
     run(args.group)
 

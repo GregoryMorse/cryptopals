@@ -91,6 +91,25 @@ module cannot hide a local theorem. Receipts go under
 roots and is a long build. The direct compiler check does not attest
 external package builds or replace the separate frozen release checks.
 
+### External sources and project checks
+
+The [source-state receipt](benchmarks/tracked-lean-source-state.json) matches
+the nine local Git checkouts to the revisions in `lean/lake-manifest.json`.
+Eight have no tracked changes. The Mathlib checkout differs only by removing
+one three-line deprecated alias in `Mathlib/Algebra/Order/Hom/TypeTags.lean`.
+The [compatibility helper](../scripts/repair_mathlib_typetags_rc3.py)
+pins the original and corrected hashes. It reports the current state when
+run without arguments. To reproduce the change on the original pinned
+revision, use `python scripts/repair_mathlib_typetags_rc3.py --apply`
+before building Mathlib.
+
+Run `python scripts/check_lean_source_state.py verify` for the offline
+comparison and marker scan. All 15,259 project files were checked.
+Twenty-two files contain a raw match and none retained a match outside
+comments. The scan covers `sorry`, `admit`, `axiom`, `native_decide`,
+`sorryAx` and `ofReduceBool`. The external source check does not attest
+to the provenance of the installed package objects.
+
 Regenerate with `record` after the final 47/48 sources and acceptance
 receipts are frozen. F24 must still match each accepted claim to its exact
 names and source pins. F25 and F26 must reproduce and check those names on

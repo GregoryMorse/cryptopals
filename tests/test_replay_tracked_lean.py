@@ -128,3 +128,30 @@ def test_published_common_closure_matches_all_joint_proofs():
     assert {name: clean["axioms"][name] for name in proof["theorems"]} == proof[
         "axiomDependencies"
     ]
+
+
+def test_supporting_groups_preserve_numeric_prefix_and_dependencies():
+    plan, forecast = small_plan()
+    forecast["focusedRoots"]["66-numeric-domain"] = ["B"]
+    forecast["focusedClosures"]["66-numeric-domain"] = forecast["focusedClosures"][
+        "pair"
+    ]
+    assert replay.supplemental_scope(plan, forecast, ["B", "C"]) == (["A", "B"], ["C"])
+    with pytest.raises(ValueError, match="omits"):
+        replay.supplemental_scope(plan, forecast, ["C"])
+    with pytest.raises(ValueError, match="Missing supplemental"):
+        replay.supplemental_scope(plan, forecast, ["B", "D"])
+
+
+def test_supporting_group_repeats_must_have_identical_axioms():
+    base = {"N.x": ["propext"], "N.y": []}
+    joined = replay.merge_queries(base, {"N.y": [], "N.z": ["Quot.sound"]})
+    assert len(joined) == 3
+    with pytest.raises(ValueError, match="Changed dependencies"):
+        replay.merge_queries(base, {"N.y": ["propext"]})
+    evidence = {"theorems": ["N.x", "N.y"], "axiomDependencies": base}
+    replay.verify_supported_names(evidence, joined)
+    with pytest.raises(ValueError, match="Missing or changed"):
+        replay.verify_supported_names(evidence, {"N.x": ["propext"]})
+    with pytest.raises(ValueError, match="Incomplete support"):
+        replay.verify_supported_names({**evidence, "theorems": ["N.x"]}, joined)
