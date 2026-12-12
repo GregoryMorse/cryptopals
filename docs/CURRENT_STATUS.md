@@ -2,6 +2,8 @@
 
 ## Snapshot: what remains
 
+**Latest component proof:** The [five audited completed-candidate theorems](benchmarks/fault66-raw-completed-candidates-proofs.json) show that a sampler abort records one rejected raw table but constructs no candidate from it. The corrected completed-point view has the same modeled terminal result and preserves the whole `2^-128` bound. Challenge 66 remains open pending both literal host joins.
+
 **The full project is open.** Exactly **63 of 66 scoped Lean challenge-result claims** are accepted on their stated domains and source assumptions. **47, 48, and 66** have no accepted complete result; none is deferred. These 63 claims are not a certificate for every literal Python/C# execution, every physical source, every paper attribution, or a fresh all-project build. The final-release receipt count is **zero**.
 
 **Read this as one end-to-end queue.** “Mathematical,” “cryptographic,” “native,” and “release” are evidence labels, not separate completion standards. For each adopted route the final claim needs the complete result and wrong-or-missing bound, a usable work bound, explicit source premises, correspondence to both manual hosts, and a checked build. The currently identified queue is **14 exit tests**, grouped into **10 gates**; the tests are not equal-sized rounds. A new discrepancy found in the final audits must be added explicitly. No old 15-round schedule or provisional 17,687-name inventory is a final proof count.

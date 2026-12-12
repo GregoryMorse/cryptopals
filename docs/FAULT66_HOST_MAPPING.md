@@ -1,5 +1,11 @@
 # Challenge 66 full-width host correspondence
 
+The [completed-candidate receipt](benchmarks/fault66-raw-completed-candidates-proofs.json)
+proves that a reached sampler-abort table is recorded for source accounting
+but is not a completed candidate. The accepted-output prefix supplies the
+completed points, has the same modeled terminal result, and inherits the
+whole `2^-128` bound. Literal Python/C# source and counter joins remain open.
+
 **Live status:** Challenge 66 remains open. The finite ideal-source modeled host
 has a Lean-checked whole wrong-or-missing bound of at most `2^-128`. The
 [actual-frame transfer receipt](benchmarks/fault66-actual-source-host-transfer-proofs.json)

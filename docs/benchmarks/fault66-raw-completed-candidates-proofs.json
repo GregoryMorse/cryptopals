@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 completed candidate accounting for the causal sequential raw-word parser",
+  "theoremNames": [
+    "Cryptopals.Fault66RawCompletedCandidates.run_tables_eq_outputs_plus_abort",
+    "Cryptopals.Fault66RawCompletedCandidates.completed_points_length",
+    "Cryptopals.Fault66RawCompletedCandidates.completed_points_eq_raw_points_of_no_sampler",
+    "Cryptopals.Fault66RawCompletedCandidates.completed_host_result_eq_stopped",
+    "Cryptopals.Fault66RawCompletedCandidates.completed_host_wrong_or_missing_at_most_target"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66RawCompletedCandidates.lean": "be119d18d1a3cec658a8a7e8a08d0e6e586603c555c8614ae4f51e9aeddc4b0f",
+    "lean/AuditFault66RawCompletedCandidates.lean": "96061af3c22308384e99d9ef891612d175fd96b905d53813a50f689b58378f2d",
+    "lean/lakefile.toml": "341f944d85e1996a98cbb82fc71b9ee5c6944ea1ae048dc5d2d6af85260297a9"
+  },
+  "proved": [
+    "Every causal raw run records exactly one more table than accepted outputs iff it stops on bounded sampler exhaustion.",
+    "Completed candidate points exclude that final rejected table; on non-sampler paths they equal the existing causal point summary.",
+    "The completed-candidate terminal result equals the stopped modeled result on every causal run and inherits its whole wrong-or-missing probability bound of at most 2^-128."
+  ],
+  "remainingPremises": [
+    "The probability theorem retains its displayed finite uniform raw-tape/ideal-world, frame, curve and public-point premises.",
+    "Literal Python/C# source-to-model points, observations, control, result and counter correspondences remain open.",
+    "Physical random-source and fixed SHA-256 outcome laws are not established by this receipt."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
