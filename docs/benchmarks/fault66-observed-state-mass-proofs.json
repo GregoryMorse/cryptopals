@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 actual observed prior-transcript factor and finite ideal-source mass",
+  "theoremNames": [
+    "Cryptopals.FiniteFiberObservationFactor.factor_at",
+    "Cryptopals.Fault66ActualPriorIndexEarlierHistories.actual_prior_index_fixes_earlier_completed",
+    "Cryptopals.Fault66ActualObservedPriorTranscript.host_trace_values_below_upper",
+    "Cryptopals.Fault66ActualObservedPriorTranscript.completed_history_values_below_upper",
+    "Cryptopals.Fault66ActualObservedPriorTranscript.encode_history_congr",
+    "Cryptopals.Fault66ActualObservedPriorTranscript.actual_prior_index_fixes_observed_prior",
+    "Cryptopals.Fault66ActualObservedIndexFactor.actual_observed_factors_through_prior_index",
+    "Cryptopals.Fault66ObservedStateMass.mem_selected_actual_observed_state_iff",
+    "Cryptopals.Fault66ObservedStateMass.observed_state_selected_good_mass"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteFiberObservationFactor.lean": "1a37fe64223a7abebf116af09cfab8af4e9b6d3dde6e4147e391e149a363922e",
+    "lean/Fault66ActualPriorIndexEarlierHistories.lean": "c6f101d3c119ab7ff3b1f267d79dbcbd6e167a314aaa556c9664c2ccef92efdc",
+    "lean/Fault66ActualObservedPriorTranscript.lean": "f33e5309559acbcbce81cc09011c09a099359bdf129328de29809191b6b28180",
+    "lean/Fault66ActualObservedIndexFactor.lean": "6edf73da2a5bc1fc70c7b99b198143595f9aba679984d02654a04fccd4a06184",
+    "lean/Fault66ObservedStateMass.lean": "f7a3ae6d5675a68bd9786ed397bdba8fbf67e63ea0d4b5c6c8291b46a4525a78",
+    "lean/AuditFault66ObservedStateMass.lean": "e7fe76aa577973fcab3ad727b3dd54bef47bcb7561e75759445e4fbdaa96260c",
+    "lean/lakefile.toml": "ac2085788d7009b4d8cf3c6bb89bb6b52426d6725de960ea1dc66a3269f737e6"
+  },
+  "proved": [
+    "Every actual completed stage history fits the bounded finite transcript alphabet.",
+    "At a strict current prefix, equality of actual finite raw/output prior indices fixes every completed earlier-stage history and its observed bounded transcript.",
+    "The actual observed prior transcript factors through that finite prior index.",
+    "Under the full finite uniform ideal source, the reached-and-admitted event restricted to any actual observed prior transcript state has at least 1/4097 matching selected-good-cell mass, including empty states."
+  ],
+  "notProvedByThisReceipt": [
+    "The complete LowerSourceLaw instance for the full live reached-prefix event; the current theorem bounds the admitted-table slice.",
+    "Sampler-abort/source-law composition or the final 123-stage wrong-or-missing bound on the actual source.",
+    "Factorization of the actual current SourceFrame through the observed transcript for every reached prefix.",
+    "Literal Python/C# clean-run, abort, point, observation, terminal and counter correspondence.",
+    "Fresh combined all-66 build or final Challenge 66 acceptance."
+  ],
+  "completeF21A1": true,
+  "completeF21A2": false,
+  "completeF21A3": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
