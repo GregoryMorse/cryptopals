@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 direct ideal-source weighted law and 123-stage result",
+  "theoremNames": [
+    "Cryptopals.Fault66SelectedGoodTerminalCover.selected_good_observed_reached_state",
+    "Cryptopals.Fault66SelectedGoodTerminalCover.selected_good_observed_member_union",
+    "Cryptopals.Fault66SelectedGoodTerminalCover.selected_good_terminal_or_visited_child",
+    "Cryptopals.Fault66ActualReachedWeightedLaw.observed_reached_weighted_step",
+    "Cryptopals.Fault66ActualReachedWeightedLaw.observed_reached_weighted_law",
+    "Cryptopals.Fault66ActualReachedWeightedLaw.actual_reached_all_stage_failures_at_most_half",
+    "Cryptopals.Fault66ActualReachedWeightedLaw.actual_reached_wrong_or_missing_at_most_target"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66SelectedGoodTerminalCover.lean": "563331d7d256cadfe8a2440f09707018bd753ab0e118cd82994abc1bda0e4a6d",
+    "lean/Fault66ActualReachedWeightedLaw.lean": "b7874600513f1e1464410a8240db026c2c9192619192b06c8e4bae921d6e0208",
+    "lean/AuditFault66ActualReachedWeightedLaw.lean": "12396618d0aa3b66b6e48720129c3345e558ed81584cfa32b37047e69c463c7d",
+    "lean/lakefile.toml": "f8ebb82984cab6957763e3c0e45e10a3787ddea66084065b17d35d23ec8d5696"
+  },
+  "proved": [
+    "Every selected good source in an observed reached state is either already terminal or lies in a visited child whose state-fixed choice stops the abstract trial.",
+    "The finite ideal source satisfies the direct actual-reached WeightedLaw in each observed state, with no full trace-prefix parent law.",
+    "All 123 stage-failure events have total ideal-source mass at most 2^-129.",
+    "For any wrong-or-missing event covered by those stage failures and bounded sampler exhaustion, the total mass is at most 2^-128 under the explicit raw-table draw law."
+  ],
+  "notProvedByThisReceipt": [
+    "The specific literal Python/C# host wrong-or-missing event is not yet shown to satisfy the theorem's coverage premise.",
+    "Physical OS/SHA source premises, complete native source/point/observation/terminal/counter correspondence, or Challenge 66 acceptance."
+  ],
+  "completeF21A2": true,
+  "completeF21A3": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
