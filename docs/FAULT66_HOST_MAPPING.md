@@ -34,6 +34,11 @@ transfer displays exactly two remaining path-agreement premises. The fixed
 SHA-256 ideal-function and physical OS raw-word laws are explicit source
 assumptions, not consequences of the deterministic fixtures.
 
+The [canonical input theorem](benchmarks/fault66-canonical-full-width-result-proofs.json)
+also proves that the 123 recovered positions and final public-point bit encode
+the scalar represented by all 124 post-leading bits. Thus no independent
+terminal-encoding equation is required of an admitted secret.
+
 **Live status:** Challenge 66 remains open. The finite ideal-source modeled host
 has a Lean-checked whole wrong-or-missing bound of at most `2^-128`. The
 [actual-frame transfer receipt](benchmarks/fault66-actual-source-host-transfer-proofs.json)

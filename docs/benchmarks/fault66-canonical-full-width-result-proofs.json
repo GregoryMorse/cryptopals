@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 125-bit bit encoding and canonical full-width complete result",
+  "theoremNames": [
+    "Cryptopals.Fault66BitEncoding.expected_bits_eq_take",
+    "Cryptopals.Fault66BitEncoding.full_width_encoding",
+    "Cryptopals.Fault66CanonicalHostResult.canonical_full_width_wrong_or_missing_at_most_target",
+    "Cryptopals.Fault66CanonicalHostResult.canonical_full_width_host_wrong_or_missing_at_most_target"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66BitEncoding.lean": "7df312b664d23facf701ce04ac73038999480aded1f915d50c124b2f7306d8ce",
+    "lean/Fault66CanonicalHostResult.lean": "36091116f74671d67789194adc93322447d8f8a342a84a557f926e9c8f43763e",
+    "lean/AuditFault66CanonicalHostResult.lean": "2f77fc2bc4aa15481fc76b69080f39e114689fdef164a2d79318dc8429920ae8",
+    "lean/lakefile.toml": "e3baffc8258876c95d6d2878144224cfbd98ad592bf082b74f9e27df1282deaa"
+  },
+  "proved": [
+    "The first 123 post-leading bits and final bit encode exactly the coefficient of all 124 post-leading bits.",
+    "For every canonical 125-bit secret represented by those bits, with its corresponding public point, the complete sequential raw-word ideal-model result has whole wrong-or-missing probability at most 2^-128.",
+    "An external host inherits the same bound under explicit sampler-abort and non-abort path agreement contracts."
+  ],
+  "sourceModel": "Finite uniform 125-bit raw-word tape and independent finite ideal fault-output function over curve point pairs.",
+  "limitations": [
+    "The theorem does not prove that the fixed SHA-256 predicate has the ideal fault-output law or that a physical OS source gives independent uniform words.",
+    "Python/C# language semantics are not encoded in Lean; algorithmic source mapping and paired checks are separate evidence.",
+    "The final release still requires a clean combined build and cross-challenge audits."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

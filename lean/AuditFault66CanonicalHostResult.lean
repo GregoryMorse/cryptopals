@@ -1,0 +1,13 @@
+import Fault66CanonicalHostResult
+
+#check Cryptopals.Fault66BitEncoding.expected_bits_eq_take
+#print axioms Cryptopals.Fault66BitEncoding.expected_bits_eq_take
+
+#check Cryptopals.Fault66BitEncoding.full_width_encoding
+#print axioms Cryptopals.Fault66BitEncoding.full_width_encoding
+
+#check Cryptopals.Fault66CanonicalHostResult.canonical_full_width_wrong_or_missing_at_most_target
+#print axioms Cryptopals.Fault66CanonicalHostResult.canonical_full_width_wrong_or_missing_at_most_target
+
+#check Cryptopals.Fault66CanonicalHostResult.canonical_full_width_host_wrong_or_missing_at_most_target
+#print axioms Cryptopals.Fault66CanonicalHostResult.canonical_full_width_host_wrong_or_missing_at_most_target
