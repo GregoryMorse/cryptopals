@@ -11,7 +11,7 @@ bound for states representing more than three candidates remains open.
 | Honest callback and accounting | `Pkcs1PrefixOracle` decrypts a canonical ciphertext, tests only the leading `00 02`, and increments its own count. `Ask`/`ask` increments the controller count before each callback and refuses the next call at the cap. | `PaddingOracleRsa47.crt_oracle_equiv`, `PaddingOracleSourceTrace.SourceExecution`, `PaddingSourceController.entry_accounting`. | Join callback argument reduction, every refusal and both counters for **all** reached calls. The fixture traces verify this only for pinned runs. |
 | Public nonunit ciphertext | Before blinding, both hosts compute `gcd(ciphertext, modulus)` (manual routes use their own extended Euclidean algorithm). A proper factor yields the other factor, the inverse exponent modulo their Euler product, and the plaintext by modular exponentiation. The returned result has zero oracle calls, zero rounds and no interval state; it is checked by public re-encryption. Zero ciphertext remains outside the hosts' admitted input domain. | `PaddingFactorRecovery48.recoverFromFactor` and `PaddingNonunitRecovery48.nonunit_recovers_including_zero` prove the arithmetic for distinct-prime RSA, including the mathematical zero case. | The host branch now mirrors the proved factor formula on its nonzero admitted domain. The [paired edge receipt](benchmarks/padding-nonunit-public-factor-hosts.json) tests both implementations and manual routes; a literal interpreter-semantics proof is still outside Lean. |
 | Initial conforming and blinding branches on unit ciphertexts | Challenge 47 probes the supplied ciphertext once with factor 1. Challenge 48 scans factors from 2, skips nonunit factors without querying, and stops on a conforming blinded ciphertext. | `PaddingSourceController.enter`, `PaddingBlindingSource48` and `PaddingPublicEarlySelectedSource48`. | Connect the native factor-selection order, nonunit factor skips, query count, selected ciphertext and inverse to one joint source. The existing finite bad-factor bound uses a different explicit source law from the deterministic fixture stream. |
-| Linear and single-interval search | Both hosts scan consecutive multipliers for the initial and multiple-interval branches. The single-interval branch enumerates quotient windows and candidates with one shared query cap. | `PaddingSourceSingle.search`, `PaddingSourceController.choose`, `PaddingFastSourceChoice47`. | Prove branch-by-branch equality, including empty quotient windows and the partially queried terminal window, for the current host bytes. No independent-draw premise may be assigned to these deterministic scans. |
+| Linear and single-interval search | Both hosts scan consecutive multipliers for the initial and multiple-interval branches. The single-interval branch checks eight nearby quotient windows, then uses a handwritten Euclidean floor sum and bisection to skip a long empty span. It scans candidates in the first feasible window under the same query cap. Optional tracing expands skipped windows; the normal route does not retain them. | `PaddingFloorSumEuclid47`, `PaddingFastQuotientSourceBudget47`, `PaddingFastSourceChoice47`, `PaddingFastSourceRun47` and the [first-quotient certificate](benchmarks/padding-fast-quotient-current-hosts.json). | Map the host's eight direct probes, Euclidean recurrence, bisection branch decisions and first feasible window to the checked compact selector for every admitted state. The paired helper check and both full fixture traces pass, but are not that arbitrary-input mapping. No independent-draw premise may be assigned to these deterministic scans. |
 | Exact interval update | Both hosts enumerate quotient values, intersect each candidate with `[2B,3B-1]`, sort and merge touching ranges. Manual variants use insertion sorting; reference variants use collection sorting. | `PaddingOracleHostRefine.rawRefine`, `PaddingOracleHostMerge.refine`, `PaddingOracleSourceTrace.nextState`. | Map signed division and empty ranges, the manual sort and reference sort, simultaneous interval maximum and per-round counter. The model's source trace retains histories; the host retains them only when optional tracing is enabled. |
 | Early public finish | After every refinement both hosts count represented integers and test at most three against the public ciphertext. They then invert the blinding factor and check re-encryption of the returned representative. | `PaddingPublicEarlyController47.runPublic`, `PaddingPublicIntervalReadout47`, `PaddingOracleEarlyFixture48`. | Join the public check's selected candidate, inverse, zero further oracle calls and failure branch. The Challenge 48 fixture certifies the 124,069-query prefix and public result; it is not a universal termination theorem. |
 | Output and challenge checks | Both challenge modules compare the manual and reference routes and verify the decoded message and counters. | `PaddingOracleRsa47.fixture_attack_completes`, `PaddingOracleEarlyFixture48.early_unblinds_to_plaintext`, and general soundness theorems. | Give 47 and 48 separate receipts for the final native mapping. Soundness of a returned value does not bound no-result probability or all resource use. |
@@ -31,10 +31,14 @@ every admitted state with more than three candidates. The existing finite
 exhaustive fallback has a mathematical failure bound but is not practical.
 The [four-candidate local Lean obstruction](benchmarks/padding-four-candidate-gap47-proofs.json)
 shows an exact byte-power interval family can require exponentially many empty
-quotient windows without consuming an oracle query. It does not certify RSA
-semiprimality or full-controller reachability. F07-B1 needs a stronger
-reachable-state invariant or a different selector; changing only the
-state-domain work estimate is insufficient.
+quotient windows without consuming an oracle query. The [new paired fast-selector
+check](benchmarks/padding-fast-quotient-current-hosts.json) confirms both hosts
+skip over a 734,921,610,207-window instance; Lean bounds the Euclidean range
+counts logarithmically and proves the compact selector preserves answers and
+query counts. The local gap is therefore removed from the normal single-interval
+host route. The constructed modulus is not certified as an RSA semiprime or
+reachable; full refinement, optional trace retention, and budget-exhaustion
+bounds remain open.
 The [Lean no-result theorem](benchmarks/padding-public-early-exhaustion47-proofs.json)
 rules out silent early failure on an honest reachable interval state; all
 modeled no-result outcomes consume the supplied query budget. It does not
@@ -48,9 +52,9 @@ unit-route resource and failure-probability obligations.
 
 | File | SHA-256 |
 | --- | --- |
-| `Python/Set6/bleichenbacher.py` | `3b5e8cf692be9408924bcb96e6aa8cb3c429c68df9433f7009134c54dccdbcb3` |
+| `Python/Set6/bleichenbacher.py` | `786f66ccd91a93875fa65c6520069f629c8b618a2b59f5c82accbb542f1f2c47` |
 | `Python/Set6/Solution6_47.py` | `cd5eb5fc35524a87e5236b520ee685edff94f5060a1289bc68bdee8e53ccd309` |
 | `Python/Set6/Solution6_48.py` | `40232a3271ee7194ddffb96462e4c0ecafc7366805a43e9c11e90cbc9ea39d0c` |
-| `CSharp/Set6/Bleichenbacher.cs` | `064f8d6eebc58b685eba9bf9dcd4b5cbf4832e28a65be01097ec3ae23e704497` |
+| `CSharp/Set6/Bleichenbacher.cs` | `801ee4455badf2e9f56b6e8acfba43d2b2d29ff77826e29fc68192f2e1b55f21` |
 | `CSharp/Set6/Solution6_47.cs` | `6029da792cf6f55c1d19a3bf73a381525ce953a60472e9868241e6bfd05f3404` |
 | `CSharp/Set6/Solution6_48.cs` | `36211696ac29a770be8270439e7ad47fd0f301c073885dd4b3b3d2d3bfb25590` |

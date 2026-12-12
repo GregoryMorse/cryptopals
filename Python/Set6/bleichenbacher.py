@@ -124,6 +124,54 @@ def _search(
         candidate += 1
 
 
+def _floor_sum_euclid(count: int, modulus: int, slope: int, offset: int) -> int:
+    """Sum floor((slope * index + offset) / modulus) without a scan."""
+    total = 0
+    while modulus:
+        slope_quotient, reduced_slope = divmod(slope, modulus)
+        offset_quotient, reduced_offset = divmod(offset, modulus)
+        total += slope_quotient * (count * (count - 1) // 2)
+        total += offset_quotient * count
+        if not reduced_slope:
+            return total
+        numerator = reduced_slope * count + reduced_offset
+        count, offset = divmod(numerator, modulus)
+        modulus, slope = reduced_slope, modulus
+    return total
+
+
+def _quotient_pair_prefix(
+    stop: int, lower: int, upper: int, modulus: int, b: int
+) -> int:
+    """Count integer multipliers in quotient windows below ``stop``."""
+    return (
+        _floor_sum_euclid(stop, lower, modulus, 3 * b - 1)
+        + stop
+        - _floor_sum_euclid(stop, upper, modulus, 2 * b + upper - 1)
+    )
+
+
+def _first_nonempty_quotient(
+    lower: int, upper: int, modulus: int, b: int, first: int
+) -> int:
+    """Try nearby windows, then skip a long gap with Euclidean bisection."""
+    for quotient in range(first, first + 8):
+        low = (2 * b + quotient * modulus + upper - 1) // upper
+        high = (3 * b - 1 + quotient * modulus) // lower
+        if low <= high:
+            return quotient
+    first += 8
+    left, right = first, first + 3 * b
+    prefix = _quotient_pair_prefix(left, lower, upper, modulus, b)
+    while left + 1 < right:
+        middle = left + (right - left) // 2
+        if _quotient_pair_prefix(middle, lower, upper, modulus, b) == prefix:
+            left = middle
+        else:
+            right = middle
+    return left
+
+
 def _refine(
     intervals: list[Interval],
     multiplier: int,
@@ -271,6 +319,19 @@ def recover_plaintext(
         lower, upper = intervals[0]
         quotient = ceil_div(2 * (upper * multiplier - 2 * b), modulus)
         while True:
+            next_quotient = _first_nonempty_quotient(lower, upper, modulus, b, quotient)
+            if trace is not None:
+                for skipped in range(quotient, next_quotient):
+                    empty_first = ceil_div(2 * b + skipped * modulus, upper)
+                    empty_last = (3 * b - 1 + skipped * modulus) // lower
+                    if empty_first <= empty_last:
+                        raise ArithmeticError(
+                            "Quotient bisection skipped a feasible band"
+                        )
+                    trace.bands.append(
+                        SearchBand("single", empty_first, empty_last, None, skipped)
+                    )
+            quotient = next_quotient
             first = ceil_div(2 * b + quotient * modulus, upper)
             last = (3 * b - 1 + quotient * modulus) // lower
             for candidate in range(first, last + 1):

@@ -82,6 +82,50 @@ public static class Bleichenbacher
                 return s;
             }
     }
+
+    internal static BigInteger FloorSumEuclid(BigInteger count, BigInteger modulus, BigInteger slope, BigInteger offset)
+    {
+        BigInteger total = 0;
+        while (modulus != 0)
+        {
+            BigInteger slopeQuotient = BigInteger.DivRem(slope, modulus, out BigInteger reducedSlope);
+            BigInteger offsetQuotient = BigInteger.DivRem(offset, modulus, out BigInteger reducedOffset);
+            total += slopeQuotient * (count * (count - 1) / 2) + offsetQuotient * count;
+            if (reducedSlope == 0) return total;
+            BigInteger numerator = reducedSlope * count + reducedOffset;
+            count = BigInteger.DivRem(numerator, modulus, out offset);
+            slope = modulus;
+            modulus = reducedSlope;
+        }
+        return total;
+    }
+
+    private static BigInteger QuotientPairPrefix(BigInteger stop, BigInteger lower, BigInteger upper,
+        BigInteger modulus, BigInteger b) =>
+        FloorSumEuclid(stop, lower, modulus, 3 * b - 1) + stop
+        - FloorSumEuclid(stop, upper, modulus, 2 * b + upper - 1);
+
+    internal static BigInteger FirstNonemptyQuotient(BigInteger lower, BigInteger upper, BigInteger modulus,
+        BigInteger b, BigInteger first)
+    {
+        for (BigInteger quotient = first; quotient < first + 8; quotient++)
+        {
+            BigInteger low = (2 * b + quotient * modulus + upper - 1) / upper;
+            BigInteger high = (3 * b - 1 + quotient * modulus) / lower;
+            if (low <= high) return quotient;
+        }
+        first += 8;
+        BigInteger left = first, right = first + 3 * b;
+        BigInteger prefix = QuotientPairPrefix(left, lower, upper, modulus, b);
+        while (left + 1 < right)
+        {
+            BigInteger middle = left + (right - left) / 2;
+            if (QuotientPairPrefix(middle, lower, upper, modulus, b) == prefix) left = middle;
+            else right = middle;
+        }
+        return left;
+    }
+
     public static BleichenbacherResult RecoverPlaintext(RsaPublicKey publicKey, BigInteger ciphertext, Func<BigInteger, bool> isConforming,
         bool assumeConforming, int maxQueries = 2_000_000, bool manual = false, BleichenbacherTrace? trace = null)
     {
@@ -183,6 +227,17 @@ public static class Bleichenbacher
             bool found = false;
             while (!found)
             {
+                BigInteger nextR = FirstNonemptyQuotient(lower, upper, n, b, r);
+                if (trace is not null)
+                    for (BigInteger skipped = r; skipped < nextR; skipped++)
+                    {
+                        BigInteger emptyFirst = RsaEncoding.CeilDivide(2 * b + skipped * n, upper);
+                        BigInteger emptyLast = RsaEncoding.FloorDivide(3 * b - 1 + skipped * n, lower);
+                        if (emptyFirst <= emptyLast)
+                            throw new ArithmeticException("Quotient bisection skipped a feasible band.");
+                        trace.Bands.Add(new("single", emptyFirst, emptyLast, null, skipped));
+                    }
+                r = nextR;
                 BigInteger first = RsaEncoding.CeilDivide(2 * b + r * n, upper);
                 BigInteger last = RsaEncoding.FloorDivide(3 * b - 1 + r * n, lower);
                 for (BigInteger candidate = first; candidate <= last; candidate++)

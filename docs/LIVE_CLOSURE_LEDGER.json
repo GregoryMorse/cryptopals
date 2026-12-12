@@ -175,7 +175,7 @@
       ],
       "status": "open",
       "dependsOn": [],
-      "exit": "Choose one practical public-input controller and prove total query, bit-operation and retained-state caps including fallback and exhaustion. The known two-candidate plateau is bypassed by the early public check; a checked four-candidate local byte-power family has exponentially many empty quotient windows, so prove a stronger invariant for admitted reached RSA states or adopt a different selector. Exhaustive fallback remains impractical."
+      "exit": "Choose one practical public-input controller and prove total query, bit-operation and retained-state caps including fallback and exhaustion. Early public readout bypasses the two-candidate plateau; the current no-trace hosts use a paired Euclidean fast quotient selector that bypasses the local four-candidate empty-window gap. Prove the complete host/Lean selector mapping and bound interval-refinement, tracing and remaining state costs. Exhaustive fallback remains impractical."
     },
     {
       "id": "F07-B2",
@@ -293,7 +293,7 @@
     }
   ],
   "exactRemainingWorkUnitCount": 11,
-  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates; they are not 11 additional gates or equally sized rounds. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 104 checked component receipts below are inputs, not passed work units.",
+  "workUnitCountingRule": "The 11 work units refine 9 unique acceptance gates; they are not 11 additional gates or equally sized rounds. F07-B1/B2 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 105 checked component receipts below are inputs, not passed work units.",
   "conditionalResult56": {
     "status": "accepted-under-H_RC4",
     "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law",
@@ -745,6 +745,15 @@
       ],
       "receipt": "docs/benchmarks/padding-four-candidate-gap47-proofs.json",
       "claim": "Three audited Lean names construct a four-value interval above the early public threshold with exponentially many empty quotient windows at exact byte-power widths for any oracle. This is a local state-domain obstruction only: RSA semiprimality and full-controller reachability are not established. F07-B1/B2 remain open."
+    },
+    {
+      "id": "F07-fast-quotient-current-hosts",
+      "challenges": [
+        47,
+        48
+      ],
+      "receipt": "docs/benchmarks/padding-fast-quotient-current-hosts.json",
+      "claim": "Two audited Lean names certify a first feasible quotient from a zero-count prefix and bound Euclidean range counts on the byte-power gap family. Existing Lean modules prove the complete compact selector's answer/query equivalence and range-count cap. Current Python/C# hosts pass paired arithmetic and complete four-route fixture checks. Full bit-work/state/probability and arbitrary-input host correspondence remain open."
     },
     {
       "id": "F21-A-indexed-output-prefix-causality",

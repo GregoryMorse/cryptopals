@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "scope": "F07-B1/C1 component: hybrid eight-window direct scan followed by exact Euclidean floor-sum bisection in the single-interval selector",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "theoremNames": [
+    "Cryptopals.PaddingFastQuotientCertificate47.certified_quotient_eq_first",
+    "Cryptopals.PaddingFastQuotientCertificate47.byte_power_gap_fast_range_counts"
+  ],
+  "observedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "existingLeanRoute": [
+    "PaddingFloorSumEuclid47.fastFloorSum_correct proves the Euclidean floor-sum evaluator",
+    "PaddingFastQuotientSourceBudget47.source_seek_logarithmic_count_calls proves exact source selection and a logarithmic range-count cap",
+    "PaddingFastSourceChoice47.compact_choose_answer_calls and PaddingFastSourceRun47.compact_run_state_answer_calls preserve the source result and oracle-query count",
+    "The two newly audited theorems characterize a first-quotient certificate and bound range-count calls on the exact byte-power four-candidate gap family"
+  ],
+  "hostChecks": {
+    "pairedArithmetic": "1000 direct floor sums, 3000 direct first-quotient cases and five exact byte-power large-gap cases pass identically in Python and C#; largest skipped prefix is 734921610207 windows",
+    "fullTraced47": "Four Python/C# reference/manual routes agree on the complete 81474-query, 223-round transcript",
+    "fullTraced48": "Four Python/C# reference/manual routes agree on the complete 124069-query, 735-round transcript",
+    "pythonNoTrace": "Focused Challenge 47/48 Python reference/manual test passed on the normal no-trace route",
+    "csharpBuild": "C# Release build passed with zero warnings and zero errors",
+    "csharpSet6": "Full C# Set 6 self-check passed on current sources, including the 47/48 fixtures and public nonunit branch"
+  },
+  "sourceSha256Worktree": {
+    "Python/Set6/bleichenbacher.py": "786f66ccd91a93875fa65c6520069f629c8b618a2b59f5c82accbb542f1f2c47",
+    "CSharp/Set6/Bleichenbacher.cs": "801ee4455badf2e9f56b6e8acfba43d2b2d29ff77826e29fc68192f2e1b55f21",
+    "scripts/check_padding_fast_quotient.py": "5297702ffbfac387496201cbbb71894b9ec8bd3ed70b56b533d669f2e2dfa4d5",
+    "lean/PaddingFastQuotientCertificate47.lean": "14de0249f3f2f1362f59bfccd3c8519b55dda05be6272e78ae57c62d912da487",
+    "lean/AuditPaddingFastQuotientCertificate47.lean": "26d846570a81593264919bc5e24361f786251281bff5b82d20bb4993da4a33bc",
+    "lean/PaddingFastQuotientSourceBudget47.lean": "92b79a227f5bfe9a44e86e96b0920e1d52f061c10adb1773096e69aa19851b80",
+    "lean/PaddingFastSourceRun47.lean": "fa7cd51329da6cf669989c4d22f0341cb022e35606dcd22fe3097950d027b115",
+    "lean/PaddingFloorSumEuclid47.lean": "d42185e65f9fcda65c5f764fcbdc331207327bd29b4cf666db3e33bc04e1b562"
+  },
+  "notProvedByThisReceipt": [
+    "Literal Python/C# interpreter semantics or a Lean definition of the eight-window hybrid host branch",
+    "A complete bit-operation and retained-state cap for blinding, all interval refinement and optional expanded tracing",
+    "A general practical query cap or <=2^-128 probability of wrong or missing output, including budget exhaustion",
+    "An unconditional physical source law or final 47/48 challenge acceptance"
+  ],
+  "completeF07B": false,
+  "completeF07C": false,
+  "completeGoal": false
+}

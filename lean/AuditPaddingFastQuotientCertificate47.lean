@@ -1,0 +1,7 @@
+import PaddingFastQuotientCertificate47
+
+#check Cryptopals.PaddingFastQuotientCertificate47.certified_quotient_eq_first
+#print axioms Cryptopals.PaddingFastQuotientCertificate47.certified_quotient_eq_first
+
+#check Cryptopals.PaddingFastQuotientCertificate47.byte_power_gap_fast_range_counts
+#print axioms Cryptopals.PaddingFastQuotientCertificate47.byte_power_gap_fast_range_counts
