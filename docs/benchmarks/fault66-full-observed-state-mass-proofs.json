@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 full reached-source cells and actual observed-state lower mass",
+  "theoremNames": [
+    "Cryptopals.Fault66FullReachedCellMass.mem_full_prior_cell",
+    "Cryptopals.Fault66FullReachedCellMass.full_reached_cell_eq_pullback",
+    "Cryptopals.Fault66FullReachedCellMass.good_for_witness_full_cell_bound",
+    "Cryptopals.Fault66FullReachedCellMass.full_prior_cells_disjoint",
+    "Cryptopals.Fault66FullReachedCellMass.good_for_witness_subset_full_cell",
+    "Cryptopals.Fault66FullReachedCellMass.selected_full_good_cell_subset",
+    "Cryptopals.Fault66FullReachedCellMass.selected_full_good_cell_card_bound",
+    "Cryptopals.Fault66FullReachedCellMass.full_reached_mixture_good_mass",
+    "Cryptopals.Fault66FullReachedCellMass.full_reached_union_eq_actual_reached",
+    "Cryptopals.Fault66FullReachedCellMass.full_reached_filtered_mass",
+    "Cryptopals.Fault66FullObservedStateMass.mem_filtered_full_iff",
+    "Cryptopals.Fault66FullObservedStateMass.mem_actual_observed_full_reached_iff",
+    "Cryptopals.Fault66FullObservedStateMass.observed_full_reached_good_mass"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66FullReachedCellMass.lean": "5591f80155166da0a4c480fdd1ecd210da8435d8489511732cf04009d4cddbb7",
+    "lean/Fault66FullObservedStateMass.lean": "9ac5a7142373920bf8fcea88c9af995766d3c173c3ed1fbf695ce1d32a22b524",
+    "lean/AuditFault66FullObservedStateMass.lean": "d93aa9f64e1d405f69d98a3e55fa449c8cb6faee257f62cfd9f8881b0f9aa41f",
+    "lean/lakefile.toml": "d1b7e9d1392b117603996764af8289b6ce41a419605fc1c32aad13f6be9388a4"
+  },
+  "proved": [
+    "Every actual reached finite prior-index cell equals the independent-tail product over all current raw tables and its reached prior-output fiber.",
+    "A selected good-cell witness lies in its full reached cell, whose cardinal is at most 4097 times the selected good cardinal; the cells are pairwise disjoint.",
+    "The union of full finite prior cells equals the actual live reached-prefix event.",
+    "The 1/4097 lower mass inequality survives any prior-index filter, including zero-mass filters, and specializes to every actual observed bounded transcript state."
+  ],
+  "notProvedByThisReceipt": [
+    "Construction of the exact LowerSourceLaw with a frame fixed by the observed state and good-to-child inclusion for the new full-cell selection.",
+    "Final 123-stage wrong-or-missing composition and Python/C# literal host correspondence.",
+    "Final Challenge 66 or all-66 acceptance."
+  ],
+  "completeF21A1": true,
+  "completeF21A2": false,
+  "completeF21A3": false,
+  "completeF21A": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
