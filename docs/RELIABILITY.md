@@ -1,6 +1,6 @@
 # Reliability target: at most 2^-128 total failure
 
-> **Live verdict (2026-12-12; checked proof cutoff 13904e8b):** 63/66 scoped Lean challenge results are accepted on stated domains and source laws; 47, 48, and 66 have no accepted full result; none is deferred. The complete 1-66 release is OPEN: 16 identified exit tests in 11 gates. F07-B/C and F21-A/B cover the three result claims; F22/F23/F27 still require substantive paper, curve/source, and host review; F24-F26/F28 freeze, audit, build, and reconcile. 56 is conditional on unproved `H_RC4`; its empirical sample does not prove the true population law. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
+> **Live verdict (2026-12-12; checked proof cutoff 83ce4860):** 63/66 scoped Lean challenge results are accepted on stated domains and source laws; 47, 48, and 66 have no accepted full result; none is deferred. The complete 1-66 release is OPEN: 16 identified exit tests in 11 gates. F07-B/C and F21-A/B cover the three result claims; F22/F23/F27 still require substantive paper, curve/source, and host review; F24-F26/F28 freeze, audit, build, and reconcile. 56 is conditional on unproved `H_RC4`; its empirical sample does not prove the true population law. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
 
 ## Live reliability status — 2026-12-11
 
