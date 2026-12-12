@@ -114,6 +114,105 @@ theorem empty_prefix_tail_eq_first
     (findFirstNonempty lower upper modulus b (first + 8) stop)
     positiveB domain ⟨by omega, tail.2.1⟩ prefixEmpty tail.2.2.1
 
+/-- Source-shaped direct scan of a fixed number of adjacent windows. -/
+def scanNonempty (lower upper modulus b : Nat) : Nat → Nat → Option Nat
+  | _, 0 => none
+  | first, count + 1 =>
+      if quotientLow upper modulus b first ≤ quotientHigh lower modulus b first then
+        some first
+      else
+        scanNonempty lower upper modulus b (first + 1) count
+
+theorem scan_some_first
+    (lower upper modulus b count : Nat) :
+    ∀ first candidate,
+      scanNonempty lower upper modulus b first count = some candidate →
+      first ≤ candidate ∧ candidate < first + count ∧
+      quotientLow upper modulus b candidate ≤
+        quotientHigh lower modulus b candidate ∧
+      ∀ quotient, first ≤ quotient → quotient < candidate →
+        quotientHigh lower modulus b quotient <
+          quotientLow upper modulus b quotient := by
+  induction count with
+  | zero =>
+      intro first candidate result
+      simp [scanNonempty] at result
+  | succ count ih =>
+      intro first candidate result
+      by_cases hit : quotientLow upper modulus b first ≤
+          quotientHigh lower modulus b first
+      · simp [scanNonempty, hit] at result
+        subst candidate
+        exact ⟨by omega, by omega, hit, by omega⟩
+      · have tail : scanNonempty lower upper modulus b (first + 1) count =
+            some candidate := by simpa [scanNonempty, hit] using result
+        obtain ⟨lowerBound, upperBound, feasible, earlier⟩ :=
+          ih (first + 1) candidate tail
+        refine ⟨by omega, by omega, feasible, ?_⟩
+        intro quotient lowerQuotient upperQuotient
+        by_cases same : quotient = first
+        · subst quotient
+          omega
+        · exact earlier quotient (by omega) upperQuotient
+
+theorem scan_none_all_empty
+    (lower upper modulus b count : Nat) :
+    ∀ first,
+      scanNonempty lower upper modulus b first count = none →
+      ∀ quotient, first ≤ quotient → quotient < first + count →
+        quotientHigh lower modulus b quotient <
+          quotientLow upper modulus b quotient := by
+  induction count with
+  | zero =>
+      intro first _ quotient _ upperBound
+      omega
+  | succ count ih =>
+      intro first result quotient lowerBound upperBound
+      by_cases hit : quotientLow upper modulus b first ≤
+          quotientHigh lower modulus b first
+      · simp [scanNonempty, hit] at result
+      · have tail : scanNonempty lower upper modulus b (first + 1) count =
+            none := by simpa [scanNonempty, hit] using result
+        by_cases same : quotient = first
+        · subst quotient
+          omega
+        · exact ih (first + 1) tail quotient (by omega) (by omega)
+
+/-- The complete eight-window hybrid selector, using the checked Euclidean
+    bisection as its tail, returns the same first window as full bisection. -/
+def hybridFirst (lower upper modulus b first stop : Nat) : Nat :=
+  match scanNonempty lower upper modulus b first 8 with
+  | some quotient => quotient
+  | none => findFirstNonempty lower upper modulus b (first + 8) stop
+
+theorem hybrid_first_eq_fast
+    (lower upper modulus b first stop : Nat)
+    (positiveB : 0 < b)
+    (domain : 2 * b ≤ lower ∧ lower ≤ upper ∧ upper < 3 * b)
+    (bounds : first + 8 ≤ stop)
+    (positive : 0 < fastPairCountBetween lower upper modulus b first stop) :
+    hybridFirst lower upper modulus b first stop =
+      findFirstNonempty lower upper modulus b first stop := by
+  unfold hybridFirst
+  cases choice : scanNonempty lower upper modulus b first 8 with
+  | some candidate =>
+      obtain ⟨lowerBound, upperBound, feasible, earlier⟩ :=
+        scan_some_first lower upper modulus b 8 first candidate choice
+      exact direct_prefix_hit_eq_first lower upper modulus b first stop candidate
+        positiveB domain ⟨lowerBound, by omega⟩ earlier feasible
+  | none =>
+      have allEmpty :=
+        scan_none_all_empty lower upper modulus b 8 first choice
+      have prefixZero := eight_empty_implies_zero_prefix lower upper modulus b
+        first positiveB domain allEmpty
+      have split := fast_pair_count_split lower upper modulus b first
+        (first + 8) stop positiveB domain (by omega) bounds
+      have tailPositive :
+          0 < fastPairCountBetween lower upper modulus b (first + 8) stop := by
+        omega
+      exact empty_prefix_tail_eq_first lower upper modulus b first stop
+        positiveB domain bounds prefixZero tailPositive
+
 /-- On the exact byte-power four-candidate family, Euclidean range-count
     bisection uses only a bit-length-sized number of counts per search. This
     bounds arithmetic count calls, not the oracle calls of a full attack. -/

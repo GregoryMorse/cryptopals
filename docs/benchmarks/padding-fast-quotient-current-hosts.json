@@ -8,6 +8,9 @@
     "Cryptopals.PaddingFastQuotientCertificate47.direct_prefix_hit_eq_first",
     "Cryptopals.PaddingFastQuotientCertificate47.eight_empty_implies_zero_prefix",
     "Cryptopals.PaddingFastQuotientCertificate47.empty_prefix_tail_eq_first",
+    "Cryptopals.PaddingFastQuotientCertificate47.scan_some_first",
+    "Cryptopals.PaddingFastQuotientCertificate47.scan_none_all_empty",
+    "Cryptopals.PaddingFastQuotientCertificate47.hybrid_first_eq_fast",
     "Cryptopals.PaddingFastQuotientCertificate47.byte_power_gap_fast_range_counts"
   ],
   "observedAxioms": ["propext", "Classical.choice", "Quot.sound"],
@@ -19,7 +22,7 @@
     "PaddingFloorSumEuclid47.fastFloorSum_correct proves the Euclidean floor-sum evaluator",
     "PaddingFastQuotientSourceBudget47.source_seek_logarithmic_count_calls proves exact source selection and a logarithmic range-count cap",
     "PaddingFastSourceChoice47.compact_choose_answer_calls and PaddingFastSourceRun47.compact_run_state_answer_calls preserve the source result and oracle-query count",
-    "Five audited theorems certify a first quotient, prove that a direct-prefix hit is the same first window, turn eight empty checks into a zero-count prefix, prove tail bisection returns the same first window, and bound range-count calls on the exact byte-power four-candidate gap family"
+    "Eight audited theorems certify the first quotient, model the source-shaped eight-window scan, prove the complete Lean hybrid selector equals full bisection, and bound range-count calls on the exact byte-power four-candidate gap family"
   ],
   "hostChecks": {
     "pairedArithmetic": "1000 direct floor sums, 3000 direct first-quotient cases and five exact byte-power large-gap cases pass identically in Python and C#; largest skipped prefix is 734921610207 windows",
@@ -33,14 +36,14 @@
     "Python/Set6/bleichenbacher.py": "786f66ccd91a93875fa65c6520069f629c8b618a2b59f5c82accbb542f1f2c47",
     "CSharp/Set6/Bleichenbacher.cs": "801ee4455badf2e9f56b6e8acfba43d2b2d29ff77826e29fc68192f2e1b55f21",
     "scripts/check_padding_fast_quotient.py": "5297702ffbfac387496201cbbb71894b9ec8bd3ed70b56b533d669f2e2dfa4d5",
-    "lean/PaddingFastQuotientCertificate47.lean": "9dda083317e0cbaa7e529016220c307cc8d833d4e487f188682191525c9a961a",
-    "lean/AuditPaddingFastQuotientCertificate47.lean": "d3b9a76763de70a0c93cd954ac65059bcb521948235418f4bd1003ba654bd1a0",
+    "lean/PaddingFastQuotientCertificate47.lean": "37b6aa9fe000a6a0e30444663104ed7c42a328758b3023cff368e3e169eaf756",
+    "lean/AuditPaddingFastQuotientCertificate47.lean": "b21b59c046cfd443760d15207b50583d532d8603bd7d4f3bc7f0c9332ed7a570",
     "lean/PaddingFastQuotientSourceBudget47.lean": "92b79a227f5bfe9a44e86e96b0920e1d52f061c10adb1773096e69aa19851b80",
     "lean/PaddingFastSourceRun47.lean": "fa7cd51329da6cf669989c4d22f0341cb022e35606dcd22fe3097950d027b115",
     "lean/PaddingFloorSumEuclid47.lean": "d42185e65f9fcda65c5f764fcbdc331207327bd29b4cf666db3e33bc04e1b562"
   },
   "notProvedByThisReceipt": [
-    "Literal Python/C# interpreter semantics or a Lean definition of the eight-window hybrid host branch",
+    "Literal Python/C# interpreter semantics or a formal loop-level correspondence from the hosts' prefix-count bisection to the Lean hybrid tail",
     "A complete bit-operation and retained-state cap for blinding, all interval refinement and optional expanded tracing",
     "A general practical query cap or <=2^-128 probability of wrong or missing output, including budget exhaustion",
     "An unconditional physical source law or final 47/48 challenge acceptance"

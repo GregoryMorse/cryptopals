@@ -12,5 +12,14 @@ import PaddingFastQuotientCertificate47
 #check Cryptopals.PaddingFastQuotientCertificate47.empty_prefix_tail_eq_first
 #print axioms Cryptopals.PaddingFastQuotientCertificate47.empty_prefix_tail_eq_first
 
+#check Cryptopals.PaddingFastQuotientCertificate47.scan_some_first
+#print axioms Cryptopals.PaddingFastQuotientCertificate47.scan_some_first
+
+#check Cryptopals.PaddingFastQuotientCertificate47.scan_none_all_empty
+#print axioms Cryptopals.PaddingFastQuotientCertificate47.scan_none_all_empty
+
+#check Cryptopals.PaddingFastQuotientCertificate47.hybrid_first_eq_fast
+#print axioms Cryptopals.PaddingFastQuotientCertificate47.hybrid_first_eq_fast
+
 #check Cryptopals.PaddingFastQuotientCertificate47.byte_power_gap_fast_range_counts
 #print axioms Cryptopals.PaddingFastQuotientCertificate47.byte_power_gap_fast_range_counts
