@@ -1,0 +1,10 @@
+import Fault66IndexedReachedChildPartition
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66IndexedReachedChildPartition.indexed_reached_child_implies_parent
+#print axioms Cryptopals.Fault66IndexedReachedChildPartition.actual_reached_child_implies_parent
+#print axioms Cryptopals.Fault66IndexedReachedChildPartition.actual_reached_child_subset_parent
+#print axioms Cryptopals.Fault66IndexedReachedChildPartition.actual_reached_children_disjoint
+#print axioms Cryptopals.Fault66IndexedReachedChildPartition.actual_reached_children_mass_le_parent

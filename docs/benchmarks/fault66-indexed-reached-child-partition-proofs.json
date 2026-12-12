@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 direct actual reached-child partition",
+  "theoremNames": [
+    "Cryptopals.Fault66IndexedReachedChildPartition.indexed_reached_child_implies_parent",
+    "Cryptopals.Fault66IndexedReachedChildPartition.actual_reached_child_implies_parent",
+    "Cryptopals.Fault66IndexedReachedChildPartition.actual_reached_child_subset_parent",
+    "Cryptopals.Fault66IndexedReachedChildPartition.actual_reached_children_disjoint",
+    "Cryptopals.Fault66IndexedReachedChildPartition.actual_reached_children_mass_le_parent"
+  ],
+  "allowedAxioms": ["propext", "Classical.choice", "Quot.sound"],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/Fault66IndexedReachedChildPartition.lean": "5f983a5ea1c7aa501fa7e29cf0e4e5accfead82b5bd123122a1e28fd52b0a840",
+    "lean/AuditFault66IndexedReachedChildPartition.lean": "36a438569239d84d0f3735bb3966c03f4477a6c5aa2ff3ca9f32a6063d1dd974",
+    "lean/lakefile.toml": "0f591d91070f0c28838863447ecb3b5748bbf19e1fa646fe4fad498b0e86a988"
+  },
+  "proved": [
+    "Every indexed or actual visited child implies its visited parent.",
+    "Distinct actual visited child events are disjoint through their common source trace.",
+    "Under the finite ideal source, the sum of all visited child masses is at most the visited parent mass."
+  ],
+  "notProvedByThisReceipt": [
+    "A successful visited-child lower mass for a parent restricted to sources whose current stage remains active; the selected-good theorem currently supplies a successful hypothetical next trace choice.",
+    "The direct actual-reached WeightedLaw, conditional 123-stage result, both literal host correspondences, or Challenge 66 acceptance."
+  ],
+  "completeF21A2": false,
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
