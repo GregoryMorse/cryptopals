@@ -121,3 +121,27 @@ def test_edition_checks_are_local_and_digest_bound(tmp_path, monkeypatch):
     rows["first"]["path"] = "../edition"
     with pytest.raises(ValueError, match="Missing local edition"):
         papers.check_edition_bytes(rows)
+
+
+def test_import_only_programs_allow_exact_query_addition_only(monkeypatch):
+    edit = b""
+
+    def read(_command, ref):
+        files = {
+            f"lean/Audit{k}.lean": (k, names)
+            for k, names in curves.PROGRAM_AUDITS.items()
+        }
+        rev, path = ref.split(":", 1)
+        module, names = files[path]
+        old = f"import {module}\n".encode()
+        if rev == curves.PRE_QUERY_COMMIT:
+            return old
+        queries = "".join(f"#print axioms Cryptopals.{module}.{n}\n" for n in names)
+        return old + b"\n" + queries.encode() + edit
+
+    monkeypatch.setattr(curves, "git", read)
+    history = curves.check_program_audits()
+    assert len(history) == 2
+    edit = b"example : True := trivial\n"
+    with pytest.raises(ValueError, match="Unexpected edit"):
+        curves.check_program_audits()

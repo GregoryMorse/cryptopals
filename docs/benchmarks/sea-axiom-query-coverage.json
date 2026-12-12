@@ -1,0 +1,105 @@
+{
+  "asOf": "2026-12-12",
+  "toolchain": "Lean 4.35.0-rc3",
+  "scope": "New definition queries in the two previously import-only audit files and a generated exact-name check of all six SEA source-array declarations including a primed name.",
+  "passed": true,
+  "leanCapMiB": 2048,
+  "sourceSha256LF": {
+    "scripts/check_proofs.py": "c20314d865243988c1edda24a963b9530def82d906e4bb5bced06adbc98b1215",
+    "scripts/check_proof_coverage.py": "a4a493e1abf1b063d5d21438b07e792760f3d98bb9648ca423e2b4eaeb695807",
+    "lean/SEAAtkinWholeProgram.lean": "e855526d64be3def5bab54918421ddde56f6c14205037bb5c78d6cdef96287a5",
+    "lean/SEAElkiesScanProgram.lean": "692e9655bf3f34b75236b82b6f5671fb306680305b8834d520a32afba8fb4626",
+    "lean/SEAVeluSourceArrayHead.lean": "f26ea05823a144de177e8228b6aa321d457bb2e49fb989ab7110c1d7209b61fd"
+  },
+  "priorCommit": "d7c68c97f0afa3bf2eece3233182eebab6c7094d",
+  "queries": {
+    "AuditSEAAtkinWholeProgram": {
+      "sourceSha256LF": "87f3a0263b53670aa4a568c061077b4b96ec5105787cc1327d0e95e9951f6733",
+      "fresh": {
+        "seconds": 67.092,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 2135146496
+      },
+      "axioms": {
+        "Cryptopals.SEAAtkinWholeProgram.compute": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.SEAAtkinWholeProgram.budget": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "AuditSEAElkiesScanProgram": {
+      "sourceSha256LF": "6067d71f930eca0c9a96eb7ecf76366f6f20a4c8fede39966742539a96df209f",
+      "fresh": {
+        "seconds": 9.953,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 1839460352
+      },
+      "axioms": {
+        "Cryptopals.SEAElkiesScanProgram.execute": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.SEAElkiesScanProgram.reference": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.SEAElkiesScanProgram.budget": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.SEAElkiesScanProgram.post": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "WitnessPrime": {
+      "sourceSha256LF": "900ec0241a5d249d23620a558286736bab81c29e11ace8265071f122353efcf0",
+      "fresh": {
+        "seconds": 23.191,
+        "exitCode": 0,
+        "peakWorkingSetBytes": 1807978496
+      },
+      "axioms": {
+        "Cryptopals.SEAVeluSourceArrayHead.source_array_target_eq_newton": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.SEAVeluSourceArrayHead.getD_eq_listPolynomial_coeff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.SEAVeluSourceArrayHead.listPolynomial_monic_degree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.SEAVeluSourceArrayHead.array_head_is_polynomial_head": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.SEAVeluSourceArrayHead.source_array_target_eq_polynomial_target": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.SEAVeluSourceArrayHead.source_array_target_eq_polynomial_target'": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  },
+  "generatedQuerySource": "import SEAVeluSourceArrayHead\n\n#print axioms Cryptopals.SEAVeluSourceArrayHead.source_array_target_eq_newton\n#print axioms Cryptopals.SEAVeluSourceArrayHead.getD_eq_listPolynomial_coeff\n#print axioms Cryptopals.SEAVeluSourceArrayHead.listPolynomial_monic_degree\n#print axioms Cryptopals.SEAVeluSourceArrayHead.array_head_is_polynomial_head\n#print axioms Cryptopals.SEAVeluSourceArrayHead.source_array_target_eq_polynomial_target\n#print axioms Cryptopals.SEAVeluSourceArrayHead.source_array_target_eq_polynomial_target'\n",
+  "limits": "Fresh audit modules using prebuilt imports. These six new definition queries add no new mathematical theorems."
+}

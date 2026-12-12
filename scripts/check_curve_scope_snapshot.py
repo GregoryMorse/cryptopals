@@ -51,6 +51,27 @@ HOSTS = (
 )
 
 
+PRE_QUERY_COMMIT = "d7c68c97f0afa3bf2eece3233182eebab6c7094d"
+PROGRAM_AUDITS = {
+    "SEAAtkinWholeProgram": ("compute", "budget"),
+    "SEAElkiesScanProgram": ("execute", "reference", "budget", "post"),
+}
+
+
+def check_program_audits():
+    """Require the exact historical imports and the specified added queries."""
+    history = {}
+    for module, names in PROGRAM_AUDITS.items():
+        path = f"lean/Audit{module}.lean"
+        old = normalize_lf(git("show", PRE_QUERY_COMMIT + ":" + path))
+        require(old == f"import {module}\n".encode(), f"Unexpected old audit {path}")
+        extra = "".join(f"#print axioms Cryptopals.{module}.{n}\n" for n in names)
+        current = normalize_lf(git("show", "HEAD:" + path))
+        require(current == old + b"\n" + extra.encode(), f"Unexpected edit to {path}")
+        history[path] = old
+    return history
+
+
 def source_tree():
     rows = git(
         "ls-tree",
@@ -260,9 +281,13 @@ def snapshot():
                 else:
                     pins[file].add(digest)
 
+    program_history = check_program_audits()
     layouts = json.loads(MIXED.read_bytes()) | json.loads(LAYOUTS.read_bytes())
     require(pins.keys() <= tree.keys(), "Uncommitted curve input")
     for path, lf in git_sources(sorted(pins), tree):
+        if path in program_history:
+            # check_program_audits verified every added byte against HEAD.
+            lf = program_history[path]
         options = [lf, lf.replace(b"\n", b"\r\n")]
         if path in layouts:
             options.append(restore_checkout(lf, layouts[path]))
@@ -283,6 +308,17 @@ def snapshot():
         ),
         "passed": True,
         "inputsSha256Lf": inputs,
+        "programAudits": {
+            "priorCommit": PRE_QUERY_COMMIT,
+            "priorImportOnlySha256Lf": {
+                p: sha256(raw).hexdigest() for p, raw in program_history.items()
+            },
+            "currentGitBlobs": {p: tree[p] for p in program_history},
+            "addedQueries": {k: list(v) for k, v in PROGRAM_AUDITS.items()},
+            "historicalPinsWithQueryOnlyChanges": sorted(
+                pins.keys() & program_history.keys()
+            ),
+        },
         "sourceBlobsSha256": fingerprint({file: tree[file] for file in pins}),
         "distinctPinnedFiles": len(pins),
         "leanFiles": sum(p.endswith(".lean") for p in pins),
