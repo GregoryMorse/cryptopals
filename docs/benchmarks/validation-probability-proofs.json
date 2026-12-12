@@ -1,0 +1,174 @@
+{
+  "asOf": "2026-12-13",
+  "scope": "Finite validation probability, independent products, rejection thresholds and a counterexample to conditioning on one pass.",
+  "toolchain": "Lean 4.35.0-rc3",
+  "freshModules": [
+    "ValidationProbability",
+    "AuditValidationProbability"
+  ],
+  "sourceSha256LF": {
+    "lean/ValidationProbability.lean": "00ac6720a2297daa32ca01f824080984e80987074599464314f3108e271618fe",
+    "lean/AuditValidationProbability.lean": "d602096e5baea5f9e90f25d4a2071838c0f68717ac4db787e225a82347f2aa50"
+  },
+  "theoremCount": 13,
+  "theorems": [
+    "Cryptopals.ValidationProbability.product_joint",
+    "Cryptopals.ValidationProbability.failure_given_pass",
+    "Cryptopals.ValidationProbability.stopped_failure_exact",
+    "Cryptopals.ValidationProbability.event_nonneg",
+    "Cryptopals.ValidationProbability.pass_rate_forces_hypothesis",
+    "Cryptopals.ValidationProbability.joint_maximum",
+    "Cryptopals.ValidationProbability.joint_130_tripled",
+    "Cryptopals.ValidationProbability.stopped_lower_bound",
+    "Cryptopals.ValidationProbability.stopped_iff",
+    "Cryptopals.ValidationProbability.stopped_128",
+    "Cryptopals.ValidationProbability.stopped_128_requires_hypothesis",
+    "Cryptopals.ValidationProbability.rejection_threshold_iff",
+    "Cryptopals.ValidationProbability.rare_pass_witness"
+  ],
+  "supplementaryQueries": [
+    "Cryptopals.RC4EmpiricalInterior.uniform_key_integer_guard_false_interior_130",
+    "Cryptopals.RC4EmpiricalGate.pass_and_fail_128",
+    "Cryptopals.RC4EmpiricalGate.uniform_key_empirical_pass_and_failure_128",
+    "Cryptopals.RC4ScoreMomentTotal.uniform_key_rejection_130",
+    "Cryptopals.RC4ScoreMomentTotal.conditional_total_wrong_or_rejected_130_tripled",
+    "Cryptopals.RC4HostResult56.conditional_finish_failure_130_tripled"
+  ],
+  "prebuiltSourceSha256LF": {
+    "lean/RC4AffinityJoint.lean": "2245d213ccbbfefa444f3326c290289aca918ee98283306c1ba8a5c0dc01bf94",
+    "lean/RC4ReferenceJointBudget.lean": "4219187f52137f7984aeb9e688376fe99531cf42b1eb71de41c1c6169cae253e",
+    "lean/RC4EmpiricalInterior.lean": "68ceb66fc4032de9cfca7b62d16282b56fc7cf9701fa9749acc983b180ecf7d9",
+    "lean/RC4EmpiricalGate.lean": "6e629f614d002a75234fa35be16706757799379af00b455f386e50fb2b85f570",
+    "lean/RC4ScoreMomentTotal.lean": "9bb2165cc452c1866244ec268495c4ad9b9b23ec5635190956538a3472b18b94",
+    "lean/RC4HostResult56.lean": "8f4273b163e174bbe3ab873253d509e96e42aaffaaed815cb785a5eefd36b4b6"
+  },
+  "allowedAxioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.ValidationProbability.product_joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ValidationProbability.failure_given_pass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ValidationProbability.stopped_failure_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ValidationProbability.event_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ValidationProbability.pass_rate_forces_hypothesis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ValidationProbability.joint_maximum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ValidationProbability.joint_130_tripled": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ValidationProbability.stopped_lower_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ValidationProbability.stopped_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ValidationProbability.stopped_128": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ValidationProbability.stopped_128_requires_hypothesis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ValidationProbability.rejection_threshold_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.ValidationProbability.rare_pass_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4EmpiricalInterior.uniform_key_integer_guard_false_interior_130": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4EmpiricalGate.pass_and_fail_128": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4EmpiricalGate.uniform_key_empirical_pass_and_failure_128": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentTotal.uniform_key_rejection_130": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4ScoreMomentTotal.conditional_total_wrong_or_rejected_130_tripled": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.RC4HostResult56.conditional_finish_failure_130_tripled": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "measurements": {
+    "ValidationProbability": {
+      "seconds": 21.206,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 1212092416,
+      "warnings": 0
+    },
+    "AuditValidationProbability": {
+      "seconds": 121.945,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2072674304,
+      "warnings": 0
+    },
+    "Supplement": {
+      "seconds": 28.655,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 2062131200,
+      "warnings": 0
+    }
+  },
+  "passed": true,
+  "freshCombinedSourceBuild": false,
+  "limits": [
+    "Prebuilt dependency objects supplied the six supplemental queries.",
+    "The witness is a finite model of the abstract assumptions. It makes no claim about the actual population.",
+    "The extra test is optional. Its rejection rate is not established by the joint-event bound."
+  ]
+}
