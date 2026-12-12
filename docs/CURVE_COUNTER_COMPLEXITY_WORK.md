@@ -75,7 +75,11 @@ singular curves and negative matching budgets. On a certified field-1009 run,
 both hosts reject three tampered transcripts and agree across four CLI modes.
 The host's `matching_work` counts only matching operations; the Lean
 `SEAOriginalComplexity.work` is a broader charged work-and-retention model.
-F23 must map each reported host counter to its corresponding modeled event or
-charge before using native counts as evidence for a theorem bound.
+The [source mapping](CURVE_COUNTER_SOURCE_MAPPING.md) now records both hosts'
+different Schoof and SEA admission order, exact native counter scopes, C#
+width limits and the prime-field/byte-source assumptions. It does not equate
+diagnostic native counters with the full Lean charge. F23 still needs the
+deduplicated final-build forecast and frozen-source reconciliation before its
+gate can pass.
 
 The [joint complexity receipt](benchmarks/curve-counter-complexity-source-checkpoint.json) pins both source receipts, the exact finite and asymptotic endpoints, and the completed paper map. F23-T2 tracks the full A6e.2 reconciliation. F23-T3 tracks the deduplicated final-build forecast.
