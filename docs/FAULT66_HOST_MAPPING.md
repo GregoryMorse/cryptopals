@@ -22,6 +22,11 @@ outcome world under the theorem's displayed coordinate and curve premises.
 It is a theorem about the model, not a proof of the physical OS random source,
 fixed SHA-256 fault predicate, or literal Python/C# program semantics.
 
+The [uniform-coordinate refinement](benchmarks/fault66-uniform-coordinate-bound-proofs.json)
+derives the indexed table coordinate law from that finite uniform product
+source. The final modeled raw-word bound therefore no longer takes the
+coordinate law as a separate premise.
+
 The [raw-host transfer contract](benchmarks/fault66-raw-host-transfer-proofs.json)
 states the remaining algorithmic obligation exactly. A host returns no scalar
 when its reached bounded sampler exhausts; on every other terminal path it

@@ -1,0 +1,4 @@
+import FiniteUniformIndexedCoordinate
+
+#check Cryptopals.FiniteUniformIndexedCoordinate.uniform_indexed_coordinate_law
+#print axioms Cryptopals.FiniteUniformIndexedCoordinate.uniform_indexed_coordinate_law

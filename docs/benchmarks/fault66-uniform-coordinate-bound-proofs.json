@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 finite uniform indexed-coordinate law and sequential raw-word wrong-or-missing bound without a coordinate-law premise",
+  "theoremNames": [
+    "Cryptopals.FiniteUniformIndexedCoordinate.uniform_indexed_coordinate_law",
+    "Cryptopals.Fault66CausalRawBoundUniform.causal_raw_wrong_or_missing_at_most_target_uniform"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FiniteUniformIndexedCoordinate.lean": "abea0bf638b62839de43d77acb3a5a7dbd6888539b51d997880d85b863a371ce",
+    "lean/AuditFiniteUniformIndexedCoordinate.lean": "fb53b59b633ddbd3da4ca33e54ab7f0a5d01c41233305efde4b4ada71b5941d1",
+    "lean/Fault66CausalRawBoundUniform.lean": "3df0b39d469fe0e1ccd9be1f2b8b045d1d70f6999020e18078bffbc7c715d406",
+    "lean/AuditFault66CausalRawBoundUniform.lean": "6e51e4803d3fa9e6e4d23566587c2cbeb394461c04dac7832a233bc97b6f8368",
+    "lean/lakefile.toml": "a3c4a7146550797b3ca6c5de1809e4015a5ee64136be179a1a2a6aaca9b52bc5"
+  },
+  "proved": [
+    "For a finite uniform indexed table vector joined with a finite ideal world, each table coordinate has the uniform table law.",
+    "The complete sequential raw-word modeled-host wrong-or-missing event, including bounded sampler exhaustion, has probability at most 2^-128 without taking that coordinate law as an extra premise."
+  ],
+  "remainingPremises": [
+    "The theorem is over a uniform finite raw tape and finite ideal outcome world.",
+    "The displayed full-width frame correspondence and curve/public-point premises remain.",
+    "Literal Python/C# source semantics and physical OS/SHA laws are not established by this receipt."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}

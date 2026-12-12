@@ -25,9 +25,11 @@
 
 **F21-B host contract:** [One further audited theorem](benchmarks/fault66-raw-host-transfer-proofs.json) states the exact two-case obligation for either full-width host: a reached bounded-sampler abort returns no scalar, and every other terminal path returns the causal point-stream scalar. Any host satisfying those conditions inherits the checked `2^-128` bound. Establishing them for both implementations is still F21-B1/B2/B3 work.
 
+**F21-B uniform coordinate:** [Two audited theorems](benchmarks/fault66-uniform-coordinate-bound-proofs.json) derive each indexed raw-table coordinate's uniform law from the finite uniform product source and remove that redundant premise from the complete sequential raw-word `≤ 2^-128` modeled bound. The physical OS source, ideal-function law and both literal host joins remain outside this receipt.
+
 **Next result work:** connect both literal 125-bit hosts to the checked modeled result: sequential source visits, points, observations, aborts, terminal result and counters (F21-B1/B2/B3), then state the final whole-event `2^-128` bound with the exact source premises. Choose one practical fully budgeted 47-48 controller and prove its total wrong-or-missing bound (F07-B1/B2), followed by both host joins (F07-C1/C2). F22/F23 can be audited alongside result work; F24-F28 complete the release after their prerequisites.
 
-The [structured ledger](LIVE_CLOSURE_LEDGER.json) is the machine-readable mirror. Run `python scripts/check_live_closure_ledger.py` for accounting consistency; it does not validate theorem truth or source premises. The 93 listed component receipts are evidence inputs, not completed gates or a fresh release build. Older dated rounds are historical checkpoints. The former “first seven” means six accepted scoped rounds F15–F20 and one open joint 47–48 round F07; it does not mean seven open challenges.
+The [structured ledger](LIVE_CLOSURE_LEDGER.json) is the machine-readable mirror. Run `python scripts/check_live_closure_ledger.py` for accounting consistency; it does not validate theorem truth or source premises. The 94 listed component receipts are evidence inputs, not completed gates or a fresh release build. Older dated rounds are historical checkpoints. The former “first seven” means six accepted scoped rounds F15–F20 and one open joint 47–48 round F07; it does not mean seven open challenges.
 
 ## Read this first: exact remaining work
 
