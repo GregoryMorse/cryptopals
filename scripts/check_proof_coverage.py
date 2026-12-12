@@ -97,6 +97,32 @@ def reject_unproved_markers(path: os.PathLike[str], code: str) -> None:
         raise RuntimeError(f"Unproved Lean marker {match.group()}: {path}:{line}")
 
 
+def model_namespace(source: str, filename: str) -> str:
+    """Permit reopening one model namespace, including after a section ends."""
+    namespaces = NAMESPACE.findall(source)
+    if len(namespaces) == 1:
+        return namespaces[0]
+    if len(set(namespaces)) == 1:
+        name = namespaces[0]
+        boundary = re.compile(rf"^(namespace|end)[ \t]+{re.escape(name)}[ \t]*$", re.MULTILINE)
+        events = [(item.start(), item[1]) for item in boundary.finditer(source)]
+        events.extend((item.start(), "declaration") for item in THEOREM.finditer(source))
+        inside = False
+        opened = 0
+        for _, event in sorted(events):
+            if event == "namespace" and not inside:
+                opened += 1
+                inside = True
+            elif event == "end" and inside:
+                inside = False
+            elif event != "declaration" or not inside:
+                break
+        else:
+            if not inside and opened == len(namespaces):
+                return name
+    raise RuntimeError(f"Expected one model namespace: {filename}")
+
+
 def inventory() -> tuple[list[Declaration], set[str], int]:
     lean_dir = ROOT / "lean"
     declarations: list[Declaration] = []
@@ -106,11 +132,9 @@ def inventory() -> tuple[list[Declaration], set[str], int]:
         names = THEOREM.findall(source)
         if not names:
             continue
-        namespaces = NAMESPACE.findall(source)
-        if len(namespaces) != 1:
-            raise RuntimeError(f"Expected one model namespace: {path.name}")
+        namespace = model_namespace(source, path.name)
         declarations.extend(
-            Declaration(path.stem, f"{namespaces[0]}.{name}") for name in names
+            Declaration(path.stem, f"{namespace}.{name}") for name in names
         )
     for path in sorted((lean_dir / "TauCeti").rglob("*.lean")):
         source = without_comments(path.read_text(encoding="utf-8"))

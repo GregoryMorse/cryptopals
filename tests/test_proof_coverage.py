@@ -13,6 +13,25 @@ import check_proof_coverage as coverage  # noqa: E402
 from check_proof_coverage import THEOREM, without_comments  # noqa: E402
 
 
+def test_inventory_accepts_reopened_model_namespace() -> None:
+    source = (ROOT / "lean/GCM64SparsePacketPolynomial64.lean").read_text(encoding="utf-8")
+    assert coverage.model_namespace(without_comments(source), "Example.lean") == (
+        "Cryptopals.GCM64SparsePacketPolynomial64"
+    )
+
+
+@pytest.mark.parametrize("block", [
+    "namespace Other\ntheorem t : True := trivial\nend Other",
+    "theorem outside : True := trivial\nnamespace A\nend A",
+    "namespace A\nnamespace A\nend A\nend A",
+    "namespace A\ntheorem unfinished : True := trivial",
+])
+def test_reopening_rejects_ambiguous_namespaces(block) -> None:
+    source = "namespace A\ntheorem first : True := trivial\nend A\n" + block
+    with pytest.raises(RuntimeError, match="Expected one model namespace"):
+        coverage.model_namespace(source, "Example.lean")
+
+
 def test_lean_comment_does_not_create_a_fake_theorem() -> None:
     source = (ROOT / "lean/RC4EmpiricalGate.lean").read_text(encoding="utf-8")
     assert "controls" not in THEOREM.findall(without_comments(source))
