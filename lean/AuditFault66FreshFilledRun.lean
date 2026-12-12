@@ -1,0 +1,31 @@
+import Fault66FreshFilledRun
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#check Cryptopals.FirstAcceptedFreshFiller.filled_window_length
+#print axioms Cryptopals.FirstAcceptedFreshFiller.filled_window_length
+
+#check Cryptopals.FirstAcceptedFreshFiller.filled_window_first_good
+#print axioms Cryptopals.FirstAcceptedFreshFiller.filled_window_first_good
+
+#check Cryptopals.Fault66FreshFillerWindow.fresh_filled_table_as_list
+#print axioms Cryptopals.Fault66FreshFillerWindow.fresh_filled_table_as_list
+
+#check Cryptopals.Fault66FreshFillerWindow.fresh_filled_chosen_raw_eq_consume
+#print axioms Cryptopals.Fault66FreshFillerWindow.fresh_filled_chosen_raw_eq_consume
+
+#check Cryptopals.Fault66FreshFillerWindow.fresh_filled_scalar_matches_host
+#print axioms Cryptopals.Fault66FreshFillerWindow.fresh_filled_scalar_matches_host
+
+#check Cryptopals.Fault66FreshFillerWindow.fresh_filled_key_eq_lookahead
+#print axioms Cryptopals.Fault66FreshFillerWindow.fresh_filled_key_eq_lookahead
+
+#check Cryptopals.Fault66FreshFilledRun.next_table_slot_of_same_points
+#print axioms Cryptopals.Fault66FreshFilledRun.next_table_slot_of_same_points
+
+#check Cryptopals.Fault66FreshFilledRun.fresh_run_observables_eq_raw_run
+#print axioms Cryptopals.Fault66FreshFilledRun.fresh_run_observables_eq_raw_run
+
+#check Cryptopals.Fault66FreshFilledRun.initial_fresh_run_observables_eq
+#print axioms Cryptopals.Fault66FreshFilledRun.initial_fresh_run_observables_eq

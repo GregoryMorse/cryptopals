@@ -68,9 +68,13 @@ fixture run would not establish its `2^-128` guarantee.
    gives the exact `1/|RawTable|^m` mass for a fixed full, distinct transcript
    *when the indexed tables are independent*. The [Challenge 66 specialization](benchmarks/fault66-causal-transcript-mass-proofs.json)
    now applies that count to every concrete parser transcript at its actual
-   finite reserved slots. The remaining coupling must
-   replace unread lookahead with independent filler, or work directly with a
-   lazy stopped-word source, and then establish the host source premise.
+   finite reserved slots. The [fresh-filler run proof](benchmarks/fault66-fresh-filled-run-proofs.json)
+   replaces unread lookahead by arbitrary filler and proves the *entire*
+   observable run unchanged: outputs, remaining words, charged words, stop
+   reason and visited points. The remaining source-law theorem must show that
+   independent uniform raw words plus independent filler induce independent
+   uniform indexed tables at the adaptive visited slots; it cannot take the
+   overlapping lookahead tables as independent.
 
 2. Show that Python and C# candidate point, classifier, victim, stage stop,
    final-bit, and counter behavior instantiate that same source-shaped loop,

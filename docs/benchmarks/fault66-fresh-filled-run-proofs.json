@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "asOf": "2026-12-12",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "scope": "Challenge 66 deterministic fresh-filler coupling of a lazy sequential raw run to a nonoverlapping candidate-table representation",
+  "theoremNames": [
+    "Cryptopals.FirstAcceptedFreshFiller.filled_window_length",
+    "Cryptopals.FirstAcceptedFreshFiller.filled_window_first_good",
+    "Cryptopals.Fault66FreshFillerWindow.fresh_filled_table_as_list",
+    "Cryptopals.Fault66FreshFillerWindow.fresh_filled_chosen_raw_eq_consume",
+    "Cryptopals.Fault66FreshFillerWindow.fresh_filled_scalar_matches_host",
+    "Cryptopals.Fault66FreshFillerWindow.fresh_filled_key_eq_lookahead",
+    "Cryptopals.Fault66FreshFilledRun.next_table_slot_of_same_points",
+    "Cryptopals.Fault66FreshFilledRun.fresh_run_observables_eq_raw_run",
+    "Cryptopals.Fault66FreshFilledRun.initial_fresh_run_observables_eq"
+  ],
+  "allowedAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "exactNameAxiomAuditPassed": true,
+  "leanMemoryOptionMiB": 2048,
+  "measuredPhysicalPeakMiB": null,
+  "sourceSha256": {
+    "lean/FirstAcceptedFreshFiller.lean": "e36ac9f755250d26323f79b0cf05704789a5d3a2ba1aa81a42b7473726f18f35",
+    "lean/Fault66FreshFillerWindow.lean": "ca05f7912a2681b810b36c6e9ade9fcdfa430c4c4065f2a8b08314c23f3047e1",
+    "lean/Fault66FreshFilledRun.lean": "338d679864cc75cff77bb83a68c3967be58cfc20182e713c02e92b44830c450c",
+    "lean/AuditFault66FreshFilledRun.lean": "def1849c2bb131943e3ffbd3491fafe6d3ed11415b9eb323a26a8a9bc1cf8a3e",
+    "lean/lakefile.toml": "d72d0305559327a33e5566f43cfe8490910319a1985c64e913ab7fdd2849ad6f"
+  },
+  "proved": [
+    "A capped first-accepted request is unchanged when unread words in its lookahead table are replaced by arbitrary filler; the table remains length 256.",
+    "The fresh-filled Challenge 66 table has exactly the host's accepted raw word or sampler-exhaustion result and exactly the same sampled scalar as the original lookahead table.",
+    "For every finite stream, filler function and initial histories with the same sampled-point list, the whole causal raw run and fresh-filled run agree in outputs, remaining stream, charged raw words, stop reason and visited candidate points."
+  ],
+  "notProvedByThisReceipt": [
+    "That independent uniform sequential words together with independent filler induce the uniform full indexed-table product law; this is the remaining stopping-time distributional coupling.",
+    "Literal Python/C# terminal and counter correspondence or Challenge 66 acceptance."
+  ],
+  "challenge66Accepted": false,
+  "completeGoal": false
+}
