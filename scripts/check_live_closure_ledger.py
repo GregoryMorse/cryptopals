@@ -290,10 +290,9 @@ def check_source_checkpoint(data: dict, registry: dict) -> None:
     registered = {n: g["axioms"] for g in registry["axiomGroups"] for n in g["names"]}
     names = result["axioms"]
     shared = {n: names[n] for n in names.keys() & registered.keys()}
-    raw = json.dumps(shared, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
     require(
         len(shared) == entry["registeredNames"]
-        and sha256(raw.encode()).hexdigest() == compare["dependenciesSha256"]
+        and proof_digest(shared) == compare["dependenciesSha256"]
         and all(used == registered[n] for n, used in shared.items())
         and all(
             set(used) <= {"propext", "Quot.sound", "Classical.choice"}
@@ -301,6 +300,35 @@ def check_source_checkpoint(data: dict, registry: dict) -> None:
         ),
         "Source checkpoint dependencies differ",
     )
+    # A resumed prefix must retain the actual jobs and answers, including the
+    # non-registered names. A matching module count alone cannot show reuse.
+    while entry.get("previous"):
+        old = entry["previous"]
+        original = checked_json(old["receipt"], old["sha256Lf"])
+        require(
+            original["passed"]
+            and not original["allTrackedProjectModules"]
+            and original["prebuiltProjectImports"] == 0
+            and 1 <= original["throughSet"] == old["throughSet"] < entry["throughSet"]
+            and original["scopedComparison"]["distinctNames"] == old["registeredNames"]
+            and original["scopedComparison"]["inventorySha256Lf"]
+            == data["scopedInventorySha256Lf"]
+            and original["toolchain"] == result["toolchain"]
+            and original["externalInputs"] == result["externalInputs"]
+            and original["compilerFormat"] == result["compilerFormat"]
+            and original["openChallenges"] == result["openChallenges"]
+            and original["registeredRows"]
+            == result["registeredRows"][: len(original["registeredRows"])]
+            and original["serialOrder"]
+            == result["serialOrder"][: len(original["serialOrder"])]
+            and all(
+                result[section].get(key) == value
+                for section in ("sourcePins", "jobs", "axioms")
+                for key, value in original[section].items()
+            ),
+            "Earlier source checkpoint differs from the resumed prefix",
+        )
+        entry, result = old, original
 
 
 def proof_digest(value) -> str:

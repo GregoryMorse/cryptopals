@@ -406,3 +406,36 @@ def test_supporting_names_require_a_scheduled_query(project, monkeypatch):
     )
     with pytest.raises(ValueError, match="No static audit in set 8"):
         clean.run(8)
+
+
+@pytest.mark.parametrize(
+    "change", ["order", "compiler", "source", "object", "earlierAnswer", "version"]
+)
+def test_resumed_checkpoint_preserves_original_evidence(tmp_path, change):
+    check, live, registry = pinned_result()
+    entry = live["cleanSourceCheckpoint"]
+    result = json.loads((check.ROOT / entry["receipt"]).read_bytes())
+    original = json.loads((check.ROOT / entry["previous"]["receipt"]).read_bytes())
+    if change == "order":
+        result["serialOrder"][:2] = result["serialOrder"][:2][::-1]
+    elif change == "compiler":
+        result["externalInputs"]["compilerSha256"] = "0" * 64
+    elif change == "source":
+        result["sourcePins"][next(iter(original["sourcePins"]))]["sha256Lf"] = "0" * 64
+    elif change == "object":
+        m = original["serialOrder"][0]
+        result["jobs"][m]["objects"][".olean"] = "0" * 64
+    elif change == "earlierAnswer":
+        registered = {n for group in registry["axiomGroups"] for n in group["names"]}
+        n = next(
+            n for n, deps in original["axioms"].items() if deps and n not in registered
+        )
+        result["axioms"][n] = []
+    elif change == "version":
+        entry["previous"]["throughSet"] = entry["throughSet"]
+    target = tmp_path / "receipt.json"
+    target.write_bytes(json.dumps(result).encode())
+    entry["receipt"] = str(target)
+    entry["sha256Lf"] = clean.sha(target)
+    with pytest.raises(ValueError, match="resumed prefix"):
+        check.check_source_checkpoint(live, registry)

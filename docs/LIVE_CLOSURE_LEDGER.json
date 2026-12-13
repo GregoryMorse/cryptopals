@@ -16,10 +16,16 @@
     "replaySha256Lf": "bc90bdb0fb3cb119ae1d4bad61616ab1d25ce9e606a769d1f3ed75cd6298352b"
   },
   "cleanSourceCheckpoint": {
-    "throughSet": 6,
-    "registeredNames": 282,
-    "receipt": "docs/benchmarks/clean-source-through-6.json",
-    "sha256Lf": "fde77045268415d67abcdd02452180cbd618606825c2cb96e6e4e9dc384f9432"
+    "throughSet": 7,
+    "registeredNames": 366,
+    "receipt": "docs/benchmarks/clean-source-through-7.json",
+    "sha256Lf": "66bc7b0376d79a8b82c9fc7ee48adb65d4a40c8d48f64ba6a57d62ceb31b3598",
+    "previous": {
+      "throughSet": 6,
+      "registeredNames": 282,
+      "receipt": "docs/benchmarks/clean-source-through-6.json",
+      "sha256Lf": "fde77045268415d67abcdd02452180cbd618606825c2cb96e6e4e9dc384f9432"
+    }
   },
   "curveDeclarationReplay": {
     "receipt": "docs/benchmarks/curve-declaration-replay.json",
