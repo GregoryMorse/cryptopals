@@ -107,8 +107,8 @@ def caps(library, package):
     return sorted({v for v in values if v >= LEAN_MEMORY_MIB})
 
 
-def compile_one(exe, work, env, name, limits, generated=False):
-    base = work if generated else LEAN
+def compile_one(exe, work, env, name, limits, generated=False, *, source_root=None):
+    base = work if generated else source_root or LEAN
     source = base.joinpath(*name.split(".")).with_suffix(".lean")
     args = [f"--root={base}"]
     if not generated:
@@ -144,7 +144,7 @@ def compile_one(exe, work, env, name, limits, generated=False):
         )
         if (
             run.returncode
-            and "excessive memory consumption" in err
+            and any("excessive memory consumption" in s for s in (out, err))
             and limit < limits[-1]
         ):
             continue

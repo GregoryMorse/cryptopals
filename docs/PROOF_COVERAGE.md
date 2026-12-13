@@ -174,6 +174,41 @@ The optional `prepare --reuse-from COMMIT` mode is for a source-only change afte
 
 This pass keeps the prebuilt imports explicit. Only the clean combined build can remove the reliance on those project objects.
 
+### Resuming a build from project sources
+
+The resumable build uses an isolated directory and excludes the project's Lake objects. It copies pinned, LF-normalized inputs, compiles one module at a time and publishes a checkpoint only after a successful compilation and exact axiom checks. It trusts the installed Lean toolchain and the external packages. The receipt includes the compiler executable hash, package source identities and a digest over the external build artifacts. These digests identify inputs without proving how the external packages were built.
+
+Start with a current tracked plan. The first command below recreates the plan from the checked forecast. Run a single writer per series.
+
+```text
+python scripts/forecast_tracked_lean.py verify --emit-plan
+python scripts/replay_clean_lean.py run --through-set 4
+python scripts/replay_clean_lean.py run --through-set 6
+python scripts/replay_clean_lean.py verify --through-set 6
+```
+
+Reissuing a run restores verified checkpoints from `outputs/proof-coverage/source-replay/`. The key covers the source content, compiler and package identities, configuration, parent results, expected queries and memory limits. The driver checks object hashes when restoring them, rechecks all compiled artifacts before publishing the receipt, and compares inputs before and after the build. A change to a prerequisite invalidates its dependents. Lean starts at `-M 2048`. A reported memory error can trigger a retry at a higher configured limit. The receipt keeps both attempts and their measured peaks.
+
+A set checkpoint selects static audits for the accepted rows through that set and builds their dependencies. Unregistered intermediate results from those audits count toward the total distinct names checked. Only registered names with their exact expected axiom lists count toward scoped challenge coverage. The deterministic selection favors covering more required names with fewer additional modules at each step. It makes no claim to a minimum. The following counts are **planned cumulative selections** for the current inventory.
+
+| Through set | Accepted rows selected | Registered names | Project modules | Distinct names checked if completed |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | 8 | 40 | 22 | 205 |
+| 2 | 16 | 79 | 33 | 310 |
+| 3 | 24 | 124 | 49 | 486 |
+| 4 | 32 | 164 | 103 | 645 |
+| 5 | 40 | 233 | 249 | 1,676 |
+| 6 | 46 | 282 | 273 | 1,859 |
+| 7 | 54 | 366 | 896 | 4,557 |
+| 8 | 64 | 567 | 4,580 | 9,567 |
+| All tracked files and 120 additional query batches | 64 | 567 | 15,264 | 56,513 |
+
+The 47 and 48 lower bounds have [separate evidence](benchmarks/common-failure47-48-fresh-closure.json). Both challenges stay open. The live checker ties the 45 joint proof names to the 244-name independent replay and checks the corresponding source hashes. A proof that a probability exceeds the allowed limit is evidence against acceptance.
+
+For a new independent run use a previously unused `--series` name. Omitting `--through-set` selects all tracked project sources. For example, `python scripts/replay_clean_lean.py run --series frozen-1` starts a separate full build and the same command resumes it. It regenerates and compares the query schedule in Git tree order before compiling. This is a long build. The current registration still excludes the two open results. A combined build on the current state cannot satisfy the final release gates by itself.
+
+The local `verify` command requires compiled objects and checks the corresponding local receipt. With `--receipt PATH` it instead checks a published receipt against the tracked plan, original source pins, compiler job keys, name lists, dependencies and totals. That mode needs the tracked plan and sources only. It does not recompile Lean, measure memory again or authenticate the recorded external binaries.
+
 ### External sources and project checks
 
 The source-state check compares both scoped replays with the current
