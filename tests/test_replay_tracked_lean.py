@@ -9,6 +9,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
+import check_lean_source_state as state  # noqa: E402
 import replay_tracked_lean as replay  # noqa: E402
 
 
@@ -114,8 +115,28 @@ def test_published_common_closure_matches_all_joint_proofs():
     assert set(clean["sourcePins"]) == {
         replay.forecast.module_file(m) for m in clean["serialOrder"]
     } | set(replay.forecast.CONFIG_FILES)
+    source_state = json.loads(state.RECEIPT.read_bytes())
+    summary = source_state["scopedReplayInputs"][
+        "common-failure47-48-fresh-closure.json"
+    ]
+    assert summary["unchangedProjectModules"] == expected["modules"]
+    assert (
+        summary["receiptSha256Lf"]
+        == sha256(
+            replay.forecast.normalize_lf(
+                (bench / "common-failure47-48-fresh-closure.json").read_bytes()
+            )
+        ).hexdigest()
+    )
     for path, pins in clean["sourcePins"].items():
         raw = replay.forecast.normalize_lf((replay.ROOT / path).read_bytes())
+        if path == "lean/lakefile.toml":
+            assert sha256(raw).hexdigest() == tracked["configurationSha256Lf"][path]
+            previous = replay.forecast.normalize_lf(
+                state.git(state.LEAN, "cat-file", "blob", pins["gitBlob"])
+            )
+            assert state.lake_additions(previous, raw) == summary["addedLakeRoots"]
+            raw = previous
         assert sha256(raw).hexdigest() == pins["sha256Lf"]
     assert clean["summary"]["distinctNames"] == len(clean["axioms"]) == 244
     assert (

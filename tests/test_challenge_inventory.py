@@ -1,0 +1,198 @@
+"""Failure cases for the ordered proof inventory and its admission boundaries."""
+
+import copy
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import check_challenge_inventory as inventory  # noqa: E402
+import check_ordered_results as ordered  # noqa: E402
+
+
+@pytest.mark.parametrize(
+    "numerator,denominator",
+    [(1, 2**128 - 1), (-1, 1), (0, 0), (False, 1), (0.0, 1), (0, -1)],
+)
+def test_failure_limit_uses_exact_integers(numerator, denominator):
+    with pytest.raises(ValueError, match="Invalid bound"):
+        inventory.check_budget(
+            {
+                "challenge": 1,
+                "wholeFailureBound": {
+                    "numerator": numerator,
+                    "denominator": denominator,
+                },
+            }
+        )
+
+
+def test_historical_rows_need_matching_domains_and_failure_events():
+    math = ordered.load(inventory.MATH)
+    probability = ordered.load(inventory.PROB)
+    rows = inventory.historical_rows(math, probability)
+    assert len(rows) == 57
+    assert len(rows[42]["names"]) == 11
+    assert len(rows[42]["evidence"]) == 2
+    for field in ("domain", "wholeBadEvent", "proofReceipt", "emptyEventTheorem"):
+        altered = copy.deepcopy(probability)
+        altered["rows"][0][field] = "changed"
+        with pytest.raises(ValueError, match="Claim and event"):
+            inventory.historical_rows(math, altered)
+    probability["rows"][0]["boundCoversWrongAndAbsentOutputs"] = False
+    with pytest.raises(ValueError, match="Wrong event"):
+        inventory.historical_rows(math, probability)
+
+
+def test_wrong_supplemental_proof_rejected(monkeypatch):
+    math = ordered.load(inventory.MATH)
+    probability = ordered.load(inventory.PROB)
+    monkeypatch.setattr(inventory, "EXTRA42", math["rows"][0]["proofReceipt"])
+    with pytest.raises(ValueError, match="Missing or ambiguous"):
+        inventory.historical_rows(math, probability)
+
+
+def test_additive_proof_cannot_hide_a_changed_earlier_definition():
+    historical = b"def f := 2\n\ndef goodValues (x : Nat) := x\n"
+    revised = historical.replace(
+        b"def goodValues",
+        b"theorem outputEvent_selects (x : Nat) : x=x := rfl\n\ndef goodValues",
+    )
+    assert inventory.check_addition(historical, revised)
+    with pytest.raises(ValueError, match="earlier declaration"):
+        inventory.check_addition(historical, revised.replace(b":= 2", b":= 3"))
+
+
+def test_missing_result_cannot_be_substituted_by_same_count():
+    for number, names in ordered.endpoints().items():
+        endpoint, _, _ = inventory.conclusion(number, names)
+        changed = ["Another.theorem" if name == endpoint else name for name in names]
+        with pytest.raises(ValueError, match="Missing reviewed endpoint"):
+            inventory.conclusion(number, changed)
+
+
+def test_replay_needs_real_imports_and_a_scheduled_name():
+    plan = {
+        "queries": {"static": {"AuditAlpha": ["Alpha.ok"]}},
+        "projectImports": {"AuditAlpha": ["Alpha"], "Alpha": []},
+        "serialOrder": ["Alpha", "AuditAlpha"],
+        "sourcePins": {"lean/Alpha.lean": {}, "lean/AuditAlpha.lean": {}},
+    }
+    entry, query, closure = ordered.group(plan, 60, ["Alpha.ok"])
+    assert entry["recompiledModules"] == ["Alpha"]
+    assert closure == {"AuditAlpha", "Alpha"}
+    assert query == "import Alpha\n\n#print axioms Alpha.ok\n"
+    with pytest.raises(ValueError, match="Missing static query"):
+        ordered.group(plan, 60, ["Alpha.some_other_name"])
+    plan["projectImports"]["AuditAlpha"] = []
+    with pytest.raises(ValueError, match="Invalid imports"):
+        ordered.group(plan, 60, ["Alpha.ok"])
+
+
+def test_ordered_replay_catches_modified_audits():
+    receipt = json.loads(ordered.RECEIPT.read_bytes())
+    assert [r["round"] for r in receipt["results"]] == [f"F{i}" for i in range(15, 21)]
+    for entry in receipt["results"]:
+        run = entry["execution"]
+        ordered.check_execution(entry, run)
+        changed = copy.deepcopy(run)
+        changed["axioms"].pop(entry["orderedNames"][0])
+        with pytest.raises(ValueError, match="Missing or reordered"):
+            ordered.check_execution(entry, changed)
+        changed = copy.deepcopy(run)
+        changed["axioms"][entry["orderedNames"][0]].append("extra")
+        with pytest.raises(ValueError, match="Unexpected axiom"):
+            ordered.check_execution(entry, changed)
+
+
+def test_scoped_report_keeps_the_two_open_results():
+    report = json.loads(inventory.TARGET.read_bytes())
+    assert report["open"] == [47, 48]
+    assert report["scoped"] == 64
+    assert [r["challenge"] for r in report["orderedRows"]] == list(range(1, 67))
+    assert [r["challenge"] for r in report["orderedRows"] if r["status"] == "open"] == [
+        47,
+        48,
+    ]
+    assert not report["completeF24"]
+    assert not report["freshCombinedBuild"]
+
+
+def test_claims_require_the_recorded_declaration_map(monkeypatch):
+    declarations = {"N.foo": "Foo"}
+    plan = {
+        "declarations": declarations,
+        "sourcePins": {"lean/Foo.lean": {"sha256Lf": "0" * 64}},
+    }
+    forecast = {
+        "scanner": {"declarationsSha256": inventory.build.fingerprint(declarations)}
+    }
+    rows = {1: {"names": ["N.foo"]}}
+    monkeypatch.setattr(inventory.replay, "check_pins", lambda paths, pins: None)
+    assert inventory.bind_declarations(rows, plan, forecast) == 1
+    assert rows[1]["declarations"]["N.foo"]["file"] == "lean/Foo.lean"
+    rows[1]["names"].append("N.nonexistent")
+    with pytest.raises(ValueError, match="Unresolved theorem"):
+        inventory.bind_declarations(rows, plan, forecast)
+    declarations["N.foo"] = "Unrelated"
+    with pytest.raises(ValueError, match="stale declaration map"):
+        inventory.bind_declarations(rows, plan, forecast)
+
+
+def test_open_results_cannot_be_filled_with_one_sided_claims():
+    live = {"openChallengeIds": [47, 48], "acceptedChallengeIds": [1]}
+    with pytest.raises(ValueError, match="dispositions differ"):
+        inventory.bind({1: {}, 47: {}}, {}, live)
+
+
+def test_missing_job_and_unapproved_axiom_reject_a_row():
+    accepted = sorted(set(range(1, 67)) - {47, 48})
+    live = {"openChallengeIds": [47, 48], "acceptedChallengeIds": accepted}
+    row = {
+        "names": ["N.foo"],
+        "axioms": {"N.foo": ["propext"]},
+        "bound": {"numerator": 0, "denominator": 1},
+        "evidence": ["receipt"],
+    }
+    rows = {k: copy.deepcopy(row) for k in accepted}
+    jobs = {"N.foo": ["AuditFoo"]}
+    _, unique = inventory.bind(rows, jobs, live)
+    assert unique == 1
+    with pytest.raises(ValueError, match="No scheduled query"):
+        inventory.bind(rows, {}, live)
+    for invalid in (["new_axiom"], ["Quot.sound"]):
+        rows[60]["axioms"]["N.foo"] = invalid
+        with pytest.raises(ValueError, match="inconsistent axioms"):
+            inventory.bind(rows, jobs, live)
+
+
+def test_live_registration_catches_drift():
+    data = json.loads(inventory.ledger.LEDGER.read_bytes())
+    plan = json.loads(inventory.build.TARGET.read_bytes())
+    inventory.ledger.check_registration(data, plan)
+    data["scopedInventorySha256Lf"] = "0" * 64
+    with pytest.raises(ValueError, match="Changed challenge inventory"):
+        inventory.ledger.check_registration(data, plan)
+    data = json.loads(inventory.ledger.LEDGER.read_bytes())
+    next(unit for unit in data["exactRemainingWorkUnits"] if unit["id"] == "F24")[
+        "exit"
+    ] = "outdated"
+    with pytest.raises(ValueError, match="Stale F24"):
+        inventory.ledger.check_registration(data, plan)
+
+
+@pytest.mark.parametrize("number", [42, 47, 48, 56, 66])
+def test_lookup_identifies_scope_and_number(monkeypatch, capsys, number):
+    rows = {k: {"names": ["N.sample"]} for k in (42, 56, 66)}
+    monkeypatch.setattr(
+        inventory,
+        "check_all",
+        lambda: (json.loads(inventory.TARGET.read_bytes()), rows),
+    )
+    monkeypatch.setattr(sys, "argv", ["inventory", "show", str(number)])
+    inventory.main()
+    printed = json.loads(capsys.readouterr().out)
+    assert printed["challenge"] == number
+    assert printed["status"] == ("scoped" if number in rows else "open")

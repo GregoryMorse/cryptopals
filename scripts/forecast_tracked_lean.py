@@ -199,7 +199,7 @@ def query_schedule(imports, declarations, static, generated):
     return {"static": static, "generated": jobs, "outsideRootDeclarations": manual}
 
 
-def proof_inventory(paths, imports):
+def proof_inventory(paths, imports, *, declaration_map=None):
     declarations, static_files = {}, {}
     for module, path in paths.items():
         code = without_comments((ROOT / path).read_text(encoding="utf-8"))
@@ -225,6 +225,9 @@ def proof_inventory(paths, imports):
         "Generated audit coverage",
     )
     schedule = query_schedule(imports, declarations, static_files, generated)
+    if declaration_map is not None:
+        check(not declaration_map, "Expected an empty declaration index")
+        declaration_map.update(declarations)
     return (
         generated_modules,
         schedule,
@@ -442,7 +445,10 @@ def forecast(*, plan=None):
         paths.keys() - closure(graph, default | audit)
     )
     print("Checking declaration names and historical source pins", flush=True)
-    generated, schedule, names = proof_inventory(paths, imports_only)
+    declarations = {} if plan is not None else None
+    generated, schedule, names = proof_inventory(
+        paths, imports_only, declaration_map=declarations
+    )
     scheduled = closure(graph, default | audit | generated)
     summary["outsideDefaultsAndAllAuditImports"] = sorted(paths.keys() - scheduled)
     selected, provenance = timings(pins, object_format, pin)
@@ -532,6 +538,7 @@ def forecast(*, plan=None):
                 "serialOrder": order,
                 "sourcePins": pins,
                 "queries": schedule,
+                "declarations": declarations,
                 "projectImports": imports_only,
                 "allPrerequisites": graph,
             }

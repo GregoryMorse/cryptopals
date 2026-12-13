@@ -1,5 +1,7 @@
 {
   "asOf": "2026-12-13",
+  "scopedInventory": "docs/benchmarks/scoped-challenge-inventory.json",
+  "scopedInventorySha256Lf": "cecda73f7f14882a4c51ec285d94102feb03fe1fa9020854781a878217cc61b1",
   "trackedBuildPlanningReceipt": "docs/benchmarks/tracked-lean-build-forecast.json",
   "proofEvidenceCutoffCommit": "113da1c2a6b8363a527352fb3e122ff0c19a17dc",
   "proofEvidenceCutoffMeaning": "The committed proof sources include the finite validation and rejection theorems, the simultaneous 47/48 obstructions, the numeric 66 result, the eight curve cardinalities, paired curve and errata theorems, and both SEA program audits. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
@@ -246,7 +248,7 @@
       "dependsOn": [
         "F07-C2"
       ],
-      "exit": "Freeze accepted source, exact-name and import inventory including F15-F20, serial build registration and source/configuration pins. All 15,262 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
+      "exit": "Freeze accepted source, exact-name and import inventory including F15-F20, serial build registration and source/configuration pins. All 15,264 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
     },
     {
       "id": "F25",
@@ -383,7 +385,7 @@
       "dependsOn": [
         "F07-C"
       ],
-      "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration. All 15,262 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims.",
+      "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration. All 15,264 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims.",
       "status": "open"
     },
     {
@@ -1355,7 +1357,7 @@
     {
       "id": "F24",
       "challenges": [],
-      "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins. All 15,262 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
+      "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins. All 15,264 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
     },
     {
       "id": "F25",
@@ -1378,7 +1380,7 @@
       "exit": "Reconcile all current ledgers, theorem domains, 66 challenge dispositions, 43 paper scopes, evidence pins and conditional assumptions; publish exact final handoff"
     }
   ],
-  "additionalReleaseRegistration": "F15-F20 already have scoped mathematical results; register their ordered final acceptance receipts inside F24 without reopening those results or adding another gate",
+  "additionalReleaseRegistration": "The current F15-F20 replay checks 26 names. After 47/48 acceptance, freeze the ordered 66-row evidence inside F24 and carry its exact names into the combined build.",
   "optionalResearchNotReleaseGate": [
     "Unconditional exact RC4 z16/z32 uniform-key population theorem",
     "Fresh-source variants of the adopted fixed-source 61 and 62 results",

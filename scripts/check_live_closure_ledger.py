@@ -58,9 +58,52 @@ def check_live_summaries(name: str, content: str, data: dict) -> None:
             )
 
 
+def check_registration(data: dict, plan: dict) -> None:
+    """Require one scoped disposition per challenge in the current inventory."""
+    path = ROOT / data["scopedInventory"]
+    raw = path.read_bytes().replace(b"\r\n", b"\n")
+    require(
+        sha256(raw).hexdigest() == data["scopedInventorySha256Lf"],
+        "Changed challenge inventory",
+    )
+    registry = json.loads(raw)
+    rows = registry["orderedRows"]
+    require(
+        registry["passed"]
+        and not registry["freshCombinedBuild"]
+        and not registry["nativeReleaseChecked"]
+        and not registry["completeF24"]
+        and registry["queryScheduleSha256"] == plan["scanner"]["queryScheduleSha256"]
+        and [row["challenge"] for row in rows] == list(range(1, 67))
+        and [r["challenge"] for r in rows if r["status"] == "scoped"]
+        == data["acceptedChallengeIds"]
+        and [r["challenge"] for r in rows if r["status"] == "open"]
+        == data["openChallengeIds"]
+        == registry["open"]
+        and registry["scoped"] == data["acceptedCount"],
+        "Challenge or release status differs from inventory",
+    )
+    for source, digest in registry["archiveSha256Lf"].items():
+        evidence = (ROOT / source).read_bytes().replace(b"\r\n", b"\n")
+        require(sha256(evidence).hexdigest() == digest, f"Changed source {source}")
+    for item in data["exactRemainingWorkUnits"] + data["openAcceptanceGates"]:
+        if item["id"] == "F24":
+            require(
+                f"{plan['graph']['modules']:,}" in item["exit"],
+                "Stale F24 source count",
+            )
+    for step in data["gateExecutionPlan"]:
+        if step["gate"] == "F24":
+            require(
+                f"{plan['graph']['modules']:,}" in step["nextEvidence"],
+                "Stale registration plan",
+            )
+
+
 def check_build_accounting(data: dict, front: str) -> None:
     """Keep the planning counts separate from accepted proof evidence."""
     plan = json.loads((ROOT / data["trackedBuildPlanningReceipt"]).read_bytes())
+    check_registration(data, plan)
     graph, scanner = plan["graph"], plan["scanner"]
     total = graph["modules"]
     require(

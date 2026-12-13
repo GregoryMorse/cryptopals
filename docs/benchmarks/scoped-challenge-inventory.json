@@ -1,0 +1,880 @@
+{
+  "passed": true,
+  "scope": "Current scoped rows and planned names. Prebuilt inputs and source premises remain explicit.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "queryScheduleSha256": "ce17092662866aa5b5f4627c50f8a04c00eaa1995938f15d1b38e5275d8fdb81",
+  "archiveSha256Lf": {
+    "docs/benchmarks/challenge-mathematics-1-66.json": "3eafb6850ae3b2da0f28050c8aeb96b89ceddb909762d7673e473bbda1332be5",
+    "docs/benchmarks/mathematical-probability-ledger.json": "9699017dff0711e03a13d350eed617047b13a6aa7a9b2871d709662e286c2841",
+    "docs/benchmarks/challenge-checkout-lines.json": "0887527ebd305e7dda65cbfd5d68619903934a28f4e10e102119c75abe8b820f",
+    "docs/benchmarks/paper-checkout-lines.json": "bfa6478d34db564fed64e6e4b312c4d548347ab048f99888e677e3a3ec10aaaa",
+    "docs/benchmarks/ordered-results-60-65.json": "6d2d7301214416ef9a973d7bb0f962e21650535b4e25ef018c16116bc3527140",
+    "docs/benchmarks/challenge66-scoped-result.json": "62503e05b898a1a46c917732c0fc6c7adb10a265acf6fbdb69b2666521fbd128"
+  },
+  "historicalSources": {
+    "leanInputs": 2956,
+    "hostSourcePins": 104,
+    "mixedLineEndings": 66,
+    "currentSha256Lf": "123b91ddafe763ae217bf4194d02052d0f999097047f7012bff2144ab0955286",
+    "additionalLemma": {
+      "source": "lean/Rsa39FirstPrimeLaw.lean",
+      "before": "545132922b5cb85ae9bc817d9cd32b0721487989",
+      "sha256Lf": "cfc0831a76017f233445c1f00445653d3f8dd2f4857926793def3e1388695c95"
+    }
+  },
+  "scoped": 64,
+  "open": [
+    47,
+    48
+  ],
+  "references": 571,
+  "distinctNames": 567,
+  "declarationModules": 128,
+  "orderedRows": [
+    {
+      "challenge": 1,
+      "status": "scoped",
+      "references": 4,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-ecb-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "9ad4fba34c4a6264fb0cd1e1d97fe150e9b2abdb6aa590e3e61ec71622b9ea68"
+    },
+    {
+      "challenge": 2,
+      "status": "scoped",
+      "references": 4,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-ecb-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "0b5fa8384db8c72da26260e9c45ebcba61ad654d079f6fd03131775f09846ec5"
+    },
+    {
+      "challenge": 3,
+      "status": "scoped",
+      "references": 4,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-ecb-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "548322a47a57d4c691dc8e2b4e4b03ac480329e3c2a3bd54ad31fbe55acec46b"
+    },
+    {
+      "challenge": 4,
+      "status": "scoped",
+      "references": 4,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-ecb-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "5835e3595cabec68fbc7cbd657e1eef3d629e4d6b5ac3eeea45d6c47ca7c6990"
+    },
+    {
+      "challenge": 5,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-ecb-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "40cbf2240d556a713b1a983fda87363a668c330b063e7b62cf20f9ac2c3bb008"
+    },
+    {
+      "challenge": 6,
+      "status": "scoped",
+      "references": 6,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-ecb-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "f844d53be3da3b763154ce0e3fd1520788198c724bac67dbda68373665d81ce6"
+    },
+    {
+      "challenge": 7,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-ecb-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "25e8637da0de31c6effa5269de16e0efa84477feaf7a2892afe27a8a39ae931d"
+    },
+    {
+      "challenge": 8,
+      "status": "scoped",
+      "references": 8,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-ecb-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "e40fef218097c1ff2c9d9c48d17b4fe202735ea9833a48e7a58780a1ed20a84d"
+    },
+    {
+      "challenge": 9,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set2-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "b75deccc2a94514a75349b4b296ef2ff69f86c4e2bfc093be2dce24e4f500443"
+    },
+    {
+      "challenge": 10,
+      "status": "scoped",
+      "references": 4,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set2-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "df4e7c1de2629e7f6eb30f05fb8755418c2a77b14d25aaf2224fa116bce03da6"
+    },
+    {
+      "challenge": 11,
+      "status": "scoped",
+      "references": 4,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set2-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "c65d69c189ad466cac32f8b85985e0e4a71e32a518f10597d7b83e44f911c441"
+    },
+    {
+      "challenge": 12,
+      "status": "scoped",
+      "references": 6,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set2-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "e2bf42c0e6bbfbc7f837d0b59ee5e99f17eaf4333f01df6fc050c0ab651f06e0"
+    },
+    {
+      "challenge": 13,
+      "status": "scoped",
+      "references": 4,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set2-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "e33197702ce824b4a4b5a36eb6419a4ecc1b8e0e8fa604a8a6e98236951cb1ef"
+    },
+    {
+      "challenge": 14,
+      "status": "scoped",
+      "references": 6,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set2-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "1e22141b57baa8ebd3db56243b43c21856d327add16654d17516cd5c15f75fcd"
+    },
+    {
+      "challenge": 15,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set2-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "e35259f4f147d4f4bff803c88211bcf9ace0ff219d15a5b45c93b56200386282"
+    },
+    {
+      "challenge": 16,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set2-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "f3122a59b4b8b00a590bf83e03865cc4ac045634907be79104bccfb4762487cd"
+    },
+    {
+      "challenge": 17,
+      "status": "scoped",
+      "references": 4,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set3-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "585aa5259aa7756cf516d4e5210a145812c8ec7a3f15466032fc4c8f5955d025"
+    },
+    {
+      "challenge": 18,
+      "status": "scoped",
+      "references": 6,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set3-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "a97e0f55fd70c8648532b1e43e1c72b83410ce4d41b7f98f714174eec1d71e2c"
+    },
+    {
+      "challenge": 19,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set3-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "69b945a8bdef55dcc6b83f93feb503c775f65cde97a7430f9b6d722eb0f54442"
+    },
+    {
+      "challenge": 20,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set3-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "9ed962ce829c30b9a8df509f100b57306864a97ed0a8b77e57a12464787c88e4"
+    },
+    {
+      "challenge": 21,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set3-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "b672d48e744846d583bd8841a1986a8723eea4f7d6a610def81ebb7b276494a3"
+    },
+    {
+      "challenge": 22,
+      "status": "scoped",
+      "references": 6,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set3-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "5e7c2a41ac5a805be33d41c7b2314a7a12158c93c6b3e343f92e7746d03c8fcc"
+    },
+    {
+      "challenge": 23,
+      "status": "scoped",
+      "references": 4,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set3-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "da582504b1646d33b0c2ffd908f996910008aabfca7250d822d781c09be48139"
+    },
+    {
+      "challenge": 24,
+      "status": "scoped",
+      "references": 11,
+      "registeredBound": {
+        "numerator": 2001,
+        "denominator": 115792089237316195423570985008687907853269984665640564039457584007913129639936
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set3-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "accd32cc72b4299777c6bfa1d7d0f96cf0d319383a778cb26fceb268d8741687"
+    },
+    {
+      "challenge": 25,
+      "status": "scoped",
+      "references": 4,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set4-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "938731a9cf14841b189d3191381ba5637ed0e27c39891f532a3cd292be7140eb"
+    },
+    {
+      "challenge": 26,
+      "status": "scoped",
+      "references": 3,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set4-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "647a55b42b57118bad6738f2540a87eaa6129b044edb4b984161cfd648ee4f5e"
+    },
+    {
+      "challenge": 27,
+      "status": "scoped",
+      "references": 6,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set4-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "edc7df02a4a7406bf479a76cc28a959ad577d7878857653d7bf7cfaf658029da"
+    },
+    {
+      "challenge": 28,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set4-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "aa80750293abbefd261f975024b4dfef1def9932f2618984bf82390bea1bd1cd"
+    },
+    {
+      "challenge": 29,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set4-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "0eaec433ad83441f19eabd346f6d77cf67ce4067052df7137aab926cfb48eaf4"
+    },
+    {
+      "challenge": 30,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set4-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "4d4dea37af5ff45b1c71be5e1ef90d6a82958013eaf11f54e6001eb584a3c8ca"
+    },
+    {
+      "challenge": 31,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set4-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "56c46b2327563692f28e417317179b0819dc3dced66e513ef1348cb69c8e9d53"
+    },
+    {
+      "challenge": 32,
+      "status": "scoped",
+      "references": 8,
+      "registeredBound": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set4-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "3794f1f62cb6b9730a486329297bfb4927eb5499c33908a0080aaa26b5c5bd05"
+    },
+    {
+      "challenge": 33,
+      "status": "scoped",
+      "references": 9,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set5-group-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "d764df237edf5b19940704cb22af75aca102c658b6eebc1bcd87f8983089e995"
+    },
+    {
+      "challenge": 34,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set5-group-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "37ee7a4344da2504cff9a688f642d88a877a523003d10f5afd0158fd1647589c"
+    },
+    {
+      "challenge": 35,
+      "status": "scoped",
+      "references": 11,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set5-group-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "dbcbab95ddb53f9b104dc0a3eac023c2e161fc7b0911e20be501c6a7af8cbe75"
+    },
+    {
+      "challenge": 36,
+      "status": "scoped",
+      "references": 8,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set5-srp-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "5d433b70c018872dbc187b5e4269a8cd7d067fab057d00b8dc0c76afa71d8f0d"
+    },
+    {
+      "challenge": 37,
+      "status": "scoped",
+      "references": 4,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set5-srp-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "1394927b74c8628b65b61f8c207189233a8f21f1b5faa90f752aa5f398434f17"
+    },
+    {
+      "challenge": 38,
+      "status": "scoped",
+      "references": 10,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set5-srp-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "ed43f495179470ddb289d5ba4b2a5ddefd48ae99ad3b93279469c58c2566a1a2"
+    },
+    {
+      "challenge": 39,
+      "status": "scoped",
+      "references": 14,
+      "registeredBound": {
+        "numerator": 309485014433031636907982849,
+        "denominator": 6739986666787659948666753771754907668409286105635143120275902562304
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set5-rsa-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "fa4a6c14d80a1b349836096b248150eebc21bbb1464c36c584e6c17436fae91c"
+    },
+    {
+      "challenge": 40,
+      "status": "scoped",
+      "references": 8,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set5-rsa-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "2ce9530e01be3ddf7741dff3f3dbc4bfcffb90896f668f58f2b504cf42ed8801"
+    },
+    {
+      "challenge": 41,
+      "status": "scoped",
+      "references": 6,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "fb6aaeab4ec49092ef8390c8e1e3f1fc3de165fb9bfb55d6ae37ba842a95f20b"
+    },
+    {
+      "challenge": 42,
+      "status": "scoped",
+      "references": 11,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set6-signature-byte-math-proofs.json",
+        "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "949c579e96afc288f87aef192ffde3a8473bddbf173a94f52616b5cf7ab6b7a8"
+    },
+    {
+      "challenge": 43,
+      "status": "scoped",
+      "references": 7,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "29556ff77c4d95b0c2687a3febf3558c59980dc97d8fa1d259fc0ca7b68f587e"
+    },
+    {
+      "challenge": 44,
+      "status": "scoped",
+      "references": 9,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "ba430dd2b27ef16627f290faef4ef07d7bef2f33f0ad94d146b8b8a313aeb141"
+    },
+    {
+      "challenge": 45,
+      "status": "scoped",
+      "references": 8,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "58d9e0c0b297eee00b6d93f98babbeb220eb0e66630372ecb13fdc0cb9e7e3be"
+    },
+    {
+      "challenge": 46,
+      "status": "scoped",
+      "references": 8,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set6-parity-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "0898697c7c2d590ac6e6aa2523ce7b4af18da6a961d7325d5a86c2538319a230"
+    },
+    {
+      "challenge": 47,
+      "status": "open"
+    },
+    {
+      "challenge": 48,
+      "status": "open"
+    },
+    {
+      "challenge": 49,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set7-mac-compression-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "bccb820f35f41af369889941accc35a2bef785a264c34b5be74a46302ed3c16a"
+    },
+    {
+      "challenge": 50,
+      "status": "scoped",
+      "references": 9,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set7-mac-compression-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "f9df362549d4d5cb334f53e2cd244c2fd6a5639c1fa6d1557d2f558d17ad7793"
+    },
+    {
+      "challenge": 51,
+      "status": "scoped",
+      "references": 7,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set7-mac-compression-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "7807fe6e71379598f5812cb0ac64f0af2f47695075303b378ff517d11ebd79b0"
+    },
+    {
+      "challenge": 52,
+      "status": "scoped",
+      "references": 11,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set7-collision-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "0e04381232b664c245eff04abdab179151513c5c4959c4ad594ff102993fd1be"
+    },
+    {
+      "challenge": 53,
+      "status": "scoped",
+      "references": 10,
+      "registeredBound": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set7-collision-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "74488924495d3d2a208248c29a7518d346d1cca92e5f69969ac59c4dd633d455"
+    },
+    {
+      "challenge": 54,
+      "status": "scoped",
+      "references": 11,
+      "registeredBound": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "evidence": [
+        "docs/benchmarks/challenge-set7-collision-entry-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "8b5c1e74bc4be7d1bf6d3f21644971d33434afee79b13063313e714d4eea88e3"
+    },
+    {
+      "challenge": 55,
+      "status": "scoped",
+      "references": 17,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/paper-scope-p19-p20.json"
+      ],
+      "claimsAndQueriesSha256": "56242bb1eda8144a47f32f46c590002f342430a75f5b22bdc7d47b9e45225f4f"
+    },
+    {
+      "challenge": 56,
+      "status": "scoped",
+      "references": 15,
+      "registeredBound": {
+        "numerator": 3,
+        "denominator": 1361129467683753853853498429727072845824
+      },
+      "evidence": [
+        "docs/benchmarks/paper-scope-p21-p24.json"
+      ],
+      "claimsAndQueriesSha256": "1a0f1e2acc1ba897da19cb1b72435c428150ea109b55d2cae5565cc0d3a0d9cc"
+    },
+    {
+      "challenge": 57,
+      "status": "scoped",
+      "references": 32,
+      "registeredBound": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "evidence": [
+        "docs/benchmarks/challenge57-readout-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "4343571a41e8840d7c67a6bd35cf3c4446fea50f9089767d2aa17b266e9286ce"
+    },
+    {
+      "challenge": 58,
+      "status": "scoped",
+      "references": 57,
+      "registeredBound": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "evidence": [
+        "docs/benchmarks/challenge58-readout-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "06699f6e5e1470bdf22a8c88c5e6877e37756436920aea18439e72fbbb7ec8c9"
+    },
+    {
+      "challenge": 59,
+      "status": "scoped",
+      "references": 85,
+      "registeredBound": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "evidence": [
+        "docs/benchmarks/curve-family59-math-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "91647fad8f40ecc84f3d68937081116110ff0bfd7c9fd2e7432cd15a4c8cd2d6"
+    },
+    {
+      "challenge": 60,
+      "status": "scoped",
+      "references": 2,
+      "registeredBound": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "evidence": [
+        "docs/benchmarks/ordered-results-60-65.json"
+      ],
+      "claimsAndQueriesSha256": "8d22f6a34243e5587c646edf2a4da87f2e0052447bfe8796fab16a4bfff5e2aa"
+    },
+    {
+      "challenge": 61,
+      "status": "scoped",
+      "references": 1,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/ordered-results-60-65.json"
+      ],
+      "claimsAndQueriesSha256": "3abeaab9481dbe4627aaa9b0f05404896f51a66d92470a5af91dc05a3bf18b7d"
+    },
+    {
+      "challenge": 62,
+      "status": "scoped",
+      "references": 3,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/ordered-results-60-65.json"
+      ],
+      "claimsAndQueriesSha256": "c1ef896859debbd37f58c994844dca12da9cbda7eb9cb2416f67bf1e45f67bb5"
+    },
+    {
+      "challenge": 63,
+      "status": "scoped",
+      "references": 5,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/ordered-results-60-65.json"
+      ],
+      "claimsAndQueriesSha256": "745d3d1b919cf52241f9c1baeb163bef1022622e88260f4a97bce75d3a735f8f"
+    },
+    {
+      "challenge": 64,
+      "status": "scoped",
+      "references": 12,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/ordered-results-60-65.json"
+      ],
+      "claimsAndQueriesSha256": "a77b06ba63de06f8a3f7243b1f92ae68f1cccd74e66a85c83f76eb90c0ec3397"
+    },
+    {
+      "challenge": 65,
+      "status": "scoped",
+      "references": 3,
+      "registeredBound": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "evidence": [
+        "docs/benchmarks/ordered-results-60-65.json"
+      ],
+      "claimsAndQueriesSha256": "bb2fdd35a29fba3956e5ef85cf4a888e9ea003a819fc9b58180348412babf3de"
+    },
+    {
+      "challenge": 66,
+      "status": "scoped",
+      "references": 2,
+      "registeredBound": {
+        "numerator": 1,
+        "denominator": 340282366920938463463374607431768211456
+      },
+      "evidence": [
+        "docs/benchmarks/challenge66-scoped-result.json",
+        "docs/benchmarks/fault66-scoped-replay-proofs.json"
+      ],
+      "claimsAndQueriesSha256": "4ec15808e5aa68a99774fa3b439660b00c945d2e70a54a19e4640aa119ba294d"
+    }
+  ],
+  "freshCombinedBuild": false,
+  "nativeReleaseChecked": false,
+  "completeF24": false
+}

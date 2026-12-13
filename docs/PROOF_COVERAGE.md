@@ -128,13 +128,31 @@ module cannot hide a local theorem. Receipts go under
 roots and is a long build. The direct compiler check does not attest
 external package builds or replace the separate frozen release checks.
 
+### Current claim and theorem inventory
+
+The [ordered inventory](benchmarks/scoped-challenge-inventory.json) has one entry for every challenge. The 64 accepted rows contain 571 references to 567 distinct declarations in 128 Lean modules. Challenges 47 and 48 carry an open status and no positive bound. This distinction prevents a proof of an obstruction or success on a fixed example from being counted as general completion.
+
+- The 57 older entries link the frozen mathematical and probability rows by challenge, domain, event and proof receipt. The check compares all 18 prefix receipts, 2,956 Lean inputs and 104 native source pins. It reconstructs 66 mixed LF/CRLF files from line-ending records. The one additional lemma in `Rsa39FirstPrimeLaw` has its own scheduled query. Removing that addition for comparison recovers the historical file. Of 543 references, five for Challenge 42 need the supplemental signature entry receipt.
+- [F15–F20](benchmarks/ordered-results-60-65.json) now have a current ordered replay. The 13 endpoint modules were built from source against prebuilt imports. Six fresh query modules checked all 26 names with no warnings. Challenge 60 retried with `-M 4096` after the 2,048 MiB limit failed. Its peak was 2,511,908,864 bytes. The other five groups used `-M 2048`. A group’s import count includes its original audit modules. Only its listed endpoint modules and generated query file were compiled for this run.
+- The [66 receipt](benchmarks/challenge66-scoped-result.json) supplies the scalar theorem and separate host-contract theorem. The controller and physical source assumptions remain explicit.
+
+The registered bounds are exact rational transcriptions of the accepted statements on their respective domains. The checker verifies the older arithmetic against the target by integer cross multiplication. For 60–65 it records the reviewed conclusion of each named theorem. The checker verifies source identity and planned queries. It cannot infer an interpretation from a theorem name. Each row has a digest covering its axiom lists, source paths, hashes and scheduled jobs. The final combined Lean build still has to execute those jobs.
+
+After emitting the plan above, use these commands to check the receipts or inspect one row. The `show` command prints the full names, source files, exact axiom lists, planned jobs and recorded scope. Use `replay` in place of `verify` on the first command to repeat the six ordered module groups and write fresh measurements.
+
+```text
+python scripts/check_ordered_results.py verify
+python scripts/check_challenge_inventory.py verify
+python scripts/check_challenge_inventory.py show 56
+```
+
 ### External sources and project checks
 
 The source-state check compares both scoped replays with the current
-project files, toolchain and package manifest. The common 47/48 replay
-uses the current configuration. The 66 replay predates the three new
-edge libraries. Its 325 project inputs match and the only Lake change
-appends those libraries and their default targets. Any change to earlier
+project files, toolchain and package manifest. All 33 common 47/48
+inputs and all 325 inputs of the 66 replay still match. The former replay
+predates the two validation libraries. The latter also predates the three
+curve edge libraries. Lake only appends these libraries and default targets. Any change to earlier
 targets or build options fails the check. The comparison needs the
 original Git blob for the earlier configuration.
 
@@ -150,14 +168,14 @@ before building Mathlib.
 
 Run `python scripts/check_lean_source_state.py verify` for the offline
 comparison and marker scan. All 15,264 project files were checked.
-Twenty-two files contain a raw match and none retained a match outside
+Twenty-three files contain a raw match and none retained a match outside
 comments. The scan covers `sorry`, `admit`, `axiom`, `native_decide`,
 `sorryAx` and `ofReduceBool`. The external source check does not attest
 to the provenance of the installed package objects.
 
 Regenerate with `record` after the final 47/48 sources and acceptance
-receipts are frozen. F24 must still match each accepted claim to its exact
-names and source pins. F25 and F26 must reproduce and check those names on
+receipts are ready. F24 must add their positive results and freeze all
+66 sets of names and source pins. F25 and F26 must reproduce and check those names on
 clean inputs. A local no-build probe reported stale dependencies including
 `Mathlib.Algebra.Ring.CompTypeclasses`. No combined build is claimed.
 

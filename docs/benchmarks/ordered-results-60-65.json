@@ -1,0 +1,423 @@
+{
+  "passed": true,
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "limits": "Fresh endpoints with prebuilt imports. Final combined audit and native checks remain open.",
+  "frozenRelease": false,
+  "results": [
+    {
+      "challenge": 60,
+      "round": "F15",
+      "boundary": "Conditional finite uniform derived-value laws. No fixed primitive or physical entropy theorem.",
+      "orderedNames": [
+        "Cryptopals.TwistWholeMath60.whole_math_result",
+        "Cryptopals.TwistWholeMath60.uniform_whole_math_result"
+      ],
+      "staticAudits": [
+        "AuditTwistWholeMath60"
+      ],
+      "recompiledModules": [
+        "TwistWholeMath60"
+      ],
+      "importClosureWithAudits": 2120,
+      "sourcePinsSha256": "7279bf6cf2c60440bca00925855ccf096642ffce2d04830f4b7aca48dc41a22a",
+      "querySha256Lf": "2ed7694397b0847c572dfc6bdf3d6d443e3ec75eaa4350e584f10e3a068cc73a",
+      "execution": {
+        "build": {
+          "TwistWholeMath60": {
+            "seconds": 34.376,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2511908864,
+            "warnings": 0
+          }
+        },
+        "query": {
+          "seconds": 31.714,
+          "leanCapMiB": 4096,
+          "peakWorkingSetBytes": 2488229888,
+          "warnings": 0
+        },
+        "axioms": {
+          "Cryptopals.TwistWholeMath60.whole_math_result": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.TwistWholeMath60.uniform_whole_math_result": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "challenge": 61,
+      "round": "F16",
+      "boundary": "Fixed inputs and stated work caps. Generated-prime variants are separate.",
+      "orderedNames": [
+        "Cryptopals.ConcreteChallenge61ResultReceipt.fixed_result_failure_and_caps"
+      ],
+      "staticAudits": [
+        "AuditConcreteChallenge61ResultReceipt"
+      ],
+      "recompiledModules": [
+        "ConcreteChallenge61ResultReceipt"
+      ],
+      "importClosureWithAudits": 88,
+      "sourcePinsSha256": "4ccc587dafc597ad7a75a9c0caf87eaae208bc021a1bac14e4af74ce02130c15",
+      "querySha256Lf": "393afe09ad598d892eaa8331678860c8fd3ab80850948408ddf4ab563a0ea0e6",
+      "execution": {
+        "build": {
+          "ConcreteChallenge61ResultReceipt": {
+            "seconds": 24.214,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1883017216,
+            "warnings": 0
+          }
+        },
+        "query": {
+          "seconds": 24.71,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1869303808,
+          "warnings": 0
+        },
+        "axioms": {
+          "Cryptopals.ConcreteChallenge61ResultReceipt.fixed_result_failure_and_caps": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "challenge": 62,
+      "round": "F17",
+      "boundary": "Deterministic twenty-equation instance. No transfer to fresh draws.",
+      "orderedNames": [
+        "Cryptopals.ConcreteChallenge62WholeMath.fixed_result",
+        "Cryptopals.ConcreteChallenge62WholeMath.fixed_bad_empty",
+        "Cryptopals.ConcreteChallenge62WholeMath.fixed_failure_zero"
+      ],
+      "staticAudits": [
+        "AuditConcreteChallenge62WholeMath"
+      ],
+      "recompiledModules": [
+        "ConcreteChallenge62WholeMath"
+      ],
+      "importClosureWithAudits": 188,
+      "sourcePinsSha256": "26a4beeaa1c3b4af50783754f38bb4094590676f712ab57da1fe16407dcf5688",
+      "querySha256Lf": "5b10716cbf7dd0e38c9f91156b0d18e89878a5e1ea91c500bf6bce76d2d120e3",
+      "execution": {
+        "build": {
+          "ConcreteChallenge62WholeMath": {
+            "seconds": 29.346,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1919864832,
+            "warnings": 0
+          }
+        },
+        "query": {
+          "seconds": 24.566,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1904005120,
+          "warnings": 0
+        },
+        "axioms": {
+          "Cryptopals.ConcreteChallenge62WholeMath.fixed_result": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.ConcreteChallenge62WholeMath.fixed_bad_empty": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.ConcreteChallenge62WholeMath.fixed_failure_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "challenge": 63,
+      "round": "F18",
+      "boundary": "Admitted finite byte domain and the specified whole-run bit charges.",
+      "orderedNames": [
+        "Cryptopals.PolynomialCheckedSourceEdfUniformBitWork63.checked_source_edf_bit_charge_le_degree",
+        "Cryptopals.PolynomialCheckedRouteUniformBitWork63.chosen_full_accounted_result_and_numeric_bits",
+        "Cryptopals.GCM63ByteUniformAccountedWork63.chosen_byte_uniform_result_and_cap",
+        "Cryptopals.GCM63WholeRunWork63.source_call_counts",
+        "Cryptopals.GCM63WholeRunWork63.aes_chosen_forgery_accepted_with_whole_run_charge"
+      ],
+      "staticAudits": [
+        "AuditGCM63ByteUniformAccountedWork63",
+        "AuditGCM63WholeRunWork63",
+        "AuditPolynomialCheckedRouteUniformBitWork63",
+        "AuditPolynomialCheckedSourceEdfUniformBitWork63"
+      ],
+      "recompiledModules": [
+        "PolynomialCheckedSourceEdfUniformBitWork63",
+        "PolynomialCheckedRouteUniformBitWork63",
+        "GCM63ByteUniformAccountedWork63",
+        "GCM63WholeRunWork63"
+      ],
+      "importClosureWithAudits": 289,
+      "sourcePinsSha256": "a90604e82ab54a4489d2d283492328b59e1d508a833275f76394668985cab2c8",
+      "querySha256Lf": "1035f3611b68e407b87d0a2907bc0c979f44673f5ca9f532e9c1011ad5b92853",
+      "execution": {
+        "build": {
+          "PolynomialCheckedSourceEdfUniformBitWork63": {
+            "seconds": 21.455,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1469915136,
+            "warnings": 0
+          },
+          "PolynomialCheckedRouteUniformBitWork63": {
+            "seconds": 21.967,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1477505024,
+            "warnings": 0
+          },
+          "GCM63ByteUniformAccountedWork63": {
+            "seconds": 21.489,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1484419072,
+            "warnings": 0
+          },
+          "GCM63WholeRunWork63": {
+            "seconds": 21.225,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1491030016,
+            "warnings": 0
+          }
+        },
+        "query": {
+          "seconds": 20.05,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1463365632,
+          "warnings": 0
+        },
+        "axioms": {
+          "Cryptopals.PolynomialCheckedSourceEdfUniformBitWork63.checked_source_edf_bit_charge_le_degree": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.PolynomialCheckedRouteUniformBitWork63.chosen_full_accounted_result_and_numeric_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM63ByteUniformAccountedWork63.chosen_byte_uniform_result_and_cap": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM63WholeRunWork63.source_call_counts": [
+            "propext"
+          ],
+          "Cryptopals.GCM63WholeRunWork63.aes_chosen_forgery_accepted_with_whole_run_charge": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "challenge": 64,
+      "round": "F19",
+      "boundary": "Exact observation and selector model on admitted inputs.",
+      "orderedNames": [
+        "Cryptopals.GCM64OptimizedSelection.base_input_rank",
+        "Cryptopals.GCM64OptimizedSelection.fast_full_of_rank",
+        "Cryptopals.GCM64OptimizedSelection.fast_valid_of_length",
+        "Cryptopals.GCM64OptimizedSelection.select_valid",
+        "Cryptopals.GCM64SourceMapDotJoin64.source_map_dot_bit",
+        "Cryptopals.GCM64MemoizedEffect64.python_observed_eq_packed",
+        "Cryptopals.GCM64MemoizedEffect64.csharp_observed_eq_packed",
+        "Cryptopals.GCM64CertifiedWindowController64.recover_correct",
+        "Cryptopals.GCM64CertifiedWindowController64.recover_resources",
+        "Cryptopals.GCM64CertifiedWindowController64.recover_valid_edit",
+        "Cryptopals.GCM64CertifiedByteResult64.checked_selector_byte_result",
+        "Cryptopals.GCM64CertifiedByteResult64.checked_selector_bad_event_empty"
+      ],
+      "staticAudits": [
+        "AuditGCM64CertifiedByteResult64",
+        "AuditGCM64MemoizedEffect64",
+        "AuditGCM64OptimizedController",
+        "AuditGCM64SourceMapDotJoin64"
+      ],
+      "recompiledModules": [
+        "GCM64OptimizedController",
+        "GCM64SourceMapDotJoin64",
+        "GCM64MemoizedEffect64",
+        "GCM64CertifiedByteResult64"
+      ],
+      "importClosureWithAudits": 131,
+      "sourcePinsSha256": "29d5cc28d49fcb6b66e1d299672fc74f68de00352d54101f146ff982113d49fc",
+      "querySha256Lf": "d1f07a0eb15d69afa5e426dd37b9bd09f5d8010de9852ee273f0800acf591cc7",
+      "execution": {
+        "build": {
+          "GCM64OptimizedController": {
+            "seconds": 30.942,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1980911616,
+            "warnings": 0
+          },
+          "GCM64SourceMapDotJoin64": {
+            "seconds": 25.059,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1886752768,
+            "warnings": 0
+          },
+          "GCM64MemoizedEffect64": {
+            "seconds": 25.654,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1907154944,
+            "warnings": 0
+          },
+          "GCM64CertifiedByteResult64": {
+            "seconds": 55.059,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2125012992,
+            "warnings": 0
+          }
+        },
+        "query": {
+          "seconds": 25.962,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1874325504,
+          "warnings": 0
+        },
+        "axioms": {
+          "Cryptopals.GCM64OptimizedSelection.base_input_rank": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM64OptimizedSelection.fast_full_of_rank": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM64OptimizedSelection.fast_valid_of_length": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM64OptimizedSelection.select_valid": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM64SourceMapDotJoin64.source_map_dot_bit": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM64MemoizedEffect64.python_observed_eq_packed": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM64MemoizedEffect64.csharp_observed_eq_packed": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM64CertifiedWindowController64.recover_correct": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM64CertifiedWindowController64.recover_resources": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM64CertifiedWindowController64.recover_valid_edit": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM64CertifiedByteResult64.checked_selector_byte_result": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM64CertifiedByteResult64.checked_selector_bad_event_empty": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "challenge": 65,
+      "round": "F20",
+      "boundary": "Both modeled observation branches and the specified bit-work measure.",
+      "orderedNames": [
+        "Cryptopals.GCM65WholeBitWork65.whole_bit_work_cap",
+        "Cryptopals.GCM65SourceObservation65.source_recovers_both",
+        "Cryptopals.GCM65SourceObservation65.source_bad_events_empty"
+      ],
+      "staticAudits": [
+        "AuditGCM65SourceObservation65",
+        "AuditGCM65WholeBitWork65",
+        "AuditGCM65WholeResult65"
+      ],
+      "recompiledModules": [
+        "GCM65SourceObservation65",
+        "GCM65WholeBitWork65"
+      ],
+      "importClosureWithAudits": 181,
+      "sourcePinsSha256": "2533b06b82654090fc706c58eb49033c6e066f8810d9c45295ba74d1450ba1c1",
+      "querySha256Lf": "b16d1e72c9eda300276d6a6de864889b269c9d19d3767d89a6dcc3e88a773954",
+      "execution": {
+        "build": {
+          "GCM65SourceObservation65": {
+            "seconds": 24.918,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1899159552,
+            "warnings": 0
+          },
+          "GCM65WholeBitWork65": {
+            "seconds": 26.28,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1919094784,
+            "warnings": 0
+          }
+        },
+        "query": {
+          "seconds": 27.284,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1875972096,
+          "warnings": 0
+        },
+        "axioms": {
+          "Cryptopals.GCM65WholeBitWork65.whole_bit_work_cap": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM65SourceObservation65.source_recovers_both": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.GCM65SourceObservation65.source_bad_events_empty": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    }
+  ]
+}
