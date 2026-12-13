@@ -209,3 +209,54 @@ def test_full_receipt_requires_exact_scoped_comparison(monkeypatch, tmp_path):
         "distinctNames": 1,
         "dependenciesSha256": replay.fingerprint({"N.x": []}),
     }
+
+
+@pytest.mark.parametrize(
+    ("mutation", "message"),
+    [
+        ("accepted", "positive claim"),
+        ("hash", "Changed proof evidence"),
+        ("missingModule", "Incomplete counterexample replay"),
+        ("failedJob", "Incomplete counterexample replay"),
+        ("failedOriginal", "Incomplete counterexample proof group"),
+        ("wrongSource", "Changed counterexample replay input"),
+        ("missingName", "Unmatched counterexample names"),
+        ("extraAxiom", "Unmatched counterexample names"),
+        ("otherAllowedAxioms", "Unmatched counterexample names"),
+    ],
+)
+def test_counterexample_evidence_rejects_overclaim(tmp_path, mutation, message):
+    ledger = replay.ledger
+    live = json.loads(ledger.LEDGER.read_bytes())
+    entry = live["counterexamples47and48"]
+    plan = json.loads(replay.forecast.TARGET.read_bytes())
+    proof = json.loads((ledger.ROOT / entry["proof"]).read_bytes())
+    fresh = json.loads((ledger.ROOT / entry["replay"]).read_bytes())
+    module = fresh["serialOrder"][0]
+    name = proof["theorems"][0]
+    if mutation == "accepted":
+        entry["positiveBoundEstablished"] = True
+    elif mutation == "missingModule":
+        fresh["serialOrder"].pop()
+    elif mutation == "failedJob":
+        fresh["compilations"]["GeneratedClosureQuery0000"][-1]["exitCode"] = 1
+    elif mutation == "failedOriginal":
+        proof["freshCompile"][proof["freshModules"][0]]["exitCode"] = 1
+    elif mutation == "wrongSource":
+        fresh["sourcePins"][f"lean/{module}.lean"]["sha256Lf"] = "0" * 64
+    elif mutation == "missingName":
+        fresh["axioms"]["replacement"] = fresh["axioms"].pop(name)
+    elif mutation == "extraAxiom":
+        fresh["axioms"][name].append("extra")
+    elif mutation == "otherAllowedAxioms":
+        fresh["axioms"][name] = [] if fresh["axioms"][name] else ["propext"]
+    for field, receipt in (("proof", proof), ("replay", fresh)):
+        raw = json.dumps(receipt).encode("utf-8")
+        file = tmp_path / f"{field}.json"
+        file.write_bytes(raw)
+        entry[field] = str(file)
+        entry[field + "Sha256Lf"] = sha256(raw).hexdigest()
+    if mutation == "hash":
+        entry["proofSha256Lf"] = "0" * 64
+    with pytest.raises(ValueError, match=message):
+        ledger.check_counterexamples(live, plan)

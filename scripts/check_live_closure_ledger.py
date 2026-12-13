@@ -179,11 +179,84 @@ def check_registered_replay(data: dict, registry: dict) -> None:
     )
 
 
+def checked_json(path: str, expected: str) -> dict:
+    raw = (ROOT / path).read_bytes().replace(b"\r\n", b"\n")
+    require(sha256(raw).hexdigest() == expected, f"Changed proof evidence {path}")
+    return json.loads(raw)
+
+
+def check_counterexamples(data: dict, plan: dict) -> None:
+    """A successful replay of a lower bound cannot establish an upper bound."""
+    entry = data["counterexamples47and48"]
+    require(
+        entry["open"] == data["openChallengeIds"] == [47, 48]
+        and all(
+            data["challengeResultWork"][str(n)]["status"] == "open"
+            for n in entry["open"]
+        )
+        and not entry["positiveBoundEstablished"],
+        "Counterexamples changed into a positive claim",
+    )
+    proof = checked_json(entry["proof"], entry["proofSha256Lf"])
+    fresh = checked_json(entry["replay"], entry["replaySha256Lf"])
+    expected = plan["focusedClosures"]["47-48-common"]
+    summary, order = fresh["summary"], fresh["serialOrder"]
+    runs = fresh["compilations"]
+    batches = fresh["inventory"]["generatedBatches"]
+    modules = json.dumps(sorted(order), separators=(",", ":")).encode()
+    require(
+        proof["passed"]
+        and fresh["passed"]
+        and fresh["scope"] == "47-48-common"
+        and fresh["freshProjectSources"]
+        and not fresh["allTrackedProjectModules"]
+        and fresh["toolchain"] == plan["toolchain"]
+        and len(set(order)) == len(order) == summary["modules"] == expected["modules"]
+        and sha256(modules).hexdigest() == expected["moduleSetSha256"]
+        and set(runs)
+        == set(order) | {f"GeneratedClosureQuery{i:04d}" for i in range(batches)}
+        and all(series and series[-1]["exitCode"] == 0 for series in runs.values()),
+        "Incomplete counterexample replay",
+    )
+    pins = proof["sourceSha256LF"]
+    require(
+        {f"lean/{m}.lean" for m in proof["freshModules"]} == set(pins)
+        and set(proof["freshCompile"]) == set(proof["freshModules"])
+        and all(r["exitCode"] == 0 for r in proof["freshCompile"].values()),
+        "Incomplete counterexample proof group",
+    )
+    for source, digest in pins.items():
+        raw = (ROOT / source).read_bytes().replace(b"\r\n", b"\n")
+        require(sha256(raw).hexdigest() == digest, f"Changed proof input {source}")
+    for module in order:
+        source = f"lean/{module}.lean"
+        raw = (ROOT / source).read_bytes().replace(b"\r\n", b"\n")
+        require(
+            sha256(raw).hexdigest() == fresh["sourcePins"][source]["sha256Lf"],
+            f"Changed counterexample replay input {source}",
+        )
+    deps, actual = proof["axiomDependencies"], fresh["axioms"]
+    allowed = {"propext", "Classical.choice", "Quot.sound"}
+    require(
+        set(proof["theorems"]) == set(deps)
+        and proof["theoremCount"] == len(proof["theorems"]) == len(deps) == 45
+        and len(actual)
+        == summary["distinctNames"]
+        == fresh["inventory"]["queryNamesRoundTripped"]
+        == 244
+        and set(fresh["allowedAxioms"]) == set(proof["allowedAxioms"]) == allowed
+        and all(set(used) <= allowed for used in actual.values())
+        and all(actual.get(name) == used for name, used in deps.items()),
+        "Unmatched counterexample names or axioms",
+    )
+
+
 def check_build_accounting(data: dict, front: str) -> None:
     """Keep the planning counts separate from accepted proof evidence."""
     plan = json.loads((ROOT / data["trackedBuildPlanningReceipt"]).read_bytes())
     registry = check_registration(data, plan)
     check_registered_replay(data, registry)
+    check_counterexamples(data, plan)
     graph, scanner = plan["graph"], plan["scanner"]
     total = graph["modules"]
     require(

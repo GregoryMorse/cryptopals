@@ -4,6 +4,17 @@
   "scopedInventorySha256Lf": "8c5d67d418b29cf6c2764d715ba0d53a7975238679be94970861f44337e0d656",
   "scopedReplay": "docs/benchmarks/registered-lean-replay.json",
   "scopedReplaySha256Lf": "9153dc96082f60ad5c5bbf46889ba3a02df0208406b3a4266db1524e441a0576",
+  "counterexamples47and48": {
+    "open": [
+      47,
+      48
+    ],
+    "positiveBoundEstablished": false,
+    "proof": "docs/benchmarks/common-failure47-48-proofs.json",
+    "proofSha256Lf": "e3287074450433969fec67b5ac09d435e2fd9eb7f9f1319f1c561e7d0f9922b5",
+    "replay": "docs/benchmarks/common-failure47-48-fresh-closure.json",
+    "replaySha256Lf": "bc90bdb0fb3cb119ae1d4bad61616ab1d25ce9e606a769d1f3ed75cd6298352b"
+  },
   "trackedBuildPlanningReceipt": "docs/benchmarks/tracked-lean-build-forecast.json",
   "proofEvidenceCutoffCommit": "e03362f7b664c52fc8bd629baf159866e88f9a4f",
   "proofEvidenceCutoffMeaning": "The committed proof sources include the finite validation and rejection theorems, the simultaneous 47/48 obstructions, the numeric 66 result, the eight curve cardinalities, paired curve and errata theorems, and both SEA program audits. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
