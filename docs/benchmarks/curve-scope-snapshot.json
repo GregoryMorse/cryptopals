@@ -167,7 +167,7 @@
     "untimed": 1977,
     "measuredTargetSeconds": 34663.634,
     "timedWithLeanCapOver2048MiB": 155,
-    "illustrativeSerialHours": 16.326
+    "illustrativeSerialHours": 16.341
   },
   "edgeClosure": {
     "modules": 385,
@@ -176,7 +176,7 @@
     "untimed": 384,
     "measuredTargetSeconds": 18.586,
     "timedWithLeanCapOver2048MiB": 0,
-    "illustrativeSerialHours": 1.306
+    "illustrativeSerialHours": 1.309
   },
   "limits": [
     "The original curves must be valid over genuine prime fields in the represented width domain.",
