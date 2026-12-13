@@ -1,7 +1,7 @@
 {
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
-  "sourceAndGitPinsSha256": "d7b3aa221125d3ecb2caec531849dc725cbb8893c74955f161f3426c4bbffba8",
+  "sourceAndGitPinsSha256": "25cf949c04837f62079a73f1284253c17c5a7e4af14769c6c9eb06bad35b73f9",
   "manifestSha256Lf": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
   "packages": {
     "mathlib": {

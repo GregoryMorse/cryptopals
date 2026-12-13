@@ -2,7 +2,7 @@
   "scope": "Planning estimate across all committed Lean sources, including auxiliary modules.",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "inspectorSha256Lf": "1e3ab4b31c67ac096cd35e88a00f8b47b6be84af1c8892ee35d5eadf9e50cf4b",
-  "sourceAndGitPinsSha256": "d7b3aa221125d3ecb2caec531849dc725cbb8893c74955f161f3426c4bbffba8",
+  "sourceAndGitPinsSha256": "25cf949c04837f62079a73f1284253c17c5a7e4af14769c6c9eb06bad35b73f9",
   "configurationSha256Lf": {
     "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
@@ -50,8 +50,8 @@
     "historicalCommit": "13b1bb158ac0bfaf1cfd972e6568336d0b77421c",
     "historicalForecastSha256Lf": "f28c47e8f9973468715d974b6f79e7c69e54fb9c9d74c94a23fb4268c74b00bc",
     "historicalTrackedTargets": 5644,
-    "historicalTimingsStillMatching": 1525,
-    "historicalTimingsDropped": 3,
+    "historicalTimingsStillMatching": 1523,
+    "historicalTimingsDropped": 5,
     "recentReceiptsSha256Lf": {
       "docs/benchmarks/sea-cumulative-matching59-proofs.json": "4290f4d5e75c1f95591e02b95738d6c4cf7e991a668041cacadb5ebfafdafab2",
       "docs/benchmarks/curve-paired-admission59-proofs.json": "0735f3f10e7431530e02354e2a971d5faabbc1b418f085c2009b38d5e90310f2",
@@ -60,17 +60,17 @@
       "docs/benchmarks/common-failure47-48-proofs.json": "e3287074450433969fec67b5ac09d435e2fd9eb7f9f1319f1c561e7d0f9922b5",
       "docs/benchmarks/paper-source-updates.json": "4f7e03820616497fc94442263912466c38dfb59d7f8bb0de9c51d76ac2a6daad"
     },
-    "timingSha256": "20268d3234de680cf4fef60ebf14e0eaf36287f7fb5f905c0f57410c64762df6"
+    "timingSha256": "01710f91bc7bfb8b1f521565feaeed014a4aa93ef8705e56f5e786d555ef6a2d"
   },
-  "commonMedianHighSeconds": 12.196,
+  "commonMedianHighSeconds": 12.222,
   "allTracked": {
     "modules": 15264,
     "moduleSetSha256": "28759456d88b5cf64cd58cbda23b3d6a2c255d1eb9425ed37c1247c0e4123890",
-    "timed": 1640,
-    "untimed": 13624,
-    "measuredTargetSeconds": 48434.113,
+    "timed": 1638,
+    "untimed": 13626,
+    "measuredTargetSeconds": 48416.748,
     "timedWithLeanCapOver2048MiB": 193,
-    "illustrativeSerialHours": 59.609
+    "illustrativeSerialHours": 59.709
   },
   "defaultClosure": {
     "modules": 12664,
@@ -79,25 +79,25 @@
     "untimed": 11185,
     "measuredTargetSeconds": 45126.345,
     "timedWithLeanCapOver2048MiB": 167,
-    "illustrativeSerialHours": 50.427
+    "illustrativeSerialHours": 50.508
   },
   "defaultAndAllAuditClosures": {
     "modules": 15261,
     "moduleSetSha256": "1bbefd1989e503b48446f613b5a8427599904bc9432cebd156a99718b7182ce9",
-    "timed": 1640,
-    "untimed": 13621,
-    "measuredTargetSeconds": 48434.113,
+    "timed": 1638,
+    "untimed": 13623,
+    "measuredTargetSeconds": 48416.748,
     "timedWithLeanCapOver2048MiB": 193,
-    "illustrativeSerialHours": 59.599
+    "illustrativeSerialHours": 59.699
   },
   "outsideDefaults": {
     "modules": 2600,
     "moduleSetSha256": "dffd5e4d6d6c77c30369d513e32233f20f831699ba0d354bd0346bbccaa23138",
-    "timed": 161,
-    "untimed": 2439,
-    "measuredTargetSeconds": 3307.768,
+    "timed": 159,
+    "untimed": 2441,
+    "measuredTargetSeconds": 3290.403,
     "timedWithLeanCapOver2048MiB": 26,
-    "illustrativeSerialHours": 9.182
+    "illustrativeSerialHours": 9.201
   },
   "focusedRoots": {
     "47-lower-bound": [
@@ -161,7 +161,7 @@
       "untimed": 262,
       "measuredTargetSeconds": 680.045,
       "timedWithLeanCapOver2048MiB": 0,
-      "illustrativeSerialHours": 1.076
+      "illustrativeSerialHours": 1.078
     },
     "59-edge-orders": {
       "modules": 385,
@@ -170,7 +170,7 @@
       "untimed": 384,
       "measuredTargetSeconds": 18.586,
       "timedWithLeanCapOver2048MiB": 0,
-      "illustrativeSerialHours": 1.306
+      "illustrativeSerialHours": 1.309
     },
     "59-paired-and-capacity": {
       "modules": 2790,
@@ -179,7 +179,7 @@
       "untimed": 1977,
       "measuredTargetSeconds": 34663.634,
       "timedWithLeanCapOver2048MiB": 155,
-      "illustrativeSerialHours": 16.326
+      "illustrativeSerialHours": 16.341
     }
   },
   "focusedUnion": {
@@ -189,7 +189,7 @@
     "untimed": 2223,
     "measuredTargetSeconds": 35488.152,
     "timedWithLeanCapOver2048MiB": 155,
-    "illustrativeSerialHours": 17.389
+    "illustrativeSerialHours": 17.405
   },
   "duplicateOccurrencesRemovedFromFocusedSum": 444,
   "limitations": [

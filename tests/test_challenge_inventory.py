@@ -272,3 +272,14 @@ def test_registered_results_match_clean_66_and_ordered_60_through_65():
         inventory.replay.compare_registered(
             ("test", names), result["execution"]["axioms"]
         )
+
+
+@pytest.mark.parametrize("path", inventory.ARITHMETIC_LIMITS)
+def test_arithmetic_limits_are_the_only_changes_to_the_42_proofs(path):
+    raw = inventory.lf(inventory.ROOT / path)
+    digest = ordered.load(inventory.MATH)["sourceSha256"][path]
+    previous = inventory.original_arithmetic_source(path, raw)
+    assert inventory.identity(previous, digest)
+    assert not inventory.identity(previous + b"\n", digest)
+    with pytest.raises(ValueError, match="Changed arithmetic options"):
+        inventory.original_arithmetic_source(path, raw.replace(b"1024", b"1025"))

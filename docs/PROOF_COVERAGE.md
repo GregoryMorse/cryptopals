@@ -1,6 +1,6 @@
 # Lean proof coverage
 
-> **Live verdict (2026-12-13; checked proof cutoff 113da1c2):** 64/66 scoped Lean challenge results are accepted on stated domains and source laws; 47 and 48 remain open, none deferred. The full 1-66 release is OPEN: 11 identified exit tests in 9 gates. F07-B/C cover the two open results; F22/F23/F27 still require substantive paper, curve/source and host review; F24-F26/F28 freeze, audit, build and reconcile. 56 is conditional on unproved `H_RC4`; 66 is conditional on a uniform raw source and ideal fault-output function, with fixed SHA-256 and physical OS laws unproved. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
+> **Live verdict (2026-12-13; checked proof cutoff a2be9ad8):** 64/66 scoped Lean challenge results are accepted on stated domains and source laws; 47 and 48 remain open, none deferred. The full 1-66 release is OPEN: 11 identified exit tests in 9 gates. F07-B/C cover the two open results; F22/F23/F27 still require substantive paper, curve/source and host review; F24-F26/F28 freeze, audit, build and reconcile. 56 is conditional on unproved `H_RC4`; 66 is conditional on a uniform raw source and ideal fault-output function, with fixed SHA-256 and physical OS laws unproved. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
 > **This ledger:** Topic-specific paragraphs below record dated evidence or plans. Use the live status and machine ledger for the current gate disposition and exact remaining work.
 
 The [same-input proof group](benchmarks/common-failure47-48-proofs.json) verifies 45 exact names, including 19 new results for finite choice and the simultaneous 47 and 48 bounds. The [earlier replay](PADDING_47_48_SOURCE_MAP.md#replaying-the-mathematical-checks) also includes the numeric 66 result. Some names overlap.
@@ -8,7 +8,7 @@ The [same-input proof group](benchmarks/common-failure47-48-proofs.json) verifie
 ## Tracked Lean inventory
 
 The [planning receipt](benchmarks/tracked-lean-build-forecast.json) covers the
-committed source configuration at `113da1c2`. All 15,264 Lean sources have
+committed source configuration at `a2be9ad8`. All 15,264 Lean sources have
 Lake registrations. The project has
 5,658 default targets. The pinned Lean header parser found 29,909 project edges,
 including 1,945 extra Lake prerequisites. A topological sort includes every
@@ -17,9 +17,9 @@ file fails the source comparison, allowing for LF/CRLF checkout conversion.
 
 | Selection | Distinct modules | Matching timing records | Illustrative serial hours |
 | --- | ---: | ---: | ---: |
-| Imports and prerequisites of all default targets | 12,664 | 1,479 | 50.427 |
-| Default targets plus static and generated audit roots | 15,261 | 1,640 | 59.599 |
-| Every tracked module | 15,264 | 1,640 | 59.609 |
+| Imports and prerequisites of all default targets | 12,664 | 1,479 | 50.508 |
+| Default targets plus static and generated audit roots | 15,261 | 1,638 | 59.699 |
+| Every tracked module | 15,264 | 1,638 | 59.709 |
 
 The three remaining files are the separate `Runner.lean` entry point used
 by `scripts/check.py` and the export-only `SchoofPsi11PowerStages` and
@@ -46,10 +46,10 @@ and six names from the source-array module. The parser now preserves the
 trailing apostrophe distinguishing two of those theorems.
 
 The timing comparison rechecks the historical source and graph fingerprints,
-keeps 1,525 observations with matching target bytes, drops three changed
+keeps 1,523 observations with matching target bytes, drops five changed
 targets and incorporates the paired curve, paper, errata, numeric 66 and
-joint 47/48 replays. The 1,640 retained timings total 48,434.113 seconds.
-The other 13,624 targets use an illustrative median of 12.196 seconds.
+joint 47/48 replays. The 1,638 retained timings total 48,416.748 seconds.
+The other 13,626 targets use an illustrative median of 12.222 seconds.
 Newer runs replace overlapping timings.
 This limited sample cannot predict the final wall time reliably. Machine
 and dependency costs can vary. The estimate excludes dependency build time
@@ -133,6 +133,7 @@ external package builds or replace the separate frozen release checks.
 The [ordered inventory](benchmarks/scoped-challenge-inventory.json) has one entry for every challenge. The 64 accepted rows contain 571 references to 567 distinct declarations in 128 Lean modules. Challenges 47 and 48 carry an open status and no positive bound. This distinction prevents a proof of an obstruction or success on a fixed example from being counted as general completion.
 
 - The 57 older entries link the frozen mathematical and probability rows by challenge, domain, event and proof receipt. The check compares all 18 prefix receipts, 2,956 Lean inputs and 104 native source pins. It reconstructs 66 mixed LF/CRLF files from line-ending records. The one additional lemma in `Rsa39FirstPrimeLaw` has its own scheduled query. Removing that addition for comparison recovers the historical file. Of 543 references, five for Challenge 42 need the supplemental signature entry receipt.
+- Lean 4.35.0-rc3 stopped evaluating the powers in two arithmetic proofs for 42 under its default exponent limit of 256. At `a2be9ad8`, both modules use `exponentiation.threshold 1024`. The byte conversion proof also requires `maxRecDepth 10000`. Both files compiled with zero warnings at `-M 2048`. The inventory checker removes exactly those three option lines at fixed positions and verifies the original byte hashes, including proof bodies. Earlier compilation timings for these files have been dropped.
 - [F15–F20](benchmarks/ordered-results-60-65.json) now have a current ordered replay. The 13 endpoint modules were built from source against prebuilt imports. Six fresh query modules checked all 26 names with no warnings. Challenge 60 retried with `-M 4096` after the 2,048 MiB limit failed. Its peak was 2,511,908,864 bytes. The other five groups used `-M 2048`. A group’s import count includes its original audit modules. Only its listed endpoint modules and generated query file were compiled for this run.
 - The [66 receipt](benchmarks/challenge66-scoped-result.json) supplies the scalar theorem and separate host-contract theorem. The controller and physical source assumptions remain explicit.
 

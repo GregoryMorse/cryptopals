@@ -15,11 +15,28 @@
     "leanInputs": 2956,
     "hostSourcePins": 104,
     "mixedLineEndings": 66,
-    "currentSha256Lf": "123b91ddafe763ae217bf4194d02052d0f999097047f7012bff2144ab0955286",
+    "currentSha256Lf": "b5b7bf9be7dc22b60a5ada762fe42bb435bab962630088ff1f5daa35aaa6c7fc",
     "additionalLemma": {
       "source": "lean/Rsa39FirstPrimeLaw.lean",
       "before": "545132922b5cb85ae9bc817d9cd32b0721487989",
       "sha256Lf": "cfc0831a76017f233445c1f00445653d3f8dd2f4857926793def3e1388695c95"
+    },
+    "arithmeticOptionsOnly": {
+      "lean/SignatureWindowEntry.lean": {
+        "archivedSha256": "b986f9a2e2cf04a70d820e75c589c8b4af207c45b724e4b59cb0b4493d3b9b3f",
+        "currentSha256Lf": "32b629b21bbec190f2180d8440e2ffbe2edfa1cd5dc4ef3bf0409353ec717886",
+        "added": [
+          "set_option exponentiation.threshold 1024"
+        ]
+      },
+      "lean/SignatureBytesEntry.lean": {
+        "archivedSha256": "830201e3ec40f31e19556702e483ab2e9ef43363b6c63d6673f66ceabbfa6b63",
+        "currentSha256Lf": "0a8e78cfc435fb878b01e181a96f2080e40d621ae3c811547232193aa0f1fb4a",
+        "added": [
+          "set_option maxRecDepth 10000",
+          "set_option exponentiation.threshold 1024"
+        ]
+      }
     }
   },
   "scoped": 64,
@@ -576,7 +593,7 @@
         "docs/benchmarks/challenge-set6-signature-byte-math-proofs.json",
         "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json"
       ],
-      "claimsAndQueriesSha256": "949c579e96afc288f87aef192ffde3a8473bddbf173a94f52616b5cf7ab6b7a8"
+      "claimsAndQueriesSha256": "f05a36dcda9f95bfa7a25214f284d2d0390c345d0602d2cd9a4612e4d1d5b79c"
     },
     {
       "challenge": 43,

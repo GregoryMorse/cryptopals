@@ -16,6 +16,16 @@ ROOT, BENCH, check = build.ROOT, build.BENCH, build.check
 TARGET = BENCH / "scoped-challenge-inventory.json"
 HISTORY = "545132922b5cb85ae9bc817d9cd32b0721487989"
 EXTRA = "lean/Rsa39FirstPrimeLaw.lean"
+ARITHMETIC_LIMITS = {
+    "lean/SignatureWindowEntry.lean": (
+        b"set_option maxRecDepth 10000\n",
+        b"set_option exponentiation.threshold 1024\n",
+    ),
+    "lean/SignatureBytesEntry.lean": (
+        b"set_option autoImplicit false\n",
+        b"set_option maxRecDepth 10000\nset_option exponentiation.threshold 1024\n",
+    ),
+}
 MATH = "challenge-mathematics-1-66"
 PROB = "mathematical-probability-ledger"
 EXTRA42 = "docs/benchmarks/challenge-set6-signature-entry-math-proofs.json"
@@ -48,6 +58,13 @@ def check_addition(previous, current):
     return sha256(start + added).hexdigest()
 
 
+def original_arithmetic_source(path, raw):
+    """Only permit the registered local elaboration limits at the original anchor."""
+    anchor, limits = ARITHMETIC_LIMITS[path]
+    check(raw.count(anchor + limits) == 1, f"Changed arithmetic options in {path}")
+    return raw.replace(anchor + limits, anchor, 1)
+
+
 def check_sources(math, probability, plan):
     layouts = ordered.load("paper-checkout-lines") | ordered.load(
         "challenge-checkout-lines"
@@ -71,7 +88,10 @@ def check_sources(math, probability, plan):
                 f"Different tracked Lean input {path}",
             )
         recorded = old if path == EXTRA else raw
+        if path in ARITHMETIC_LIMITS:
+            recorded = original_arithmetic_source(path, raw)
         check(identity(recorded, digest, layouts.get(path)), f"Changed input {path}")
+    check(ARITHMETIC_LIMITS.keys() <= lean.keys(), "Missing arithmetic sources")
     check(EXTRA in lean, "Missing first-prime file")
     addition = check_addition(old, lf(ROOT / EXTRA))
     check(
@@ -84,6 +104,14 @@ def check_sources(math, probability, plan):
         "mixedLineEndings": len(layouts.keys() & current.keys()),
         "currentSha256Lf": build.fingerprint(current),
         "additionalLemma": {"source": EXTRA, "before": HISTORY, "sha256Lf": addition},
+        "arithmeticOptionsOnly": {
+            path: {
+                "archivedSha256": lean[path],
+                "currentSha256Lf": current[path],
+                "added": limits.decode().splitlines(),
+            }
+            for path, (_, limits) in ARITHMETIC_LIMITS.items()
+        },
     }
 
 
