@@ -19,11 +19,48 @@
     "Quot.sound"
   ],
   "sourceSha256Lf": {
-    "lean/SquareFreeYunExecutionWork63.lean": "9417399c97f5388cb4120bc1e058bd88beab0aea1ece934ad76806e58a75c635",
+    "lean/SquareFreeYunExecutionWork63.lean": "0e0660fea5a9a54a12f9775f597614a72f5a08b3807ed1fae6b399b401fbcbbf",
     "lean/AuditSquareFreeYunExecutionWork63.lean": "f5f3d9803e91b50df8592fa03397f8f98c0889a3fb5f41ab010e55838388db4f"
   },
   "compilerLimitMiB": 2048,
   "moduleExitCode": 0,
   "auditExitCode": 0,
-  "boundary": "The paired result-preserving trace joins Yun emission, exact source GCD/division call lists, the structural trace, root bit charge, and controls to coveredSquareFreeCharge. Costed GCD/division results are proved source-equivalent in dependencies but remain separate evaluations. Checked-pipeline operation coverage, EDF, final sort, byte framing, and uniform bit-work are still open."
+  "boundary": "The paired result-preserving trace joins Yun emission, exact source GCD/division call lists, the structural trace, root bit charge, and controls to coveredSquareFreeCharge. Costed GCD/division results are proved source-equivalent in dependencies but remain separate evaluations. Checked-pipeline operation coverage, EDF, final sort, byte framing, and uniform bit-work are still open.",
+  "supplementaryQueries": [
+    "Cryptopals.SquareFreeYunExecutionWork63.layer_result",
+    "Cryptopals.SquareFreeYunExecutionWork63.full_result",
+    "Cryptopals.SquareFreeYunExecutionWork63.full_charge_eq_covered"
+  ],
+  "axiomDependencies": {
+    "Cryptopals.SquareFreeYunExecutionWork63.run_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquareFreeYunExecutionWork63.run_charge_eq_named": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquareFreeYunExecutionWork63.full_charge_le_degree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquareFreeYunExecutionWork63.layer_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquareFreeYunExecutionWork63.full_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.SquareFreeYunExecutionWork63.full_charge_eq_covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
 }

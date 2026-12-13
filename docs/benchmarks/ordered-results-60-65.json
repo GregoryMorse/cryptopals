@@ -24,16 +24,16 @@
       "execution": {
         "build": {
           "TwistWholeMath60": {
-            "seconds": 34.376,
+            "seconds": 12.243,
             "leanCapMiB": 4096,
-            "peakWorkingSetBytes": 2511908864,
+            "peakWorkingSetBytes": 2512474112,
             "warnings": 0
           }
         },
         "query": {
-          "seconds": 31.714,
+          "seconds": 12.056,
           "leanCapMiB": 4096,
-          "peakWorkingSetBytes": 2488229888,
+          "peakWorkingSetBytes": 2488295424,
           "warnings": 0
         },
         "axioms": {
@@ -69,16 +69,16 @@
       "execution": {
         "build": {
           "ConcreteChallenge61ResultReceipt": {
-            "seconds": 24.214,
+            "seconds": 9.383,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1883017216,
+            "peakWorkingSetBytes": 1882804224,
             "warnings": 0
           }
         },
         "query": {
-          "seconds": 24.71,
+          "seconds": 9.594,
           "leanCapMiB": 2048,
-          "peakWorkingSetBytes": 1869303808,
+          "peakWorkingSetBytes": 1869258752,
           "warnings": 0
         },
         "axioms": {
@@ -111,16 +111,16 @@
       "execution": {
         "build": {
           "ConcreteChallenge62WholeMath": {
-            "seconds": 29.346,
+            "seconds": 9.508,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1919864832,
+            "peakWorkingSetBytes": 1922363392,
             "warnings": 0
           }
         },
         "query": {
-          "seconds": 24.566,
+          "seconds": 9.423,
           "leanCapMiB": 2048,
-          "peakWorkingSetBytes": 1904005120,
+          "peakWorkingSetBytes": 1904201728,
           "warnings": 0
         },
         "axioms": {
@@ -166,39 +166,39 @@
         "GCM63WholeRunWork63"
       ],
       "importClosureWithAudits": 289,
-      "sourcePinsSha256": "a90604e82ab54a4489d2d283492328b59e1d508a833275f76394668985cab2c8",
+      "sourcePinsSha256": "a1ba42f488f375f96cfa968cf2e0ff262a5e99d47193dc59344b24b82e641bb7",
       "querySha256Lf": "1035f3611b68e407b87d0a2907bc0c979f44673f5ca9f532e9c1011ad5b92853",
       "execution": {
         "build": {
           "PolynomialCheckedSourceEdfUniformBitWork63": {
-            "seconds": 21.455,
+            "seconds": 7.737,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1469915136,
+            "peakWorkingSetBytes": 1470746624,
             "warnings": 0
           },
           "PolynomialCheckedRouteUniformBitWork63": {
-            "seconds": 21.967,
+            "seconds": 7.397,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1477505024,
+            "peakWorkingSetBytes": 1477746688,
             "warnings": 0
           },
           "GCM63ByteUniformAccountedWork63": {
-            "seconds": 21.489,
+            "seconds": 7.585,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1484419072,
+            "peakWorkingSetBytes": 1484640256,
             "warnings": 0
           },
           "GCM63WholeRunWork63": {
-            "seconds": 21.225,
+            "seconds": 7.334,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1491030016,
+            "peakWorkingSetBytes": 1491427328,
             "warnings": 0
           }
         },
         "query": {
-          "seconds": 20.05,
+          "seconds": 7.235,
           "leanCapMiB": 2048,
-          "peakWorkingSetBytes": 1463365632,
+          "peakWorkingSetBytes": 1462841344,
           "warnings": 0
         },
         "axioms": {
@@ -264,34 +264,34 @@
       "execution": {
         "build": {
           "GCM64OptimizedController": {
-            "seconds": 30.942,
+            "seconds": 10.483,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1980911616,
+            "peakWorkingSetBytes": 1996570624,
             "warnings": 0
           },
           "GCM64SourceMapDotJoin64": {
-            "seconds": 25.059,
+            "seconds": 9.127,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1886752768,
+            "peakWorkingSetBytes": 1886859264,
             "warnings": 0
           },
           "GCM64MemoizedEffect64": {
-            "seconds": 25.654,
+            "seconds": 9.226,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1907154944,
+            "peakWorkingSetBytes": 1908592640,
             "warnings": 0
           },
           "GCM64CertifiedByteResult64": {
-            "seconds": 55.059,
+            "seconds": 17.178,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 2125012992,
+            "peakWorkingSetBytes": 2125729792,
             "warnings": 0
           }
         },
         "query": {
-          "seconds": 25.962,
+          "seconds": 9.286,
           "leanCapMiB": 2048,
-          "peakWorkingSetBytes": 1874325504,
+          "peakWorkingSetBytes": 1874042880,
           "warnings": 0
         },
         "axioms": {
@@ -377,27 +377,27 @@
         "GCM65WholeBitWork65"
       ],
       "importClosureWithAudits": 181,
-      "sourcePinsSha256": "2533b06b82654090fc706c58eb49033c6e066f8810d9c45295ba74d1450ba1c1",
+      "sourcePinsSha256": "f9a1ad4491b962c5f0968b17c92302dbe292be603b8dc5a505f8572535887a93",
       "querySha256Lf": "b16d1e72c9eda300276d6a6de864889b269c9d19d3767d89a6dcc3e88a773954",
       "execution": {
         "build": {
           "GCM65SourceObservation65": {
-            "seconds": 24.918,
+            "seconds": 9.091,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1899159552,
+            "peakWorkingSetBytes": 1898397696,
             "warnings": 0
           },
           "GCM65WholeBitWork65": {
-            "seconds": 26.28,
+            "seconds": 9.25,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1919094784,
+            "peakWorkingSetBytes": 1915838464,
             "warnings": 0
           }
         },
         "query": {
-          "seconds": 27.284,
+          "seconds": 9.534,
           "leanCapMiB": 2048,
-          "peakWorkingSetBytes": 1875972096,
+          "peakWorkingSetBytes": 1875394560,
           "warnings": 0
         },
         "axioms": {

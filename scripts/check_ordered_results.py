@@ -91,18 +91,20 @@ def group(plan, number, names):
     )
 
 
-def execute(exe, entry, query):
+def execute(exe, entry, query, imports=None):
     number = entry["challenge"]
     measurements = {}
     with tempfile.TemporaryDirectory(prefix=f"lean-result-{number}-") as folder:
         work = Path(folder)
         for module in entry["recompiledModules"]:
-            _, detail = compiler.run_compiler(exe, work, module)
+            _, detail = compiler.run_compiler(exe, work, module, imports=imports)
             measurements[module] = detail
             print(f"{number} {module} {detail}", flush=True)
         name = f"ResultAudit{number}"
         (work / f"{name}.lean").write_text(query, encoding="utf-8", newline="\n")
-        out, measurement = compiler.run_compiler(exe, work, name, audit=True)
+        out, measurement = compiler.run_compiler(
+            exe, work, name, audit=True, imports=imports
+        )
         deps = replay.exact_queries(out, entry["orderedNames"])
     return {"build": measurements, "query": measurement, "axioms": deps}
 
@@ -123,7 +125,7 @@ def check_execution(entry, run):
         check(set(used) <= compiler.ALLOWED_AXIOMS, "Unexpected axiom")
 
 
-def audit(plan, fresh=False):
+def audit(plan, fresh=False, *, imports=None):
     forecast = json.loads(build.TARGET.read_bytes())
     replay.checked_scope(plan, forecast, "all")
     jobs = [group(plan, number, names) for number, names in endpoints().items()]
@@ -134,7 +136,7 @@ def audit(plan, fresh=False):
     results = []
     for index, (entry, query, _) in enumerate(jobs):
         if fresh:
-            run = execute(exe, entry, query)
+            run = execute(exe, entry, query, imports)
         else:
             run = archived["results"][index]["execution"]
         check_execution(entry, run)
@@ -168,8 +170,19 @@ def audit(plan, fresh=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("verify", "replay"))
+    parser.add_argument(
+        "--imports",
+        type=Path,
+        help="Prebuilt import directory before the Lake cache for replay",
+    )
     args = parser.parse_args()
-    data = audit(json.loads(replay.PLAN.read_bytes()), fresh=args.mode == "replay")
+    if args.imports and args.mode != "replay":
+        parser.error("--imports is only for replay")
+    data = audit(
+        json.loads(replay.PLAN.read_bytes()),
+        fresh=args.mode == "replay",
+        imports=args.imports,
+    )
     total = sum(len(row["orderedNames"]) for row in data["results"])
     print(f"Checked F15 through F20, {total} exact names.")
 

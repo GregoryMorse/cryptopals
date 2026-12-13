@@ -303,3 +303,16 @@ def test_premise_table_is_numbered_and_exact(original, changed):
     inventory.ledger.check_premises(rows, text)
     with pytest.raises(ValueError):
         inventory.ledger.check_premises(rows, text.replace(original, changed))
+
+
+def test_replay_is_pinned_to_the_reviewed_claims():
+    data = json.loads(inventory.ledger.LEDGER.read_bytes())
+    registry = json.loads(inventory.TARGET.read_bytes())
+    inventory.ledger.check_registered_replay(data, registry)
+    different = {**data, "scopedReplaySha256Lf": "0" * 64}
+    with pytest.raises(ValueError, match="Changed scoped replay"):
+        inventory.ledger.check_registered_replay(different, registry)
+    changed = copy.deepcopy(registry)
+    changed["axiomGroups"][0]["axioms"] = ["propext"]
+    with pytest.raises(ValueError, match="Scoped replay names"):
+        inventory.ledger.check_registered_replay(data, changed)

@@ -10,6 +10,7 @@ import argparse
 import json
 import os
 import re
+import shutil
 import subprocess
 import tomllib
 from concurrent.futures import ThreadPoolExecutor
@@ -414,7 +415,136 @@ def parallel_stats(compiled, graph):
     }
 
 
+def changed_dependencies(graph, order, changed):
+    affected = set(changed)
+    for name in order:
+        if affected.intersection(graph[name]):
+            affected.add(name)
+    return [name for name in order if name in affected]
+
+
+def earlier_inputs(revision, plan):
+    """Only reuse work when the full import order, declarations and queries agree."""
+    check(re.fullmatch(r"[a-f0-9]{40}", revision), "Expected a full Git commit")
+
+    def historical(file):
+        return json.loads(build.git("show", revision + ":" + build.relative(file)))
+
+    previous = historical(RECEIPT)
+    ref = historical(build.TARGET)
+    current = json.loads(build.TARGET.read_bytes())
+    replay.checked_scope(plan, current, "all")
+    check(
+        previous["passed"]
+        and ref["graph"] == current["graph"]
+        and ref["toolchain"] == current["toolchain"] == plan["toolchain"]
+        and ref["configurationSha256Lf"] == current["configurationSha256Lf"]
+        and ref["scanner"] == current["scanner"],
+        "Changed graph, declaration list, query plan, configuration or toolchain",
+    )
+    old = previous["evidence"]
+    compiled = old["compiled"]
+    changed = set(
+        build.git("diff", "--name-only", revision, "HEAD", "--", "lean")
+        .decode()
+        .splitlines()
+    )
+    modules = {build.module_file(m): m for m in compiled}
+    check(changed and changed <= modules.keys(), "Changed sources outside the replay")
+    affected = changed_dependencies(
+        plan["projectImports"], compiled, {modules[p] for p in changed}
+    )
+    return previous, {
+        "fromCommit": revision,
+        "previousEvidenceSha256": fingerprint(old),
+        "changedSources": sorted(changed),
+        "recompiled": affected,
+        "unchangedCompilations": len(compiled) - len(affected),
+    }
+
+
+def check_reuse(plan, evidence):
+    if "reuse" not in evidence:
+        return
+    old, proof = earlier_inputs(evidence["reuse"]["fromCommit"], plan)
+    check(proof == evidence["reuse"], "Wrong source change or dependency closure")
+    before = old["evidence"]
+    check(
+        before["prebuiltObjectsSha256"] == evidence["prebuiltObjectsSha256"]
+        and list(before["compiled"]) == list(evidence["compiled"]),
+        "Different prebuilt objects or rebuilt order",
+    )
+    changed = set(proof["recompiled"])
+    for m, record in evidence["compiled"].items():
+        if m not in changed:
+            check(record == before["compiled"][m], f"Unverified reuse for {m}")
+
+
+def prepare_refresh(revision):
+    """Rebuild the changed part first so endpoint checks can use those exact imports."""
+    plan = json.loads(replay.PLAN.read_bytes())
+    previous, proof = earlier_inputs(revision, plan)
+    records = previous["evidence"]
+    old = records["compiled"]
+    names = {n for query in records["queries"] for n in query["axioms"]}
+    graph = plan["projectImports"]
+    closure = build.closure(graph, {plan["declarations"][n] for n in names})
+    paths = {m: build.module_file(m) for m in closure}
+    replay.check_pins(paths, plan["sourcePins"])
+    prebuilt = sorted(closure - old.keys())
+    pin = records["prebuiltObjectsSha256"]
+    check(prebuilt_pin(prebuilt) == pin, "Prebuilt cache changed")
+    prior = {**previous["context"], "rebuilt": list(old), "prebuiltObjectsSha256": pin}
+    base = OUTPUT / fingerprint(prior)[:20]
+    check(
+        restore(base, list(old), fingerprint(prior)) == old, "Stale baseline checkpoint"
+    )
+    key = fingerprint(
+        [proof, {p: plan["sourcePins"][p] for p in proof["changedSources"]}]
+    )
+    work = OUTPUT / ("incremental-" + key[:20])
+    work.mkdir(parents=True, exist_ok=True)
+    records = restore(work, list(old), key)
+    changed = set(proof["recompiled"])
+    env = environment(work)
+    exe = build.toolchain_path(plan["toolchain"], None)
+    config = tomllib.loads((build.LEAN / "lakefile.toml").read_text(encoding="utf-8"))
+    libraries = {lib["name"]: lib for lib in config["lean_lib"]}
+    print(
+        f"Checked {len(old)} cached objects. Rebuilding {len(changed)} modules.",
+        flush=True,
+    )
+    for m in list(old)[len(records) :]:
+        if m in changed:
+            out, runs = replay.compile_one(
+                exe, work, env, m, replay.caps(libraries[m], config)
+            )
+            replay.exact_queries(out, [])
+            check(not runs[-1]["warnings"], f"Warnings remain in {m}")
+            records[m] = {"objects": object_hashes(work, m), "runs": runs}
+            print(f"Verified {m}", flush=True)
+        else:
+            for suffix in old[m]["objects"]:
+                shutil.copyfile(
+                    object_path(base, m).with_suffix(suffix),
+                    object_path(work, m).with_suffix(suffix),
+                )
+            check(object_hashes(work, m) == old[m]["objects"], f"Changed copy of {m}")
+            records[m] = old[m]
+        save(work / "progress.json", {"key": key, "compiled": records})
+    replay.check_pins(paths, plan["sourcePins"])
+    print(f"Verified imports under {work}", flush=True)
+    return (
+        work,
+        {"rebuilt": list(old), "prebuiltObjectsSha256": pin},
+        records,
+        key,
+        proof,
+    )
+
+
 def validate(plan, rows, registration, modules, context, evidence):
+    check_reuse(plan, evidence)
     rebuilt = list(evidence["compiled"])
     check_partition(plan["projectImports"], modules, rebuilt)
     prebuilt = set(modules) - set(rebuilt)
@@ -446,6 +576,10 @@ def validate(plan, rows, registration, modules, context, evidence):
     matched = replay.compare_registered(registration, found)
     records = [*evidence["compiled"].values(), *queries]
     runs = [r for record in records for r in record["runs"]]
+    reuse = evidence.get("reuse", {})
+    current = [
+        evidence["compiled"][m] for m in reuse.get("recompiled", rebuilt)
+    ] + queries
     peaks = [
         r["peakWorkingSetBytes"] for r in runs if r["peakWorkingSetBytes"] is not None
     ]
@@ -456,6 +590,10 @@ def validate(plan, rows, registration, modules, context, evidence):
         "summary": {
             **parallel_stats(evidence["compiled"], plan["projectImports"]),
             "rebuiltModules": len(rebuilt),
+            "unchangedCompilationsFromPriorRun": reuse.get("unchangedCompilations", 0),
+            "currentCompilationSeconds": round(
+                sum(r["seconds"] for item in current for r in item["runs"]), 3
+            ),
             "prebuiltModules": len(prebuilt),
             "queryGroups": len(jobs),
             "directQueryImports": len({m for roots, _ in jobs for m in roots}),
@@ -473,14 +611,20 @@ def validate(plan, rows, registration, modules, context, evidence):
     }
 
 
-def run(suffix_jobs=1):
+def run(suffix_jobs=1, revision=None):
     data = inputs()
     plan, rows, registration, modules, context = data
-    work, basis, compiled = compile_missing(plan, modules, context, suffix_jobs)
+    reused = {}
+    if revision:
+        work, basis, compiled, key, proof = prepare_refresh(revision)
+        reused["reuse"] = proof
+    else:
+        work, basis, compiled = compile_missing(plan, modules, context, suffix_jobs)
+        key = fingerprint(basis)
     queries = execute_queries(work, plan, rows, registration)
     check(inputs() == data, "Source or inventory change during replay")
     check(
-        restore(work, basis["rebuilt"], fingerprint(basis)) == compiled,
+        restore(work, basis["rebuilt"], key) == compiled,
         "Changed progress",
     )
     check(
@@ -494,6 +638,7 @@ def run(suffix_jobs=1):
             "prebuiltObjectsSha256": basis["prebuiltObjectsSha256"],
             "compiled": compiled,
             "queries": queries,
+            **reused,
         },
     )
     save(RECEIPT, receipt)
@@ -511,7 +656,12 @@ def verify():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["replay", "verify"])
+    parser.add_argument("mode", choices=["replay", "verify", "prepare"])
+    parser.add_argument(
+        "--reuse-from",
+        metavar="COMMIT",
+        help="Checked prior replay snapshot for a source-only update",
+    )
     parser.add_argument(
         "--suffix-jobs",
         type=int,
@@ -520,7 +670,14 @@ def main():
         help="Parallelism for independent compression suffix proofs only",
     )
     args = parser.parse_args()
-    receipt = run(args.suffix_jobs) if args.mode == "replay" else verify()
+    if args.mode == "prepare":
+        if not args.reuse_from:
+            parser.error("prepare needs --reuse-from")
+        prepare_refresh(args.reuse_from)
+        return
+    receipt = (
+        run(args.suffix_jobs, args.reuse_from) if args.mode == "replay" else verify()
+    )
     print(receipt["summary"])
     print(receipt["scopedComparison"])
 

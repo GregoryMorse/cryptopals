@@ -3,8 +3,8 @@
   "scope": "Direct Lean queries using prebuilt imports.",
   "context": {
     "toolchain": "leanprover/lean4:v4.35.0-rc3",
-    "scopedInventorySha256Lf": "434b943ba9f122aa78239dc79c452c1bbf727b413f6d5fd1ce1e1e58c8ca3faa",
-    "sourcePinsSha256": "3e1068e3984db52fcc337718fda6f1afb9ece7aa3c04726445f20ed3fadeb6ba",
+    "scopedInventorySha256Lf": "8c5d67d418b29cf6c2764d715ba0d53a7975238679be94970861f44337e0d656",
+    "sourcePinsSha256": "2c99f7c1d93b4193a81f62b35e761d07c1d84f6dd083904d212529983251ac86",
     "importOrderSha256": "a4d0035422721b58e24a27b46f68b44b04ff129bc3eb85df0a8ef977a80ca0c8",
     "importModules": 3800,
     "mandatoryRebuildRoots": [
@@ -28,16 +28,18 @@
     "parallelBatches": 13,
     "maxBatchSumOfProcessPeaksBytes": 2233294848,
     "rebuiltModules": 577,
+    "unchangedCompilationsFromPriorRun": 547,
+    "currentCompilationSeconds": 354.774,
     "prebuiltModules": 3223,
     "queryGroups": 9,
     "directQueryImports": 128,
-    "compilationSeconds": 11616.52,
+    "compilationSeconds": 11571.035,
     "compilerRetries": 10,
     "peakWorkingSetBytes": 2943393792,
-    "warnings": 6
+    "warnings": 0
   },
   "scopedComparison": {
-    "inventorySha256Lf": "434b943ba9f122aa78239dc79c452c1bbf727b413f6d5fd1ce1e1e58c8ca3faa",
+    "inventorySha256Lf": "8c5d67d418b29cf6c2764d715ba0d53a7975238679be94970861f44337e0d656",
     "distinctNames": 567,
     "dependenciesSha256": "16a82d116b17dcd37be9c68b1852d057a3bad2202bd83deaf16e86a1c5644585"
   },
@@ -6335,15 +6337,15 @@
       },
       "SquareFreeYunExecutionWork63": {
         "objects": {
-          ".olean": "78bc60081f8c997ea419ba72c73c33f76d64794d2f7195216888710b073b2704"
+          ".olean": "200832c8c6e64489b6d436aa70b9f8a2962a465180d121650b1bd12800112d20"
         },
         "runs": [
           {
-            "seconds": 9.975,
+            "seconds": 7.911,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1468248064,
+            "peakWorkingSetBytes": 1467162624,
             "exitCode": 0,
-            "warnings": 4
+            "warnings": 0
           }
         ]
       },
@@ -6619,9 +6621,9 @@
         },
         "runs": [
           {
-            "seconds": 8.492,
+            "seconds": 7.266,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1462476800,
+            "peakWorkingSetBytes": 1461927936,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7609,15 +7611,15 @@
       },
       "PolynomialDdfLayerOrderWork63": {
         "objects": {
-          ".olean": "1e632bf4da4ce53710147cd3dada2bc61b17fa53a9da6b0d2cc8bce4497a3605"
+          ".olean": "a7c810f81e97612d3090aa62bacd4ae47ab1eeea0ab75eb39115ba9ac2c8dcf0"
         },
         "runs": [
           {
-            "seconds": 7.608,
+            "seconds": 10.044,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1480073216,
+            "peakWorkingSetBytes": 1479585792,
             "exitCode": 0,
-            "warnings": 1
+            "warnings": 0
           }
         ]
       },
@@ -7641,9 +7643,9 @@
         },
         "runs": [
           {
-            "seconds": 7.723,
+            "seconds": 7.544,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1491521536,
+            "peakWorkingSetBytes": 1491341312,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7655,9 +7657,9 @@
         },
         "runs": [
           {
-            "seconds": 7.554,
+            "seconds": 7.269,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1473380352,
+            "peakWorkingSetBytes": 1473368064,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7669,9 +7671,9 @@
         },
         "runs": [
           {
-            "seconds": 7.474,
+            "seconds": 7.3,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1480314880,
+            "peakWorkingSetBytes": 1480302592,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7683,9 +7685,9 @@
         },
         "runs": [
           {
-            "seconds": 7.547,
+            "seconds": 7.56,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1484599296,
+            "peakWorkingSetBytes": 1484922880,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7697,9 +7699,9 @@
         },
         "runs": [
           {
-            "seconds": 7.833,
+            "seconds": 7.773,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1486503936,
+            "peakWorkingSetBytes": 1485844480,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7711,9 +7713,9 @@
         },
         "runs": [
           {
-            "seconds": 7.655,
+            "seconds": 7.722,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1484820480,
+            "peakWorkingSetBytes": 1485901824,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7725,9 +7727,9 @@
         },
         "runs": [
           {
-            "seconds": 7.453,
+            "seconds": 7.971,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1492004864,
+            "peakWorkingSetBytes": 1491484672,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7739,9 +7741,9 @@
         },
         "runs": [
           {
-            "seconds": 7.438,
+            "seconds": 7.289,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1481752576,
+            "peakWorkingSetBytes": 1481670656,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7753,9 +7755,9 @@
         },
         "runs": [
           {
-            "seconds": 7.86,
+            "seconds": 7.293,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1482366976,
+            "peakWorkingSetBytes": 1482637312,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7767,9 +7769,9 @@
         },
         "runs": [
           {
-            "seconds": 7.44,
+            "seconds": 7.257,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1484648448,
+            "peakWorkingSetBytes": 1484398592,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7781,9 +7783,9 @@
         },
         "runs": [
           {
-            "seconds": 7.734,
+            "seconds": 7.329,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1489793024,
+            "peakWorkingSetBytes": 1489350656,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7795,9 +7797,9 @@
         },
         "runs": [
           {
-            "seconds": 7.947,
+            "seconds": 7.245,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1479548928,
+            "peakWorkingSetBytes": 1479843840,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7809,9 +7811,9 @@
         },
         "runs": [
           {
-            "seconds": 7.42,
+            "seconds": 7.324,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1483849728,
+            "peakWorkingSetBytes": 1484050432,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7823,9 +7825,9 @@
         },
         "runs": [
           {
-            "seconds": 8.133,
+            "seconds": 7.528,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1481916416,
+            "peakWorkingSetBytes": 1482457088,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7837,9 +7839,9 @@
         },
         "runs": [
           {
-            "seconds": 8.19,
+            "seconds": 7.755,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1484533760,
+            "peakWorkingSetBytes": 1484963840,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7851,9 +7853,9 @@
         },
         "runs": [
           {
-            "seconds": 8.19,
+            "seconds": 7.303,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1479520256,
+            "peakWorkingSetBytes": 1479389184,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7865,9 +7867,9 @@
         },
         "runs": [
           {
-            "seconds": 8.27,
+            "seconds": 7.142,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1480327168,
+            "peakWorkingSetBytes": 1480110080,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7879,9 +7881,9 @@
         },
         "runs": [
           {
-            "seconds": 8.017,
+            "seconds": 7.336,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1488461824,
+            "peakWorkingSetBytes": 1488465920,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7893,9 +7895,9 @@
         },
         "runs": [
           {
-            "seconds": 8.169,
+            "seconds": 7.419,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1493106688,
+            "peakWorkingSetBytes": 1493704704,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7907,9 +7909,9 @@
         },
         "runs": [
           {
-            "seconds": 7.965,
+            "seconds": 7.172,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1482203136,
+            "peakWorkingSetBytes": 1482784768,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7921,9 +7923,9 @@
         },
         "runs": [
           {
-            "seconds": 8.788,
+            "seconds": 7.968,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1554333696,
+            "peakWorkingSetBytes": 1552715776,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7935,9 +7937,9 @@
         },
         "runs": [
           {
-            "seconds": 8.578,
+            "seconds": 7.552,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1543835648,
+            "peakWorkingSetBytes": 1543217152,
             "exitCode": 0,
             "warnings": 0
           }
@@ -7949,9 +7951,9 @@
         },
         "runs": [
           {
-            "seconds": 7.862,
+            "seconds": 7.293,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1490886656,
+            "peakWorkingSetBytes": 1491406848,
             "exitCode": 0,
             "warnings": 0
           }
@@ -8099,15 +8101,15 @@
       },
       "GCM65SignatureRankWork65": {
         "objects": {
-          ".olean": "6831751021cccc089156fc85c68bed0cd6b9ee6bff5fc9b94e1df163dfae68c6"
+          ".olean": "2c003db330f7f26bc7364d36a12fc88e13cadabe47abe3742c568b608c0a0fc8"
         },
         "runs": [
           {
-            "seconds": 9.734,
+            "seconds": 9.557,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1917513728,
+            "peakWorkingSetBytes": 1914671104,
             "exitCode": 0,
-            "warnings": 1
+            "warnings": 0
           }
         ]
       },
@@ -8243,9 +8245,9 @@
         },
         "runs": [
           {
-            "seconds": 9.215,
+            "seconds": 9.132,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1887318016,
+            "peakWorkingSetBytes": 1887313920,
             "exitCode": 0,
             "warnings": 0
           }
@@ -8327,9 +8329,9 @@
         },
         "runs": [
           {
-            "seconds": 9.396,
+            "seconds": 9.068,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1905889280,
+            "peakWorkingSetBytes": 1905541120,
             "exitCode": 0,
             "warnings": 0
           }
@@ -8355,9 +8357,9 @@
         },
         "runs": [
           {
-            "seconds": 9.505,
+            "seconds": 9.329,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1916182528,
+            "peakWorkingSetBytes": 1918459904,
             "exitCode": 0,
             "warnings": 0
           }
@@ -9881,9 +9883,9 @@
         },
         "runs": [
           {
-            "seconds": 21.663,
+            "seconds": 11.094,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 2092322816,
+            "peakWorkingSetBytes": 2093191168,
             "exitCode": 0,
             "warnings": 0
           }
@@ -10521,9 +10523,9 @@
         },
         "runs": [
           {
-            "seconds": 14.13,
+            "seconds": 10.476,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 2110812160,
+            "peakWorkingSetBytes": 2109280256,
             "exitCode": 0,
             "warnings": 0
           }
@@ -10567,16 +10569,16 @@
         },
         "runs": [
           {
-            "seconds": 20.944,
+            "seconds": 6.47,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 2248503296,
+            "peakWorkingSetBytes": 2248716288,
             "exitCode": 3221226505,
             "warnings": 0
           },
           {
-            "seconds": 11.806,
+            "seconds": 11.187,
             "leanCapMiB": 4096,
-            "peakWorkingSetBytes": 2472206336,
+            "peakWorkingSetBytes": 2472091648,
             "exitCode": 0,
             "warnings": 0
           }
@@ -10726,16 +10728,16 @@
         },
         "runs": [
           {
-            "seconds": 6.995,
+            "seconds": 6.725,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 2254323712,
+            "peakWorkingSetBytes": 2254385152,
             "exitCode": 3221226505,
             "warnings": 0
           },
           {
-            "seconds": 11.794,
+            "seconds": 11.305,
             "leanCapMiB": 4096,
-            "peakWorkingSetBytes": 2480820224,
+            "peakWorkingSetBytes": 2480836608,
             "exitCode": 0,
             "warnings": 0
           }
@@ -10903,16 +10905,16 @@
         },
         "runs": [
           {
-            "seconds": 6.741,
+            "seconds": 6.643,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 2254508032,
+            "peakWorkingSetBytes": 2254450688,
             "exitCode": 3221226505,
             "warnings": 0
           },
           {
-            "seconds": 11.511,
+            "seconds": 11.184,
             "leanCapMiB": 4096,
-            "peakWorkingSetBytes": 2483879936,
+            "peakWorkingSetBytes": 2480508928,
             "exitCode": 0,
             "warnings": 0
           }
@@ -10934,16 +10936,16 @@
         },
         "runs": [
           {
-            "seconds": 7.007,
+            "seconds": 6.656,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 2266083328,
+            "peakWorkingSetBytes": 2266152960,
             "exitCode": 3221226505,
             "warnings": 0
           },
           {
-            "seconds": 11.342,
+            "seconds": 11.025,
             "leanCapMiB": 4096,
-            "peakWorkingSetBytes": 2487541760,
+            "peakWorkingSetBytes": 2488025088,
             "exitCode": 0,
             "warnings": 0
           }
@@ -10985,9 +10987,9 @@
         },
         "runs": [
           {
-            "seconds": 11.125,
+            "seconds": 9.075,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1938518016,
+            "peakWorkingSetBytes": 1938780160,
             "exitCode": 0,
             "warnings": 0
           }
@@ -11087,9 +11089,9 @@
         },
         "runs": [
           {
-            "seconds": 9.003,
+            "seconds": 9.02,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 1908011008,
+            "peakWorkingSetBytes": 1907773440,
             "exitCode": 0,
             "warnings": 0
           }
@@ -11111,14 +11113,56 @@
         },
         "runs": [
           {
-            "seconds": 11.033,
+            "seconds": 10.263,
             "leanCapMiB": 2048,
-            "peakWorkingSetBytes": 2039623680,
+            "peakWorkingSetBytes": 2039332864,
             "exitCode": 0,
             "warnings": 0
           }
         ]
       }
-    ]
+    ],
+    "reuse": {
+      "fromCommit": "068ef359879b6178145d655462a5c523bb7af520",
+      "previousEvidenceSha256": "c6db9824b263df4f0d254a74a217a8077ea7db57169477fb7e3f0593653453e0",
+      "changedSources": [
+        "lean/GCM65SignatureRankWork65.lean",
+        "lean/PolynomialDdfLayerOrderWork63.lean",
+        "lean/SquareFreeYunExecutionWork63.lean"
+      ],
+      "recompiled": [
+        "SquareFreeYunExecutionWork63",
+        "PolynomialCheckedFactorStagesTrace63",
+        "PolynomialDdfLayerOrderWork63",
+        "PolynomialCheckedDdfEdfExecutionTrace63",
+        "PolynomialCheckedDdfBitLayerBridge63",
+        "PolynomialCheckedFactorBitTrace63",
+        "DdfCachedLoopBitTrace63",
+        "PolynomialCheckedBranchBitTrace63",
+        "DdfCachedLoopFullBitTrace63",
+        "PolynomialCheckedFullBitTrace63",
+        "PolynomialCheckedAcceptedRouteTrace63",
+        "PolynomialCheckedHostReadoutTrace63",
+        "GCM63ByteHostRoute63",
+        "PolynomialCheckedRootValidationTrace63",
+        "GCM63ByteAdmission63",
+        "GCM63ByteRootValidationJoin63",
+        "GCM63ByteCheckedAttack63",
+        "GCM63ByteUniformAccountedWork63",
+        "GCM63ByteCandidateScanCap63",
+        "GCM63ByteFullCostJoin63",
+        "GCM63ChosenByteMutation63",
+        "GCM63CaptureModel63",
+        "GCM63FourStageUniformCost63",
+        "GCM63AesCounterModel63",
+        "GCM63AesUniformCostJoin63",
+        "GCM63WholeRunWork63",
+        "GCM65SignatureRankWork65",
+        "GCM65SignatureRankSourceJoin65",
+        "GCM65FallbackWholeWork65",
+        "GCM65WholeBitWork65"
+      ],
+      "unchangedCompilations": 547
+    }
   }
 }

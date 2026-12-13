@@ -60,11 +60,13 @@ def reverse_closure(graph, changed):
     return {name: sorted(set(graph[name]) & affected) for name in sorted(affected)}
 
 
-def run_compiler(exe, work, name, audit=False):
+def run_compiler(exe, work, name, audit=False, *, imports=None):
     source = (work if audit else LEAN) / f"{name}.lean"
-    env = dict(
-        os.environ, LEAN_NUM_THREADS="1", LEAN_PATH=str(work) + os.pathsep + lean_path()
-    )
+    search = [str(work)]
+    if imports is not None:
+        search.append(str(imports.resolve(strict=True)))
+    search.append(lean_path())
+    env = dict(os.environ, LEAN_NUM_THREADS="1", LEAN_PATH=os.pathsep.join(search))
     for limit in (LEAN_MEMORY_MIB, EXCEPTION_MEMORY_MIB):
         args = [str(exe), "-M", str(limit), f"--root={source.parent}"]
         if not audit:

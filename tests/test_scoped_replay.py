@@ -194,3 +194,76 @@ def test_only_independent_numbered_suffix_proofs_can_overlap():
         scoped.next_group(tasks, graph, 3)
     with pytest.raises(ValueError, match="Unsupported concurrency"):
         scoped.next_group(tasks, graph, 4)
+
+
+def test_changed_source_requires_all_transitive_importers():
+    plan, _ = small()
+    assert scoped.changed_dependencies(
+        plan["projectImports"], plan["serialOrder"], {"A"}
+    ) == ["A", "B", "D"]
+    assert scoped.changed_dependencies(
+        plan["projectImports"], plan["serialOrder"], {"C"}
+    ) == ["C"]
+
+
+def test_reuse_needs_exact_unchanged_objects_and_rebuilt_closure(monkeypatch):
+    prior = {
+        "compiled": {"A": {"object": "prior"}, "B": {"object": "another"}},
+        "prebuiltObjectsSha256": "pin",
+    }
+    proof = {"fromCommit": "abc", "recompiled": ["B"]}
+    monkeypatch.setattr(
+        scoped, "earlier_inputs", lambda commit, plan: ({"evidence": prior}, proof)
+    )
+    current = copy.deepcopy(prior)
+    current["reuse"] = copy.deepcopy(proof)
+    current["compiled"]["B"]["object"] = "new"
+    scoped.check_reuse({}, current)
+    for field in ("pin", "object", "subset"):
+        broken = copy.deepcopy(current)
+        if field == "pin":
+            broken["prebuiltObjectsSha256"] = "other"
+        elif field == "object":
+            broken["compiled"]["A"]["object"] = "different"
+        else:
+            broken["reuse"]["recompiled"] = []
+        with pytest.raises(ValueError):
+            scoped.check_reuse({}, broken)
+
+
+def test_reference_must_be_a_commit():
+    with pytest.raises(ValueError, match="full Git commit"):
+        scoped.earlier_inputs("HEAD", {})
+
+
+@pytest.mark.parametrize(
+    "stem",
+    [
+        "squarefree-yun-execution-work63-proofs",
+        "polynomial-checked-ddf-edf-execution-trace63-proofs",
+    ],
+)
+def test_all_checked_polynomial_names_have_recorded_axioms(stem):
+    entry = scoped.inventory.ordered.load(stem)
+    pins = entry["sourceSha256Lf"]
+    sources = {}
+    for path, digest in pins.items():
+        raw = scoped.inventory.lf(scoped.build.ROOT / path)
+        assert scoped.sha256(raw).hexdigest() == digest
+        if Path(path).stem.startswith("Audit"):
+            sources[path] = raw.decode()
+    assert len(sources) == 1
+    code = next(iter(sources.values()))
+    types = {
+        line.split()[1] for line in code.splitlines() if line.startswith("#check ")
+    }
+    printed = {
+        line.split()[2]
+        for line in code.splitlines()
+        if line.startswith("#print axioms ")
+    }
+    assert set(entry["supplementaryQueries"]) == types - printed
+    assert entry["axiomDependencies"].keys() == types | printed
+    assert set(entry["theoremNames"]) <= types | printed
+    used = {ax for deps in entry["axiomDependencies"].values() for ax in deps}
+    assert used == set(entry["axiomDependencyUnion"]) <= scoped.replay.ALLOWED_AXIOMS

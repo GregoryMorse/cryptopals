@@ -139,10 +139,51 @@ def check_registration(data: dict, plan: dict) -> dict:
     return registry
 
 
+def check_registered_replay(data: dict, registry: dict) -> None:
+    raw = (ROOT / data["scopedReplay"]).read_bytes().replace(b"\r\n", b"\n")
+    require(
+        sha256(raw).hexdigest() == data["scopedReplaySha256Lf"], "Changed scoped replay"
+    )
+    receipt = json.loads(raw)
+    context, summary = receipt["context"], receipt["summary"]
+    require(
+        receipt["passed"]
+        and not receipt["freshProjectSources"]
+        and not receipt["allTrackedProjectModules"]
+        and not receipt["nativeReleaseChecked"]
+        and context["scopedInventorySha256Lf"]
+        == data["scopedInventorySha256Lf"]
+        == receipt["scopedComparison"]["inventorySha256Lf"]
+        and context["open"] == registry["open"]
+        and context["toolchain"] == registry["toolchain"]
+        and context["importModules"]
+        == summary["rebuiltModules"] + summary["prebuiltModules"]
+        and summary["rebuiltModules"] == len(receipt["evidence"]["compiled"])
+        and summary["directQueryImports"] == registry["declarationModules"]
+        and summary["warnings"] == 0,
+        "Scoped replay inventory or coverage changed",
+    )
+    expected = {
+        name: g["axioms"] for g in registry["axiomGroups"] for name in g["names"]
+    }
+    observed = {}
+    for job in receipt["evidence"]["queries"]:
+        require(not observed.keys() & job["axioms"].keys(), "Repeated scoped query")
+        observed.update(job["axioms"])
+    require(
+        observed == expected
+        and len(observed)
+        == registry["distinctNames"]
+        == receipt["scopedComparison"]["distinctNames"],
+        "Scoped replay names or dependencies differ",
+    )
+
+
 def check_build_accounting(data: dict, front: str) -> None:
     """Keep the planning counts separate from accepted proof evidence."""
     plan = json.loads((ROOT / data["trackedBuildPlanningReceipt"]).read_bytes())
-    check_registration(data, plan)
+    registry = check_registration(data, plan)
+    check_registered_replay(data, registry)
     graph, scanner = plan["graph"], plan["scanner"]
     total = graph["modules"]
     require(
