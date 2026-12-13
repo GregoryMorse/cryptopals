@@ -100,13 +100,31 @@ def plan_groups(plan, rows, additional=()):
     return groups
 
 
-def prioritized(plan, groups, through):
+def prioritized(plan, groups, through, priorities=()):
     graph = plan["allPrerequisites"]
     order, seen = [], set()
-    for _, _, selected in groups[:through]:
+
+    def append(selected):
         new = selected - seen
         order.extend(m for m in plan["serialOrder"] if m in new)
         seen.update(selected)
+
+    for group, (_, _, selected) in enumerate(groups[:through], 1):
+        if group == 8:
+            # Keep the published prefix unchanged. Only reorder selected jobs.
+            for names in priorities:
+                missing = set(names)
+                for m in plan["serialOrder"]:
+                    if not missing:
+                        break
+                    if m not in selected:
+                        continue
+                    hits = missing.intersection(plan["queries"]["static"].get(m, ()))
+                    if hits:
+                        append(build.closure(graph, [m]))
+                        missing.difference_update(hits)
+                check(not missing and seen <= selected, "Incomplete priority group")
+        append(selected)
     if through is None:
         order.extend(m for m in plan["serialOrder"] if m not in seen)
         check(set(order) == graph.keys(), "Missing project source")
@@ -282,7 +300,17 @@ def recipes(plan, modules, generated, config):
 
 
 def execute(
-    plan, modules, generated, source, work, exe, base, objects, *, verify_only=False
+    plan,
+    modules,
+    generated,
+    source,
+    work,
+    exe,
+    base,
+    objects,
+    *,
+    exact,
+    verify_only=False,
 ):
     config = tomllib.loads((source / "lakefile.toml").read_text(encoding="utf-8"))
     env = replay.isolated_env(work)
@@ -306,7 +334,8 @@ def execute(
         )
         dest = objects / key[:2] / key[2:]
         record = fetch(dest, key, work, name, expected, limits, audit)
-        if record:
+        restored = record is not None
+        if restored:
             reused += 1
         else:
             check(not verify_only, f"Unbuilt module: {name}")
@@ -328,9 +357,12 @@ def execute(
                 ],
             }
             check_record(record, key, expected, limits, audit)
-            publish(dest, record, work, name)
         for n, value in record["axioms"].items():
+            if n in exact:
+                check(value == exact[n], f"Exact axiom list changed for {n}")
             check(dependencies.setdefault(n, value) == value, f"Conflicting query: {n}")
+        if not restored:
+            publish(dest, record, work, name)
         outputs[name] = record
 
     return outputs, dependencies, reused
@@ -364,11 +396,20 @@ def supporting(through):
 def scope(plan, rows, registration, through, support):
     check(through is None or 1 <= through <= 8, "Invalid set")
     groups = plan_groups(plan, rows, replay.support_union(support))
-    modules = prioritized(plan, groups, through)
+    priorities = [
+        support[label]
+        for label in ("counterexamples47and48", "scalar66")
+        if label in support
+    ]
+    modules = prioritized(plan, groups, through, priorities)
     generated = plan["queries"]["generated"] if through is None else []
     selected = [n for nums, _, _ in groups[:through] for n in nums]
     names = {name for n in selected for name in rows[n]["names"]}
     expected = {name: registration[1][name] for name in sorted(names)}
+    for name, used in replay.support_union(support).items():
+        check(
+            expected.get(name, used) == used, f"Conflicting supporting list for {name}"
+        )
     if through is None:
         check(expected == registration[1], "Different registered names")
     return modules, generated, selected, expected
@@ -526,6 +567,7 @@ def run(through=None, verify_only=False, *, series=None):
             exe,
             base,
             directory / "objects",
+            exact=expected | replay.support_union(support),
             verify_only=verify_only,
         )
         for m in modules:

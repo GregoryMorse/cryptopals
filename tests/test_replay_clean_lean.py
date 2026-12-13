@@ -257,8 +257,9 @@ def test_job_and_parent_digest_checks(project):
 def test_stale_registration_and_bad_run_are_rejected(project):
     (_, _, registration, *_), _, _ = project
     registration[1]["one"] = []
-    with pytest.raises(ValueError, match="changed scoped"):
+    with pytest.raises(ValueError, match="Exact axiom list changed for one"):
         clean.run(1)
+    assert len(list((clean.BASE / "objects").rglob("result.json"))) == 1
     registration[1]["one"] = ["propext"]
     clean.run(1)
     meta = next((clean.BASE / "objects").rglob("result.json"))
@@ -395,7 +396,7 @@ def test_supporting_names_require_exact_dependencies(project, monkeypatch):
     monkeypatch.setattr(
         clean.replay, "current_support", lambda: {"prior": {"two": ["propext"]}}
     )
-    with pytest.raises(ValueError, match="changed supporting"):
+    with pytest.raises(ValueError, match="Conflicting supporting list for two"):
         clean.run(8)
     assert not (clean.BASE / "through-8.json").exists()
 
@@ -439,3 +440,25 @@ def test_resumed_checkpoint_preserves_original_evidence(tmp_path, change):
     entry["sha256Lf"] = clean.sha(target)
     with pytest.raises(ValueError, match="resumed prefix"):
         check.check_source_checkpoint(live, registry)
+
+
+def test_priority_groups_preserve_the_prefix_and_selected_modules(project):
+    (plan, *_), _, _ = project
+    graph = plan["allPrerequisites"]
+    groups = [([], [], {"A"})] * 7 + [([], [], set(graph))]
+    order = clean.prioritized(plan, groups, 8, [["three"], ["one"]])
+    assert order == ["A", "D", "B", "C", "Other"]
+    assert order[:1] == clean.prioritized(plan, groups, 7)
+    assert set(order) == set(clean.prioritized(plan, groups, 8))
+    groups[-1] = ([], [], {"A", "C"})
+    with pytest.raises(ValueError, match="Incomplete priority group"):
+        clean.prioritized(plan, groups, 8, [["three"]])
+
+
+def test_restored_answers_are_checked_before_later_compilations(project):
+    (_, _, registration, *_), calls, _ = project
+    clean.run(1)
+    registration[1]["one"] = []
+    with pytest.raises(ValueError, match="Exact axiom list changed for one"):
+        clean.run(8)
+    assert calls == ["A", "B"]
