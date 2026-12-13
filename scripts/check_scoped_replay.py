@@ -186,11 +186,14 @@ def check_partition(graph, modules, rebuilt):
             )
 
 
-def partition(graph, modules, cache):
+def partition(graph, modules, cache, *, force=()):
+    required = set(force)
+    check(required <= set(modules), "Forced rebuild outside the import closure")
     pending = set()
     for m in modules:
         if (
-            m in REBUILD
+            m in required
+            or m in REBUILD
             or pending.intersection(graph[m])
             or not object_path(cache, m).is_file()
         ):
@@ -257,8 +260,8 @@ def restore(work, rebuilt, key):
     return previous
 
 
-def compile_missing(plan, modules, context, suffix_jobs=1):
-    rebuilt, prebuilt = partition(plan["projectImports"], modules, CACHE)
+def compile_missing(plan, modules, context, suffix_jobs=1, *, force=()):
+    rebuilt, prebuilt = partition(plan["projectImports"], modules, CACHE, force=force)
     print(f"{len(rebuilt)} modules to compile, {len(prebuilt)} prebuilt", flush=True)
     identity = {
         **context,
@@ -543,7 +546,8 @@ def prepare_refresh(revision):
     )
 
 
-def validate(plan, rows, registration, modules, context, evidence):
+def validate_jobs(plan, rows, modules, context, evidence, *, query_limit=500):
+    """Check compiled jobs against the planned query texts before comparing results."""
     check_reuse(plan, evidence)
     rebuilt = list(evidence["compiled"])
     check_partition(plan["projectImports"], modules, rebuilt)
@@ -558,7 +562,7 @@ def validate(plan, rows, registration, modules, context, evidence):
             "Invalid compiled object digest",
         )
         check_runs(record["runs"])
-    jobs = query_batches(plan, rows)
+    jobs = query_batches(plan, rows, query_limit)
     queries = evidence["queries"]
     check(len(jobs) == len(queries), "Incomplete query groups")
     found = {}
@@ -572,8 +576,8 @@ def validate(plan, rows, registration, modules, context, evidence):
             "Changed query text, names or order",
         )
         found.update(query["axioms"])
-    check(found.keys() == registration[1].keys(), "Different result set")
-    matched = replay.compare_registered(registration, found)
+    declared = {name for row in rows.values() for name in row["names"]}
+    check(found.keys() == declared, "Different result set")
     records = [*evidence["compiled"].values(), *queries]
     runs = [r for record in records for r in record["runs"]]
     reuse = evidence.get("reuse", {})
@@ -583,7 +587,7 @@ def validate(plan, rows, registration, modules, context, evidence):
     peaks = [
         r["peakWorkingSetBytes"] for r in runs if r["peakWorkingSetBytes"] is not None
     ]
-    return {
+    result = {
         "passed": True,
         "scope": "Direct Lean queries using prebuilt imports.",
         "context": context,
@@ -602,13 +606,20 @@ def validate(plan, rows, registration, modules, context, evidence):
             "peakWorkingSetBytes": max(peaks, default=None),
             "warnings": sum(r["warnings"] for r in runs),
         },
-        "scopedComparison": matched,
         "allTrackedProjectModules": False,
         "freshProjectSources": not prebuilt,
         "allPrebuiltObjectsVerifiedAgainstSource": False,
         "nativeReleaseChecked": False,
         "evidence": evidence,
     }
+    return result, found
+
+
+def validate(plan, rows, registration, modules, context, evidence):
+    result, found = validate_jobs(plan, rows, modules, context, evidence)
+    check(found.keys() == registration[1].keys(), "Different result set")
+    result["scopedComparison"] = replay.compare_registered(registration, found)
+    return result
 
 
 def run(suffix_jobs=1, revision=None):
