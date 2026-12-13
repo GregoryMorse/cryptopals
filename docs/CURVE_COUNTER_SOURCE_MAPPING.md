@@ -8,6 +8,25 @@ The [cumulative matching replay](benchmarks/sea-cumulative-matching59-proofs.jso
 
 Run `python scripts/check_curve_scope_snapshot.py verify` after the tracked-source forecast. The supported prime-field and shared-source assumptions still apply. The snapshot does not rerun every host or certify a physical source. Repeat this comparison on the final accepted checkout.
 
+### Individual theorem dependencies
+
+The [curve declaration replay](benchmarks/curve-declaration-replay.json) checked **421 distinct declarations** in a single Lean 4.35.0-rc3 query. It covers the point counts, paired probability bounds, matching work, Schoof and SEA costs, and the arithmetic model in the snapshot. All 369 previously recorded individual axiom lists matched. Five groups supplied 52 names whose earlier reports did not enumerate the dependencies per declaration.
+
+| Group | Newly recorded lists |
+| --- | ---: |
+| Original paired complexity | 6 |
+| Paired complexity families | 5 |
+| Matching counter | 3 |
+| Cumulative matching | 21 |
+| Paired admission | 17 |
+| Total | 52 |
+
+Of all 421 declarations, five have no axioms, 15 use only `propext`, 37 also use `Quot.sound`, and 364 use both plus `Classical.choice`. The [live ledger](LIVE_CLOSURE_LEDGER.json) pins the full receipt. Its checker compares the historical lists and identifies each new one by name. Future combined builds compare all 421 exactly, including the new lists.
+
+The replay rebuilt all 42 declaration modules and three intermediate imports. It used 2,089 prebuilt project dependencies. There were 26 memory retries across the compilations and the query, with zero warnings. The highest working set of 3,384,336,384 bytes occurred in `CurveArithmeticSeaEnvelope`. Lean tried 2,048 MiB first and retried at the configured 4,096 MiB after a memory diagnostic.
+
+Run `python scripts/replay_curve_evidence.py verify` after regenerating the tracked plan to check the receipt against the snapshot, source hashes and query text. The `record` mode runs the compiler using the local project cache and retains completed module checks. It replaces the measured receipt and requires a new ledger digest. This focused run does not recheck host semantics, certify prebuilt dependencies from source or establish the original paper exponents for these implementations.
+
 ## Independent cardinalities
 
 The [point-order argument](../lean/CurveOrderIsolation.lean) only needs to

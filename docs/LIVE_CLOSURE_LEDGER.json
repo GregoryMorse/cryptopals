@@ -21,6 +21,11 @@
     "receipt": "docs/benchmarks/clean-source-through-6.json",
     "sha256Lf": "fde77045268415d67abcdd02452180cbd618606825c2cb96e6e4e9dc384f9432"
   },
+  "curveDeclarationReplay": {
+    "receipt": "docs/benchmarks/curve-declaration-replay.json",
+    "snapshot": "docs/benchmarks/curve-scope-snapshot.json",
+    "sha256Lf": "b6ceb4b90fc73cb7740256daf7214f519680b56a378cdcd7a78256d2b9268576"
+  },
   "trackedBuildPlanningReceipt": "docs/benchmarks/tracked-lean-build-forecast.json",
   "proofEvidenceCutoffCommit": "e03362f7b664c52fc8bd629baf159866e88f9a4f",
   "proofEvidenceCutoffMeaning": "The committed proof sources include the finite validation and rejection theorems, the simultaneous 47/48 obstructions, the numeric 66 result, the eight curve cardinalities, paired curve and errata theorems, and both SEA program audits. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
@@ -256,7 +261,7 @@
       ],
       "status": "open",
       "dependsOn": [],
-      "exit": "The current snapshot reconciles 2,933 source pins and 421 proof names, including the eight independently proved curve orders. Compare the supported paired curve route, paper cost scope and source assumptions to the final frozen inventory, then refresh the forecast.",
+      "exit": "The snapshot reconciles 2,933 source pins. All 421 curve declarations now have individually checked axiom lists, including the eight curve orders. The focused run used 2,089 prebuilt imports. Compare the supported paired curve route, paper cost scope and source assumptions to the final frozen inventory, then refresh the forecast.",
       "sourceMap": "docs/CURVE_COUNTER_SOURCE_MAPPING.md"
     },
     {
@@ -386,7 +391,7 @@
       "step": 4,
       "gate": "F23",
       "dependsOn": [],
-      "nextEvidence": "Repeat the current source and paper comparison on frozen bytes, preserving physical-source assumptions, and refresh the projection.",
+      "nextEvidence": "Repeat the source and paper comparison on frozen bytes. Compare all 421 axiom lists in the combined build, preserve physical-source assumptions and refresh the projection.",
       "status": "open"
     },
     {
@@ -1459,6 +1464,7 @@
   "conditionalResult66": {
     "status": "accepted-under-uniform-raw-and-ideal-fault-world",
     "receipt": "docs/benchmarks/challenge66-scoped-result.json",
+    "combinedScopedReplaySha256Lf": "070108b0f6bdfeb5e6632c860c78dfb354cf37fe6c662026e7d9d9ce2d5ef5fa",
     "proved": "For every numeric scalar in [2^124, challenge60Order), the concrete base and matching public point give modeled whole wrong-or-missing probability <=2^-128 over a normalized uniform finite source. The host version assumes both sampler and non-sampler return contracts.",
     "hostEvidence": "Algorithmic source-level Python/C# induction and 3/3 paired controlled-route tests; literal language semantics are outside Lean",
     "unproved": "Physical OS raw-word distribution and fixed deterministic SHA-256 ideal-function law",

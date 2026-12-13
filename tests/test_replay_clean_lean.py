@@ -68,6 +68,7 @@ def project(tmp_path, monkeypatch):
     reg = ("inventory", {"one": ["propext"], "two": [], "three": []})
     data = plan, ref, reg, rows, {"packages": {"dep": {}}}
     monkeypatch.setattr(clean, "inputs", lambda: data)
+    monkeypatch.setattr(clean.replay, "current_support", lambda: {"prior": {"two": []}})
     tracked = {m: f"lean/{m}.lean" for m in sorted(graph, reverse=True)}
     monkeypatch.setattr(clean.build, "sources", lambda: (None, tracked))
 
@@ -131,6 +132,9 @@ def test_partial_resume_and_full_schedule(project):
     assert calls == ["A", "B", "C", "D"]
     assert through["registeredRows"] == [1, 9, 66]
     assert through["scopedComparison"]["distinctNames"] == 3
+    assert "supportingComparison" not in first
+    assert through["supportingComparison"]["distinctNames"] == 1
+    assert through["supportingComparison"]["alsoRegistered"] == 1
     assert not through["allTrackedProjectModules"]
     assert {47, 48} <= set(through["openChallenges"])
     full = clean.run()
@@ -361,3 +365,44 @@ def test_pinned_source_checkpoint_edits(tmp_path, change, message):
         entry["sha256Lf"] = clean.sha(target)
     with pytest.raises(ValueError, match=message):
         check.check_source_checkpoint(live, registry)
+
+
+def test_supporting_names_add_source_work_without_changing_acceptance(
+    project, monkeypatch
+):
+    (plan, ref, _, _, _), calls, _ = project
+    plan["queries"]["static"]["Other"] = ["support"]
+    ref["scanner"]["queryNamesRoundTripped"] = 5
+    support = {"bounds": {"support": [], "two": []}, "other": {"support": []}}
+    monkeypatch.setattr(clean.replay, "current_support", lambda: support)
+    earlier = clean.run(7)
+    assert "Other" not in calls
+    assert "supportingComparison" not in earlier
+    last = clean.run(8)
+    assert calls.count("Other") == 1
+    assert last["registeredRows"] == [1, 9, 66]
+    assert last["scopedComparison"]["distinctNames"] == 3
+    assert last["supportingComparison"]["distinctNames"] == 2
+    assert last["supportingComparison"]["alsoRegistered"] == 1
+    assert last["supportingComparison"] == clean.run()["supportingComparison"]
+    clean.audit(last, 8)
+    support["bounds"]["support"] = ["propext"]
+    with pytest.raises(ValueError, match="Conflicting supporting"):
+        clean.audit(last, 8)
+
+
+def test_supporting_names_require_exact_dependencies(project, monkeypatch):
+    monkeypatch.setattr(
+        clean.replay, "current_support", lambda: {"prior": {"two": ["propext"]}}
+    )
+    with pytest.raises(ValueError, match="changed supporting"):
+        clean.run(8)
+    assert not (clean.BASE / "through-8.json").exists()
+
+
+def test_supporting_names_require_a_scheduled_query(project, monkeypatch):
+    monkeypatch.setattr(
+        clean.replay, "current_support", lambda: {"prior": {"unknown": []}}
+    )
+    with pytest.raises(ValueError, match="No static audit in set 8"):
+        clean.run(8)

@@ -200,8 +200,10 @@ A set checkpoint selects static audits for the accepted rows through that set an
 | 5 | 40 | 233 | 249 | 1,676 |
 | 6 | 46 | 282 | 273 | 1,859 |
 | 7 | 54 | 366 | 896 | 4,557 |
-| 8 | 64 | 567 | 4,580 | 9,567 |
+| 8 | 64 | 567 | 4,784 | 10,080 |
 | All tracked files and 120 additional query batches | 64 | 567 | 15,264 | 56,513 |
+
+At Set 8 the schedule also includes **516 supporting declarations**. They comprise the [421 curve results](CURVE_COUNTER_SOURCE_MAPPING.md#individual-theorem-dependencies), 45 counterexample results for 47–48, 19 validation results for 56 and 31 results for 66. The previous registration-only selection contained no direct queries for the 421 curve names. The expanded selection adds 204 project modules. The combined build and the Set 8 checkpoint now compare each of these 516 answers to its own pinned axiom list. Four supporting names are also registered challenge conclusions, so there are **1,079 distinct names** with exact reference lists across both groups. The other queries still require the allowed axiom checks.
 
 **Completed through Set 6.** The [project-source receipt](benchmarks/clean-source-through-6.json) covers all 46 accepted rows through Set 6. Lean 4.35.0-rc3 answered 1,959 queries for 1,859 distinct declarations. All 282 names registered for challenges 1–46 matched their individual axiom lists. There were 273 project compilations across the resumed build and zero imports from the project's prebuilt Lake cache. The first 103 module records, including compiler output hashes, match the earlier Sets 1–4 checkpoint exactly.
 

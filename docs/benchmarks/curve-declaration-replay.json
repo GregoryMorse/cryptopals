@@ -1,0 +1,3387 @@
+{
+  "passed": true,
+  "scope": "Curve arithmetic, point counts, paired bounds and cost theorems.",
+  "context": {
+    "toolchain": "leanprover/lean4:v4.35.0-rc3",
+    "curveSnapshotSha256Lf": "b2541704cc3326a74d416b2d0349754ca1a63c5b2c5c2a727e9b8829f1eac4e8",
+    "importOrderSha256": "fdda70cba0fe16f2db3ef07cd35c1f0d134e25d27774cd9aa5a7484ecb74ae42",
+    "sourcePinsSha256": "42045f2da500190ab3210cc20590a70de37c564033858e1c8e6b488b15306fcb",
+    "importModules": 2134,
+    "declarations": {
+      "Cryptopals.CurveArithmeticAtkinControls.atkin_candidate_discriminant_budget_bound": "CurveArithmeticAtkinControls",
+      "Cryptopals.CurveArithmeticAtkinControls.atkin_candidate_proper_control_budget_bound": "CurveArithmeticAtkinControls",
+      "Cryptopals.CurveArithmeticAtkinControls.atkin_candidate_traversal_control_budget_bound": "CurveArithmeticAtkinControls",
+      "Cryptopals.CurveArithmeticAtkinControls.atkin_degree_prices_cell_unit_bound": "CurveArithmeticAtkinControls",
+      "Cryptopals.CurveArithmeticAtkinControls.atkin_degree_prices_nat_unit_bound": "CurveArithmeticAtkinControls",
+      "Cryptopals.CurveArithmeticAtkinControls.atkin_divisor_prices_unit_bound": "CurveArithmeticAtkinControls",
+      "Cryptopals.CurveArithmeticAtkinControls.atkin_frobenius_step_control_budget_bound": "CurveArithmeticAtkinControls",
+      "Cryptopals.CurveArithmeticAtkinControls.atkin_matrix_guard_scalar_budget_bound": "CurveArithmeticAtkinControls",
+      "Cryptopals.CurveArithmeticAtkinControls.atkin_parent_finish_budget_bound": "CurveArithmeticAtkinControls",
+      "Cryptopals.CurveArithmeticAtkinControls.atkin_whole_header_boundary_budget_bound": "CurveArithmeticAtkinControls",
+      "Cryptopals.CurveArithmeticAtkinControls.atkin_whole_input_constant_budget_bound": "CurveArithmeticAtkinControls",
+      "Cryptopals.CurveArithmeticBitRelations.conditional_bits": "CurveArithmeticBitRelations",
+      "Cryptopals.CurveArithmeticBitRelations.maximum_bits": "CurveArithmeticBitRelations",
+      "Cryptopals.CurveArithmeticBitRelations.minimum_bits_left": "CurveArithmeticBitRelations",
+      "Cryptopals.CurveArithmeticBitRelations.minimum_bits_right": "CurveArithmeticBitRelations",
+      "Cryptopals.CurveArithmeticBitRelations.predecessor_bits": "CurveArithmeticBitRelations",
+      "Cryptopals.CurveArithmeticBitRelations.signed_difference_bits": "CurveArithmeticBitRelations",
+      "Cryptopals.CurveArithmeticBitRelations.signed_negation_bits": "CurveArithmeticBitRelations",
+      "Cryptopals.CurveArithmeticBitRelations.signed_product_bits": "CurveArithmeticBitRelations",
+      "Cryptopals.CurveArithmeticBitRelations.signed_sum_bits": "CurveArithmeticBitRelations",
+      "Cryptopals.CurveArithmeticBitRelations.successor_bits": "CurveArithmeticBitRelations",
+      "Cryptopals.CurveArithmeticClassicalControls.auxiliary_administration_price_read_price_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.auxiliary_administration_price_refinement_counter_price_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.coefficient_bit_budget_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.counter_boundary_order_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.counter_root_policy_construction_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.counter_selection_candidate_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.counter_selection_increment_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.counter_selection_test_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.crt_recovery_finish_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.crt_step_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.curve_guard_discriminant_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.derivative_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.division_index_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.division_public_guard_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.division_weighted_public_tagged_input_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.frobenius_scalar_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.manual_square_root_bit_round_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.memo_lookup_probe_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.modular_sum_preparation_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.modulus_construction_map_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.next_auxiliary_comparison_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.next_prime_raw_guard_cost_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.odd_selector_append_cost_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.odd_selector_copy_cost_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.point_scan_finish_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.polynomial_inverse_comparison_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.prepared_initialization_comparison_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.prepared_trace_body_remainder_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.python_square_root_policy_guard_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.python_square_root_policy_initialization_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.retry_result_control_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.trial_prime_guard_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.trial_prime_increment_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.trial_prime_raw_guard_cost_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalControls.trial_prime_remainder_budget_bound": "CurveArithmeticClassicalControls",
+      "Cryptopals.CurveArithmeticClassicalEnvelope.original_signed_price_bound": "CurveArithmeticClassicalEnvelope",
+      "Cryptopals.CurveArithmeticClassicalEnvelope.price_bound": "CurveArithmeticClassicalEnvelope",
+      "Cryptopals.CurveArithmeticContextModel.context_validation_budget": "CurveArithmeticContextModel",
+      "Cryptopals.CurveArithmeticContextModel.context_validation_cost": "CurveArithmeticContextModel",
+      "Cryptopals.CurveArithmeticContextModel.doubled_bit_width": "CurveArithmeticContextModel",
+      "Cryptopals.CurveArithmeticContextModel.nested_count_bit_width": "CurveArithmeticContextModel",
+      "Cryptopals.CurveArithmeticContextModel.raw_power_budget": "CurveArithmeticContextModel",
+      "Cryptopals.CurveArithmeticContextModel.raw_power_cost": "CurveArithmeticContextModel",
+      "Cryptopals.CurveArithmeticContextModel.raw_power_height": "CurveArithmeticContextModel",
+      "Cryptopals.CurveArithmeticContextModel.schoolbook_charge_bound": "CurveArithmeticContextModel",
+      "Cryptopals.CurveArithmeticContextModel.series_reduction_budget": "CurveArithmeticContextModel",
+      "Cryptopals.CurveArithmeticContextModel.series_reduction_cost": "CurveArithmeticContextModel",
+      "Cryptopals.CurveArithmeticControllerControls.controller_collection_call_increment_budget_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.crt_ordering_unit_budget_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.crt_partition_step_budget_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.crt_signed_finish_budget_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.crt_step_arithmetic_budget_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.integer_set_member_budget_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.observation_cache_budget_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.observation_cache_read_budget_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.observation_dedup_comparison_budget_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.observation_ordinary_budget_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.pending_index_array_read_budget_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.pending_index_scan_unit_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.uniform_crt_preparation_precheck_price_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.uniform_scalar_prices_normalize_price_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.uniform_singleton_prices_center_price_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticControllerControls.uniform_singleton_prices_control_price_bound": "CurveArithmeticControllerControls",
+      "Cryptopals.CurveArithmeticElkiesControls.bezout_raw_row_update_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_checked_guards_shape_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_eager_agreement_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_falling_terminal_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_falling_unit_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_fixed_add_index_unit_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_kernel_point_admin_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_kernel_row_counter_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_parent_boundary_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_parent_special_j_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_partial_control_price_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_partial_control_row_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_python_image_scalar_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_regular_proposal_copy_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_root_discriminant_unit_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_root_extraction_header_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_root_pair_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_scan_control_control_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_scan_selection_selection_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_signed_matches_append_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_specialize_header_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_specialize_row_index_unit_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.elkies_trace_finish_unit_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.kernel_derivative_row_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.kernel_gcd_screens_comparison_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.kernel_series_programs_counter_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.kernel_zero_scan_step_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.membership_polynomial_empty_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.modular_root_entry_header_unit_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.modular_root_power_control_unit_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.raw_integer_power_round_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.regular_scalar_instance_guard_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.restriction_product_rows_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.tangent_exponent_control_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.tonelli_halving_row_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.tonelli_update_triple_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.unreduced_triple_step_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticElkiesControls.velu_head_control_budget_bound": "CurveArithmeticElkiesControls",
+      "Cryptopals.CurveArithmeticEntryControls.additional_point_scan_overhead_bound": "CurveArithmeticEntryControls",
+      "Cryptopals.CurveArithmeticEntryControls.entry_byte_unit_budget_bound": "CurveArithmeticEntryControls",
+      "Cryptopals.CurveArithmeticEntryControls.entry_screen_unit_budget_bound": "CurveArithmeticEntryControls",
+      "Cryptopals.CurveArithmeticEntryControls.entry_split_unit_budget_bound": "CurveArithmeticEntryControls",
+      "Cryptopals.CurveArithmeticEntryControls.entry_witness_normalization_budget_bound": "CurveArithmeticEntryControls",
+      "Cryptopals.CurveArithmeticEntryControls.group_point_key_comparison_budget_bound": "CurveArithmeticEntryControls",
+      "Cryptopals.CurveArithmeticEntryControls.group_point_key_encoding_budget_bound": "CurveArithmeticEntryControls",
+      "Cryptopals.CurveArithmeticEntryControls.match_candidate_arithmetic_budget_bound": "CurveArithmeticEntryControls",
+      "Cryptopals.CurveArithmeticEntryControls.match_candidate_range_budget_bound": "CurveArithmeticEntryControls",
+      "Cryptopals.CurveArithmeticEntryControls.point_rhs_arithmetic_budget_bound": "CurveArithmeticEntryControls",
+      "Cryptopals.CurveArithmeticEntryControls.point_scan_guard_budget_bound": "CurveArithmeticEntryControls",
+      "Cryptopals.CurveArithmeticEntryControls.single_candidate_budget_bound": "CurveArithmeticEntryControls",
+      "Cryptopals.CurveArithmeticExpressionRules.binary_power_bits": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.canonical_constants": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.choose_dependent": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.division_bits": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.minimum_left": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.minimum_right": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.of_le_radius": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.of_upper": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.power_bits": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.product_bits": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.remainder": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.remainder_bits": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.sqrt_bits": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.square_root": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.subtraction_bits": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticExpressionRules.sum_bits": "CurveArithmeticExpressionRules",
+      "Cryptopals.CurveArithmeticGeneratorControls.coefficient_buffer_budget_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.coefficient_compare_unit_budget_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.eta_e4_unit_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.eta_euler_unit_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.eta_level_step_budget_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.eta_newton_sum_step_budget_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.eta_newton_write_control_budget_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.eta_newton_write_final_budget_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.eta_normalize_index_unit_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.eta_residual_scan_cell_budget_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.eta_substitute_unit_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.eta_trim_unit_bound_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.generator_core_prices_metadata_price_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.generator_extraction_prices_control_unit_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.generator_extraction_prices_row_advance_price_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.generator_extraction_prices_row_guard_price_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.generator_newton_prices_index_unit_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.generator_power_sum_prices_outer_price_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.generator_power_sum_prices_parameter_unit_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.generator_power_sum_prices_setup_price_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.generator_preparation_prices_basis_control_price_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.generator_seed_bounds_unit_seed_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.series_exact_division_budget_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGeneratorControls.series_multiply_control_budget_bound": "CurveArithmeticGeneratorControls",
+      "Cryptopals.CurveArithmeticGroupModel.affine_addition_bound": "CurveArithmeticGroupModel",
+      "Cryptopals.CurveArithmeticGroupModel.affine_negation_bound": "CurveArithmeticGroupModel",
+      "Cryptopals.CurveArithmeticGroupModel.catalogue_bound": "CurveArithmeticGroupModel",
+      "Cryptopals.CurveArithmeticGroupModel.group_addition_bound": "CurveArithmeticGroupModel",
+      "Cryptopals.CurveArithmeticGroupModel.group_negation_bound": "CurveArithmeticGroupModel",
+      "Cryptopals.CurveArithmeticGroupModel.group_scalar_bound": "CurveArithmeticGroupModel",
+      "Cryptopals.CurveArithmeticGroupModel.membership_bound": "CurveArithmeticGroupModel",
+      "Cryptopals.CurveArithmeticGroupModel.natural_scalar_bound": "CurveArithmeticGroupModel",
+      "Cryptopals.CurveArithmeticGroupModel.normalized_addition_bound": "CurveArithmeticGroupModel",
+      "Cryptopals.CurveArithmeticGroupModel.normalized_membership_bound": "CurveArithmeticGroupModel",
+      "Cryptopals.CurveArithmeticGroupModel.normalized_negation_bound": "CurveArithmeticGroupModel",
+      "Cryptopals.CurveArithmeticGroupModel.signed_scalar_bound": "CurveArithmeticGroupModel",
+      "Cryptopals.CurveArithmeticGroupModel.validated_addition_bound": "CurveArithmeticGroupModel",
+      "Cryptopals.CurveArithmeticGroupModel.validated_scalar_bound": "CurveArithmeticGroupModel",
+      "Cryptopals.CurveArithmeticLinearBridge.of_linear": "CurveArithmeticLinearBridge",
+      "Cryptopals.CurveArithmeticOriginalSizeProfile.canonical_source_profile": "CurveArithmeticOriginalSizeProfile",
+      "Cryptopals.CurveArithmeticOriginalSizeProfile.classical_source_profile": "CurveArithmeticOriginalSizeProfile",
+      "Cryptopals.CurveArithmeticOriginalSizeProfile.entry_bounds": "CurveArithmeticOriginalSizeProfile",
+      "Cryptopals.CurveArithmeticOriginalSizeProfile.source_coefficients": "CurveArithmeticOriginalSizeProfile",
+      "Cryptopals.CurveArithmeticOriginalSizeProfile.source_effective_matching": "CurveArithmeticOriginalSizeProfile",
+      "Cryptopals.CurveArithmeticOriginalSizeProfile.source_height": "CurveArithmeticOriginalSizeProfile",
+      "Cryptopals.CurveArithmeticOriginalSizeProfile.source_matching_value": "CurveArithmeticOriginalSizeProfile",
+      "Cryptopals.CurveArithmeticPolynomialModel.actual_normalization": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.actual_signed_product": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.addition_bound": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.binary_control_bound": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.convolution_bits": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.difference_bound": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.division_bound": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.division_row_bound": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.factor_bound": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.gcd_bound": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.karatsuba_unit_bound": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.multiplication_bound": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.negation_bound": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.normalization_bound": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.normalized_multiply_bound": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.size_le_value": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPolynomialModel.subtraction_row_bound": "CurveArithmeticPolynomialModel",
+      "Cryptopals.CurveArithmeticPowerModel.add": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.base_positive": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.bit_size": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.choose": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.constant_bound": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.divide": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.isBigO": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.loop_bound": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.multiply": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.power": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.power_degree_mono": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.price_mono": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.size_bound": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.subtract": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.sum_bound": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.unshifted_bound": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerModel.weaken": "CurveArithmeticPowerModel",
+      "Cryptopals.CurveArithmeticPowerPrimitives.polynomial_power_bound": "CurveArithmeticPowerPrimitives",
+      "Cryptopals.CurveArithmeticPowerPrimitives.polynomial_product_bound": "CurveArithmeticPowerPrimitives",
+      "Cryptopals.CurveArithmeticPowerPrimitives.scalar_actual_cost": "CurveArithmeticPowerPrimitives",
+      "Cryptopals.CurveArithmeticPowerPrimitives.scalar_power_bound": "CurveArithmeticPowerPrimitives",
+      "Cryptopals.CurveArithmeticPowerPrimitives.scalar_preparation_bound": "CurveArithmeticPowerPrimitives",
+      "Cryptopals.CurveArithmeticPowerPrimitives.scalar_unit_bound": "CurveArithmeticPowerPrimitives",
+      "Cryptopals.CurveArithmeticPreparationModel.basis_bound": "CurveArithmeticPreparationModel",
+      "Cryptopals.CurveArithmeticPreparationModel.j_unit_bound": "CurveArithmeticPreparationModel",
+      "Cryptopals.CurveArithmeticPreparationModel.quotient_bound": "CurveArithmeticPreparationModel",
+      "Cryptopals.CurveArithmeticProgramDependency.classic_budget_execute_independent": "CurveArithmeticProgramDependency",
+      "Cryptopals.CurveArithmeticProgramDependency.classic_height_projection": "CurveArithmeticProgramDependency",
+      "Cryptopals.CurveArithmeticProgramDependency.classic_price_projection": "CurveArithmeticProgramDependency",
+      "Cryptopals.CurveArithmeticProgramDependency.height_budget_congr": "CurveArithmeticProgramDependency",
+      "Cryptopals.CurveArithmeticProgramDependency.height_execute_irrelevant": "CurveArithmeticProgramDependency",
+      "Cryptopals.CurveArithmeticProgramDependency.height_instruction_price_congr": "CurveArithmeticProgramDependency",
+      "Cryptopals.CurveArithmeticProgramDependency.height_propagation_congr": "CurveArithmeticProgramDependency",
+      "Cryptopals.CurveArithmeticProgramDependency.instruction_price_congr": "CurveArithmeticProgramDependency",
+      "Cryptopals.CurveArithmeticProgramDependency.program_budget_eq_sum": "CurveArithmeticProgramDependency",
+      "Cryptopals.CurveArithmeticProgramDependency.program_polynomial_bound": "CurveArithmeticProgramDependency",
+      "Cryptopals.CurveArithmeticProgramDependency.quotient_instruction_price": "CurveArithmeticProgramDependency",
+      "Cryptopals.CurveArithmeticProgramDependency.regular_jet_instruction_price": "CurveArithmeticProgramDependency",
+      "Cryptopals.CurveArithmeticProgramDependency.regular_scalar_instruction_price": "CurveArithmeticProgramDependency",
+      "Cryptopals.CurveArithmeticProgramDependency.scalar_instruction_price": "CurveArithmeticProgramDependency",
+      "Cryptopals.CurveArithmeticReducerModel.cell_bound": "CurveArithmeticReducerModel",
+      "Cryptopals.CurveArithmeticReducerModel.correction_bound": "CurveArithmeticReducerModel",
+      "Cryptopals.CurveArithmeticReducerModel.finish_bound": "CurveArithmeticReducerModel",
+      "Cryptopals.CurveArithmeticReducerModel.long_bound": "CurveArithmeticReducerModel",
+      "Cryptopals.CurveArithmeticReducerModel.newton_step_bound": "CurveArithmeticReducerModel",
+      "Cryptopals.CurveArithmeticReducerModel.preparation_bound": "CurveArithmeticReducerModel",
+      "Cryptopals.CurveArithmeticReducerModel.reduction_bound": "CurveArithmeticReducerModel",
+      "Cryptopals.CurveArithmeticReducerModel.retain_bound": "CurveArithmeticReducerModel",
+      "Cryptopals.CurveArithmeticReducerModel.short_bound": "CurveArithmeticReducerModel",
+      "Cryptopals.CurveArithmeticRegisterModel.update_bound": "CurveArithmeticRegisterModel",
+      "Cryptopals.CurveArithmeticScalarModel.charge_bound": "CurveArithmeticScalarModel",
+      "Cryptopals.CurveArithmeticScalarModel.common_charge": "CurveArithmeticScalarModel",
+      "Cryptopals.CurveArithmeticScalarModel.crt_inverse_bound": "CurveArithmeticScalarModel",
+      "Cryptopals.CurveArithmeticScalarModel.euclid_bound": "CurveArithmeticScalarModel",
+      "Cryptopals.CurveArithmeticScalarModel.euclid_round_bound": "CurveArithmeticScalarModel",
+      "Cryptopals.CurveArithmeticScalarModel.field_operation_bound": "CurveArithmeticScalarModel",
+      "Cryptopals.CurveArithmeticScalarModel.inverse_actual_cost": "CurveArithmeticScalarModel",
+      "Cryptopals.CurveArithmeticScalarModel.inverse_wrapper_bound": "CurveArithmeticScalarModel",
+      "Cryptopals.CurveArithmeticScalarModel.normalization_bound": "CurveArithmeticScalarModel",
+      "Cryptopals.CurveArithmeticScalarModel.normalized_actual_cost": "CurveArithmeticScalarModel",
+      "Cryptopals.CurveArithmeticScalarModel.signed_inverse_bound": "CurveArithmeticScalarModel",
+      "Cryptopals.CurveArithmeticSeaEnvelope.canonical_price_bound": "CurveArithmeticSeaEnvelope",
+      "Cryptopals.CurveArithmeticSeaEnvelope.default_price_bound": "CurveArithmeticSeaEnvelope",
+      "Cryptopals.CurveArithmeticSeaEnvelope.original_price_bound": "CurveArithmeticSeaEnvelope",
+      "Cryptopals.CurveArithmeticSeaEnvelope.supplied_price_bound": "CurveArithmeticSeaEnvelope",
+      "Cryptopals.CurveArithmeticSeriesModel.dot_bound": "CurveArithmeticSeriesModel",
+      "Cryptopals.CurveArithmeticSeriesModel.inverse_bound": "CurveArithmeticSeriesModel",
+      "Cryptopals.CurveArithmeticSeriesModel.inverse_row_bound": "CurveArithmeticSeriesModel",
+      "Cryptopals.CurveArithmeticSeriesModel.inverse_width": "CurveArithmeticSeriesModel",
+      "Cryptopals.CurveArithmeticSeriesModel.multiplication_bound": "CurveArithmeticSeriesModel",
+      "Cryptopals.CurveArithmeticSeriesModel.multiply_width": "CurveArithmeticSeriesModel",
+      "Cryptopals.CurveArithmeticSeriesModel.power_bound": "CurveArithmeticSeriesModel",
+      "Cryptopals.CurveArithmeticSeriesModel.power_height": "CurveArithmeticSeriesModel",
+      "Cryptopals.CurveArithmeticSeriesModel.raw_multiply_bound": "CurveArithmeticSeriesModel",
+      "Cryptopals.CurveArithmeticSeriesModel.reduction_bound": "CurveArithmeticSeriesModel",
+      "Cryptopals.CurveArithmeticSizeAsymptotics.shifted": "CurveArithmeticSizeAsymptotics",
+      "Cryptopals.CurveArithmeticSizeAsymptotics.unshifted": "CurveArithmeticSizeAsymptotics",
+      "Cryptopals.CurveArithmeticSizeProfile.canonical_default_polynomial": "CurveArithmeticSizeProfile",
+      "Cryptopals.CurveArithmeticSizeProfile.canonical_default_radius": "CurveArithmeticSizeProfile",
+      "Cryptopals.CurveArithmeticSizeProfile.classical_fields": "CurveArithmeticSizeProfile",
+      "Cryptopals.CurveArithmeticSizeProfile.coefficient_widths": "CurveArithmeticSizeProfile",
+      "Cryptopals.CurveArithmeticSizeProfile.default_matching": "CurveArithmeticSizeProfile",
+      "Cryptopals.CurveArithmeticSizeProfile.fields_bounded": "CurveArithmeticSizeProfile",
+      "Cryptopals.CurveArithmeticSizeProfile.original_fields": "CurveArithmeticSizeProfile",
+      "Cryptopals.CurveArithmeticSizeProfile.radius_positive": "CurveArithmeticSizeProfile",
+      "Cryptopals.CurveArithmeticSizeProfile.raw_width_bound": "CurveArithmeticSizeProfile",
+      "Cryptopals.CurveArithmeticSizeProfile.signed_height_canonical": "CurveArithmeticSizeProfile",
+      "Cryptopals.CurveArithmeticSizeProfile.supplied_matching": "CurveArithmeticSizeProfile",
+      "Cryptopals.CurveArithmeticSubstitutionModel.composed_isBigO": "CurveArithmeticSubstitutionModel",
+      "Cryptopals.CurveArithmeticSubstitutionModel.maximum": "CurveArithmeticSubstitutionModel",
+      "Cryptopals.CurveArithmeticSubstitutionModel.one_le_power": "CurveArithmeticSubstitutionModel",
+      "Cryptopals.CurveArithmeticSubstitutionModel.rebase": "CurveArithmeticSubstitutionModel",
+      "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_default_order_and_asymptotic": "CurveCounterPairedOriginalComplexity",
+      "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_default_work_bound": "CurveCounterPairedOriginalComplexity",
+      "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_supplied_order_and_asymptotic": "CurveCounterPairedOriginalComplexity",
+      "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_supplied_work_bound": "CurveCounterPairedOriginalComplexity",
+      "Cryptopals.CurveCounterPairedOriginalComplexity.joint_order_and_finite_work": "CurveCounterPairedOriginalComplexity",
+      "Cryptopals.CurveCounterPairedOriginalComplexity.same_cardinality": "CurveCounterPairedOriginalComplexity",
+      "Cryptopals.CurveEdgeOrders.certify": "CurveEdgeOrders",
+      "Cryptopals.CurveEdgeOrders.mersenne31_prime": "CurveEdgeOrders",
+      "Cryptopals.CurveEdgeOrders.order_1009_1": "CurveEdgeOrders",
+      "Cryptopals.CurveEdgeOrders.order_1009_2": "CurveEdgeOrders",
+      "Cryptopals.CurveEdgeOrders.order_101": "CurveEdgeOrders",
+      "Cryptopals.CurveEdgeOrders.order_11": "CurveEdgeOrders",
+      "Cryptopals.CurveEdgeOrders.order_5": "CurveEdgeOrders",
+      "Cryptopals.CurveEdgeOrders.order_7": "CurveEdgeOrders",
+      "Cryptopals.CurveEdgeOrders.order_8089": "CurveEdgeOrders",
+      "Cryptopals.CurveEdgeOrders.order_mersenne31": "CurveEdgeOrders",
+      "Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_isBigO": "CurveEntryPairedComplexityFamily",
+      "Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_work_and_failure": "CurveEntryPairedComplexityFamily",
+      "Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_work_bound": "CurveEntryPairedComplexityFamily",
+      "Cryptopals.CurveEntryPairedComplexityFamily.default_matching_nonnegative": "CurveEntryPairedComplexityFamily",
+      "Cryptopals.CurveEntryPairedComplexityFamily.joint_failure_128": "CurveEntryPairedComplexityFamily",
+      "Cryptopals.CurveNativeMatchingCounter59.filter_sum_le_length_mul": "CurveNativeMatchingCounter59",
+      "Cryptopals.CurveNativeMatchingCounter59.matching_work_fits_int64": "CurveNativeMatchingCounter59",
+      "Cryptopals.CurveNativeMatchingCounter59.point_attempts_fit_int32": "CurveNativeMatchingCounter59",
+      "Cryptopals.CurveOrderIsolation.isolated": "CurveOrderIsolation",
+      "Cryptopals.CurveOrderIsolation.of_period": "CurveOrderIsolation",
+      "Cryptopals.CurveOrderIsolation.separated": "CurveOrderIsolation",
+      "Cryptopals.CurvePairedAdmission59.guards_iff": "CurvePairedAdmission59",
+      "Cryptopals.CurvePairedAdmission59.matching_iff": "CurvePairedAdmission59",
+      "Cryptopals.CurvePairedAdmission59.necessary": "CurvePairedAdmission59",
+      "Cryptopals.CurvePairedAdmission59.simultaneous_iff": "CurvePairedAdmission59",
+      "Cryptopals.CurvePairedAdmission59.small_iff": "CurvePairedAdmission59",
+      "Cryptopals.CurvePairedAdmission59.success_iff": "CurvePairedAdmission59",
+      "Cryptopals.CurvePairedAdmission59.witness_valid": "CurvePairedAdmission59",
+      "Cryptopals.CurvePairedReliability59.all_eq_witness": "CurvePairedReliability59",
+      "Cryptopals.CurvePairedReliability59.all_if_everywhere": "CurvePairedReliability59",
+      "Cryptopals.CurvePairedReliability59.monotone": "CurvePairedReliability59",
+      "Cryptopals.CurvePairedReliability59.possible": "CurvePairedReliability59",
+      "Cryptopals.CurvePairedReliability59.simultaneous_stream": "CurvePairedReliability59",
+      "Cryptopals.CurvePairedReliability59.simultaneous_tables": "CurvePairedReliability59",
+      "Cryptopals.CurvePairedReliability59.stream_bound": "CurvePairedReliability59",
+      "Cryptopals.CurvePairedReliability59.stream_target_iff": "CurvePairedReliability59",
+      "Cryptopals.CurvePairedReliability59.table_bound": "CurvePairedReliability59",
+      "Cryptopals.CurvePairedReliability59.tables_target_iff": "CurvePairedReliability59",
+      "Cryptopals.SEACollectionCapacity59.advanced_product": "SEACollectionCapacity59",
+      "Cryptopals.SEACollectionCapacity59.collection_capacity": "SEACollectionCapacity59",
+      "Cryptopals.SEACollectionCapacity59.generated_prefix": "SEACollectionCapacity59",
+      "Cryptopals.SEACollectionCapacity59.loop_capacity": "SEACollectionCapacity59",
+      "Cryptopals.SEACollectionCapacity59.selector_loop": "SEACollectionCapacity59",
+      "Cryptopals.SEAComplexityFamilies.canonical_default_isBigO": "SEAComplexityFamilies",
+      "Cryptopals.SEAComplexityFamilies.canonical_default_order_and_asymptotic": "SEAComplexityFamilies",
+      "Cryptopals.SEAComplexityFamilies.canonical_default_work_bound": "SEAComplexityFamilies",
+      "Cryptopals.SEAComplexityFamilies.canonical_supplied_isBigO": "SEAComplexityFamilies",
+      "Cryptopals.SEAComplexityFamilies.canonical_supplied_order_and_asymptotic": "SEAComplexityFamilies",
+      "Cryptopals.SEAComplexityFamilies.canonical_supplied_work_bound": "SEAComplexityFamilies",
+      "Cryptopals.SEAComplexityFamilies.field_width_positive": "SEAComplexityFamilies",
+      "Cryptopals.SEAComplexityFamilies.order_and_work": "SEAComplexityFamilies",
+      "Cryptopals.SEAComplexityFamilies.original_growth_isBigO": "SEAComplexityFamilies",
+      "Cryptopals.SEAComplexityFamilies.signed_isBigO": "SEAComplexityFamilies",
+      "Cryptopals.SEAComplexityFamilies.signed_order_and_asymptotic": "SEAComplexityFamilies",
+      "Cryptopals.SEAComplexityFamilies.work_bound": "SEAComplexityFamilies",
+      "Cryptopals.SEAComplexityInputSizes.canonical_default_radius_bound": "SEAComplexityInputSizes",
+      "Cryptopals.SEAComplexityInputSizes.canonical_supplied_radius": "SEAComplexityInputSizes",
+      "Cryptopals.SEAComplexityInputSizes.canonical_supplied_radius_bound": "SEAComplexityInputSizes",
+      "Cryptopals.SEACumulativeMatching59.cumulative_bound": "SEACumulativeMatching59",
+      "Cryptopals.SEACumulativeMatching59.generated_int64": "SEACumulativeMatching59",
+      "Cryptopals.SEACumulativeMatching59.intermediate_int64": "SEACumulativeMatching59",
+      "Cryptopals.SEACumulativeMatching59.refinement_bound": "SEACumulativeMatching59",
+      "Cryptopals.SEACumulativeMatching59.verified_zero": "SEACumulativeMatching59",
+      "Cryptopals.SEAOriginalComplexity.canonical_default_price_bound": "SEAOriginalComplexity",
+      "Cryptopals.SEAOriginalComplexity.canonical_default_work_bound": "SEAOriginalComplexity",
+      "Cryptopals.SEAOriginalComplexity.canonical_supplied_price_bound": "SEAOriginalComplexity",
+      "Cryptopals.SEAOriginalComplexity.canonical_supplied_work_bound": "SEAOriginalComplexity",
+      "Cryptopals.SEAOriginalComplexity.degree_exact": "SEAOriginalComplexity",
+      "Cryptopals.SEAOriginalComplexity.order_and_work": "SEAOriginalComplexity",
+      "Cryptopals.SEAOriginalComplexity.price_bound": "SEAOriginalComplexity",
+      "Cryptopals.SEAOriginalComplexity.unshifted_price_bound": "SEAOriginalComplexity",
+      "Cryptopals.SEAOriginalComplexity.work_bound": "SEAOriginalComplexity",
+      "Cryptopals.SEARefinementCapacity59.charge_step": "SEARefinementCapacity59",
+      "Cryptopals.SEARefinementCapacity59.loop_capacity": "SEARefinementCapacity59",
+      "Cryptopals.SEARefinementCapacity59.size_drop": "SEARefinementCapacity59",
+      "Cryptopals.SEARefinementCapacity59.start_capacity": "SEARefinementCapacity59",
+      "Cryptopals.SEARefinementCapacity59.volume_set": "SEARefinementCapacity59",
+      "Cryptopals.SEAResolveCapacity59.admitted_size": "SEAResolveCapacity59",
+      "Cryptopals.SEAResolveCapacity59.groups_volume": "SEAResolveCapacity59",
+      "Cryptopals.SEAResolveCapacity59.positive_guards": "SEAResolveCapacity59",
+      "Cryptopals.SEAResolveCapacity59.rejected_zero": "SEAResolveCapacity59",
+      "Cryptopals.SEAResolveCapacity59.restrictions_volume": "SEAResolveCapacity59",
+      "Cryptopals.SEAResolveCapacity59.volume_positive": "SEAResolveCapacity59",
+      "Cryptopals.SchoofComplexityFamilies.canonical_coefficient_mono": "SchoofComplexityFamilies",
+      "Cryptopals.SchoofComplexityFamilies.canonical_isBigO": "SchoofComplexityFamilies",
+      "Cryptopals.SchoofComplexityFamilies.canonical_order_and_asymptotic": "SchoofComplexityFamilies",
+      "Cryptopals.SchoofComplexityFamilies.canonical_shifted_isBigO": "SchoofComplexityFamilies",
+      "Cryptopals.SchoofComplexityFamilies.canonical_work_bound": "SchoofComplexityFamilies",
+      "Cryptopals.SchoofComplexityFamilies.field_width_positive": "SchoofComplexityFamilies",
+      "Cryptopals.SchoofComplexityFamilies.order_and_work": "SchoofComplexityFamilies",
+      "Cryptopals.SchoofComplexityFamilies.original_growth_isBigO": "SchoofComplexityFamilies",
+      "Cryptopals.SchoofComplexityFamilies.signed_isBigO": "SchoofComplexityFamilies",
+      "Cryptopals.SchoofComplexityFamilies.signed_order_and_asymptotic": "SchoofComplexityFamilies",
+      "Cryptopals.SchoofComplexityFamilies.signed_shifted_isBigO": "SchoofComplexityFamilies",
+      "Cryptopals.SchoofComplexityFamilies.work_bound": "SchoofComplexityFamilies",
+      "Cryptopals.SchoofOriginalComplexity.canonical_base_bound": "SchoofOriginalComplexity",
+      "Cryptopals.SchoofOriginalComplexity.canonical_order_and_work": "SchoofOriginalComplexity",
+      "Cryptopals.SchoofOriginalComplexity.canonical_price_bound": "SchoofOriginalComplexity",
+      "Cryptopals.SchoofOriginalComplexity.canonical_radius": "SchoofOriginalComplexity",
+      "Cryptopals.SchoofOriginalComplexity.canonical_residue_order_and_work": "SchoofOriginalComplexity",
+      "Cryptopals.SchoofOriginalComplexity.canonical_work_bound": "SchoofOriginalComplexity",
+      "Cryptopals.SchoofOriginalComplexity.degree_exact": "SchoofOriginalComplexity",
+      "Cryptopals.SchoofOriginalComplexity.order_and_work": "SchoofOriginalComplexity",
+      "Cryptopals.SchoofOriginalComplexity.price_bound": "SchoofOriginalComplexity",
+      "Cryptopals.SchoofOriginalComplexity.price_family_isBigO": "SchoofOriginalComplexity",
+      "Cryptopals.SchoofOriginalComplexity.radius_positive": "SchoofOriginalComplexity",
+      "Cryptopals.SchoofOriginalComplexity.unshifted_price_bound": "SchoofOriginalComplexity",
+      "Cryptopals.SchoofOriginalComplexity.unshifted_work_bound": "SchoofOriginalComplexity",
+      "Cryptopals.SchoofOriginalComplexity.work_bound": "SchoofOriginalComplexity"
+    },
+    "groupSizes": {
+      "schoof-complexity-source-checkpoint": 28,
+      "sea-complexity-source-checkpoint": 24,
+      "curve-arithmetic-model-source-checkpoint": 304,
+      "curve-counter-complexity-source-checkpoint": 14,
+      "curve-counter-paired-original-complexity-proofs": 6,
+      "curve-entry-paired-complexity-family-proofs": 5,
+      "curve-edge-orders-proofs": 13,
+      "curve-native-matching-counter59-proofs": 3,
+      "sea-cumulative-matching59-proofs": 21,
+      "curve-paired-admission59-proofs": 17
+    },
+    "previouslyIndividual": 369,
+    "newIndividualResults": [
+      "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_default_order_and_asymptotic",
+      "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_default_work_bound",
+      "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_supplied_order_and_asymptotic",
+      "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_supplied_work_bound",
+      "Cryptopals.CurveCounterPairedOriginalComplexity.joint_order_and_finite_work",
+      "Cryptopals.CurveCounterPairedOriginalComplexity.same_cardinality",
+      "Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_isBigO",
+      "Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_work_and_failure",
+      "Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_work_bound",
+      "Cryptopals.CurveEntryPairedComplexityFamily.default_matching_nonnegative",
+      "Cryptopals.CurveEntryPairedComplexityFamily.joint_failure_128",
+      "Cryptopals.CurveNativeMatchingCounter59.filter_sum_le_length_mul",
+      "Cryptopals.CurveNativeMatchingCounter59.matching_work_fits_int64",
+      "Cryptopals.CurveNativeMatchingCounter59.point_attempts_fit_int32",
+      "Cryptopals.CurvePairedAdmission59.guards_iff",
+      "Cryptopals.CurvePairedAdmission59.matching_iff",
+      "Cryptopals.CurvePairedAdmission59.necessary",
+      "Cryptopals.CurvePairedAdmission59.simultaneous_iff",
+      "Cryptopals.CurvePairedAdmission59.small_iff",
+      "Cryptopals.CurvePairedAdmission59.success_iff",
+      "Cryptopals.CurvePairedAdmission59.witness_valid",
+      "Cryptopals.CurvePairedReliability59.all_eq_witness",
+      "Cryptopals.CurvePairedReliability59.all_if_everywhere",
+      "Cryptopals.CurvePairedReliability59.monotone",
+      "Cryptopals.CurvePairedReliability59.possible",
+      "Cryptopals.CurvePairedReliability59.simultaneous_stream",
+      "Cryptopals.CurvePairedReliability59.simultaneous_tables",
+      "Cryptopals.CurvePairedReliability59.stream_bound",
+      "Cryptopals.CurvePairedReliability59.stream_target_iff",
+      "Cryptopals.CurvePairedReliability59.table_bound",
+      "Cryptopals.CurvePairedReliability59.tables_target_iff",
+      "Cryptopals.SEACollectionCapacity59.advanced_product",
+      "Cryptopals.SEACollectionCapacity59.collection_capacity",
+      "Cryptopals.SEACollectionCapacity59.generated_prefix",
+      "Cryptopals.SEACollectionCapacity59.loop_capacity",
+      "Cryptopals.SEACollectionCapacity59.selector_loop",
+      "Cryptopals.SEACumulativeMatching59.cumulative_bound",
+      "Cryptopals.SEACumulativeMatching59.generated_int64",
+      "Cryptopals.SEACumulativeMatching59.intermediate_int64",
+      "Cryptopals.SEACumulativeMatching59.refinement_bound",
+      "Cryptopals.SEACumulativeMatching59.verified_zero",
+      "Cryptopals.SEARefinementCapacity59.charge_step",
+      "Cryptopals.SEARefinementCapacity59.loop_capacity",
+      "Cryptopals.SEARefinementCapacity59.size_drop",
+      "Cryptopals.SEARefinementCapacity59.start_capacity",
+      "Cryptopals.SEARefinementCapacity59.volume_set",
+      "Cryptopals.SEAResolveCapacity59.admitted_size",
+      "Cryptopals.SEAResolveCapacity59.groups_volume",
+      "Cryptopals.SEAResolveCapacity59.positive_guards",
+      "Cryptopals.SEAResolveCapacity59.rejected_zero",
+      "Cryptopals.SEAResolveCapacity59.restrictions_volume",
+      "Cryptopals.SEAResolveCapacity59.volume_positive"
+    ]
+  },
+  "summary": {
+    "maximumConcurrentCompilers": 1,
+    "parallelBatches": 0,
+    "maxBatchSumOfProcessPeaksBytes": null,
+    "rebuiltModules": 45,
+    "unchangedCompilationsFromPriorRun": 0,
+    "currentCompilationSeconds": 789.658,
+    "prebuiltModules": 2089,
+    "queryGroups": 1,
+    "directQueryImports": 42,
+    "compilationSeconds": 789.658,
+    "compilerRetries": 26,
+    "peakWorkingSetBytes": 3384336384,
+    "warnings": 0
+  },
+  "allTrackedProjectModules": false,
+  "freshProjectSources": false,
+  "allPrebuiltObjectsVerifiedAgainstSource": false,
+  "nativeReleaseChecked": false,
+  "evidence": {
+    "prebuiltObjectsSha256": "24cb7c0c8fc4cc370ec1daea1f0c191be86e0879cd370c7bcaeffd648ba18f05",
+    "compiled": {
+      "CurveArithmeticPowerModel": {
+        "objects": {
+          ".olean": "73ee777bf867cd1f5d99b28430c708bc7b48a560c2871e9fa9f1957033e5a990"
+        },
+        "runs": [
+          {
+            "seconds": 6.402,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1134989312,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveNativeMatchingCounter59": {
+        "objects": {
+          ".olean": "c752619b314dcf8fe6a37705e89300c2e2c6dd09c5edf76318d08d669cb93eca"
+        },
+        "runs": [
+          {
+            "seconds": 1.047,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 464932864,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticLinearBridge": {
+        "objects": {
+          ".olean": "4d7aa416817ea8d005c3ff876af709f94065695959fe90c97622dea046c9d825"
+        },
+        "runs": [
+          {
+            "seconds": 6.552,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1118859264,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticRegisterModel": {
+        "objects": {
+          ".olean": "2b5a32a30ddc370b06c35989a9f669588c0c84ffe711e8798bab11c5c04f580a"
+        },
+        "runs": [
+          {
+            "seconds": 7.143,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1119637504,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticSizeAsymptotics": {
+        "objects": {
+          ".olean": "2af8fc992bda4b2c9aaff68c5bd7061d7b10155d216dd88e03539e8e84d75ded"
+        },
+        "runs": [
+          {
+            "seconds": 7.125,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1125318656,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticSubstitutionModel": {
+        "objects": {
+          ".olean": "bc0e4af3770fff4f633f0e9a8e537bf1269242b679423fac953e86c14e1cb84d"
+        },
+        "runs": [
+          {
+            "seconds": 6.5,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1123790848,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticExpressionRules": {
+        "objects": {
+          ".olean": "dd2125e4448bbf4b436fe475be7a79f24ebf53827b03fd554ae2db52aa91ecfb"
+        },
+        "runs": [
+          {
+            "seconds": 7.132,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1130545152,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticBitRelations": {
+        "objects": {
+          ".olean": "a57ebf39f19ecdaa1b73d01988c4a07aebe6c25b449fe7cc27f76424893ecb59"
+        },
+        "runs": [
+          {
+            "seconds": 6.906,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1123545088,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticSizeProfile": {
+        "objects": {
+          ".olean": "fc67b8e76f82cf5b132dbe6291de99fb430eb034cc8fa51772b972b8a5d3b1f6"
+        },
+        "runs": [
+          {
+            "seconds": 7.599,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1147674624,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticExpressionEngine": {
+        "objects": {
+          ".olean": "52f63eee24f737689aa13cf024b044140dfd26cd246b91feae835d0ef1155ae7"
+        },
+        "runs": [
+          {
+            "seconds": 19.111,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1355886592,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "SEAComplexityInputSizes": {
+        "objects": {
+          ".olean": "14cece399431b57ca0fb76ccbcc1b3b969c7b89744628bacda5293357c2975ab"
+        },
+        "runs": [
+          {
+            "seconds": 9.721,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1132654592,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveOrderIsolation": {
+        "objects": {
+          ".olean": "0f4bba6f959f48c6b8584bb27b38381104cbd477b1c808f7a8834c4ed996acc9",
+          ".olean.private": "34448a18003f04850267b8c5ffe8fa99ee3baa73dceb154903d7ba77d0036c83",
+          ".olean.server": "fdb69fa52cc334e60056f692901f8f83dc01e966fa1d7ecce32e1ea0e4efb8ac",
+          ".ir": "6fb6a3eb7f410fa7ec8ab1cec4d72f2ab11137d75199a1e6e79e048d8fd460b3"
+        },
+        "runs": [
+          {
+            "seconds": 13.646,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 839311360,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveEdgeOrders": {
+        "objects": {
+          ".olean": "72531fe7065a0632d1b4199d5ac89695c9763faa3bbf42a064001a60f07ea926",
+          ".olean.private": "1e7a53c2521f5be287c137ee010062668c93437ec291e0ab246af9f250fe47d0",
+          ".olean.server": "a558d0e2f4b64e14cf76c86c9bb4a21bdfacfd9584a539594be64113ecf1933a",
+          ".ir": "a740b7a0dd48985a16213c4551f30b7a480bd4d39c11f577e21af8ccbb2ddfc7"
+        },
+        "runs": [
+          {
+            "seconds": 9.301,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 853856256,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticScalarModel": {
+        "objects": {
+          ".olean": "a13b4c0864f406aaeca20694cefefdd0b8d7f005b3a71ec01d9c115bb5d20b55"
+        },
+        "runs": [
+          {
+            "seconds": 18.825,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1859469312,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticGroupModel": {
+        "objects": {
+          ".olean": "ede75e62ce0d110163689cee2b64ba9d597d0cba95fd08fddd69e29a07268222"
+        },
+        "runs": [
+          {
+            "seconds": 12.817,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1886044160,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticEntryControls": {
+        "objects": {
+          ".olean": "947c8736ed215e44aea45c2ffe409a6b3c44abcbf69daf5d08739aec7ec56396"
+        },
+        "runs": [
+          {
+            "seconds": 10.974,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1950294016,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "SEAResolveCapacity59": {
+        "objects": {
+          ".olean": "c01f58688838aeae85ac38ac83bdba635bb9dcf323f6ff506a730433ef1d0a01"
+        },
+        "runs": [
+          {
+            "seconds": 9.898,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1893883904,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticGeneratorControls": {
+        "objects": {
+          ".olean": "1570d56c3ae82f354c6635bd3a2df9f2defbe8a24929646e7f82d00db3f9deb6"
+        },
+        "runs": [
+          {
+            "seconds": 32.97,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2148696064,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticPolynomialModel": {
+        "objects": {
+          ".olean": "77c90232514b1bc53576ac260ffd6c5ac46ceb825059a91a3d92d1eb83bcd62b"
+        },
+        "runs": [
+          {
+            "seconds": 13.298,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1885310976,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticReducerModel": {
+        "objects": {
+          ".olean": "82f16390a80597288df96b7bf0d70bd63f36334ad8e9ec3d80912318572b3e6e"
+        },
+        "runs": [
+          {
+            "seconds": 11.858,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 1878794240,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticSeriesModel": {
+        "objects": {
+          ".olean": "7332e00a6fac67ac5cf69ccceec1ce6e9396be501897c16d7e699c633c3a837c"
+        },
+        "runs": [
+          {
+            "seconds": 13.861,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2147950592,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 15.507,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2236346368,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticPreparationModel": {
+        "objects": {
+          ".olean": "d5be059f706f7a79bd18d076340f144d5295cecc031af044300c21d68686159a"
+        },
+        "runs": [
+          {
+            "seconds": 11.123,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2227273728,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 13.529,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2265903104,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticPowerPrimitives": {
+        "objects": {
+          ".olean": "47a9842d98400967b456b19bf8b7d069f2ce1fc3eb49ad3e1c311ec90949e872"
+        },
+        "runs": [
+          {
+            "seconds": 11.74,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2148081664,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 12.715,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2166489088,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticElkiesControls": {
+        "objects": {
+          ".olean": "d4137ecf7cc9b56f286e41f4440a83a3436ab58b9fc869ec53a7fa86f9bb0524"
+        },
+        "runs": [
+          {
+            "seconds": 11.165,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2150842368,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.984,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2199937024,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticContextModel": {
+        "objects": {
+          ".olean": "dca8d1f3c1340b495d65cdcd449190a6bda4a363f9957c3646c76e76a0eab423"
+        },
+        "runs": [
+          {
+            "seconds": 10.194,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2151948288,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 10.832,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2177286144,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticAtkinControls": {
+        "objects": {
+          ".olean": "bdd8fadedf223a2ab89a36a298d909751770c86db36755e153c67bf4e4c647b2"
+        },
+        "runs": [
+          {
+            "seconds": 10.229,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2184593408,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 10.629,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2226876416,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticControllerControls": {
+        "objects": {
+          ".olean": "3c88189851fdfa1339485e8287782d04cac9a793ba5bae4617d4bc454945bd17"
+        },
+        "runs": [
+          {
+            "seconds": 29.167,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2227499008,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 12.534,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2484826112,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "SEARefinementCapacity59": {
+        "objects": {
+          ".olean": "3121ebdb0a3c4a3020df53fb344a4cd8b63bf9f891cc3342e56b1846a896c821"
+        },
+        "runs": [
+          {
+            "seconds": 6.674,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2228572160,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.532,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2483892224,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "SEACollectionCapacity59": {
+        "objects": {
+          ".olean": "ab5027799f176fd2a8612293444b3e0f8c22d8d37ed97b0415cda1d8faaeb098"
+        },
+        "runs": [
+          {
+            "seconds": 6.592,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2243207168,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.839,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2496593920,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "SEACumulativeMatching59": {
+        "objects": {
+          ".olean": "3f5b6417512b2ec3f7b9539bb0f11a46061c7a248decf50e6469706d38a3b9fd"
+        },
+        "runs": [
+          {
+            "seconds": 6.783,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2243899392,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.577,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2493874176,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticClassicalControls": {
+        "objects": {
+          ".olean": "d45da8c2b605a56fb2e286841de5a0b084a76edd250dc5bd197d4d08ec2636c1"
+        },
+        "runs": [
+          {
+            "seconds": 6.598,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2245980160,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 12.955,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2521636864,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticProgramDependency": {
+        "objects": {
+          ".olean": "b2155abe5ce60bc32a2fa4f84e8e0ab9564f58923d6f2b57bfe42201391f9e08"
+        },
+        "runs": [
+          {
+            "seconds": 6.674,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2250702848,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.356,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2496262144,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticOriginalSizeProfile": {
+        "objects": {
+          ".olean": "c9b61beb21544d34eff764be3f96f7df8d0c2cc27667991f266aef04795b009f"
+        },
+        "runs": [
+          {
+            "seconds": 6.819,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2253385728,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.651,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2489344000,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticClassicalEnvelope": {
+        "objects": {
+          ".olean": "f7e16786dc8dc50f9d1fed66568398c17b775b33bcf19acd872e0ca8d16ad969"
+        },
+        "runs": [
+          {
+            "seconds": 6.971,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2325262336,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 13.518,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2587885568,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveArithmeticSeaEnvelope": {
+        "objects": {
+          ".olean": "18c457aff00b65769f7ab99f001815075ca917c82a2b4e1fe641140428086239"
+        },
+        "runs": [
+          {
+            "seconds": 6.521,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2325368832,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 41.549,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 3384336384,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "SchoofOriginalComplexity": {
+        "objects": {
+          ".olean": "ff5dd8b46d38d3d3046dfe78d20ab523198efa37d79e1192870f0524c58b8de5"
+        },
+        "runs": [
+          {
+            "seconds": 6.437,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2326540288,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 12.464,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2580779008,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "SEAOriginalComplexity": {
+        "objects": {
+          ".olean": "0754bcde2e5ed21199c1544ab1dffc77508f39c0f1265ef3a254beaff56de578"
+        },
+        "runs": [
+          {
+            "seconds": 6.667,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2325393408,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.511,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2571460608,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "SchoofComplexityFamilies": {
+        "objects": {
+          ".olean": "e12d24c1c5e624369f65e021cba7540a1685c186b1e0e20cdb6c05e0d5b9f285"
+        },
+        "runs": [
+          {
+            "seconds": 6.948,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2325671936,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.821,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2575003648,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveEntryPairedContract": {
+        "objects": {
+          ".olean": "d410950f5a9657c0612facb546f8dfd3d4c20483b6fe755640d6fb091667d22f"
+        },
+        "runs": [
+          {
+            "seconds": 7.277,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2339405824,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.918,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2595737600,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "SEAComplexityFamilies": {
+        "objects": {
+          ".olean": "24770fb0a4e6d6f404d4f7e3df99374bdb86ada1cb32a91290666a8fca86fde8"
+        },
+        "runs": [
+          {
+            "seconds": 6.657,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2325381120,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.774,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2575769600,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveEntryPairedComplexityFamily": {
+        "objects": {
+          ".olean": "629eaf84ea4ce26dc4be6cae9cc1647bf137bb8d903bf99914a7b923f362589a"
+        },
+        "runs": [
+          {
+            "seconds": 6.774,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2339532800,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.819,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2591088640,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveEntrySharedStreamContract": {
+        "objects": {
+          ".olean": "618587ba98cdf3f4d9d22f62e2196150c1ba7f5a7bac374605cfd793a3f7739b"
+        },
+        "runs": [
+          {
+            "seconds": 6.716,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2340691968,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.792,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2590887936,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurveCounterPairedOriginalComplexity": {
+        "objects": {
+          ".olean": "a1a89e125975d301cbf620f5b4d8910ce69f4f1cdef624f85c956b608323d339"
+        },
+        "runs": [
+          {
+            "seconds": 6.71,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2325831680,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.851,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2580443136,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurvePairedAdmission59": {
+        "objects": {
+          ".olean": "a654e9a1e2de019e5ac488b29e65d3969ac0442e19a583ede281206eb24f6358"
+        },
+        "runs": [
+          {
+            "seconds": 6.583,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2340737024,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.93,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2592575488,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      },
+      "CurvePairedReliability59": {
+        "objects": {
+          ".olean": "1f6b4d17cb6c0d1e0542aa161ce2733a3fe27a0ac7f0a765e23a39e1255404b8"
+        },
+        "runs": [
+          {
+            "seconds": 6.811,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2340728832,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 11.951,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2587877376,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      }
+    },
+    "queries": [
+      {
+        "querySha256Lf": "d1d0f974f1cb339d16e7dd41cc40a2e1b0bb6d1cb022bb8fefb86ab14e8acb7f",
+        "axioms": {
+          "Cryptopals.CurveArithmeticAtkinControls.atkin_candidate_discriminant_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticAtkinControls.atkin_candidate_proper_control_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticAtkinControls.atkin_candidate_traversal_control_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticAtkinControls.atkin_degree_prices_cell_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticAtkinControls.atkin_degree_prices_nat_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticAtkinControls.atkin_divisor_prices_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticAtkinControls.atkin_frobenius_step_control_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticAtkinControls.atkin_matrix_guard_scalar_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticAtkinControls.atkin_parent_finish_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticAtkinControls.atkin_whole_header_boundary_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticAtkinControls.atkin_whole_input_constant_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticBitRelations.conditional_bits": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticBitRelations.maximum_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticBitRelations.minimum_bits_left": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticBitRelations.minimum_bits_right": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticBitRelations.predecessor_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticBitRelations.signed_difference_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticBitRelations.signed_negation_bits": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticBitRelations.signed_product_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticBitRelations.signed_sum_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticBitRelations.successor_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.auxiliary_administration_price_read_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.auxiliary_administration_price_refinement_counter_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.coefficient_bit_budget_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.counter_boundary_order_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.counter_root_policy_construction_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.counter_selection_candidate_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.counter_selection_increment_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.counter_selection_test_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.crt_recovery_finish_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.crt_step_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.curve_guard_discriminant_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.derivative_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.division_index_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.division_public_guard_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.division_weighted_public_tagged_input_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.euclidean_work_bound_division_charge_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.frobenius_scalar_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.manual_square_root_bit_round_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.memo_lookup_probe_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.modular_sum_preparation_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.modulus_construction_map_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.next_auxiliary_comparison_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.next_prime_raw_guard_cost_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.odd_selector_append_cost_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.odd_selector_copy_cost_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.point_scan_finish_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.polynomial_inverse_comparison_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.prepared_initialization_comparison_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.prepared_trace_body_remainder_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.python_square_root_policy_guard_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.python_square_root_policy_initialization_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.retry_result_control_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.trial_prime_guard_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.trial_prime_increment_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.trial_prime_raw_guard_cost_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalControls.trial_prime_remainder_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalEnvelope.original_signed_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticClassicalEnvelope.price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticContextModel.context_validation_budget": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticContextModel.context_validation_cost": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticContextModel.doubled_bit_width": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticContextModel.nested_count_bit_width": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticContextModel.raw_power_budget": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticContextModel.raw_power_cost": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticContextModel.raw_power_height": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticContextModel.schoolbook_charge_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticContextModel.series_reduction_budget": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticContextModel.series_reduction_cost": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.controller_collection_call_increment_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.crt_ordering_unit_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.crt_partition_step_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.crt_signed_finish_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.crt_step_arithmetic_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.integer_set_member_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.observation_cache_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.observation_cache_read_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.observation_dedup_comparison_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.observation_ordinary_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.pending_index_array_read_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.pending_index_scan_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.uniform_crt_preparation_precheck_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.uniform_scalar_prices_normalize_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.uniform_singleton_prices_center_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticControllerControls.uniform_singleton_prices_control_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.bezout_raw_row_update_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_checked_guards_shape_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_eager_agreement_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_falling_terminal_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_falling_unit_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_fixed_add_index_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_kernel_point_admin_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_kernel_row_counter_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_parent_boundary_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_parent_special_j_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_partial_control_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_partial_control_row_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_python_image_scalar_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_regular_proposal_copy_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_root_discriminant_unit_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_root_extraction_header_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_root_pair_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_scan_control_control_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_scan_selection_selection_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_signed_matches_append_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_specialize_header_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_specialize_row_index_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.elkies_trace_finish_unit_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.kernel_derivative_row_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.kernel_gcd_screens_comparison_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.kernel_series_programs_counter_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.kernel_zero_scan_step_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.membership_polynomial_empty_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.modular_root_entry_header_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.modular_root_power_control_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.raw_integer_power_round_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.regular_scalar_instance_guard_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.restriction_product_rows_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.tangent_exponent_control_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.tonelli_halving_row_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.tonelli_update_triple_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.unreduced_triple_step_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticElkiesControls.velu_head_control_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticEntryControls.additional_point_scan_overhead_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticEntryControls.entry_byte_unit_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticEntryControls.entry_screen_unit_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticEntryControls.entry_split_unit_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticEntryControls.entry_witness_normalization_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticEntryControls.group_point_key_comparison_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticEntryControls.group_point_key_encoding_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticEntryControls.match_candidate_arithmetic_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticEntryControls.match_candidate_range_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticEntryControls.point_rhs_arithmetic_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticEntryControls.point_scan_guard_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticEntryControls.single_candidate_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.binary_power_bits": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.canonical_constants": [
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.choose_dependent": [
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.division_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.minimum_left": [
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.minimum_right": [
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.of_le_radius": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.of_upper": [
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.power_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.product_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.remainder": [
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.remainder_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.sqrt_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.square_root": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.subtraction_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticExpressionRules.sum_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.coefficient_buffer_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.coefficient_compare_unit_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.eta_e4_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.eta_euler_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.eta_level_step_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.eta_newton_sum_step_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.eta_newton_write_control_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.eta_newton_write_final_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.eta_normalize_index_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.eta_residual_scan_cell_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.eta_substitute_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.eta_trim_unit_bound_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.generator_core_prices_metadata_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.generator_extraction_prices_control_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.generator_extraction_prices_row_advance_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.generator_extraction_prices_row_guard_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.generator_newton_prices_index_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.generator_power_sum_prices_outer_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.generator_power_sum_prices_parameter_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.generator_power_sum_prices_setup_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.generator_preparation_prices_basis_control_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.generator_seed_bounds_unit_seed_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.series_exact_division_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGeneratorControls.series_multiply_control_budget_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGroupModel.affine_addition_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGroupModel.affine_negation_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGroupModel.catalogue_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGroupModel.group_addition_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGroupModel.group_negation_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGroupModel.group_scalar_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGroupModel.membership_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGroupModel.natural_scalar_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGroupModel.normalized_addition_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGroupModel.normalized_membership_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGroupModel.normalized_negation_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGroupModel.signed_scalar_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGroupModel.validated_addition_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticGroupModel.validated_scalar_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticLinearBridge.of_linear": [
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticOriginalSizeProfile.canonical_source_profile": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticOriginalSizeProfile.classical_source_profile": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticOriginalSizeProfile.entry_bounds": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticOriginalSizeProfile.source_coefficients": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticOriginalSizeProfile.source_effective_matching": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticOriginalSizeProfile.source_height": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticOriginalSizeProfile.source_matching_value": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.actual_normalization": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.actual_signed_product": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.addition_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.binary_control_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.convolution_bits": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.difference_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.division_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.division_row_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.factor_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.gcd_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.karatsuba_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.multiplication_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.negation_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.normalization_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.normalized_multiply_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.size_le_value": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPolynomialModel.subtraction_row_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.add": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.base_positive": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.bit_size": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.choose": [
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.constant_bound": [
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.divide": [
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.isBigO": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.loop_bound": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.multiply": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.power": [
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.power_degree_mono": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.price_mono": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.size_bound": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.subtract": [
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.sum_bound": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.unshifted_bound": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerModel.weaken": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerPrimitives.polynomial_power_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerPrimitives.polynomial_product_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerPrimitives.scalar_actual_cost": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerPrimitives.scalar_power_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerPrimitives.scalar_preparation_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPowerPrimitives.scalar_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPreparationModel.basis_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPreparationModel.j_unit_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticPreparationModel.quotient_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticProgramDependency.classic_budget_execute_independent": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticProgramDependency.classic_height_projection": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticProgramDependency.classic_price_projection": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticProgramDependency.height_budget_congr": [],
+          "Cryptopals.CurveArithmeticProgramDependency.height_execute_irrelevant": [],
+          "Cryptopals.CurveArithmeticProgramDependency.height_instruction_price_congr": [],
+          "Cryptopals.CurveArithmeticProgramDependency.height_propagation_congr": [],
+          "Cryptopals.CurveArithmeticProgramDependency.instruction_price_congr": [
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticProgramDependency.program_budget_eq_sum": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticProgramDependency.program_polynomial_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticProgramDependency.quotient_instruction_price": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticProgramDependency.regular_jet_instruction_price": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticProgramDependency.regular_scalar_instruction_price": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticProgramDependency.scalar_instruction_price": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticReducerModel.cell_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticReducerModel.correction_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticReducerModel.finish_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticReducerModel.long_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticReducerModel.newton_step_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticReducerModel.preparation_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticReducerModel.reduction_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticReducerModel.retain_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticReducerModel.short_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticRegisterModel.update_bound": [
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticScalarModel.charge_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticScalarModel.common_charge": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticScalarModel.crt_inverse_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticScalarModel.euclid_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticScalarModel.euclid_round_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticScalarModel.field_operation_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticScalarModel.inverse_actual_cost": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticScalarModel.inverse_wrapper_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticScalarModel.normalization_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticScalarModel.normalized_actual_cost": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticScalarModel.signed_inverse_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSeaEnvelope.canonical_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSeaEnvelope.default_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSeaEnvelope.original_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSeaEnvelope.supplied_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSeriesModel.dot_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSeriesModel.inverse_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSeriesModel.inverse_row_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSeriesModel.inverse_width": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSeriesModel.multiplication_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSeriesModel.multiply_width": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSeriesModel.power_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSeriesModel.power_height": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSeriesModel.raw_multiply_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSeriesModel.reduction_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSizeAsymptotics.shifted": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSizeAsymptotics.unshifted": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSizeProfile.canonical_default_polynomial": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSizeProfile.canonical_default_radius": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSizeProfile.classical_fields": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSizeProfile.coefficient_widths": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSizeProfile.default_matching": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSizeProfile.fields_bounded": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSizeProfile.original_fields": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSizeProfile.radius_positive": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSizeProfile.raw_width_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSizeProfile.signed_height_canonical": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSizeProfile.supplied_matching": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSubstitutionModel.composed_isBigO": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSubstitutionModel.maximum": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSubstitutionModel.one_le_power": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveArithmeticSubstitutionModel.rebase": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_default_order_and_asymptotic": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_default_work_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_supplied_order_and_asymptotic": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveCounterPairedOriginalComplexity.canonical_supplied_work_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveCounterPairedOriginalComplexity.joint_order_and_finite_work": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveCounterPairedOriginalComplexity.same_cardinality": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEdgeOrders.certify": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEdgeOrders.mersenne31_prime": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEdgeOrders.order_1009_1": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEdgeOrders.order_1009_2": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEdgeOrders.order_101": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEdgeOrders.order_11": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEdgeOrders.order_5": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEdgeOrders.order_7": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEdgeOrders.order_8089": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEdgeOrders.order_mersenne31": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_isBigO": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_work_and_failure": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEntryPairedComplexityFamily.canonical_default_work_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEntryPairedComplexityFamily.default_matching_nonnegative": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveEntryPairedComplexityFamily.joint_failure_128": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveNativeMatchingCounter59.filter_sum_le_length_mul": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveNativeMatchingCounter59.matching_work_fits_int64": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveNativeMatchingCounter59.point_attempts_fit_int32": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveOrderIsolation.isolated": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveOrderIsolation.of_period": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurveOrderIsolation.separated": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedAdmission59.guards_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedAdmission59.matching_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedAdmission59.necessary": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedAdmission59.simultaneous_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedAdmission59.small_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedAdmission59.success_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedAdmission59.witness_valid": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedReliability59.all_eq_witness": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedReliability59.all_if_everywhere": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedReliability59.monotone": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedReliability59.possible": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedReliability59.simultaneous_stream": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedReliability59.simultaneous_tables": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedReliability59.stream_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedReliability59.stream_target_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedReliability59.table_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.CurvePairedReliability59.tables_target_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEACollectionCapacity59.advanced_product": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEACollectionCapacity59.collection_capacity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEACollectionCapacity59.generated_prefix": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEACollectionCapacity59.loop_capacity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEACollectionCapacity59.selector_loop": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityFamilies.canonical_default_isBigO": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityFamilies.canonical_default_order_and_asymptotic": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityFamilies.canonical_default_work_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityFamilies.canonical_supplied_isBigO": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityFamilies.canonical_supplied_order_and_asymptotic": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityFamilies.canonical_supplied_work_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityFamilies.field_width_positive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityFamilies.order_and_work": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityFamilies.original_growth_isBigO": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityFamilies.signed_isBigO": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityFamilies.signed_order_and_asymptotic": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityFamilies.work_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityInputSizes.canonical_default_radius_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityInputSizes.canonical_supplied_radius": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAComplexityInputSizes.canonical_supplied_radius_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEACumulativeMatching59.cumulative_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEACumulativeMatching59.generated_int64": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEACumulativeMatching59.intermediate_int64": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEACumulativeMatching59.refinement_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEACumulativeMatching59.verified_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAOriginalComplexity.canonical_default_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAOriginalComplexity.canonical_default_work_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAOriginalComplexity.canonical_supplied_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAOriginalComplexity.canonical_supplied_work_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAOriginalComplexity.degree_exact": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAOriginalComplexity.order_and_work": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAOriginalComplexity.price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAOriginalComplexity.unshifted_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAOriginalComplexity.work_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEARefinementCapacity59.charge_step": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEARefinementCapacity59.loop_capacity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEARefinementCapacity59.size_drop": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEARefinementCapacity59.start_capacity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEARefinementCapacity59.volume_set": [
+            "propext"
+          ],
+          "Cryptopals.SEAResolveCapacity59.admitted_size": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAResolveCapacity59.groups_volume": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAResolveCapacity59.positive_guards": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAResolveCapacity59.rejected_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAResolveCapacity59.restrictions_volume": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SEAResolveCapacity59.volume_positive": [],
+          "Cryptopals.SchoofComplexityFamilies.canonical_coefficient_mono": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofComplexityFamilies.canonical_isBigO": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofComplexityFamilies.canonical_order_and_asymptotic": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofComplexityFamilies.canonical_shifted_isBigO": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofComplexityFamilies.canonical_work_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofComplexityFamilies.field_width_positive": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofComplexityFamilies.order_and_work": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofComplexityFamilies.original_growth_isBigO": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofComplexityFamilies.signed_isBigO": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofComplexityFamilies.signed_order_and_asymptotic": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofComplexityFamilies.signed_shifted_isBigO": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofComplexityFamilies.work_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofOriginalComplexity.canonical_base_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofOriginalComplexity.canonical_order_and_work": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofOriginalComplexity.canonical_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofOriginalComplexity.canonical_radius": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofOriginalComplexity.canonical_residue_order_and_work": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofOriginalComplexity.canonical_work_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofOriginalComplexity.degree_exact": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofOriginalComplexity.order_and_work": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofOriginalComplexity.price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofOriginalComplexity.price_family_isBigO": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofOriginalComplexity.radius_positive": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofOriginalComplexity.unshifted_price_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofOriginalComplexity.unshifted_work_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Cryptopals.SchoofOriginalComplexity.work_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "runs": [
+          {
+            "seconds": 6.917,
+            "leanCapMiB": 2048,
+            "peakWorkingSetBytes": 2344042496,
+            "exitCode": 3221226505,
+            "warnings": 0
+          },
+          {
+            "seconds": 12.687,
+            "leanCapMiB": 4096,
+            "peakWorkingSetBytes": 2585653248,
+            "exitCode": 0,
+            "warnings": 0
+          }
+        ]
+      }
+    ]
+  },
+  "comparedToEarlierIndividualLists": 369,
+  "earlierListsSha256": "ddcd4b9f575ccee6eaaa4ddbdea4958fe5140bfe9d64b3713d2b04bfa16cbebd",
+  "distinctNames": 421,
+  "allListsSha256": "dbf2ae0b3f919802d8c724f181506ffe5419ebec45ed42aad675eb260d011b80",
+  "completeF23": false,
+  "limits": [
+    "Prebuilt project imports remain outside this source rebuild.",
+    "New individual lists have no earlier per-name result to compare.",
+    "Host correspondence and paper attribution are separate checks."
+  ]
+}

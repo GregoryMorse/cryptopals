@@ -68,11 +68,11 @@ def external_inputs(exe, project):
     }
 
 
-def plan_groups(plan, rows):
+def plan_groups(plan, rows, additional=()):
     """Prioritize complete set checks without duplicating overlapping imports."""
     graph = plan["allPrerequisites"]
     static = plan["queries"]["static"]
-    wanted = {name for row in rows.values() for name in row["names"]}
+    wanted = {name for row in rows.values() for name in row["names"]} | set(additional)
     candidates = {m: wanted.intersection(names) for m, names in static.items()}
     candidates = {m: names for m, names in candidates.items() if names}
     subgraphs = {m: build.closure(graph, [m]) for m in candidates}
@@ -80,6 +80,8 @@ def plan_groups(plan, rows):
     for group in range(1, 9):
         numbers = sorted(n for n in rows if min(8, (n - 1) // 8 + 1) == group)
         remaining = {n for i in numbers for n in rows[i]["names"]} - covered
+        if group == 8:
+            remaining.update(set(additional) - covered)
         roots = []
         while remaining:
             picks = [
@@ -351,9 +353,17 @@ def summary(outputs):
     }
 
 
-def scope(plan, rows, registration, through):
+def supporting(through):
+    if through is not None and through < 8:
+        return {}
+    groups = replay.current_support()
+    check(groups, "Missing supporting proof groups")
+    return groups
+
+
+def scope(plan, rows, registration, through, support):
     check(through is None or 1 <= through <= 8, "Invalid set")
-    groups = plan_groups(plan, rows)
+    groups = plan_groups(plan, rows, replay.support_union(support))
     modules = prioritized(plan, groups, through)
     generated = plan["queries"]["generated"] if through is None else []
     selected = [n for nums, _, _ in groups[:through] for n in nums]
@@ -379,9 +389,11 @@ def context(plan, ref, state_record, externals):
     return fingerprint([plan["toolchain"], ref["configurationSha256Lf"], externals])
 
 
-def evidence(data, through, externals, records, axioms):
+def evidence(data, through, externals, records, axioms, support):
     plan, ref, registration, rows, _ = data
-    modules, generated, selected, expected = scope(plan, rows, registration, through)
+    modules, generated, selected, expected = scope(
+        plan, rows, registration, through, support
+    )
     jobs = plan["queries"]
     paths = {m: build.module_file(m) for m in modules}
     result = replay.compare_registered((registration[0], expected), axioms)
@@ -418,6 +430,11 @@ def evidence(data, through, externals, records, axioms):
             "Native behavior, source laws and release status remain separate.",
         ],
     }
+    if through is None or through == 8:
+        check(support, "Missing supporting proof groups")
+        receipt["supportingComparison"] = replay.compare_support(
+            support, expected, axioms
+        )
     if through is None:
         check(
             selected_static == jobs["static"]
@@ -434,7 +451,8 @@ def audit(receipt, through):
         raise RuntimeError("The Lean source inspector requires assertions")
     data = inputs()
     plan, ref, registration, rows, state_record = data
-    modules, generated, _, _ = scope(plan, rows, registration, through)
+    support = supporting(through)
+    modules, generated, _, _ = scope(plan, rows, registration, through, support)
     replay.check_pins({m: build.module_file(m) for m in modules}, plan["sourcePins"])
     config = tomllib.loads((build.LEAN / "lakefile.toml").read_text(encoding="utf-8"))
     externals = receipt["externalInputs"]
@@ -460,7 +478,7 @@ def audit(receipt, through):
         axioms.update(answers)
         records[name] = record
     check(
-        evidence(data, through, externals, records, axioms) == receipt,
+        evidence(data, through, externals, records, axioms, support) == receipt,
         "Replay evidence does not match the selected schedule",
     )
     print(f"Receipt matches the tracked schedule and sources. {receipt['summary']}")
@@ -476,7 +494,8 @@ def run(through=None, verify_only=False, *, series=None):
     directory.mkdir(parents=True, exist_ok=True)
     data = inputs()
     plan, ref, registration, rows, state_record = data
-    modules, generated, _, expected = scope(plan, rows, registration, through)
+    support = supporting(through)
+    modules, generated, _, expected = scope(plan, rows, registration, through, support)
     print(
         f"{len(modules)} modules for {len(expected)} registered names",
         flush=True,
@@ -522,10 +541,11 @@ def run(through=None, verify_only=False, *, series=None):
     replay.check_pins(paths, plan["sourcePins"])
     check(
         inputs() == data
+        and supporting(through) == support
         and external_inputs(exe, plan["allPrerequisites"]) == externals,
         "Inputs changed during build",
     )
-    receipt = evidence(data, through, externals, records, axioms)
+    receipt = evidence(data, through, externals, records, axioms, support)
     tag = "all" if through is None else f"through-{through}"
     target = directory / f"{tag}.json"
     if verify_only:

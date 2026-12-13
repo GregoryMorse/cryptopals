@@ -303,6 +303,42 @@ def compare_registered(registration, actual):
     }
 
 
+def current_support():
+    return ledger.supporting_proofs(json.loads(ledger.LEDGER.read_bytes()))
+
+
+def support_union(groups):
+    combined = {}
+    for names in groups.values():
+        for name, used in names.items():
+            check(
+                combined.setdefault(name, used) == used,
+                f"Conflicting supporting dependencies for {name}",
+            )
+    return combined
+
+
+def compare_support(groups, registered, actual):
+    expected = support_union(groups)
+    for name, used in expected.items():
+        check(
+            actual.get(name) == used and registered.get(name, used) == used,
+            f"Missing or changed supporting axiom list for {name}",
+        )
+    return {
+        "groups": {
+            group: {
+                "distinctNames": len(names),
+                "dependenciesSha256": fingerprint(names),
+            }
+            for group, names in groups.items()
+        },
+        "distinctNames": len(expected),
+        "alsoRegistered": len(expected.keys() & registered.keys()),
+        "dependenciesSha256": fingerprint(expected),
+    }
+
+
 def run(group):
     plan = json.loads(PLAN.read_bytes())
     reference = json.loads(forecast.TARGET.read_bytes())
@@ -319,9 +355,11 @@ def run(group):
     config = tomllib.loads((LEAN / "lakefile.toml").read_text(encoding="utf-8"))
     _, jobs, inventory = forecast.proof_inventory(paths, plan["projectImports"])
     registration = None
+    support = None
     if group == "all":
         check(jobs == plan["queries"], "Changed combined query schedule")
         registration = current_registration(reference, jobs)
+        support = current_support()
     print(
         f"Fresh closure: {len(modules)} modules, "
         f"{inventory['publicNamesAtProjectRoot']} public root names",
@@ -338,7 +376,8 @@ def run(group):
     check_pins(paths, plan["sourcePins"])
     if group == "all":
         check(
-            current_registration(reference, jobs) == registration,
+            current_registration(reference, jobs) == registration
+            and current_support() == support,
             "Scoped registration changed during replay",
         )
     return save_receipt(
@@ -352,6 +391,7 @@ def run(group):
         axioms,
         checks,
         registration=registration,
+        support=support,
     )
 
 
@@ -367,6 +407,7 @@ def save_receipt(
     checks,
     *,
     registration=None,
+    support=None,
 ):
     check(
         len(axioms) == inventory["queryNamesRoundTripped"], "Inconsistent query count"
@@ -420,6 +461,10 @@ def save_receipt(
     if group == "all":
         check(registration is not None, "Missing scoped comparison")
         receipt["scopedComparison"] = compare_registered(registration, axioms)
+        check(support, "Missing supporting proof groups")
+        receipt["supportingComparison"] = compare_support(
+            support, registration[1], axioms
+        )
     if group == "66-supported":
         receipt["phases"] = ["numeric dependency closure", "remaining support modules"]
         receipt["limits"].append(

@@ -136,3 +136,78 @@ def test_incomplete_or_changed_proof_rejected(kind):
         evidence["queries"].append(copy.deepcopy(query))
     with pytest.raises(ValueError):
         audit.validate(data, evidence)
+
+
+def pinned():
+    ledger = audit.replay.ledger
+    live = json.loads(ledger.LEDGER.read_bytes())
+    return ledger, live
+
+
+def test_reconciled_declarations_have_complete_individual_answers():
+    ledger, live = pinned()
+    support = ledger.supporting_proofs(live)
+    groups = {k: len(v) for k, v in support.items()}
+    assert groups == {
+        "curveOrder59": 421,
+        "counterexamples47and48": 45,
+        "validation56": 19,
+        "scalar66": 31,
+    }
+    registry = json.loads((ledger.ROOT / live["scopedInventory"]).read_bytes())
+    enrolled = {n: g["axioms"] for g in registry["axiomGroups"] for n in g["names"]}
+    extra = audit.replay.support_union(support)
+    assert len(extra) == 516
+    shared = extra.keys() & enrolled.keys()
+    assert len(shared) == 4 and all(extra[n] == enrolled[n] for n in shared)
+    assert not support["curveOrder59"].keys() & enrolled.keys()
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        "new",
+        "old",
+        "missing",
+        "extraAxiom",
+        "downgrade",
+        "release",
+        "failed",
+        "identity",
+    ],
+)
+def test_mutated_curve_receipt_cannot_replace_the_recorded_evidence(tmp_path, change):
+    ledger, live = pinned()
+    entry = live["curveDeclarationReplay"]
+    report = json.loads((ledger.ROOT / entry["receipt"]).read_bytes())
+    context, evidence = report["context"], report["evidence"]
+    deps = evidence["queries"][0]["axioms"]
+    new = context["newIndividualResults"]
+    if change == "new":
+        new.pop()
+    elif change == "old":
+        n = next(n for n, value in deps.items() if value and n not in new)
+        deps[n] = []
+        report["allListsSha256"] = audit.fingerprint(deps)
+    elif change == "missing":
+        del deps[new[0]]
+    elif change == "extraAxiom":
+        deps[new[0]] = ["sorryAx"]
+        report["allListsSha256"] = audit.fingerprint(deps)
+    elif change == "downgrade":
+        context["previouslyIndividual"] -= 1
+    elif change == "release":
+        report["completeF23"] = True
+    elif change == "failed":
+        evidence["queries"][0]["runs"][-1]["exitCode"] = 1
+    elif change == "identity":
+        del evidence["compiled"][context["declarations"][new[0]]]
+        report["summary"]["rebuiltModules"] -= 1
+        report["summary"]["prebuiltModules"] += 1
+    raw = json.dumps(report).encode()
+    file = tmp_path / "replay.json"
+    file.write_bytes(raw)
+    entry["receipt"] = str(file)
+    entry["sha256Lf"] = audit.sha256(raw).hexdigest()
+    with pytest.raises(ValueError):
+        ledger.supporting_proofs(live)

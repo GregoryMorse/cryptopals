@@ -303,6 +303,116 @@ def check_source_checkpoint(data: dict, registry: dict) -> None:
     )
 
 
+def proof_digest(value) -> str:
+    raw = json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+    return sha256(raw.encode()).hexdigest()
+
+
+def curve_proof_lists(data: dict) -> dict:
+    entry = data["curveDeclarationReplay"]
+    report = checked_json(entry["receipt"], entry["sha256Lf"])
+    context = report["context"]
+    snapshot = checked_json(entry["snapshot"], context["curveSnapshotSha256Lf"])
+    evidence = report["evidence"]
+    compiled = evidence["compiled"]
+    summary = report["summary"]
+    require(
+        report["passed"]
+        and not report["completeF23"]
+        and not report["allTrackedProjectModules"]
+        and not report["nativeReleaseChecked"]
+        and snapshot["passed"]
+        and not snapshot["completeF23"]
+        and len(evidence["queries"]) == 1
+        and len(compiled) == summary["rebuiltModules"]
+        and len(compiled) + summary["prebuiltModules"] == context["importModules"]
+        and all(
+            item["runs"] and item["runs"][-1]["exitCode"] == 0
+            for item in [*compiled.values(), *evidence["queries"]]
+        ),
+        "Invalid curve proof rebuild",
+    )
+    answers = evidence["queries"][0]["axioms"]
+    declarations = context["declarations"]
+    require(
+        answers.keys() == declarations.keys()
+        and len(set(declarations.values())) == summary["directQueryImports"]
+        and set(declarations.values()) <= compiled.keys()
+        and len(answers)
+        == report["distinctNames"]
+        == snapshot["distinctRecordedProofNames"]
+        and proof_digest(sorted(answers)) == snapshot["namesSha256"]
+        and proof_digest(answers) == report["allListsSha256"],
+        "Curve results differ from the pinned names or declaring modules",
+    )
+    previous = {}
+    for stem, count in context["groupSizes"].items():
+        path = f"docs/benchmarks/{stem}.json"
+        proof = checked_json(path, snapshot["inputsSha256Lf"][path])
+        names = proof.get("theoremNames", proof.get("theorems", []))
+        require(
+            len(set(names)) == len(names) == count and set(names) <= answers.keys(),
+            "Invalid curve component names",
+        )
+        if "axiomDependencies" in proof:
+            old = proof["axiomDependencies"]
+            require(
+                set(names) == old.keys()
+                and all(answers[n] == sorted(v) for n, v in old.items()),
+                "Changed individual curve dependencies",
+            )
+            previous.update({n: answers[n] for n in old})
+    require(
+        len(previous)
+        == report["comparedToEarlierIndividualLists"]
+        == context["previouslyIndividual"]
+        and proof_digest(previous) == report["earlierListsSha256"]
+        and sorted(answers.keys() - previous.keys()) == context["newIndividualResults"],
+        "Curve baseline comparison differs",
+    )
+    return answers
+
+
+def supporting_proofs(data: dict) -> dict:
+    """Pin supporting results separately from the accepted challenge conclusions."""
+    negative = data["counterexamples47and48"]
+    validation = data["conditionalResult56"]
+    scalar = data["conditionalResult66"]
+    claim = json.loads((ROOT / scalar["receipt"]).read_bytes())
+    inputs = {
+        "counterexamples47and48": (negative["proof"], negative["proofSha256Lf"]),
+        "validation56": (
+            validation["validationReceipt"],
+            validation["validationReceiptSha256Lf"],
+        ),
+        "scalar66": (
+            claim["combinedScopedReplay"],
+            scalar["combinedScopedReplaySha256Lf"],
+        ),
+    }
+    groups = {"curveOrder59": curve_proof_lists(data)}
+    for label, (path, digest) in inputs.items():
+        proof = checked_json(path, digest)
+        names = proof["theorems"] + proof.get("supplementaryQueries", [])
+        require(
+            proof["passed"]
+            and len(names) == len(set(names))
+            and set(names) == proof["axiomDependencies"].keys(),
+            f"Incomplete supporting group {label}",
+        )
+        groups[label] = proof["axiomDependencies"]
+    merged = {}
+    for label, names in groups.items():
+        for name, used in names.items():
+            require(
+                used == sorted(set(used))
+                and set(used) <= {"propext", "Quot.sound", "Classical.choice"}
+                and merged.setdefault(name, used) == used,
+                f"Invalid or inconsistent supporting list in {label} for {name}",
+            )
+    return groups
+
+
 def check_build_accounting(data: dict, front: str) -> None:
     """Keep the planning counts separate from accepted proof evidence."""
     plan = json.loads((ROOT / data["trackedBuildPlanningReceipt"]).read_bytes())
@@ -310,6 +420,7 @@ def check_build_accounting(data: dict, front: str) -> None:
     check_registered_replay(data, registry)
     check_counterexamples(data, plan)
     check_source_checkpoint(data, registry)
+    supporting_proofs(data)
     graph, scanner = plan["graph"], plan["scanner"]
     total = graph["modules"]
     require(

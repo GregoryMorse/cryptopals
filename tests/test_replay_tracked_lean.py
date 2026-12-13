@@ -203,7 +203,20 @@ def test_full_receipt_requires_exact_scoped_comparison(monkeypatch, tmp_path):
     with pytest.raises(ValueError, match="changed scoped"):
         replay.save_receipt(**sample, registration=("pin", {"N.x": ["propext"]}))
     assert not receipt.exists()
-    replay.save_receipt(**sample, registration=("pin", {"N.x": []}))
+    with pytest.raises(ValueError, match="Missing supporting"):
+        replay.save_receipt(**sample, registration=("pin", {"N.x": []}))
+    with pytest.raises(ValueError, match="changed supporting"):
+        replay.save_receipt(
+            **sample,
+            registration=("pin", {"N.x": []}),
+            support={"other": {"N.x": ["propext"]}},
+        )
+    replay.save_receipt(
+        **sample, registration=("pin", {"N.x": []}), support={"other": {"N.x": []}}
+    )
+    assert (
+        json.loads(receipt.read_bytes())["supportingComparison"]["alsoRegistered"] == 1
+    )
     assert json.loads(receipt.read_bytes())["scopedComparison"] == {
         "inventorySha256Lf": "pin",
         "distinctNames": 1,
