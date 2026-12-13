@@ -51,7 +51,7 @@ theorem sum_with_good_eq_map
       have head : certifiedCharge charge entry =
           charge entry (good entry List.mem_cons_self) := by
         classical
-        simp only [certifiedCharge, dif_pos (good entry List.mem_cons_self)]
+        simp only [certifiedCharge, dite_eq_left (good entry List.mem_cons_self)]
       simp only [sumWithGood, List.map_cons, List.sum_cons]
       rw [head, ih later]
 

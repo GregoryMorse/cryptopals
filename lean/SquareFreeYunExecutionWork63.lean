@@ -106,7 +106,7 @@ theorem run_charge_eq_named (input : Input) :
       List.map_cons, List.sum_cons, List.map_nil, List.sum_nil,
       pair_cells_sum, pair_bits_sum]
     unfold pairCells pairBits
-    simp only [Prod.fst, Prod.snd]
+    simp only
     omega
   · have later := run_charge_eq_named (rootInput input)
     unfold namedYunCharge totalMonicGcdCells totalGcdBitCharge
@@ -116,7 +116,7 @@ theorem run_charge_eq_named (input : Input) :
       List.map_cons, List.sum_cons, List.map_append, List.sum_append,
       pair_cells_sum, pair_bits_sum]
     unfold pairCells pairBits
-    simp only [Prod.fst, Prod.snd]
+    simp only
     omega
   termination_by input.value.length
   decreasing_by exact root_strict input (by assumption)

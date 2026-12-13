@@ -2,6 +2,7 @@ import GCM65SolverBitWork65
 import GCM65RankDescent65
 
 set_option autoImplicit false
+set_option exponentiation.threshold 2048
 
 /-! Fixed-width bit-work bounds for the residual-signature rank check in
 `CertifyProgressWindow`. The C# route calls the complete packed solver on at
