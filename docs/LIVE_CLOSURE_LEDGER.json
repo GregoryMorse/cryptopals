@@ -15,6 +15,12 @@
     "replay": "docs/benchmarks/common-failure47-48-fresh-closure.json",
     "replaySha256Lf": "bc90bdb0fb3cb119ae1d4bad61616ab1d25ce9e606a769d1f3ed75cd6298352b"
   },
+  "cleanSourceCheckpoint": {
+    "throughSet": 6,
+    "registeredNames": 282,
+    "receipt": "docs/benchmarks/clean-source-through-6.json",
+    "sha256Lf": "fde77045268415d67abcdd02452180cbd618606825c2cb96e6e4e9dc384f9432"
+  },
   "trackedBuildPlanningReceipt": "docs/benchmarks/tracked-lean-build-forecast.json",
   "proofEvidenceCutoffCommit": "e03362f7b664c52fc8bd629baf159866e88f9a4f",
   "proofEvidenceCutoffMeaning": "The committed proof sources include the finite validation and rejection theorems, the simultaneous 47/48 obstructions, the numeric 66 result, the eight curve cardinalities, paired curve and errata theorems, and both SEA program audits. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",

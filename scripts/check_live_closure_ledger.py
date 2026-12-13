@@ -251,12 +251,65 @@ def check_counterexamples(data: dict, plan: dict) -> None:
     )
 
 
+def check_source_checkpoint(data: dict, registry: dict) -> None:
+    """Check the pinned partial result without requiring its local build cache."""
+    entry = data["cleanSourceCheckpoint"]
+    result = checked_json(entry["receipt"], entry["sha256Lf"])
+    through = entry["throughSet"]
+    rows = [
+        n for n in data["acceptedChallengeIds"] if min(8, (n - 1) // 8 + 1) <= through
+    ]
+    compare, summary = result["scopedComparison"], result["summary"]
+    require(
+        result["passed"]
+        and not result["allTrackedProjectModules"]
+        and result["prebuiltProjectImports"] == 0
+        and result["toolchain"] == registry["toolchain"]
+        and result["throughSet"] == through
+        and 1 <= through <= 8
+        and result["registeredRows"] == rows
+        and result["openChallenges"] == data["openChallengeIds"]
+        and compare["inventorySha256Lf"] == data["scopedInventorySha256Lf"]
+        and compare["distinctNames"] == entry["registeredNames"],
+        "Source checkpoint challenge scope changed",
+    )
+    order, jobs = result["serialOrder"], result["jobs"]
+    runs = [attempt for job in jobs.values() for attempt in job["runs"]]
+    require(
+        len(order) == len(set(order)) == summary["modules"] == summary["compilerJobs"]
+        and set(order) == set(jobs)
+        and all(
+            job["runs"] and job["runs"][-1]["exitCode"] == 0 for job in jobs.values()
+        )
+        and len(runs) == len(jobs) + summary["retries"]
+        and sum(run["warnings"] for run in runs) == summary["warnings"]
+        and sum(job["checks"] for job in jobs.values()) == summary["queries"]
+        and len(result["axioms"]) == summary["distinctNames"] <= summary["queries"],
+        "Source checkpoint compilation totals differ",
+    )
+    registered = {n: g["axioms"] for g in registry["axiomGroups"] for n in g["names"]}
+    names = result["axioms"]
+    shared = {n: names[n] for n in names.keys() & registered.keys()}
+    raw = json.dumps(shared, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+    require(
+        len(shared) == entry["registeredNames"]
+        and sha256(raw.encode()).hexdigest() == compare["dependenciesSha256"]
+        and all(used == registered[n] for n, used in shared.items())
+        and all(
+            set(used) <= {"propext", "Quot.sound", "Classical.choice"}
+            for used in names.values()
+        ),
+        "Source checkpoint dependencies differ",
+    )
+
+
 def check_build_accounting(data: dict, front: str) -> None:
     """Keep the planning counts separate from accepted proof evidence."""
     plan = json.loads((ROOT / data["trackedBuildPlanningReceipt"]).read_bytes())
     registry = check_registration(data, plan)
     check_registered_replay(data, registry)
     check_counterexamples(data, plan)
+    check_source_checkpoint(data, registry)
     graph, scanner = plan["graph"], plan["scanner"]
     total = graph["modules"]
     require(

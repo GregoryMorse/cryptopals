@@ -306,3 +306,58 @@ def test_separate_series_cannot_borrow_objects(project):
     assert calls == ["A", "B", "A", "B"]
     with pytest.raises(ValueError, match="Invalid series name"):
         clean.run(1, series="../elsewhere")
+
+
+def pinned_result():
+    check = clean.replay.ledger
+    live = json.loads(check.LEDGER.read_bytes())
+    registry = json.loads((check.ROOT / live["scopedInventory"]).read_bytes())
+    return check, live, registry
+
+
+def test_published_source_checkpoint():
+    check, live, registry = pinned_result()
+    check.check_source_checkpoint(live, registry)
+
+
+@pytest.mark.parametrize(
+    ("change", "message"),
+    [
+        ("open", "challenge scope"),
+        ("status", "challenge scope"),
+        ("borrowed", "challenge scope"),
+        ("unrelated", "challenge scope"),
+        ("failed", "compilation totals"),
+        ("warning", "compilation totals"),
+        ("wrongAllowed", "dependencies differ"),
+        ("badHash", "Changed proof evidence"),
+    ],
+)
+def test_pinned_source_checkpoint_edits(tmp_path, change, message):
+    check, live, registry = pinned_result()
+    entry = live["cleanSourceCheckpoint"]
+    result = json.loads((check.ROOT / entry["receipt"]).read_bytes())
+    if change == "open":
+        result["registeredRows"].extend([47, 48])
+    elif change == "status":
+        result["allTrackedProjectModules"] = True
+    elif change == "borrowed":
+        result["prebuiltProjectImports"] = 1
+    elif change == "unrelated":
+        result["scopedComparison"]["inventorySha256Lf"] = "0" * 64
+    elif change == "failed":
+        next(iter(result["jobs"].values()))["runs"][-1]["exitCode"] = 1
+    elif change == "warning":
+        result["summary"]["warnings"] += 1
+    elif change == "wrongAllowed":
+        registered = {n for group in registry["axiomGroups"] for n in group["names"]}
+        name = next(iter(registered & result["axioms"].keys()))
+        result["axioms"][name] = [] if result["axioms"][name] else ["propext"]
+    raw = json.dumps(result).encode("utf-8")
+    target = tmp_path / "receipt.json"
+    target.write_bytes(raw)
+    entry["receipt"] = str(target)
+    if change != "badHash":
+        entry["sha256Lf"] = clean.sha(target)
+    with pytest.raises(ValueError, match=message):
+        check.check_source_checkpoint(live, registry)

@@ -203,6 +203,12 @@ A set checkpoint selects static audits for the accepted rows through that set an
 | 8 | 64 | 567 | 4,580 | 9,567 |
 | All tracked files and 120 additional query batches | 64 | 567 | 15,264 | 56,513 |
 
+**Completed through Set 6.** The [project-source receipt](benchmarks/clean-source-through-6.json) covers all 46 accepted rows through Set 6. Lean 4.35.0-rc3 answered 1,959 queries for 1,859 distinct declarations. All 282 names registered for challenges 1–46 matched their individual axiom lists. There were 273 project compilations across the resumed build and zero imports from the project's prebuilt Lake cache. The first 103 module records, including compiler output hashes, match the earlier Sets 1–4 checkpoint exactly.
+
+The compiler attempts sum to 1,846.043 seconds. The kernel hit its 2,048 MiB limit on `Solution1_8` and succeeded on the configured 4,096 MiB retry. Peak working set was 2,279,034,880 bytes, about 2.12 GiB. Lean reported two exponentiation threshold warnings in [Timing32BinomialTail](../lean/Timing32BinomialTail.lean#L89) at lines 89 and 115. The simplifier left powers with exponents 512 and 1,025 unevaluated. Both proofs compiled. These warnings belong to the separate source build. The earlier cached 567-name replay still reports zero.
+
+To check the published receipt after regenerating the tracked plan, run `python scripts/replay_clean_lean.py verify --through-set 6 --receipt docs/benchmarks/clean-source-through-6.json`. The [live ledger](LIVE_CLOSURE_LEDGER.json) pins its SHA-256 digest. The remaining 18 accepted challenge rows are outside this run, as are both open results. Earlier independent source checks for 47–48 and 66 retain their original scope.
+
 The 47 and 48 lower bounds have [separate evidence](benchmarks/common-failure47-48-fresh-closure.json). Both challenges stay open. The live checker ties the 45 joint proof names to the 244-name independent replay and checks the corresponding source hashes. A proof that a probability exceeds the allowed limit is evidence against acceptance.
 
 For a new independent run use a previously unused `--series` name. Omitting `--through-set` selects all tracked project sources. For example, `python scripts/replay_clean_lean.py run --series frozen-1` starts a separate full build and the same command resumes it. It regenerates and compares the query schedule in Git tree order before compiling. This is a long build. The current registration still excludes the two open results. A combined build on the current state cannot satisfy the final release gates by itself.
