@@ -1,6 +1,8 @@
 import SignatureWindowEntry
 
 set_option autoImplicit false
+set_option maxRecDepth 10000
+set_option exponentiation.threshold 1024
 
 namespace Cryptopals.SignatureBytesEntry
 open FixedXor ModularArithmetic SignatureForgery SignatureWindowEntry

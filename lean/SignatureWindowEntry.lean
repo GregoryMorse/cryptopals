@@ -3,6 +3,7 @@ import RSAEntry
 
 set_option autoImplicit false
 set_option maxRecDepth 10000
+set_option exponentiation.threshold 1024
 
 namespace Cryptopals.SignatureWindowEntry
 open FixedXor ModularArithmetic SignatureForgery IntegerNewtonRoot
