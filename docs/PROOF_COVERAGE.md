@@ -149,6 +149,19 @@ python scripts/check_challenge_inventory.py verify
 python scripts/check_challenge_inventory.py show 56
 ```
 
+### Rechecking all registered results with the local cache
+
+Use `python scripts/check_scoped_replay.py replay` after emitting the tracked plan. This check is intentionally smaller than the `all` release build. It follows the real import graph of the 128 files declaring the registered results. It starts with 66 and then proceeds in numeric order. It reads the local Lake cache and writes separate objects under `outputs/proof-coverage/registered-replay/`.
+
+The first attempt exposed the two arithmetic failures in 42. A separate inspection compared 2,275 local Lake trace records with their source and primary object hashes. There were 2,230 matches for both hashes, 36 matching objects whose source had changed, and nine objects that differed from the recorded object. The remainder of the 3,510 available objects had no local trace. A trace describes a past build. It cannot certify an object that has since been replaced.
+
+- The source changes for 32 RC4 modules affected imports. The checker reads the earlier Git blobs, verifies both source hashes and compares every declaration after removing only import lines. It also checks the other 190 Lean files against the [focused source snapshot](benchmarks/rc4-host56-clean-build.json). This supports the [body comparison](benchmarks/rc4-host56-source-body-identity.json). It does not show that the local objects came from that build.
+- The other four objects matched the older polynomial sources at `51a160e6`, before the change at `48781f86`. The replay requires recompilation of those four files, two related proof files and every dependent module in the selected graph. The original checkout had 290 missing objects. This rule adds 287 rebuilds, giving 577 compilations and 3,223 prebuilt project inputs across 3,800 modules.
+
+Reissuing the same command after an interruption checks the input digest, completed prefix and object hashes before resuming. Use a single compiler run at a time. Each process starts at `-M 2048` and may retry at `-M 4096` after a memory error. The receipt is written only after every query, the final source and object checks and the comparison of individual axiom lists succeed. Once available, `python scripts/check_scoped_replay.py verify` checks the recorded results against current sources and the registered claims without re-running Lean.
+
+This pass keeps the prebuilt imports explicit. Only the clean combined build can remove the reliance on those project objects.
+
 ### External sources and project checks
 
 The source-state check compares both scoped replays with the current
