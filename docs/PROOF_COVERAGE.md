@@ -138,6 +138,8 @@ The [ordered inventory](benchmarks/scoped-challenge-inventory.json) has one entr
 
 The registered bounds are exact rational transcriptions of the accepted statements on their respective domains. The checker verifies the older arithmetic against the target by integer cross multiplication. For 60–65 it records the reviewed conclusion of each named theorem. The checker verifies source identity and planned queries. It cannot infer an interpretation from a theorem name. Each row has a digest covering its axiom lists, source paths, hashes and scheduled jobs. The final combined Lean build still has to execute those jobs.
 
+The inventory groups the 567 distinct declarations by their exact dependencies. Four use no axioms, 40 use only `propext`, 139 also use `Quot.sound`, and 384 use both plus `Classical.choice`. The command `python scripts/replay_tracked_lean.py all` checks the inventory digest and query coverage before compilation and repeats that check before writing the receipt. Each result must have its registered list, even if a different list would pass the general allowed-axiom check. A successful combined receipt records the inventory digest, the number of matched names and a digest of their dependencies in `scopedComparison`. This comparison covers the scoped results in the pinned inventory. It cannot certify the two open challenges.
+
 After emitting the plan above, use these commands to check the receipts or inspect one row. The `show` command prints the full names, source files, exact axiom lists, planned jobs and recorded scope. Use `replay` in place of `verify` on the first command to repeat the six ordered module groups and write fresh measurements.
 
 ```text

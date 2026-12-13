@@ -176,3 +176,36 @@ def test_supporting_group_repeats_must_have_identical_axioms():
         replay.verify_supported_names(evidence, {"N.x": ["propext"]})
     with pytest.raises(ValueError, match="Incomplete support"):
         replay.verify_supported_names({**evidence, "theorems": ["N.x"]}, joined)
+
+
+def test_full_receipt_requires_exact_scoped_comparison(monkeypatch, tmp_path):
+    monkeypatch.setattr(replay, "OUTPUT", tmp_path)
+    paths = {"A": "lean/A.lean"}
+    sources = {"lean/A.lean": {}, **dict.fromkeys(replay.forecast.CONFIG_FILES)}
+    sample = {
+        "group": "all",
+        "plan": {"sourcePins": sources, "toolchain": "test"},
+        "paths": paths,
+        "modules": ["A"],
+        "jobs": {"static": {"A": ["N.x"]}, "generated": []},
+        "inventory": {"queryNamesRoundTripped": 1},
+        "runs": {
+            "A": [
+                {"warnings": 0, "seconds": 1, "peakWorkingSetBytes": 1, "exitCode": 0}
+            ]
+        },
+        "axioms": {"N.x": []},
+        "checks": 1,
+    }
+    receipt = tmp_path / "clean-closure-all.json"
+    with pytest.raises(ValueError, match="Missing scoped comparison"):
+        replay.save_receipt(**sample)
+    with pytest.raises(ValueError, match="changed scoped"):
+        replay.save_receipt(**sample, registration=("pin", {"N.x": ["propext"]}))
+    assert not receipt.exists()
+    replay.save_receipt(**sample, registration=("pin", {"N.x": []}))
+    assert json.loads(receipt.read_bytes())["scopedComparison"] == {
+        "inventorySha256Lf": "pin",
+        "distinctNames": 1,
+        "dependenciesSha256": replay.fingerprint({"N.x": []}),
+    }

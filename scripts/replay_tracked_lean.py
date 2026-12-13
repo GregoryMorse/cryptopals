@@ -16,6 +16,7 @@ import time
 import tomllib
 from pathlib import Path
 
+import check_live_closure_ledger as ledger
 import forecast_tracked_lean as forecast
 from check_lean_components import peak_working_set
 from check_proof_coverage import ALLOWED_AXIOMS, DEPENDENCIES, LEAN_MEMORY_MIB
@@ -261,6 +262,47 @@ def run_phases(exe, work, phases, paths, plan, config):
     return runs, axioms, checks
 
 
+def registered_results(registry, jobs):
+    """Require each registered name once, with its precise allowed dependencies."""
+    expected = {}
+    scheduled = {name for row in jobs["static"].values() for name in row}
+    scheduled.update(name for row in jobs["generated"] for name in row["names"])
+    for group in registry["axiomGroups"]:
+        axioms = group["axioms"]
+        check(
+            axioms == sorted(set(axioms))
+            and set(axioms) <= ALLOWED_AXIOMS
+            and group["names"],
+            "Invalid dependency group",
+        )
+        for name in group["names"]:
+            check(name in scheduled, f"Unscheduled scoped declaration {name}")
+            check(name not in expected, f"Repeated scoped declaration {name}")
+            expected[name] = axioms
+    check(len(expected) == registry["distinctNames"] > 0, "Scoped declaration count")
+    return expected
+
+
+def current_registration(plan, jobs):
+    live = json.loads(ledger.LEDGER.read_bytes())
+    registry = ledger.check_registration(live, plan)
+    return live["scopedInventorySha256Lf"], registered_results(registry, jobs)
+
+
+def compare_registered(registration, actual):
+    digest, expected = registration
+    for name, dependencies in expected.items():
+        check(
+            actual.get(name) == dependencies,
+            f"Missing or changed scoped axiom list for {name}",
+        )
+    return {
+        "inventorySha256Lf": digest,
+        "distinctNames": len(expected),
+        "dependenciesSha256": fingerprint(expected),
+    }
+
+
 def run(group):
     plan = json.loads(PLAN.read_bytes())
     reference = json.loads(forecast.TARGET.read_bytes())
@@ -276,8 +318,10 @@ def run(group):
     exe = forecast.toolchain_path(plan["toolchain"], None)
     config = tomllib.loads((LEAN / "lakefile.toml").read_text(encoding="utf-8"))
     _, jobs, inventory = forecast.proof_inventory(paths, plan["projectImports"])
+    registration = None
     if group == "all":
         check(jobs == plan["queries"], "Changed combined query schedule")
+        registration = current_registration(reference, jobs)
     print(
         f"Fresh closure: {len(modules)} modules, "
         f"{inventory['publicNamesAtProjectRoot']} public root names",
@@ -292,12 +336,38 @@ def run(group):
         else:
             runs, axioms, checks = execute(exe, Path(raw), modules, jobs, config)
     check_pins(paths, plan["sourcePins"])
+    if group == "all":
+        check(
+            current_registration(reference, jobs) == registration,
+            "Scoped registration changed during replay",
+        )
     return save_receipt(
-        group, plan, paths, modules, jobs, inventory, runs, axioms, checks
+        group,
+        plan,
+        paths,
+        modules,
+        jobs,
+        inventory,
+        runs,
+        axioms,
+        checks,
+        registration=registration,
     )
 
 
-def save_receipt(group, plan, paths, modules, jobs, inventory, runs, axioms, checks):
+def save_receipt(
+    group,
+    plan,
+    paths,
+    modules,
+    jobs,
+    inventory,
+    runs,
+    axioms,
+    checks,
+    *,
+    registration=None,
+):
     check(
         len(axioms) == inventory["queryNamesRoundTripped"], "Inconsistent query count"
     )
@@ -347,6 +417,9 @@ def save_receipt(group, plan, paths, modules, jobs, inventory, runs, axioms, che
             "Vendored declarations outside static audits are not enumerated.",
         ],
     }
+    if group == "all":
+        check(registration is not None, "Missing scoped comparison")
+        receipt["scopedComparison"] = compare_registered(registration, axioms)
     if group == "66-supported":
         receipt["phases"] = ["numeric dependency closure", "remaining support modules"]
         receipt["limits"].append(

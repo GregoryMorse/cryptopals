@@ -314,6 +314,23 @@ def bind(rows, jobs, live):
     return inventory, len(distinct)
 
 
+def axiom_groups(rows):
+    """Provide one dependency list per distinct result for the full replay."""
+    seen = {}
+    groups = defaultdict(list)
+    for row in rows.values():
+        for name, deps in row["axioms"].items():
+            key = tuple(sorted(set(deps)))
+            check(len(key) == len(deps), f"Duplicate dependency for {name}")
+            check(
+                seen.setdefault(name, key) == key,
+                f"Conflicting dependencies for {name}",
+            )
+    for name in sorted(seen):
+        groups[seen[name]].append(name)
+    return [{"axioms": list(key), "names": groups[key]} for key in sorted(groups)]
+
+
 def check_all():
     live = json.loads(ledger.LEDGER.read_bytes())
     plan = json.loads(replay.PLAN.read_bytes())
@@ -354,6 +371,7 @@ def check_all():
         "distinctNames": count,
         "declarationModules": modules,
         "orderedRows": inventory,
+        "axiomGroups": axiom_groups(rows),
         "freshCombinedBuild": False,
         "nativeReleaseChecked": False,
         "completeF24": False,

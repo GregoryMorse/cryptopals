@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-13",
   "scopedInventory": "docs/benchmarks/scoped-challenge-inventory.json",
-  "scopedInventorySha256Lf": "cecda73f7f14882a4c51ec285d94102feb03fe1fa9020854781a878217cc61b1",
+  "scopedInventorySha256Lf": "6dd4c9666e40387f63cca7d6e4d9855122793c5372ccd4dfbe72b2d9b8e3ae41",
   "trackedBuildPlanningReceipt": "docs/benchmarks/tracked-lean-build-forecast.json",
   "proofEvidenceCutoffCommit": "113da1c2a6b8363a527352fb3e122ff0c19a17dc",
   "proofEvidenceCutoffMeaning": "The committed proof sources include the finite validation and rejection theorems, the simultaneous 47/48 obstructions, the numeric 66 result, the eight curve cardinalities, paired curve and errata theorems, and both SEA program audits. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",

@@ -196,3 +196,79 @@ def test_lookup_identifies_scope_and_number(monkeypatch, capsys, number):
     printed = json.loads(capsys.readouterr().out)
     assert printed["challenge"] == number
     assert printed["status"] == ("scoped" if number in rows else "open")
+
+
+def test_scoped_axioms_match_both_query_kinds_and_empty_sets():
+    replay = inventory.replay
+    rows = {
+        1: {"axioms": {"N.x": [], "N.y": ["propext", "Quot.sound"]}},
+        2: {"axioms": {"N.y": ["Quot.sound", "propext"]}},
+    }
+    registry = {"axiomGroups": inventory.axiom_groups(rows), "distinctNames": 2}
+    jobs = {"static": {"A": ["N.x"]}, "generated": [{"names": ["N.y"]}]}
+    wanted = replay.registered_results(registry, jobs)
+    assert wanted == {"N.x": [], "N.y": ["Quot.sound", "propext"]}
+    actual = {**wanted, "N.z": ["Classical.choice"]}
+    assert replay.compare_registered(("pin", wanted), actual) == {
+        "inventorySha256Lf": "pin",
+        "distinctNames": 2,
+        "dependenciesSha256": inventory.build.fingerprint(wanted),
+    }
+    for changed in (
+        {"N.y": wanted["N.y"]},
+        {**actual, "N.y": ["propext"]},
+        {**actual, "N.x": ["Classical.choice"]},
+    ):
+        with pytest.raises(ValueError, match="Missing or changed scoped"):
+            replay.compare_registered(("pin", wanted), changed)
+
+
+def test_scoped_dependencies_may_not_disagree_or_repeat():
+    with pytest.raises(ValueError, match="Duplicate dependency"):
+        inventory.axiom_groups({1: {"axioms": {"N.x": ["propext", "propext"]}}})
+    with pytest.raises(ValueError, match="Conflicting dependencies"):
+        inventory.axiom_groups(
+            {1: {"axioms": {"N.x": []}}, 2: {"axioms": {"N.x": ["propext"]}}}
+        )
+
+
+@pytest.mark.parametrize(
+    "names,axioms,count,message",
+    [
+        (["N.x", "N.x"], [], 2, "Repeated scoped"),
+        (["N.y"], [], 1, "Unscheduled scoped"),
+        (["N.x"], [], 2, "Scoped declaration count"),
+        (["N.x"], ["other"], 1, "Invalid dependency"),
+        (["N.x"], ["propext", "propext"], 1, "Invalid dependency"),
+        ([], [], 0, "Invalid dependency"),
+    ],
+)
+def test_replay_rejects_bad_registration(names, axioms, count, message):
+    registry = {
+        "axiomGroups": [{"names": names, "axioms": axioms}],
+        "distinctNames": count,
+    }
+    with pytest.raises(ValueError, match=message):
+        inventory.replay.registered_results(
+            registry, {"static": {"Audit": ["N.x"]}, "generated": []}
+        )
+
+
+def test_registered_results_match_clean_66_and_ordered_60_through_65():
+    registry = json.loads(inventory.TARGET.read_bytes())
+    all_names = [n for group in registry["axiomGroups"] for n in group["names"]]
+    expected = inventory.replay.registered_results(
+        registry, {"static": {"Audit": all_names}, "generated": []}
+    )
+    assert len(expected) == 567
+    assert sum(not a for a in expected.values()) == 4
+    supported = ordered.load("fault66-supported-fresh-closure")["axioms"]
+    shared = {n: expected[n] for n in supported.keys() & expected.keys()}
+    assert len(shared) >= 2
+    assert sum(".Fault66ScalarDomain." in n for n in shared) == 2
+    inventory.replay.compare_registered(("test", shared), supported)
+    for result in ordered.load("ordered-results-60-65")["results"]:
+        names = {n: expected[n] for n in result["orderedNames"]}
+        inventory.replay.compare_registered(
+            ("test", names), result["execution"]["axioms"]
+        )

@@ -58,7 +58,7 @@ def check_live_summaries(name: str, content: str, data: dict) -> None:
             )
 
 
-def check_registration(data: dict, plan: dict) -> None:
+def check_registration(data: dict, plan: dict) -> dict:
     """Require one scoped disposition per challenge in the current inventory."""
     path = ROOT / data["scopedInventory"]
     raw = path.read_bytes().replace(b"\r\n", b"\n")
@@ -98,6 +98,7 @@ def check_registration(data: dict, plan: dict) -> None:
                 f"{plan['graph']['modules']:,}" in step["nextEvidence"],
                 "Stale registration plan",
             )
+    return registry
 
 
 def check_build_accounting(data: dict, front: str) -> None:
