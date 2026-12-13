@@ -170,3 +170,27 @@ def test_reference_body_removes_only_import_lines():
     assert scoped.reference_body(old) != scoped.reference_body(
         current.replace(b"same", b"changed")
     )
+
+
+def test_only_independent_numbered_suffix_proofs_can_overlap():
+    tasks = [f"CompressionSuffixAdmission{i:02d}" for i in range(1, 5)]
+    graph = {name: ["CompressionConcreteSuffix"] for name in tasks}
+    assert scoped.next_group(tasks, graph, 3) == tasks[:3]
+    assert scoped.next_group(tasks, graph, 1) == tasks[:1]
+    assert scoped.next_group(["Other", *tasks], graph, 3) == ["Other"]
+    assert scoped.next_group([tasks[0], "Other", tasks[1]], graph, 3) == tasks[:1]
+    compiled = {m: {"runs": [measured()], "group": tasks[:3]} for m in tasks[:3]}
+    stats = scoped.parallel_stats(compiled, graph)
+    assert stats == {
+        "maximumConcurrentCompilers": 3,
+        "parallelBatches": 1,
+        "maxBatchSumOfProcessPeaksBytes": 3702,
+    }
+    compiled[tasks[2]].pop("group")
+    with pytest.raises(ValueError, match="Inconsistent parallel batch"):
+        scoped.parallel_stats(compiled, graph)
+    graph[tasks[2]].append(tasks[0])
+    with pytest.raises(ValueError, match="no longer independent"):
+        scoped.next_group(tasks, graph, 3)
+    with pytest.raises(ValueError, match="Unsupported concurrency"):
+        scoped.next_group(tasks, graph, 4)

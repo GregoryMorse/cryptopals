@@ -9,8 +9,10 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import subprocess
 import tomllib
+from concurrent.futures import ThreadPoolExecutor
 from hashlib import file_digest, sha256
 from io import BytesIO
 
@@ -213,6 +215,27 @@ def environment(work):
     return env
 
 
+def suffix_tasks(modules):
+    group = []
+    for name in modules:
+        if not re.fullmatch(r"CompressionSuffixAdmission[0-9]{2}", name):
+            break
+        group.append(name)
+    return group
+
+
+def next_group(todo, graph, width):
+    check(1 <= width <= 3, "Unsupported concurrency")
+    group = suffix_tasks(todo[:width])
+    if len(group) < 2:
+        return todo[:1]
+    check(
+        all(set(graph[m]) == {"CompressionConcreteSuffix"} for m in group),
+        "The suffix proofs are no longer independent",
+    )
+    return group
+
+
 def restore(work, rebuilt, key):
     state = work / "progress.json"
     previous = {}
@@ -223,7 +246,8 @@ def restore(work, rebuilt, key):
     check(list(previous) == rebuilt[: len(previous)], "Incomplete resume prefix")
     for m, result in previous.items():
         check(object_hashes(work, m) == result["objects"], f"Changed local object: {m}")
-    allowed = set(rebuilt[: len(previous) + 1])
+    pending = rebuilt[len(previous) :]
+    allowed = set(previous).union(suffix_tasks(pending[:3]) or pending[:1])
     for path in work.rglob("*.olean"):
         check(
             path.parent == work and path.stem in allowed,
@@ -232,7 +256,7 @@ def restore(work, rebuilt, key):
     return previous
 
 
-def compile_missing(plan, modules, context):
+def compile_missing(plan, modules, context, suffix_jobs=1):
     rebuilt, prebuilt = partition(plan["projectImports"], modules, CACHE)
     print(f"{len(rebuilt)} modules to compile, {len(prebuilt)} prebuilt", flush=True)
     identity = {
@@ -249,15 +273,34 @@ def compile_missing(plan, modules, context):
     libraries = {lib["name"]: lib for lib in config["lean_lib"]}
     exe = build.toolchain_path(plan["toolchain"], None)
     env = environment(work)
-    for i, module in enumerate(rebuilt[len(compiled) :], len(compiled) + 1):
+
+    def compile_local(module, concurrent):
         limits = replay.caps(libraries[module], config)
-        out, runs = replay.compile_one(exe, work, env, module, limits)
+        # Keep retries serial, even if a future proof unexpectedly grows.
+        out, runs = replay.compile_one(
+            exe, work, env, module, limits[:1] if concurrent else limits
+        )
         replay.exact_queries(out, [])
-        compiled[module] = {"objects": object_hashes(work, module), "runs": runs}
+        return {"objects": object_hashes(work, module), "runs": runs}
+
+    while len(compiled) < len(rebuilt):
+        group = next_group(
+            rebuilt[len(compiled) :], plan["projectImports"], suffix_jobs
+        )
+        if len(group) > 1:
+            with ThreadPoolExecutor(max_workers=len(group)) as pool:
+                results = list(pool.map(lambda m: compile_local(m, True), group))
+            for item in results:
+                item["group"] = group
+        else:
+            results = [compile_local(group[0], False)]
+        compiled.update(zip(group, results, strict=True))
         save(work / "progress.json", {"key": key, "compiled": compiled})
-        if i == 1 or i % 20 == 0 or i == len(rebuilt) or runs[-1]["warnings"]:
+        i = len(compiled)
+        warnings = sum(r["runs"][-1]["warnings"] for r in results)
+        if len(group) > 1 or i == 1 or i % 20 == 0 or i == len(rebuilt) or warnings:
             print(
-                f"Built {i}/{len(rebuilt)} {module}, {runs[-1]['warnings']} warnings",
+                f"Built {i}/{len(rebuilt)} through {group[-1]}, {warnings} warnings",
                 flush=True,
             )
     return work, identity, compiled
@@ -340,6 +383,37 @@ def check_runs(series):
         )
 
 
+def parallel_stats(compiled, graph):
+    names = list(compiled)
+    sizes, upper = [1], []
+    i = 0
+    while i < len(names):
+        record = compiled[names[i]]
+        if "group" not in record:
+            i += 1
+            continue
+        group = record["group"]
+        check(
+            len(group) in (2, 3)
+            and group == next_group(names[i:], graph, len(group))
+            and all(
+                compiled[m].get("group") == group and len(compiled[m]["runs"]) == 1
+                for m in group
+            ),
+            "Inconsistent parallel batch",
+        )
+        peaks = [compiled[m]["runs"][0]["peakWorkingSetBytes"] for m in group]
+        sizes.append(len(group))
+        if None not in peaks:
+            upper.append(sum(peaks))
+        i += len(group)
+    return {
+        "maximumConcurrentCompilers": max(sizes),
+        "parallelBatches": len(sizes) - 1,
+        "maxBatchSumOfProcessPeaksBytes": max(upper, default=None),
+    }
+
+
 def validate(plan, rows, registration, modules, context, evidence):
     rebuilt = list(evidence["compiled"])
     check_partition(plan["projectImports"], modules, rebuilt)
@@ -380,6 +454,7 @@ def validate(plan, rows, registration, modules, context, evidence):
         "scope": "Direct Lean queries using prebuilt imports.",
         "context": context,
         "summary": {
+            **parallel_stats(evidence["compiled"], plan["projectImports"]),
             "rebuiltModules": len(rebuilt),
             "prebuiltModules": len(prebuilt),
             "queryGroups": len(jobs),
@@ -398,10 +473,10 @@ def validate(plan, rows, registration, modules, context, evidence):
     }
 
 
-def run():
+def run(suffix_jobs=1):
     data = inputs()
     plan, rows, registration, modules, context = data
-    work, basis, compiled = compile_missing(plan, modules, context)
+    work, basis, compiled = compile_missing(plan, modules, context, suffix_jobs)
     queries = execute_queries(work, plan, rows, registration)
     check(inputs() == data, "Source or inventory change during replay")
     check(
@@ -437,8 +512,15 @@ def verify():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=["replay", "verify"])
+    parser.add_argument(
+        "--suffix-jobs",
+        type=int,
+        choices=(1, 2, 3),
+        default=1,
+        help="Parallelism for independent compression suffix proofs only",
+    )
     args = parser.parse_args()
-    receipt = run() if args.mode == "replay" else verify()
+    receipt = run(args.suffix_jobs) if args.mode == "replay" else verify()
     print(receipt["summary"])
     print(receipt["scopedComparison"])
 
