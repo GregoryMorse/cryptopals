@@ -1,8 +1,8 @@
 {
   "asOf": "2026-12-13",
   "trackedBuildPlanningReceipt": "docs/benchmarks/tracked-lean-build-forecast.json",
-  "proofEvidenceCutoffCommit": "38961076cb8edd8a1759f5111f84c33abd031bc2",
-  "proofEvidenceCutoffMeaning": "The committed proof sources include the simultaneous 47/48 obstructions, the numeric 66 result, the eight curve cardinalities, paired curve and errata theorems, and both SEA program audits. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
+  "proofEvidenceCutoffCommit": "113da1c2a6b8363a527352fb3e122ff0c19a17dc",
+  "proofEvidenceCutoffMeaning": "The committed proof sources include the finite validation and rejection theorems, the simultaneous 47/48 obstructions, the numeric 66 result, the eight curve cardinalities, paired curve and errata theorems, and both SEA program audits. Uncommitted drafts and cached objects alone are excluded. The clean combined build remains open.",
   "authority": "docs/CURRENT_STATUS.md",
   "accountingCheck": "python scripts/check_live_closure_ledger.py",
   "status": "partial",
@@ -298,7 +298,14 @@
   "conditionalResult56": {
     "status": "accepted-under-H_RC4",
     "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law",
-    "empiricalEvidence": "Cached finite-sample study with a false-certification bound conditional on validation passing; it does not certify the full key population",
+    "populationLawProved": false,
+    "evidenceEvent": "validation_pass AND operational_failure",
+    "conditionsOnPass": false,
+    "validationRejectionIncluded": false,
+    "operationalCalibrationRejectionIncluded": true,
+    "validationReceipt": "docs/benchmarks/validation-probability-proofs.json",
+    "validationReceiptSha256Lf": "c68dcbffe620ca441b07a603d07b9ddd25703e338ad18b134311ebece68213aa",
+    "empiricalEvidence": "The independent test has a joint pass-and-failure bound. Validation rejection is excluded. No probability of later failure given one pass follows without additional assumptions.",
     "unproved": "Uniform-key RC4 z16/z32 population-moment hypothesis H_RC4; empirical validation does not bound its own rejection unconditionally",
     "unconditionalUpgrade": "Optional research under the adopted premise-aware standard; would reopen challenge 56 if required"
   },
@@ -416,7 +423,7 @@
   ],
   "contiguousAcceptedPrefixEndsAt": 46,
   "acceptedWithNamedLimits": {
-    "56": "The whole operational bound includes calibration rejection, wrong recovery and no result under unproved H_RC4 population-moment and fresh-key premises. The separate empirical false-certification theorem conditions on validation passing and excludes rejection; it does not prove H_RC4.",
+    "56": "The operational bound includes calibration rejection, wrong recovery and no result under unproved H_RC4 and the fresh-key laws. The independent validation theorem bounds the joint event of passing and later failure. It excludes validation rejection and supplies no conditional risk guarantee from an observed pass.",
     "57": "Full-service derived-tag pair law; fixed SHA/HMAC not proved",
     "59": "Certified curve/selector domains; paired original-entry cost and same-source finite failure/work components pass, but F23 paper/domain/edge/physical-source/native/build joins remain open",
     "60": "Finite uniform KDF/MAC collision laws; fixed SHA/HMAC not proved",

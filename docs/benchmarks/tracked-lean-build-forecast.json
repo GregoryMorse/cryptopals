@@ -2,28 +2,28 @@
   "scope": "Planning estimate across all committed Lean sources, including auxiliary modules.",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "inspectorSha256Lf": "1e3ab4b31c67ac096cd35e88a00f8b47b6be84af1c8892ee35d5eadf9e50cf4b",
-  "sourceAndGitPinsSha256": "f7bda0f28a9e298f7c2780706f32f801013686e3a4521b8d966a8255627913d9",
+  "sourceAndGitPinsSha256": "d7b3aa221125d3ecb2caec531849dc725cbb8893c74955f161f3426c4bbffba8",
   "configurationSha256Lf": {
     "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
     "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
-    "lean/lakefile.toml": "145e24b992f6f1cd3e0b44c7b5776a30948fb7ecca0f5a314ec451c1562a4326"
+    "lean/lakefile.toml": "8bef71b39f38fb76f5020ad73da9691f60604ca7ea3d6e2f5943f6f0264a4617"
   },
   "graph": {
-    "registered": 15262,
-    "defaultTargets": 5656,
+    "registered": 15264,
+    "defaultTargets": 5658,
     "missingRegistrations": [],
-    "modules": 15262,
-    "projectEdges": 29905,
+    "modules": 15264,
+    "projectEdges": 29909,
     "lakeNeedsEdgesBeyondImports": 1945,
     "distinctExternalModulesByProvider": {
       "Lean toolchain": 13,
       "mathlib": 561
     },
-    "headerSha256": "112675ec421410e0be6e0dbbf5cdc53fe9b8cdf2404e2c652eb1865ab5d9fe3a",
-    "graphSha256": "7d91076594d5453c592a1d4f0e2784174dea249efd1a05dd7d483995fda30d0c",
-    "serialOrderSha256": "0d6296971c37146396695fd4b9ccdf5b40961494e8b4e1dbca3768cfa86f6aeb",
-    "projectImportsSha256": "f34e8ac15a2e8f9217251107923222a7934ecbefa5000048bbc01f57b6f73ebf",
-    "staticAuditModules": 3754,
+    "headerSha256": "de2c199147737ded8818d1894dfce0c6303777441d675580b230bd754acb5cfc",
+    "graphSha256": "4cdb6e781ec25e3feb1469037499cd5a7ae1d97c8ca3b9e1873b64427f12301f",
+    "serialOrderSha256": "66889d1e0670f9e2b33db96744bda42b2343c744c758a697c50e3f89209f93b2",
+    "projectImportsSha256": "e8c11bc7965a55bfaaf4099ea3d68ad1e70217bcda0eff22ca38f78108e6ac08",
+    "staticAuditModules": 3755,
     "outsideDefaultsAndStaticImports": 5,
     "outsideDefaultsAndAllAuditImports": [
       "Runner",
@@ -32,19 +32,19 @@
     ]
   },
   "scanner": {
-    "queryScheduleSha256": "b18c3fef3a6c2746d67b251bd48d8b8a18dade969224d4e2503aedf793288f7f",
-    "queryNamesRoundTripped": 56500,
-    "staticReferencesVisibleByImport": 50361,
-    "publicNamesAtProjectRoot": 56301,
-    "declarationsSha256": "f82ac5b25463969bec1e79bbe7df35a5c8ff79c0f60db17007dad65ed00b63e6",
-    "distinctStaticQueries": 38532,
+    "queryScheduleSha256": "ce17092662866aa5b5f4627c50f8a04c00eaa1995938f15d1b38e5275d8fdb81",
+    "queryNamesRoundTripped": 56513,
+    "staticReferencesVisibleByImport": 50374,
+    "publicNamesAtProjectRoot": 56314,
+    "declarationsSha256": "017b96d533917269bda1db1e0d72eab67d6134ba9a3d6a955c906578b443e7ca",
+    "distinctStaticQueries": 38545,
     "repeatedStaticQueries": 12028,
     "staticQueriesOutsideScannedDeclarations": 199,
     "requiringGeneratedQueries": 17968,
     "generatedBatchTargetSize": 128,
     "generatedBatches": 120,
     "generatedAuditImports": 5710,
-    "staticQueriesSha256": "57e0bc4eb589c0c03107b2cb613ae92a4453f795c1d768961ce6cfea643a8799"
+    "staticQueriesSha256": "040525d0192ee06f97bfc79aad853fa82b5562722af839dd6914281c71b14176"
   },
   "timings": {
     "historicalCommit": "13b1bb158ac0bfaf1cfd972e6568336d0b77421c",
@@ -64,31 +64,31 @@
   },
   "commonMedianHighSeconds": 12.196,
   "allTracked": {
-    "modules": 15262,
-    "moduleSetSha256": "220dbb3c31b48f094f4d830e22c75c2439183c31a86daecded981845ac4a2c72",
+    "modules": 15264,
+    "moduleSetSha256": "28759456d88b5cf64cd58cbda23b3d6a2c255d1eb9425ed37c1247c0e4123890",
     "timed": 1640,
-    "untimed": 13622,
+    "untimed": 13624,
     "measuredTargetSeconds": 48434.113,
     "timedWithLeanCapOver2048MiB": 193,
-    "illustrativeSerialHours": 59.602
+    "illustrativeSerialHours": 59.609
   },
   "defaultClosure": {
-    "modules": 12662,
-    "moduleSetSha256": "2a767568658a46d13e91631baa376f050ae4f3fb4bec5113947df716f8f24020",
+    "modules": 12664,
+    "moduleSetSha256": "f2f1b8fce7d5e0d10d0bc762685a2a17816044a5f45509dec5674db0d2cabf12",
     "timed": 1479,
-    "untimed": 11183,
+    "untimed": 11185,
     "measuredTargetSeconds": 45126.345,
     "timedWithLeanCapOver2048MiB": 167,
-    "illustrativeSerialHours": 50.421
+    "illustrativeSerialHours": 50.427
   },
   "defaultAndAllAuditClosures": {
-    "modules": 15259,
-    "moduleSetSha256": "6ad415667e59006491d37e4b30117b5215aee0100f1552a66822057ac1491a50",
+    "modules": 15261,
+    "moduleSetSha256": "1bbefd1989e503b48446f613b5a8427599904bc9432cebd156a99718b7182ce9",
     "timed": 1640,
-    "untimed": 13619,
+    "untimed": 13621,
     "measuredTargetSeconds": 48434.113,
     "timedWithLeanCapOver2048MiB": 193,
-    "illustrativeSerialHours": 59.592
+    "illustrativeSerialHours": 59.599
   },
   "outsideDefaults": {
     "modules": 2600,

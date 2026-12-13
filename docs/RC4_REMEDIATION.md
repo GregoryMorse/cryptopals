@@ -1,9 +1,9 @@
 # RC4 Challenge 56: remediation plan for the `2^-128` gate
 
-> **Live verdict (2026-12-13; checked proof cutoff 38961076):** 64/66 scoped Lean challenge results are accepted on stated domains and source laws; 47 and 48 remain open, none deferred. The full 1-66 release is OPEN: 11 identified exit tests in 9 gates. F07-B/C cover the two open results; F22/F23/F27 still require substantive paper, curve/source and host review; F24-F26/F28 freeze, audit, build and reconcile. 56 is conditional on unproved `H_RC4`; 66 is conditional on a uniform raw source and ideal fault-output function, with fixed SHA-256 and physical OS laws unproved. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
+> **Live verdict (2026-12-13; checked proof cutoff 113da1c2):** 64/66 scoped Lean challenge results are accepted on stated domains and source laws; 47 and 48 remain open, none deferred. The full 1-66 release is OPEN: 11 identified exit tests in 9 gates. F07-B/C cover the two open results; F22/F23/F27 still require substantive paper, curve/source and host review; F24-F26/F28 freeze, audit, build and reconcile. 56 is conditional on unproved `H_RC4`; 66 is conditional on a uniform raw source and ideal fault-output function, with fixed SHA-256 and physical OS laws unproved. [Live status](CURRENT_STATUS.md#snapshot-what-remains) | [machine ledger](LIVE_CLOSURE_LEDGER.json).
 > **This ledger:** Topic-specific paragraphs below record dated evidence or plans. Use the live status and machine ledger for the current gate disposition and exact remaining work.
 
-**Closure classification:** [Current challenge matrix](CURRENT_STATUS.md#current-disposition-by-challenge). The accepted `3·2^-130` total bound is conditional on `H_RC4` and includes calibration rejection, wrong recovery and no result. The separate empirical false-certification theorem concerns *validation passing*; it cannot be substituted for an unconditional failure bound that also counts validation rejection.
+**Closure classification:** [Current challenge matrix](CURRENT_STATUS.md#current-disposition-by-challenge). The accepted `3·2^-130` total bound is conditional on `H_RC4` and includes calibration rejection, wrong recovery and no result. The separate empirical theorem bounds the joint event of validation passing and the operational run failing. Validation rejection is excluded.
 
 **Operational cache and source refinement, 2026-10-24.** The completed
 calibration and attack checkpoints/results are committed in
@@ -68,6 +68,21 @@ rejection. A passing finite sample supplies a high-confidence empirical
 qualification; it does not turn `H_RC4` into a deductive theorem or give a
 posterior probability for it. Both the hypothesis and this exact event split
 are visible in the Lean statements and the independent Python receipt audit.
+
+## What a successful validation establishes
+
+Write `V` for the optional independent validation passing, `F` for failure of the operational run and `ε = 2^-130`. The latter run includes its own calibration. Rejection there counts as failure. The [operational theorem](../lean/RC4HostResult56.lean) assumes the fixed population satisfies `H_RC4` and that the stated fresh-key laws hold.
+
+| Question | What the proofs establish |
+| --- | --- |
+| How often can an unsuitable population pass validation? | If `H_RC4` is false, `Pr(V) ≤ ε`. This is a statement about repeated samples from that fixed population. |
+| How often can validation pass and the run fail? | The [original theorem](../lean/RC4EmpiricalGate.lean) proves `Pr(V ∩ F) ≤ 2^-128`. The [finite probability proof](../lean/ValidationProbability.lean) sharpens the combination of the same two premises to `3ε`. If the hypothesis is false, the intersection is a subset of passes. If true, it is a subset of failures. Only one case applies to the fixed population. |
+| What is the chance of failure given a pass? | Under the product law with positive pass probability, `Pr(F given V) = Pr(F)`. Observing one pass supplies no proof of a high population pass rate. If the population hypothesis is assumed, the operational theorem already gives `Pr(F) ≤ 3ε`. |
+| What if a rejected validation prevents the run? | Failure then has mass `q + (1 − q) f`, where `q = Pr(validation rejects)` and `f = Pr(F)`. If `f < 1`, the target holds exactly when `q ≤ (2^-128 − f)/(1 − f)`. At `f = 3ε`, this becomes `q ≤ ε/(1 − 3ε)`. No such bound on optional validation rejection is assumed for the accepted operational result. |
+
+**Counterexample.** In `rare_pass_witness`, a two-outcome test passes with probability `ε` and an independent one-outcome run always fails. The joint probability is `ε`. Among passes the failure rate is one. Counting validation rejection as failure also gives one. This example separates the mathematical statements without asserting that the actual population behaves this way.
+
+The converse `stopped_128_requires_hypothesis` explains why adding the optional test cannot eliminate the population question. If the population hypothesis fails, counting rejected validations makes failure at least `1 − ε`. The [audit receipt](benchmarks/validation-probability-proofs.json) records the exact names, assumptions on inputs, source pins and axiom lists. The test is evidence for the stated hypothesis. It provides no posterior probability for that hypothesis.
 
 ## Adopted resolution: a named literature hypothesis and a fresh empirical test
 

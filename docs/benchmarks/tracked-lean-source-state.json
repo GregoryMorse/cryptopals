@@ -1,7 +1,7 @@
 {
   "passed": true,
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
-  "sourceAndGitPinsSha256": "f7bda0f28a9e298f7c2780706f32f801013686e3a4521b8d966a8255627913d9",
+  "sourceAndGitPinsSha256": "d7b3aa221125d3ecb2caec531849dc725cbb8893c74955f161f3426c4bbffba8",
   "manifestSha256Lf": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
   "packages": {
     "mathlib": {
@@ -49,7 +49,10 @@
     "common-failure47-48-fresh-closure.json": {
       "receiptSha256Lf": "bc90bdb0fb3cb119ae1d4bad61616ab1d25ce9e606a769d1f3ed75cd6298352b",
       "unchangedProjectModules": 33,
-      "addedLakeRoots": []
+      "addedLakeRoots": [
+        "ValidationProbability",
+        "AuditValidationProbability"
+      ]
     },
     "fault66-supported-fresh-closure.json": {
       "receiptSha256Lf": "2b9957482932086a71ea0775cad312130f29366c089d78beb4fe72996e85fd9d",
@@ -57,7 +60,9 @@
       "addedLakeRoots": [
         "CurveOrderIsolation",
         "CurveEdgeOrders",
-        "AuditCurveEdgeOrders"
+        "AuditCurveEdgeOrders",
+        "ValidationProbability",
+        "AuditValidationProbability"
       ]
     }
   },
@@ -69,8 +74,8 @@
     "sorryAx",
     "ofReduceBool"
   ],
-  "leanFilesScanned": 15262,
-  "filesWithRawMatches": 22,
+  "leanFilesScanned": 15264,
+  "filesWithRawMatches": 23,
   "violations": [],
   "limits": [
     "Checks Git revisions and local changes, not dependency build provenance.",

@@ -108,6 +108,126 @@ def check_build_accounting(data: dict, front: str) -> None:
         )
 
 
+def check_scoped_result56(data: dict) -> None:
+    """Distinguish the population premise, joint event and optional stopping rule."""
+    result = data["conditionalResult56"]
+    require(
+        56 in data["acceptedChallengeIds"]
+        and result["status"] == "accepted-under-H_RC4"
+        and result["populationLawProved"] is False,
+        "Challenge 56 needs the explicit population premise",
+    )
+    require(
+        result["evidenceEvent"] == "validation_pass AND operational_failure"
+        and result["conditionsOnPass"] is False
+        and result["validationRejectionIncluded"] is False
+        and result["operationalCalibrationRejectionIncluded"] is True,
+        "Challenge 56 validation and operational events differ",
+    )
+    for statement in (
+        result["empiricalEvidence"],
+        data["acceptedWithNamedLimits"]["56"],
+    ):
+        require(
+            "joint" in statement.lower()
+            and not re.search(
+                r"condition(?:s|al|ed|ing) on (?:test |validation )?pass",
+                statement.lower(),
+            ),
+            "Challenge 56 empirical claim must describe the joint event",
+        )
+    proofs = ROOT / result["validationReceipt"]
+    raw = proofs.read_bytes().replace(b"\r\n", b"\n")
+    require(
+        sha256(raw).hexdigest() == result["validationReceiptSha256Lf"],
+        "Changed validation-probability receipt",
+    )
+    replay = json.loads(raw)
+    require(
+        replay["passed"]
+        and replay["toolchain"] == "Lean 4.35.0-rc3"
+        and replay["freshModules"]
+        == ["ValidationProbability", "AuditValidationProbability"]
+        and set(replay["measurements"]) == {*replay["freshModules"], "Supplement"}
+        and all(
+            m["warnings"] == 0 and m["leanCapMiB"] == 2048
+            for m in replay["measurements"].values()
+        ),
+        "Invalid validation-probability replay",
+    )
+    for path, digest in (
+        replay["sourceSha256LF"] | replay["prebuiltSourceSha256LF"]
+    ).items():
+        source = (ROOT / path).read_bytes().replace(b"\r\n", b"\n")
+        require(sha256(source).hexdigest() == digest, f"Changed proof source {path}")
+    names = replay["theorems"]
+    extra = replay["supplementaryQueries"]
+    deps = replay["axiomDependencies"]
+    required = {
+        "Cryptopals.ValidationProbability." + name
+        for name in (
+            "joint_130_tripled",
+            "failure_given_pass",
+            "rare_pass_witness",
+            "stopped_128",
+            "stopped_128_requires_hypothesis",
+            "rejection_threshold_iff",
+        )
+    }
+    require(
+        required <= set(names)
+        and len(names) == replay["theoremCount"]
+        and set(names + extra) == deps.keys()
+        and len(names + extra) == len(deps)
+        and all(
+            set(used) <= {"propext", "Classical.choice", "Quot.sound"}
+            for used in deps.values()
+        ),
+        "Missing validation result or unexpected axiom",
+    )
+    bench = ROOT / "docs/benchmarks"
+    paper = bench / "paper-scope-p21-p24.json"
+    archived = json.loads(paper.read_bytes())
+    operational = "Cryptopals.RC4HostResult56.conditional_finish_failure_130_tripled"
+    require(
+        {
+            operational,
+            "Cryptopals.RC4EmpiricalGate.uniform_key_empirical_pass_and_failure_128",
+            "Cryptopals.RC4EmpiricalInterior.uniform_key_integer_guard_false_interior_130",
+            "Cryptopals.RC4ScoreMomentTotal.uniform_key_rejection_130",
+        }
+        <= set(extra)
+        and all(archived["axiomDependencies"][q] == deps[q] for q in extra),
+        "Historical and current Challenge 56 axiom lists differ",
+    )
+
+    def row(filename):
+        rows = json.loads((bench / filename).read_bytes())["rows"]
+        matches = [r for r in rows if r["challenge"] == 56]
+        require(len(matches) == 1, "Expected one Challenge 56 row")
+        return matches[0]
+
+    math = row("challenge-mathematics-1-66.json")
+    probability = row("mathematical-probability-ledger.json")
+    pin = paper.read_bytes().replace(b"\r\n", b"\n")
+    require(
+        math["proofReceipt"]
+        == probability["proofReceipt"]
+        == paper.relative_to(ROOT).as_posix()
+        and math["proofReceiptSha256"] == probability["proofReceiptSha256"]
+        and math["proofReceiptSha256"]
+        in {sha256(pin).hexdigest(), sha256(pin.replace(b"\n", b"\r\n")).hexdigest()}
+        and operational in math["exactTheoremNames"]
+        and "H_RC4" in probability["samplingLaw"]
+        and probability["wholeFailureBound"] == {"numerator": 3, "denominator": 2**130}
+        and probability["boundCoversWrongAndAbsentOutputs"] is True
+        and probability["applicableEvents"]["calibration_rejection"].startswith(
+            "included:"
+        ),
+        "Challenge 56 proof or operational event changed",
+    )
+
+
 def check_scoped_result66(path: Path) -> None:
     """Check the numeric endpoints and their supporting receipt chain."""
     claim = json.loads(path.read_bytes())
@@ -335,6 +455,7 @@ def main() -> None:
         layers["optionalStrongerRC4"]["gateCount"] == 0,
         "Optional RC4 upgrade was accidentally made a release gate",
     )
+    check_scoped_result56(data)
     result66 = data["conditionalResult66"]
     require(
         66 in accepted and result66["status"].startswith("accepted-under-"),
