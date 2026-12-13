@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import json
 import re
+from collections import Counter
+from fractions import Fraction
 from hashlib import sha256
 from pathlib import Path
 
@@ -58,6 +60,39 @@ def check_live_summaries(name: str, content: str, data: dict) -> None:
             )
 
 
+def check_premises(rows: list[dict], text: str) -> None:
+    """Compare the human-readable summary with the exact per-row fractions."""
+    bounds = {
+        "`0`": Fraction(0),
+        "`2^-128`": Fraction(1, 2**128),
+        "`2001/2^256`": Fraction(2001, 2**256),
+        "`(2^88+2^62+2^39+1)/2^222`": Fraction(2**88 + 2**62 + 2**39 + 1, 2**222),
+        "`3/2^130`": Fraction(3, 2**130),
+    }
+    displayed = re.findall(r"^\| (\d+) \| ([^|]+?) \| (.+?) \|$", text, re.MULTILINE)
+    require(len(displayed) == len(rows) == 66, "Missing or extra premise row")
+    counts = Counter()
+    for row, (idx, label, scope) in zip(rows, displayed, strict=True):
+        require(int(idx) == row["challenge"] and scope.strip(), "Premise row order")
+        if row["status"] == "open":
+            require(label == "Open" and "registeredBound" not in row, "Open bound")
+            counts["Open"] += 1
+            continue
+        value = row["registeredBound"]
+        limit = Fraction(value["numerator"], value["denominator"])
+        require(
+            bounds.get(label) == limit <= bounds["`2^-128`"], f"Premise bound for {idx}"
+        )
+        if limit == 0:
+            counts["Zero"] += 1
+        elif limit == bounds["`2^-128`"]:
+            counts["`2^-128`"] += 1
+        else:
+            counts["Positive, strictly below `2^-128`"] += 1
+    for label, count in counts.items():
+        require(text.count(f"| {label} | {count} |") == 1, f"Premise count for {label}")
+
+
 def check_registration(data: dict, plan: dict) -> dict:
     """Require one scoped disposition per challenge in the current inventory."""
     path = ROOT / data["scopedInventory"]
@@ -82,6 +117,9 @@ def check_registration(data: dict, plan: dict) -> dict:
         == registry["open"]
         and registry["scoped"] == data["acceptedCount"],
         "Challenge or release status differs from inventory",
+    )
+    check_premises(
+        rows, (ROOT / "docs/CHALLENGE_PREMISES.md").read_text(encoding="utf-8")
     )
     for source, digest in registry["archiveSha256Lf"].items():
         evidence = (ROOT / source).read_bytes().replace(b"\r\n", b"\n")

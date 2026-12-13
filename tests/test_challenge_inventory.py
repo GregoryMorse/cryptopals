@@ -283,3 +283,23 @@ def test_arithmetic_limits_are_the_only_changes_to_the_42_proofs(path):
     assert not inventory.identity(previous + b"\n", digest)
     with pytest.raises(ValueError, match="Changed arithmetic options"):
         inventory.original_arithmetic_source(path, raw.replace(b"1024", b"1025"))
+
+
+@pytest.mark.parametrize(
+    "original, changed",
+    [
+        ("| 1 | `0` |", "| 2 | `0` |"),
+        ("| 24 | `2001/2^256` |", "| 24 | `2^-128` |"),
+        ("| 47 | Open |", "| 47 | `0` |"),
+        ("| 56 | `3/2^130` |", "| 56 | `0` |"),
+        ("| 66 | `2^-128` |", "| 66 | Open |"),
+        ("| Zero | 53 |", "| Zero | 54 |"),
+    ],
+)
+def test_premise_table_is_numbered_and_exact(original, changed):
+    text = (inventory.ROOT / "docs/CHALLENGE_PREMISES.md").read_text(encoding="utf-8")
+    rows = json.loads(inventory.TARGET.read_bytes())["orderedRows"]
+    assert text.count(original) == 1
+    inventory.ledger.check_premises(rows, text)
+    with pytest.raises(ValueError):
+        inventory.ledger.check_premises(rows, text.replace(original, changed))
