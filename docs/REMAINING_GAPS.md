@@ -3,6 +3,8 @@
 
 ## Live worklist
 
+**47–48 probability standard, 2026-12-14.** Keep `2^-128` as the preferred ceiling. If the adopted policy and law provably exclude it, report the strongest justified upper bound for the whole wrong-or-missing event, including exhaustion. The [sharp partial-count calculation](PADDING_47_48_SOURCE_MAP.md#what-failure-rate-follows-from-partial-outcomes) explains the gap. A `2^-64` ceiling is ruled out for 48 at the default budget and unresolved for 47. A `2^-32` ceiling is unresolved for both. The numerical floors alone cannot establish rarity. Neither row has an accepted replacement ceiling.
+
 The [11 exact open units](CURRENT_STATUS.md#work-units-inside-the-open-gates) are the current queue: four units for results 47 and 48; F22/F23/F27 for substantive paper, curve-order and host evidence; F24-F26/F28 for frozen inventory, premise audit, combined build and final reconciliation. The scoped conditional 66 result is accepted; fixed SHA-256, OS entropy and literal runtime semantics remain outside its Lean theorem. Earlier component receipts below are dated evidence.
 
 The [Challenge 66 dependency replay](benchmarks/fault66-supported-fresh-closure.json) passed on 325 rebuilt project modules. Its 1,657 queries cover 1,646 distinct names. The [scope and reproduction notes](FAULT66_FULL_WIDTH_MATH.md#dependency-replay) explain the assumptions and warnings. This adds evidence to the same accepted result and leaves the queue unchanged.

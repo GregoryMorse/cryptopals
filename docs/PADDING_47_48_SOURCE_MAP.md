@@ -93,6 +93,34 @@ result require their own probability accounting.
 
 [Combined theorem and axiom receipt](benchmarks/common-failure47-48-proofs.json). The [fresh dependency replay](benchmarks/common-failure47-48-fresh-closure.json) checked all 244 root declarations in the selected import and Lake prerequisite closure. Only external package objects were reused. [Reproduction commands](PROOF_COVERAGE.md#tracked-lean-inventory).
 
+### What failure rate follows from partial outcomes?
+
+The current lower bounds exclude some proposed ceilings. They do not measure how often a complete run fails. These statements apply only to the same policy, input law and budget, when the common event implies a wrong or missing result. They give no general impossibility result for Bleichenbacher's method.
+
+| Reference experiment | Proved floor | Ceiling of `2^-64` | Ceiling of `2^-32` |
+| --- | ---: | --- | --- |
+| 47 on the certified key, uniform padding | Greater than `2^-88` | Undetermined | Undetermined |
+| 48 under the displayed uniform laws, default budget | Greater than `2^-41` | Ruled out | Undetermined |
+
+For example, failure once in a thousand cases is consistent with both numerical floors alone. This is an illustration of the inequalities, not a measured frequency.
+
+The [finite counting check](../scripts/CheckCommonFailureLaws.lean) gives an exact answer to a narrower question. Suppose we know which **distinct inputs in one uniform population** are certified failures and which are certified successes. Write $N$ for the population size, $b$ for the count of certified failures and $g$ for the count of certified successes. If these disjoint sets are the only evidence, the sharp interval for the failure rate is
+
+$$
+\frac{b}{N}\ \le\ P(\text{wrong or missing})\ \le\ 1-\frac{g}{N}.
+$$
+
+Both endpoints describe possible completions of the evidence. Assign all unclassified inputs to success for the lower endpoint, or to failure for the upper endpoint. The actual program has a particular outcome on each input. Neither assignment is a claim about what it does.
+
+* `sharp_count_interval` proves that these endpoints cannot be improved from the two sets alone.
+* `exact_coverage_threshold` proves that the partial classification implies a ceiling of $1/d$ exactly when $g \ge N-\lfloor N/d\rfloor$. A mathematical proof may cover many inputs at once. No enumeration is required.
+* `one_success_insufficient` proves that even one success in the correct population cannot force either proposed ceiling when $N\ge2$. Replaying the same example in several implementations still counts as one input.
+* `default48_excludes_64` imports the common-event result for the default budget and rules out the 64-bit ceiling on that domain.
+
+The [paired example checks](benchmarks/padding-public-transcript-current-hosts.json) show success on the fixed examples. They do not establish population coverage, and a passing example under a different key cannot count toward the fixed-key probability for 47. Older [47](benchmarks/padding-adaptive-resume-join47-proofs.json) and [48](benchmarks/padding-blinded-hybrid48-proofs.json) results concern different mathematical assumptions or procedures. Their numerical upper bounds do not transfer to the present whole runs.
+
+The preferred ceiling remains `2^-128`. Where it is proved impossible under the adopted policy and law for 47 or 48, record the strongest justified whole-run upper bound together with its matching lower bound and limitations. No smaller exponent is selected in advance. A lower bound alone does not close either result.
+
 ### How much would the probability law have to change?
 
 The [standalone Lean check](../scripts/CheckCommonFailureLaws.lean) imports the two simultaneous lower bounds. Let $U$ denote one of the uniform reference laws below and let $E$ denote the event on which all the permitted choices fail. Suppose the new input law is $Q$ and the probability of a wrong or missing result is $F$. The comparison requires $Q(E)\le F$. It allows arbitrary dependence between choices and the input whenever this containment still holds.
@@ -112,7 +140,7 @@ The theorem `variation_gap` exhibits the existence of an event with this strict 
 
 These are necessary conditions only. In particular, distributions within `2^-128` total variation of the original laws still fail the target. For 47 this statement concerns the specified key. An average over a different key distribution would be a different claim. Neither calculation rules out all alternative models or proves a positive upper bound for any of them.
 
-On 2026-12-14 Lean 4.35.0-rc3 checked the five declarations at `-M 2048` with zero warnings. All five used only `propext`, `Quot.sound` and `Classical.choice`. The check restored 33 project modules from source-verified checkpoints and queried the original 45 names again. All matched the recorded lists. This standalone check is outside the combined project count. To repeat it from the `lean` directory with the project's pinned dependencies, run
+On 2026-12-14 Lean 4.35.0-rc3 checked the nine declarations at `-M 2048` with zero warnings. All nine used only `propext`, `Quot.sound` and `Classical.choice`. The check restored 33 project modules from source-verified checkpoints and queried the original 45 names again. All matched the recorded lists. This standalone check is outside the combined project count. To repeat it from the `lean` directory with the project's pinned dependencies, run
 
 ```text
 lake build CommonFailure47 CommonFailure48

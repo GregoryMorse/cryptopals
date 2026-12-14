@@ -181,7 +181,7 @@
       "checked": "For one certified key more than 2^-88 of uniform padding samples fail simultaneously for every one-byte payload and remaining budget through 2^31. The bound survives arbitrary finite schedules on that same sample. The fixed fixture still passes.",
       "remaining": [
         "Choose and prove one practical public-input route with total query, bit-work and retained-state bounds",
-        "Bound that same route's entire wrong-or-missing event, including exhaustion, by 2^-128",
+        "Prove the strongest justified ceiling on the same route's entire wrong-or-missing event, including exhaustion, under the F07-B2 standard",
         "Prove and pair-check Python/C# service, arithmetic, terminal and counter correspondence"
       ]
     },
@@ -221,7 +221,7 @@
       "dependsOn": [
         "F07-B1"
       ],
-      "exit": "Prove the whole wrong-or-missing probability <=2^-128, including exhaustion, for the same bounded route under justified input and source laws. The fixed fixtures and conditional results cannot establish this. Random budget choices and repeated attempts within the proved common-event domains retain the lower bounds."
+      "exit": "For each of 47 and 48 prove a whole-run upper bound, including wrong answers and exhaustion, on the same bounded route under justified input and source laws. Prefer 2^-128. If that target is proved impossible for the adopted policy and law, report the tightest justified upper bound and the remaining gap to the lower bound. No replacement ceiling has yet been established."
     },
     {
       "id": "F07-C1",
@@ -374,7 +374,7 @@
       "step": 1,
       "gate": "F07-B",
       "dependsOn": [],
-      "nextEvidence": "Give a practical mathematical route addressing the two proved initial-stage lower bounds, then prove total work and the whole wrong-or-missing probability <=2^-128 for that route.",
+      "nextEvidence": "Prove total work and a whole-run probability ceiling on the same domain as the recorded lower bounds under the F07-B2 standard.",
       "status": "open"
     },
     {
@@ -1362,7 +1362,7 @@
         47,
         48
       ],
-      "exit": "Practical whole-route query/bit-work/state cap and total wrong-or-missing probability at most 2^-128 on that same route"
+      "exit": "Practical whole-route work and state caps with a proved upper bound for all wrong or missing results on that same route under F07-B2."
     },
     {
       "id": "F07-C",

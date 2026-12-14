@@ -110,10 +110,87 @@ theorem challenge48 (p q b cap : ℕ)
   transfer rfl (CommonFailure48.simultaneous p q b cap 31 hp hq lp lq
     wide bytes large budget population includes bounded)
 
+section PartialOutcomes
+
+variable [DecidableEq α] {population knownBad knownGood : Finset α}
+
+/-- In a single fixed population, the only supplied evidence here is a set
+of certified failures and a disjoint set of certified successes. -/
+def Compatible (population knownBad knownGood outcome : Finset α) : Prop :=
+  knownBad ⊆ outcome ∧ outcome ⊆ population \ knownGood
+
+/-- Both endpoints are attainable by some completion of the partial data.
+This is a statement about what the supplied evidence implies, not about
+which completion an actual deterministic program realizes. -/
+theorem sharp_count_interval (inside : knownGood ⊆ population)
+    (consistent : knownBad ⊆ population \ knownGood) (lo hi : ℕ) :
+    (∀ outcome, Compatible population knownBad knownGood outcome →
+      lo ≤ outcome.card ∧ outcome.card ≤ hi) ↔
+    lo ≤ knownBad.card ∧ population.card - knownGood.card ≤ hi := by
+  rw [← Finset.card_sdiff_of_subset inside]
+  constructor
+  · intro h
+    exact ⟨(h knownBad ⟨Finset.Subset.refl _, consistent⟩).1,
+      (h _ ⟨consistent, Finset.Subset.refl _⟩).2⟩
+  · rintro ⟨hlo, hhi⟩ outcome ⟨lower, upper⟩
+    exact ⟨hlo.trans (Finset.card_le_card lower), (Finset.card_le_card upper).trans hhi⟩
+
+/-- Exact criterion for an upper bound of 1 / scale under the uniform law,
+with rounding handled by natural-number division. -/
+theorem exact_coverage_threshold (inside : knownGood ⊆ population)
+    (consistent : knownBad ⊆ population \ knownGood) (scale : ℕ) (pos : 0 < scale) :
+    (∀ outcome, Compatible population knownBad knownGood outcome →
+      outcome.card * scale ≤ population.card) ↔
+    population.card - population.card / scale ≤ knownGood.card := by
+  have interval := sharp_count_interval inside consistent 0 (population.card / scale)
+  simp only [Nat.zero_le, true_and] at interval
+  calc
+    _ ↔ (∀ outcome, Compatible population knownBad knownGood outcome →
+        outcome.card ≤ population.card / scale) := by
+          simp only [Nat.le_div_iff_mul_le pos]
+    _ ↔ population.card - knownGood.card ≤ population.card / scale := interval
+    _ ↔ _ := by simp only [Nat.sub_le_iff_le_add, Nat.add_comm]
+
+/-- One certified success cannot force a small failure fraction from these
+data alone, even if it belongs to exactly the required population. -/
+theorem one_success_insufficient (inside : knownGood ⊆ population)
+    (consistent : knownBad ⊆ population \ knownGood)
+    (many : 2 ≤ population.card) (few : knownGood.card ≤ 1)
+    (scale : ℕ) (strict : 3 ≤ scale) :
+    ∃ outcome, Compatible population knownBad knownGood outcome ∧
+      population.card < outcome.card * scale := by
+  refine ⟨population \ knownGood, ⟨consistent, Finset.Subset.refl _⟩, ?_⟩
+  rw [Finset.card_sdiff_of_subset inside]
+  exact lt_of_lt_of_le (by omega : population.card < (population.card - knownGood.card) * 3)
+    (Nat.mul_le_mul_left _ strict)
+
+end PartialOutcomes
+
+/- The existing default-cap lower bound already excludes a proposed 64-bit
+upper bound on the same population whenever whole failure contains the event. -/
+open PaddingBlindingUnitGap48 in
+theorem default48_excludes_64 (p q b : ℕ)
+    (hp : p.Prime) (hq : q.Prime) (lp : 3 ≤ p) (lq : 3 ≤ q)
+    (wide : 3 * b ≤ p * q) (bytes : p * q < 65536 * b) (large : 2 ^ 24 ≤ b)
+    (population : Finset ℕ) (includes : units (p * q) ⊆ population)
+    (bounded : population ⊆ Finset.range (p * q))
+    (whole : Finset ℕ)
+    (contains : common population (CommonFailure48.fails (p * q) b 2000000) ⊆ whole) :
+    population.card < whole.card * 2 ^ 41 ∧ ¬ whole.card * 2 ^ 64 ≤ population.card := by
+  have lower := CommonFailure48.simultaneous p q b 2000000 21 hp hq lp lq
+    wide bytes large (by decide) population includes bounded
+  have floor : population.card < whole.card * 2 ^ 41 :=
+    lt_of_lt_of_le lower (Nat.mul_le_mul_right _ (Finset.card_le_card contains))
+  exact ⟨floor, not_le_of_gt (lt_of_lt_of_le floor (Nat.mul_le_mul_left _ (by decide)))⟩
+
 #print axioms transfer
 #print axioms variation_gap
 #print axioms mixture_weight_lt
 #print axioms challenge47
 #print axioms challenge48
+#print axioms sharp_count_interval
+#print axioms exact_coverage_threshold
+#print axioms one_success_insufficient
+#print axioms default48_excludes_64
 
 end Cryptopals.CommonFailureLaws
