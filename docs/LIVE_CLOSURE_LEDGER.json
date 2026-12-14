@@ -5,6 +5,9 @@
   "scopedReplay": "docs/benchmarks/registered-lean-replay.json",
   "scopedReplaySha256Lf": "9153dc96082f60ad5c5bbf46889ba3a02df0208406b3a4266db1524e441a0576",
   "counterexamples47and48": {
+    "lawCheck": "docs/benchmarks/failure-laws47-48.json",
+    "lawCheckSha256Lf": "95881c70575ece093cdf36c1c2ce5605552fa124474717b137c8f81d1413a131",
+    "conclusion": "The worst case over unrestricted input laws equals 1 when the common event forces whole failure. Under the uniform laws, failure exceeds 2^-85 for 47 on the certified key and 1/294912049153 for 48 at the default budget with B >= 2^72. The positive-nonunit correctness premise gives the recorded upper bounds for 47 and for 48 on all or positive residues. It gives no improvement on units alone. No rarity ceiling follows.",
     "open": [
       47,
       48
@@ -178,7 +181,7 @@
         "F07-B",
         "F07-C"
       ],
-      "checked": "For one certified key more than 2^-88 of uniform padding samples fail simultaneously for every one-byte payload and remaining budget through 2^31. The bound survives arbitrary finite schedules on that same sample. The fixed fixture still passes.",
+      "checked": "For one certified key more than 2^-85 of uniform padding samples fail simultaneously for every one-byte payload and remaining budget through 2^31. The bound survives arbitrary finite schedules on that same sample. Preserving correct positive-nonunit results bounds failure above by 1 - 163349757635100134273912116164/255^28. The passing fixture uses a different modulus.",
       "remaining": [
         "Choose and prove one practical public-input route with total query, bit-work and retained-state bounds",
         "Prove the strongest justified ceiling on the same route's entire wrong-or-missing event, including exhaustion, under the F07-B2 standard",
@@ -191,7 +194,7 @@
         "F07-B",
         "F07-C"
       ],
-      "checked": "The common event for budgets up to any cap is exactly exhaustion at the cap. The default lower bound exceeds 2^-41 on uniform units or residues under the stated widths, including retries on one input. At B >= 2^111 the 2^108 necessary budget still applies. The fixed fixture passes.",
+      "checked": "The common event for budgets up to any cap is exactly exhaustion at the cap. The default lower bound exceeds 1/294912049153 on uniform units or residues with B >= 2^72, including retries on one input. When both primes are at least 2^40 the floor exceeds 1/196608032769. For distinct primes and a valid exponent the all-residue ceiling is ((p-1)(q-1)+1)/(pq) when correct positive-nonunit results are preserved. At B >= 2^111 the 2^108 necessary budget still applies. The fixed fixture passes.",
       "remaining": [
         "Apply the final practical bounded route and whole-event theorem to the challenge-48 result",
         "Prove and pair-check both hosts on that same route; accept 48 separately from 47"

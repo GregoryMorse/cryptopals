@@ -11,6 +11,7 @@ import re
 from collections import Counter
 from fractions import Fraction
 from hashlib import sha256
+from math import prod
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -183,6 +184,94 @@ def checked_json(path: str, expected: str) -> dict:
     raw = (ROOT / path).read_bytes().replace(b"\r\n", b"\n")
     require(sha256(raw).hexdigest() == expected, f"Changed proof evidence {path}")
     return json.loads(raw)
+
+
+def check_failure_laws(entry: dict) -> None:
+    """Keep the maximum over input laws distinct from a uniform failure rate."""
+    law = checked_json(entry["lawCheck"], entry["lawCheckSha256Lf"])
+    inputs = law["inputsSha256Lf"]
+    for path, digest in inputs.items():
+        raw = (ROOT / path).read_bytes().replace(b"\r\n", b"\n")
+        require(sha256(raw).hexdigest() == digest, f"Changed law check input {path}")
+    script = "scripts/CheckCommonFailureLaws.lean"
+    queries = re.findall(
+        r"^#print axioms (\S+)",
+        (ROOT / script).read_text(encoding="utf-8"),
+        re.MULTILINE,
+    )
+    deps = law["axiomDependencies"]
+    require(
+        script in inputs
+        and inputs[entry["proof"]] == entry["proofSha256Lf"]
+        and inputs[entry["replay"]] == entry["replaySha256Lf"]
+        and law["passed"]
+        and law["toolchain"] == "leanprover/lean4:v4.35.0-rc3"
+        and "lean/PaddingFactorRecovery48.lean" in inputs
+        and law["restoredProjectModules"]
+        == sum(n.startswith("lean/") for n in inputs)
+        == 84
+        and law["priorQueries"] == 45
+        and all(
+            law[k][-1]["exitCode"] == law[k][-1]["warnings"] == 0
+            for k in ("runs", "priorQueryRuns")
+        )
+        and len(queries) == len(deps) == 17
+        and list(deps) == [f"Cryptopals.CommonFailureLaws.{n}" for n in queries]
+        and all(
+            set(v) <= {"propext", "Quot.sound", "Classical.choice"}
+            for v in deps.values()
+        ),
+        "Incomplete whole-failure law evidence",
+    )
+    floors = law["uniformLowerBounds"]
+    key_source = "lean/PaddingInitialRotation47.lean"
+    fixtures = "data/rsa-set6-fixtures.json"
+    transcripts = "docs/benchmarks/padding-public-transcript-current-hosts.json"
+    recorded = checked_json(transcripts, inputs[transcripts])["runs"]
+    fixed_key = checked_json(fixtures, inputs[fixtures])["keys"]["256"]
+    factors = re.findall(
+        r"^def [pq] : Nat := (\S+)",
+        (ROOT / key_source).read_text(encoding="utf-8"),
+        re.MULTILINE,
+    )
+    require(
+        key_source in inputs
+        and len(factors) == 2
+        and prod(int(n, 0) for n in factors)
+        != prod(int(fixed_key[k], 16) for k in ("p_hex", "q_hex"))
+        and all(
+            recorded[k]["passed"] and len(recorded[k]["routesCompared"]) == 4
+            for k in ("47", "48")
+        ),
+        "Different fixed-example evidence",
+    )
+    require(
+        (floors["47"]["numerator"], floors["47"]["denominator"])
+        == (8 * 255**17 - 134217728 - 178956971, 255**28)
+        and floors["47"]["strict"] is False
+        and (floors["48"]["numerator"], floors["48"]["denominator"])
+        == (1, 294912049153)
+        and floors["48"]["strict"] is True
+        and law["largePrimeLower48"]
+        == {
+            "numerator": 1,
+            "denominator": 196608032769,
+            "strict": True,
+            "minimumPrime": 2**40,
+        }
+        and law["uniformCeilings"]["47"]
+        == {"minimumSuccesses": 163349757635100134273912116164, "population": 255**28}
+        and law["uniformCeilings"]["48"]
+        == {
+            "all": "((p-1)*(q-1)+1)/(p*q)",
+            "positive": "((p-1)*(q-1))/(p*q-1)",
+            "units": "1",
+        }
+        and law["worstCaseOverUnrestrictedLaws"] == {"47": 1, "48": 1}
+        and law["fixture47MatchesCounterexampleModulus"] is False
+        and law["distinctSuccessfulFixturesPerChallenge"] == {"47": 1, "48": 1},
+        "Changed failure bounds or fixture scope",
+    )
 
 
 def check_counterexamples(data: dict, plan: dict) -> None:
@@ -447,6 +536,7 @@ def check_build_accounting(data: dict, front: str) -> None:
     registry = check_registration(data, plan)
     check_registered_replay(data, registry)
     check_counterexamples(data, plan)
+    check_failure_laws(data["counterexamples47and48"])
     check_source_checkpoint(data, registry)
     supporting_proofs(data)
     graph, scanner = plan["graph"], plan["scanner"]

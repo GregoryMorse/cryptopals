@@ -1,0 +1,251 @@
+{
+  "passed": true,
+  "scope": "Mathematical probability bounds, separate from the complete-result and runtime correspondence gates.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "asOf": "2026-12-14",
+  "inputsSha256Lf": {
+    "scripts/CheckCommonFailureLaws.lean": "a91d3466dabe97088271db163bd721a3643fe72897ba08cc6047b48f491400a0",
+    "lean/AuditCommonFailure.lean": "be6e60d2af944dba042e4596f35aae32a95c312b2e3dd43d1debb7dea78cd764",
+    "lean/CollisionProbabilityBudget.lean": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92",
+    "lean/CollisionSearchProbability.lean": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b",
+    "lean/CollisionUniformCounting.lean": "77be4c593803f057a00126c72170e211b3b0733153bac062d5051cf08c5f2b0a",
+    "lean/CommonFailure47.lean": "4f023f3d7c300fd1957782c1e186b6fbd8978a24450fbd80ed206c44a1ea2118",
+    "lean/CommonFailure48.lean": "1a10f51216cab6e73056e5dca466234683c670bc0f60503331755f34a55304f7",
+    "lean/FiniteCommonFailure.lean": "5f64d75a982b3b2e65f0160e3c1640d45565291427f2a537ec29a2aa89258105",
+    "lean/Hex.lean": "b1eb79b079d1fae2b24ea0ce298d8f411309563f77d91001c35d52fed5dd57c4",
+    "lean/IntegerRoots.lean": "8b56239efea28b183439cf42e2716272da54d52c75a903277840faf302065366",
+    "lean/MerkleDamgard.lean": "9978c75292fbe61d997d0924d7a3377f944a3ee4e873cc0f9dc97c770b1774fe",
+    "lean/ModularArithmetic.lean": "3c8d663af167ea26222ae83cad21a1ee210714c7be6cde68802f003f4683b838",
+    "lean/PaddingAcceptedMilestone.lean": "121efdb067a06308837382efd2ea520fd67b0e5d03f7e35620a1941ba4648745",
+    "lean/PaddingAdaptiveCanonical47.lean": "c7d0e703558219101c50d316a59bab04f9c45e603c57960008a26edb8a366b84",
+    "lean/PaddingAdaptiveRefine47.lean": "b939364f889ee688a8c0626b8f2fc8310450170419c9a9bb2ab88aa9a1895d36",
+    "lean/PaddingAdaptiveResumeJoin47.lean": "2c9a520aedfcc21f4e6bd693796771362a3fd1dae5d35920543e8d0b65437705",
+    "lean/PaddingBandProgress.lean": "42b31135ee609f778c591a25f5e93a7b1b3ddaf88a7f5c75e6ac5fc2ec86285d",
+    "lean/PaddingBlindedHybrid48.lean": "724c45e30c0372f3c524320ad9eeed415948ecefb8f6ac8170c9725be6ef6a23",
+    "lean/PaddingBlindingUnitGap48.lean": "90eb6eefc6f50aa04aad650120fa3dd0600e30ae8bd5851bccdb283e278d081d",
+    "lean/PaddingCandidateDescent47.lean": "ff1cea25cd963af48988f4cb5e941123b7f23a9daeb3b9dc9d3a0ab8cae9e0bf",
+    "lean/PaddingCanonicalHistory47.lean": "44b0826d6956ec472f4551a3fdb1a9c87266148b2522f2d3b2a035f9a571c592",
+    "lean/PaddingCanonicalMultiplier47.lean": "63b6d3e8f090b45f9119348a9f468149a57af646ebb7a926d4bb3cd5fe569360",
+    "lean/PaddingFactorRecovery48.lean": "728710ce92312998f9141e9785f153316799ec1f2cae08a206d412499f263fd8",
+    "lean/PaddingFirstStepWork47.lean": "eee3231ee4883c5e6aa3a8a78e38324a96b280a175cbaf5f1e6774ed3a747f54",
+    "lean/PaddingInitialRotation47.lean": "0080541f4a348fe7bdf853baa2ff2db626c654ea55988879315273154e6b187c",
+    "lean/PaddingIntervals.lean": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",
+    "lean/PaddingMergedComponentBound47.lean": "a277cdeba6054e05723b2f2ac37cc38e85052c9ceb99b3f5698586b32281289e",
+    "lean/PaddingMilestoneSeekBudget47.lean": "352f52a420a62930ffab2cd22c1a30ebb51b9505e6cddac8297b1ab44f71535e",
+    "lean/PaddingMultiLinearWork47.lean": "8a68fbe808da612fec79ecc81c9ae3d12ccf55175ef5d648e68358f2e6e8e29a",
+    "lean/PaddingMultiplierGrowth47.lean": "ea79c37c192fb632c07890cdbb407363810275f2779e81be45332db95fccbb4f",
+    "lean/PaddingNonunitPower48.lean": "09f252e2ad0603c7bda671c0d376dc35b6be804ebe46f4cda6397e40cbb3967c",
+    "lean/PaddingOracleConcrete47.lean": "0c792c36fc77069bae19bd3887a6e2d0219d82b348a9fad0364eb9e5e183ec96",
+    "lean/PaddingOracleHistory.lean": "a8ad52b83c3e116e654edc1aa86ff475cc2fb409b6f1d4755de1050920e7957e",
+    "lean/PaddingOracleHostMerge.lean": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499",
+    "lean/PaddingOracleHostRefine.lean": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
+    "lean/PaddingOracleSearchGap.lean": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795",
+    "lean/PaddingOracleSourceTrace.lean": "f1fb846992dee4056ea26dc8d1d1174002cc9cf26e52c525ba9595ae79b6c2c0",
+    "lean/PaddingPublicCandidateReadout47.lean": "ab1ad9737a50fa165ac7b9e76d108f5b6855df03587b2b452b5c8a5e0ffb4488",
+    "lean/PaddingPublicEarlyController47.lean": "05576a50c2bd04d252115940827bd6ba618600fc45c0cb99a051c00c32195bcf",
+    "lean/PaddingPublicIntervalReadout47.lean": "af65c563f47ad13851cbfd186d4c1a01bd6d1606ce08081772170f7d050883df",
+    "lean/PaddingPublicTerminalController47.lean": "700e0b4d420dca07ef4fd8eab8f1b7d44e12ad16caca7a0f02e9254e485ea653",
+    "lean/PaddingQuotientLower47.lean": "224228db208c870cc20783c097dc2e472e02defca1d0f41674c5a44abb72ce77",
+    "lean/PaddingQuotientWidth47.lean": "07dc333fe5b94a4a1ed8e106244a758b0aa78a294d6c16c0a15fc44a1fe458df",
+    "lean/PaddingRefinementWork47.lean": "dfa39be4c5ece25f7b64192e24b77c89704b70e06c7854765c54e5f0e0776ede",
+    "lean/PaddingRotationBudget47.lean": "95415ac7c2f4b0af209fd6e055e89186872f85b0622f5e4740a4955939ff1882",
+    "lean/PaddingRotationPrimes47.lean": "0f3b6412b3b0a4bb5a00399fe868bb23e72c2ec9cf040d7ccff243ab2915e641",
+    "lean/PaddingRunStepBudget47.lean": "e6fbd61026af2e93a2546acad1b23e9dcc878e4fc56a156eb2664bc3812fc421",
+    "lean/PaddingSampledIntervals47.lean": "55d73c1f643cc55e7f223336cc19ad3eea18161a01af692b0f6bee75a3145533",
+    "lean/PaddingSampledResume47.lean": "73b3c7524477459ea8ec0384f6461e6bc04c0acd73e2bf3e59f30189b0be41f9",
+    "lean/PaddingSampler128.lean": "7552f907f78c03034e3893c9c4887d815eca0bae85480f8cea12414eeb7b2a06",
+    "lean/PaddingSearchBoundary.lean": "b4d5fc15b680df0281807d37fa79ef31104c5db83acde444b128012cb89d7373",
+    "lean/PaddingSeparationCount.lean": "83461b4c123f5fa1ad0228e32b89150d04063572030406af5ea9d28b92161a21",
+    "lean/PaddingSignedResidue47.lean": "b061caf3a6e0d27c13ef556e0d1d4cba831ee6125ce7b67df4ecfc380c007620",
+    "lean/PaddingSingleCompletion.lean": "b315967fb2e6f1c3eb9d2072b300595abb8b0b1b65e410a649871c7ed84f92f8",
+    "lean/PaddingSingleExactBudget47.lean": "1237ecb8b24cabf4adf7523a79f60e3cc327337c8168dfbe2353d29b0bea4a59",
+    "lean/PaddingSingleWindowWork47.lean": "84bf0fe479b95ab17fe495f5f55e13cb966001804eec5f504f66575399f5c75a",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75",
+    "lean/PaddingSourceScan.lean": "65e9969c7f403dc852e2ebb9b00bc7cdcbb6b078f3caac6d72894d9ff219fe0f",
+    "lean/PaddingSourceSeek.lean": "15e6bab8c433afd1395384ba24440e3c5d5cb5c26787aaf6b53803a88115809c",
+    "lean/PaddingSourceSingle.lean": "87582d3a7cec213c2a1bfab43ae5f6d1694f2838f6ddccb2736295fbb9321815",
+    "lean/PaddingUniformBudget.lean": "4f3ffa9f9bd6af8836447ea0aceb52e358e8b350d4e64db33849b2f77f496bd8",
+    "lean/PaddingWholeMultiplierCap47.lean": "a9d73bb60c611faa00ebfd0dd8c2a9dc55375fd25c5a41a42b36a7a28d29bb71",
+    "lean/PaddingWholeWork47.lean": "182b1ac43f5ee5c5756da797e4bff52db066979ed420fb97208576a83ab5712c",
+    "lean/PaddingWindowRefine47.lean": "0e74e9e78baaebcf68de4f96d35e73a843afc19f4cad5fbe7d7cbadf289c6b14",
+    "lean/PaddingWindowWork47.lean": "b73e3da48cb333dc45ca568a4300ad3ec34885a6d56cf1245f9440531645366d",
+    "lean/PrattField.lean": "2b0d5005ee7aaaaa5c9fcd3e0bd00c59daca82952e1622b2b9125caf907f1e0c",
+    "lean/RSAProductPrime.lean": "78bc8273744824cc03c7eeb462c8b4fc354bfa98b64830e1a0999144f1ba6c32",
+    "lean/Rsa39FirstPrimeLaw.lean": "7f48e38814172664b72256d550718178f6e4c3908fed4d0a53acd68ca414fa67",
+    "lean/SHA256.lean": "23336fdff121b5b89e5af0322cd1bc37b2ba11f7dd20dc8b29993d05a55acb22",
+    "lean/Search.lean": "9c7ce7f6ea6b2563b22c7849b2be73eab0c20b862734c8b1bae12911f567f510",
+    "lean/Solution1_2.lean": "cb1e57751ba31b544effb4c4a913fe24cdb7789aa9753584cce93da1c9ae80f9",
+    "lean/Solution1_3.lean": "b9b9180864755e23d89f39bfc539935c3a0ecd3851f618f7185631a7d6b38a72",
+    "lean/Solution5_36.lean": "c67040b6f10afe5566080eab675ef93301133b1d02b576f6b11db9a4aeedf49a",
+    "lean/Solution5_39.lean": "cb05a9b6ea8f1e46df1d85bf4fb3c8c512d1e761e30fc6b016ff0d877bad268d",
+    "lean/Solution5_40.lean": "22f4f0ce84d2b0f1418fc41ac2c179aee6a397d94580cff71c0cfaba1c843029",
+    "lean/Solution6_41.lean": "5de45acc172bc60ccdc04b0a2ae30791fe5d1513d708d3a2473ad7e0726a5b34",
+    "lean/Solution6_47.lean": "8856d5f0c6407a6c6dab852af0724fa542a304bbda0b98e04290809c06e0439d",
+    "lean/Solution6_48.lean": "3cb75717ae7cf198da0d13e56290603356c3be6aadf6e627ffae1edfadf4261c",
+    "lean/ThreeUnitGap.lean": "be1f9e5fc34b1c20e7c9dd47da9a8d4406dbd3aeec505b28fd835397b47ce087",
+    "lean/TwoPrimePowerRoundtrip.lean": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70",
+    "lean/UniformBelowCounting.lean": "c7be94f0aeedd4c27e4cd1d2d5ad51ecbbe0c85d3626c7294c1ce42adc0185a7",
+    "lean/UniformBelowLayout.lean": "e3beee673e0cef6a3b352a297900a5cfdc10c92e2aa6e7139f4c8b8c113c031e",
+    "lean/UniformBelowProduct.lean": "d3c6289a304eea4cfa1d8dbc6ddf698c9d9a1b1574920c4af0722cea902014ed",
+    "lean/UniformBelowSource.lean": "90d0eddeccf4e325681d8de9bb32ff8683e3cb1527ebe354341c287cda0bd065",
+    "lean/UniformBelowTransfer.lean": "6c5390ca2fd1e08db6505128a7b406cca6d28bc5bed490d6d6a1a1a9431e20f6",
+    "data/rsa-set6-fixtures.json": "555ce99181086397d80be97510446cc2293d1aff139ec1033d4584f7083a6e87",
+    "docs/benchmarks/padding-public-transcript-current-hosts.json": "682b646ccb41ffd9c3b64d1539234f74b1b102c1b03c4ad5de2b983f5a68147a",
+    "docs/benchmarks/common-failure47-48-proofs.json": "e3287074450433969fec67b5ac09d435e2fd9eb7f9f1319f1c561e7d0f9922b5",
+    "docs/benchmarks/common-failure47-48-fresh-closure.json": "bc90bdb0fb3cb119ae1d4bad61616ab1d25ce9e606a769d1f3ed75cd6298352b"
+  },
+  "restoredProjectModules": 84,
+  "priorQueries": 45,
+  "priorQueryRuns": [
+    {
+      "seconds": 7.22,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 1404923904,
+      "exitCode": 0,
+      "warnings": 0
+    }
+  ],
+  "runs": [
+    {
+      "seconds": 9.1,
+      "leanCapMiB": 2048,
+      "peakWorkingSetBytes": 1543168000,
+      "exitCode": 0,
+      "warnings": 0
+    }
+  ],
+  "axiomDependencies": {
+    "Cryptopals.CommonFailureLaws.transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.variation_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.mixture_weight_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.challenge47": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.challenge48": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.sharp_count_interval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.exact_coverage_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.one_success_insufficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.default48_excludes_64": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.worst_case_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.matched_success_ceiling": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.ByteCount.nonunit_count47": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.uniform47_ceiling": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.uniform48_ceiling": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.OctetCount.band_count47": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.uniform47_and_worst_case": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Cryptopals.CommonFailureLaws.SmallCount.uniform48_and_worst_case": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "uniformLowerBounds": {
+    "47": {
+      "numerator": 652038221802760114738222295233153983700301,
+      "denominator": 24161564501550368558430041444810830996032029256261885166168212890625,
+      "strict": false,
+      "scope": "Certified single key and independent uniform nonzero padding, with the original common event included in failure."
+    },
+    "48": {
+      "numerator": 1,
+      "denominator": 294912049153,
+      "strict": true,
+      "scope": "Default budget on the stated uniform populations with B at least 2^72, with the original common event included in failure."
+    }
+  },
+  "largePrimeLower48": {
+    "numerator": 1,
+    "denominator": 196608032769,
+    "strict": true,
+    "minimumPrime": 1099511627776
+  },
+  "uniformCeilings": {
+    "premise": "The whole outcome respects proved correct returns for positive nonunits. The 48 formulas require distinct primes and an admissible positive exponent.",
+    "47": {
+      "minimumSuccesses": 163349757635100134273912116164,
+      "population": 24161564501550368558430041444810830996032029256261885166168212890625
+    },
+    "48": {
+      "all": "((p-1)*(q-1)+1)/(p*q)",
+      "positive": "((p-1)*(q-1))/(p*q-1)",
+      "units": "1"
+    }
+  },
+  "worstCaseOverUnrestrictedLaws": {
+    "47": 1,
+    "48": 1
+  },
+  "fixture47MatchesCounterexampleModulus": false,
+  "distinctSuccessfulFixturesPerChallenge": {
+    "47": 1,
+    "48": 1
+  },
+  "limits": [
+    "The maximum over all distributions is not an estimate of the uniform failure rate.",
+    "For the same uniform population of N outcomes one certified success gives a failure ceiling of (N-1)/N.",
+    "The recorded four-route examples were checked for source hash consistency. No Python or C# runs were repeated.",
+    "No uniform rarity claim or new challenge acceptance is made."
+  ]
+}

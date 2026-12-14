@@ -95,14 +95,33 @@ result require their own probability accounting.
 
 ### What failure rate follows from partial outcomes?
 
-The current lower bounds exclude some proposed ceilings. They do not measure how often a complete run fails. These statements apply only to the same policy, input law and budget, when the common event implies a wrong or missing result. They give no general impossibility result for Bleichenbacher's method.
+**Result for the current finite policies.** The [Lean check](../scripts/CheckCommonFailureLaws.lean) and [verification record](benchmarks/failure-laws47-48.json) bound the probability of a wrong or missing result, including exhaustion. The counts rule out the preferred `2^-128` ceiling in the experiments below. They leave the actual uniform rates undetermined. In particular there is no proved `2^-32` ceiling for either experiment.
 
-| Reference experiment | Proved floor | Ceiling of `2^-64` | Ceiling of `2^-32` |
-| --- | ---: | --- | --- |
-| 47 on the certified key, uniform padding | Greater than `2^-88` | Undetermined | Undetermined |
-| 48 under the displayed uniform laws, default budget | Greater than `2^-41` | Ruled out | Undetermined |
+The two sides have separate premises. For the lower bound the common failure event must force a wrong or missing result. For the upper bound `RespectsClass` requires the final outcome to preserve correct returns on positive nonunits. The existing [correctness theorem](../lean/PaddingFactorRecovery48.lean) supplies the mathematical result for that class. These statements leave the separate Python and C# correspondence obligations open.
 
-For example, failure once in a thousand cases is consistent with both numerical floors alone. This is an illustration of the inequalities, not a measured frequency.
+| Uniform experiment | Proved failure floor | Proved failure ceiling with the stated success premise |
+| --- | --- | --- |
+| 47 on the certified single key, any fixed one-byte payload | `(8 × 255^17 − 313174699) / 255^28`, about `2.699 × 10^-26` | `1 − G / 255^28`, about `1 − 6.761 × 10^-39` |
+| 48 on all canonical residues, including zero | `L / n` | `(φ + 1) / n` |
+| 48 on the positive canonical residues | `L / (n − 1)` | `φ / (n − 1)` |
+| 48 on units alone | `L / φ` | `1`. A separately certified success on that same population gives `1 − 1/φ`. |
+
+**47.** The denominator is all `255^28` independent uniform nonzero-byte strings. The earlier count fixed eleven leading bytes. The entire proved interval allows eight choices for the last of those eleven. This gives `8 × 255^17` strings. Even allowing every payload, at most 134,217,728 and 178,956,971 strings can be excluded by the respective divisibility conditions. Counting all multiples in the interval overestimates these exclusions safely. The resulting floor exceeds `2^-85`, simultaneously for every payload and remaining budget through `2^31`. It is specific to one key.
+
+For the other side, `G = 163349757635100134273912116164` is a lower bound on the number of successes **on that same key** for each fixed payload. `ByteCount.nonunit_count47` counts the two disjoint divisibility classes. For each of the 28 digit positions it bounds the number of zero bytes by packing disjoint translates of the corresponding indices into a slightly longer interval. It charges the boundary loss, then adds all 28 exclusions. No independence of digit events is assumed. The resulting upper bound is very close to one. The `2^-64` target remains undecided on this population.
+
+**48.** Write `n = pq` and `φ = (p − 1)(q − 1)` for distinct odd primes. The upper bounds require a positive exponent coprime to this product. There are exactly `φ` units. Among all residues the additional possible failure is zero, which lies outside the hosts' positive domain. Restricting the population to units removes all the successes counted by this argument.
+
+For the default budget, `3B ≤ n < 65536B` and `B ≥ 2^72`, put `u = floor((2B − 1)/6000001)` and `L = u − floor(u/p) − floor(u/q)`. The interval already covered by the exhaustion proof contains at least `L` units. Subtracting both counts of multiples improves on keeping one unit per triple. `SmallCount.uniform48_and_worst_case` gives the following strict inequalities on all three populations.
+
+* Failure exceeds `1/294912049153` (about `3.391 × 10^-12`), excluding a `2^-39` ceiling.
+* When both primes are at least `2^40`, failure exceeds `1/196608032769` (about `5.086 × 10^-12`), excluding a `2^-38` ceiling.
+
+The integer bounds in the table retain the actual population size and can be stronger. The calculations do not give an observed frequency or a bound for an average over randomly generated keys.
+
+**Unrestricted distributions.** Under the failure containment premise the maximum is exactly **1** in both cases. The positive counts give a failing input. Placing all probability on it attains the upper bound. This result gives no estimate of the uniform rate.
+
+**Fixed examples.** Each [archived host comparison](benchmarks/padding-public-transcript-current-hosts.json) succeeded on one distinct example checked four ways. The 47 modulus differs from the modulus in the lower bound. For 48, counting one success requires membership in the same population with the same key, budget and outcome rule. The Lean lemma takes these facts as premises. Rechecking the archived source hashes does not provide additional samples.
 
 The [finite counting check](../scripts/CheckCommonFailureLaws.lean) gives an exact answer to a narrower question. Suppose we know which **distinct inputs in one uniform population** are certified failures and which are certified successes. Write $N$ for the population size, $b$ for the count of certified failures and $g$ for the count of certified successes. If these disjoint sets are the only evidence, the sharp interval for the failure rate is
 
@@ -117,9 +136,9 @@ Both endpoints describe possible completions of the evidence. Assign all unclass
 * `one_success_insufficient` proves that even one success in the correct population cannot force either proposed ceiling when $N\ge2$. Replaying the same example in several implementations still counts as one input.
 * `default48_excludes_64` imports the common-event result for the default budget and rules out the 64-bit ceiling on that domain.
 
-The [paired example checks](benchmarks/padding-public-transcript-current-hosts.json) show success on the fixed examples. They do not establish population coverage, and a passing example under a different key cannot count toward the fixed-key probability for 47. Older [47](benchmarks/padding-adaptive-resume-join47-proofs.json) and [48](benchmarks/padding-blinded-hybrid48-proofs.json) results concern different mathematical assumptions or procedures. Their numerical upper bounds do not transfer to the present whole runs.
+Older [47](benchmarks/padding-adaptive-resume-join47-proofs.json) and [48](benchmarks/padding-blinded-hybrid48-proofs.json) results concern different mathematical assumptions or procedures. Their numerical upper bounds do not transfer to the present whole runs.
 
-The preferred ceiling remains `2^-128`. Where it is proved impossible under the adopted policy and law for 47 or 48, record the strongest justified whole-run upper bound together with its matching lower bound and limitations. No smaller exponent is selected in advance. A lower bound alone does not close either result.
+The table records the current limitations in place of a fixed alternative exponent. Narrowing the interval requires information about the remaining outcomes in the same experiment. The bounds above leave both complete-result checks open.
 
 ### How much would the probability law have to change?
 
@@ -135,21 +154,22 @@ The theorem `variation_gap` exhibits the existence of an event with this strict 
 
 | Reference law | Required total variation distance | Required reference weight |
 | --- | ---: | ---: |
-| 47 on the certified single key, uniform padding | Greater than `2^-88 - 2^-128` | Less than `2^-40` |
+| 47 on the certified single key, uniform padding | Greater than `2^-85 - 2^-128` | Less than `2^-43` |
+| 48 at the default budget with `B >= 2^72` | Greater than `2^-39 - 2^-128` | Less than `2^-89` |
 | 48 on the stated population, budget below `2^31` | Greater than `2^-51 - 2^-128` | Less than `2^-77` |
 
 These are necessary conditions only. In particular, distributions within `2^-128` total variation of the original laws still fail the target. For 47 this statement concerns the specified key. An average over a different key distribution would be a different claim. Neither calculation rules out all alternative models or proves a positive upper bound for any of them.
 
-On 2026-12-14 Lean 4.35.0-rc3 checked the nine declarations at `-M 2048` with zero warnings. All nine used only `propext`, `Quot.sound` and `Classical.choice`. The check restored 33 project modules from source-verified checkpoints and queried the original 45 names again. All matched the recorded lists. This standalone check is outside the combined project count. To repeat it from the `lean` directory with the project's pinned dependencies, run
+On 2026-12-14 Lean 4.35.0-rc3 checked the 17 declarations at `-M 2048` with zero warnings. All 17 used only `propext`, `Quot.sound` and `Classical.choice`. The check restored 84 project modules from source-verified checkpoints and queried the original 45 names again. All matched the recorded lists. This standalone check is outside the combined project count. To repeat it from the `lean` directory with the project's pinned dependencies, run
 
 ```text
-lake build CommonFailure47 CommonFailure48
+lake build CommonFailure47 CommonFailure48 PaddingFactorRecovery48
 lake env lean -M 2048 --root=../scripts ../scripts/CheckCommonFailureLaws.lean
 ```
 
 ### 47 under independent uniform nonzero padding
 
-The [Lean proof](../lean/PaddingRotationBudget47.lean) uses one
+The original [Lean proof](../lean/PaddingRotationBudget47.lean) uses one
 [certified pair of primes](../lean/PaddingRotationPrimes47.lean), a 256-bit
 modulus and exponent three. For every fixed one-byte payload, there are
 `255^28` equally likely padding strings. The [rotation lemma](../lean/PaddingInitialRotation47.lean)
@@ -168,7 +188,7 @@ admissible keys. It supplies no average over a random key generator.
 
 ### 48 under uniform canonical units
 
-The [consecutive scan proof](../lean/PaddingBlindingUnitGap48.lean) counts
+The original [consecutive scan proof](../lean/PaddingBlindingUnitGap48.lean) counts
 all `Q` queries from the start at two. There is no entry charge at one.
 The [three-term lemma](../lean/ThreeUnitGap.lean) bounds the number of
 coprimality checks by `3(Q+1)` on exhaustion, including the final refusal.

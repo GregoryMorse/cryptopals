@@ -13,6 +13,70 @@ import check_lean_source_state as state  # noqa: E402
 import replay_tracked_lean as replay  # noqa: E402
 
 
+def test_failure_law_evidence_matches_the_live_sources():
+    ledger = replay.ledger
+    entry = json.loads(ledger.LEDGER.read_bytes())["counterexamples47and48"]
+    ledger.check_failure_laws(entry)
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        "wrongDomain",
+        "rounding",
+        "strict",
+        "key",
+        "repeated",
+        "missing",
+        "failed",
+        "zero",
+        "units",
+        "count",
+        "padding",
+        "prime_threshold",
+        "warning",
+    ],
+)
+def test_failure_laws_reject_overstatement_even_after_repinning(tmp_path, change):
+    ledger = replay.ledger
+    entry = json.loads(ledger.LEDGER.read_bytes())["counterexamples47and48"]
+    record = json.loads((ledger.ROOT / entry["lawCheck"]).read_bytes())
+    if change == "wrongDomain":
+        record["worstCaseOverUnrestrictedLaws"]["48"] = 0
+    elif change == "rounding":
+        record["uniformLowerBounds"]["48"]["denominator"] -= 1
+    elif change == "strict":
+        record["uniformLowerBounds"]["47"]["strict"] = True
+    elif change == "key":
+        record["fixture47MatchesCounterexampleModulus"] = True
+    elif change == "repeated":
+        record["distinctSuccessfulFixturesPerChallenge"]["48"] = 4
+    elif change == "missing":
+        record["axiomDependencies"].popitem()
+    elif change == "failed":
+        record["runs"][-1]["exitCode"] = 1
+    elif change == "warning":
+        record["runs"][-1]["warnings"] = 1
+    elif change == "zero":
+        record["uniformCeilings"]["48"]["all"] = "((p-1)*(q-1))/(p*q)"
+    elif change == "units":
+        record["uniformCeilings"]["48"]["units"] = record["uniformCeilings"]["48"][
+            "positive"
+        ]
+    elif change == "count":
+        record["uniformCeilings"]["47"]["minimumSuccesses"] += 1
+    elif change == "padding":
+        record["uniformLowerBounds"]["47"]["numerator"] += 1
+    elif change == "prime_threshold":
+        record["largePrimeLower48"]["minimumPrime"] -= 1
+    raw = json.dumps(record).encode()
+    temp = tmp_path / "laws.json"
+    temp.write_bytes(raw)
+    entry.update(lawCheck=str(temp), lawCheckSha256Lf=sha256(raw).hexdigest())
+    with pytest.raises(ValueError):
+        ledger.check_failure_laws(entry)
+
+
 def small_plan(order=("A", "B", "C")):
     graphs = {"A": [], "B": ["A"], "C": []}
     plan = {
