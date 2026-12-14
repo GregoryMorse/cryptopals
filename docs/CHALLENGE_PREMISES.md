@@ -7,11 +7,13 @@ The [current ledger](CURRENT_STATUS.md#snapshot-what-remains) counts **64 scoped
 | Zero | 53 | The bad event is empty on the stated domain or for the fixed instance. |
 | Positive, strictly below `2^-128` | 3 | Challenges 24, 39 and 56 have explicit smaller upper bounds. |
 | `2^-128` | 8 | The registered upper bound meets the target. Equality of the actual probability is not asserted. |
-| Open | 2 | Challenges 47 and 48 have lower bounds contradicting a general claim for the current budgets. |
+| Open | 2 | Challenges 47 and 48 have accepted statistical validation. The registered full results await resource and host proofs. |
 
 **How to read the table.** Each row describes the mathematical experiment. In particular, zero for a ranking theorem can require a strict separation hypothesis. The theorem supplies no probability that a new input will have that separation. A guarantee that a list contains every match allows ties. A theorem about a fixed instance makes no distributional claim about another draw.
 
 The probability target is per challenge. There is no single experiment in which all 64 results share one `2^-128` budget. A bound on a mathematical model does not itself establish a physical input distribution, a property of the operating system, or correctness of an interpreter. See [proof coverage](PROOF_COVERAGE.md#current-claim-and-theorem-inventory) for the distinction between historical evidence, checked queries and the full release build.
+
+**F07-B2 accepted for 47 and 48, 2026-12-14.** The [fixed-message validation](PADDING_47_48_SOURCE_MAP.md#fixed-message-validation) observed zero wrong or missing messages in 128 and 64 fresh-padding trials of the Python reference exercises. The upper confidence limits on failure are **2.8409% for 47** and **5.6010% for 48**. The 95% figure describes simultaneous coverage of both limits. Stronger population guarantees are optional research. Changes to the tested sources or trial law require revalidation.
 
 ## Per-challenge boundaries
 
@@ -65,8 +67,8 @@ The middle column is the upper bound registered for the whole bad event within t
 | 44 | `0` | An admitted pair of records exists. The difference and scalar guards, exact group order and matching observations hold. |
 | 45 | `0` | Public arithmetic guards and the stipulated generator models. Each branch has its own conclusion. |
 | 46 | `0` | Admitted odd modulus and exponent, canonical message range and a correct Boolean parity observation. |
-| 47 | Open | [Fixed-message validation](PADDING_47_48_SOURCE_MAP.md#fixed-message-validation) gives a 2.8409% upper confidence limit for Python. On the certified key, uniform failure exceeds `2^-85`. The [success count](PADDING_47_48_SOURCE_MAP.md#what-failure-rate-follows-from-partial-outcomes) gives a ceiling just below 1 when correct nonunit results are preserved. |
-| 48 | Open | [Fixed-message validation](PADDING_47_48_SOURCE_MAP.md#fixed-message-validation) gives a 5.6010% upper confidence limit for Python. At the default budget with `B >= 2^72`, failure exceeds `1/294912049153`. The [ceilings](PADDING_47_48_SOURCE_MAP.md#what-failure-rate-follows-from-partial-outcomes) distinguish all residues, positive residues and units. |
+| 47 | Open | F07-B2 accepted. [Fixed-message validation](PADDING_47_48_SOURCE_MAP.md#fixed-message-validation) gives a 2.8409% upper confidence limit for Python. On the certified key, uniform failure exceeds `2^-85`. The [success count](PADDING_47_48_SOURCE_MAP.md#what-failure-rate-follows-from-partial-outcomes) gives a ceiling just below 1 when correct nonunit results are preserved. |
+| 48 | Open | F07-B2 accepted. [Fixed-message validation](PADDING_47_48_SOURCE_MAP.md#fixed-message-validation) gives a 5.6010% upper confidence limit for Python. At the default budget with `B >= 2^72`, failure exceeds `1/294912049153`. The [ceilings](PADDING_47_48_SOURCE_MAP.md#what-failure-rate-follows-from-partial-outcomes) distinguish all residues, positive residues and units. |
 | 49 | `0` | Exact block and padding views under the specified tagging laws. Application parsing and authorization are outside the algebraic claim. |
 | 50 | `0` | Aligned block views and known key, with the supplied byte example checked separately. No assumption about a script runtime follows. |
 | 51 | `0` | The length score satisfies `UniqueNext`, or a checked minimum/rank trace ends in a singleton. The retained 44-byte instance discharges its signal premises. |

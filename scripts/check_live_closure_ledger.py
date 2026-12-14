@@ -186,7 +186,7 @@ def checked_json(path: str, expected: str) -> dict:
     return json.loads(raw)
 
 
-def check_fixed_validation(entry: dict) -> None:
+def check_fixed_validation(entry: dict) -> dict:
     """Check the prospective sample, integer confidence limits and Lean receipt."""
     rec = checked_json(entry["validation"], entry["validationSha256Lf"])
     design, rows = rec["design"], rec["rows"]
@@ -248,6 +248,43 @@ def check_fixed_validation(entry: dict) -> None:
             for v in deps.values()
         ),
         "Invalid confidence proof record",
+    )
+    return rec
+
+
+def check_statistical_acceptance(data: dict) -> None:
+    """Keep the accepted reliability decision separate from full challenge approval."""
+    evidence = data["counterexamples47and48"]
+    record = check_fixed_validation(evidence)
+    decision = data["statisticalAcceptance47and48"]
+    require(
+        decision["unit"] == "F07-B2"
+        and decision["status"] == "accepted-under-fixed-message-validation"
+        and decision["claimType"] == "simultaneous-one-sided-confidence"
+        and decision["appliesTo"] == "python-reference-fixed-key-and-message"
+        and decision["receipt"] == evidence["validation"]
+        and decision["evidenceCommit"] == "20ca72a019240dd218f5c5dc61a4ee64ec58871f"
+        and decision["proof"] == "Cryptopals.FiniteValidation.coverage"
+        and decision["proof"] in record["axiomDependencies"]
+        and decision["jointCoverageAtLeast"] == record["simultaneousConfidence"]
+        and decision["upperFailureMillionths"]
+        == {ch: v["upperMillionths"] for ch, v in record["outcomes"].items()}
+        and decision["otherInputsOrHostsCovered"] is False
+        and decision["unconditionalPopulationGuarantee"] is False
+        and decision["completeChallengeAcceptance"] is False,
+        "Statistical acceptance exceeds the fixed-message evidence",
+    )
+    optional = data["remainingByLayer"]["optionalStronger47and48"]
+    units = {u["id"]: u for u in data["exactRemainingWorkUnits"]}
+    require(
+        optional["challengeIds"] == [47, 48]
+        and optional["gateCount"] == optional["workUnitCount"] == 0
+        and "F07-B2" not in units
+        and {"F07-B1", "F07-C1", "F07-C2"} <= units.keys()
+        and units["F07-C1"]["dependsOn"] == ["F07-B1"]
+        and units["F07-C2"]["dependsOn"] == ["F07-C1"]
+        and {47, 48} <= set(data["openChallengeIds"]),
+        "F07-B2 must leave resource and host obligations separate",
     )
 
 
@@ -602,7 +639,7 @@ def check_build_accounting(data: dict, front: str) -> None:
     check_registered_replay(data, registry)
     check_counterexamples(data, plan)
     check_failure_laws(data["counterexamples47and48"])
-    check_fixed_validation(data["counterexamples47and48"])
+    check_statistical_acceptance(data)
     check_source_checkpoint(data, registry)
     supporting_proofs(data)
     graph, scanner = plan["graph"], plan["scanner"]
@@ -1055,6 +1092,8 @@ def main() -> None:
                     str(data["exactRemainingWorkUnitCount"]),
                     str(data["openGateCount"]),
                     "H_RC4",
+                    "F07-B2 accepted",
+                    "95% simultaneous confidence",
                     "F22/F23/F27",
                     "OPEN",
                 ):
@@ -1114,7 +1153,8 @@ def main() -> None:
 
     print(
         f"Live ledger consistent: {len(accepted)} scoped accepted, "
-        f"{len(opened)} open, {len(gates)} gates, {len(units)} work units; "
+        f"{len(opened)} open, F07-B2 accepted for fixed Python experiments, "
+        f"{len(gates)} gates, {len(units)} work units; "
         f"{len(receipts)} component receipts present."
     )
 

@@ -25,9 +25,9 @@ enter the nonunit branch. The [current nonunit source check](benchmarks/padding-
 records that separate branch. The
 [earlier host receipt](benchmarks/padding-public-early-host-alignment.json)
 records the initial 48 early-stop alignment.
-The precise gap for F07-B1/B2 is a **practical, same-route** query, bit-work
-and retained-state cap plus a whole wrong-or-missing probability bound from
-every admitted state with more than three candidates. The existing finite
+F07-B1 still requires a proof of total query, bit-work and retained-state
+bounds through all exits on the adopted route. F07-B2 is accepted for the
+[fixed-message experiments](#fixed-message-validation). The existing finite
 exhaustive fallback has a mathematical failure bound but is not practical.
 The [four-candidate local Lean obstruction](benchmarks/padding-four-candidate-gap47-proofs.json)
 shows an exact byte-power interval family can require exponentially many empty
@@ -94,6 +94,10 @@ result require their own probability accounting.
 [Combined theorem and axiom receipt](benchmarks/common-failure47-48-proofs.json). The [fresh dependency replay](benchmarks/common-failure47-48-fresh-closure.json) checked all 244 root declarations in the selected import and Lake prerequisite closure. Only external package objects were reused. [Reproduction commands](PROOF_COVERAGE.md#tracked-lean-inventory).
 
 ### Fixed-message validation
+
+**Decision on 2026-12-14.** F07-B2 is accepted for both exercises on the scope below. The [machine ledger](LIVE_CLOSURE_LEDGER.json) pins the decision to the sample and proof in commit `20ca72a0`. Stronger claims for other keys, payloads or residue distributions are optional research. A changed input law, source, budget or outcome rule calls for fresh validation before the limits can be reused.
+
+As with Challenge 56, the evidence and its assumptions stay visible. The mathematical claims differ. Challenge 56 assumes `H_RC4` and derives a conditional failure bound. Here Lean proves the coverage of the statistical procedure. The data supply its observed endpoints. Resource bounds (F07-B1), host correspondence (F07-C1) and the separate final receipts (F07-C2) remain open.
 
 **What can we expect from the two Python exercises with new padding?** We kept each packaged key, message and reference implementation fixed. We ran each trial in a fresh process and compared the first returned field of `solve()` with the original `MESSAGE`. Only the source of the test padding bytes changed. The probability of interest is returning a wrong message or no message on a fresh draw. This includes exceptions and exhaustion.
 

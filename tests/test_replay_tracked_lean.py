@@ -15,8 +15,44 @@ import replay_tracked_lean as replay  # noqa: E402
 
 def test_fixed_validation_matches_frozen_sample_and_proof():
     ledger = replay.ledger
-    entry = json.loads(ledger.LEDGER.read_bytes())["counterexamples47and48"]
-    ledger.check_fixed_validation(entry)
+    ledger.check_statistical_acceptance(json.loads(ledger.LEDGER.read_bytes()))
+
+
+@pytest.mark.parametrize(
+    "field, replacement",
+    [
+        ("jointCoverageAtLeast", "99/100"),
+        ("upperFailureMillionths", {"47": 50000, "48": 50000}),
+        ("appliesTo", "all-keys"),
+        ("otherInputsOrHostsCovered", True),
+        ("unconditionalPopulationGuarantee", True),
+        ("completeChallengeAcceptance", True),
+        ("proof", "Cryptopals.FiniteValidation.observed47"),
+    ],
+)
+def test_accepted_confidence_cannot_be_extended(field, replacement):
+    ledger = replay.ledger
+    data = json.loads(ledger.LEDGER.read_bytes())
+    data["statisticalAcceptance47and48"][field] = replacement
+    with pytest.raises(ValueError, match="Statistical acceptance"):
+        ledger.check_statistical_acceptance(data)
+
+
+@pytest.mark.parametrize("change", ["optional", "reopen", "drop", "dependency"])
+def test_statistical_decision_only_closes_reliability(change):
+    ledger = replay.ledger
+    data = json.loads(ledger.LEDGER.read_bytes())
+    units = data["exactRemainingWorkUnits"]
+    if change == "optional":
+        data["remainingByLayer"]["optionalStronger47and48"]["gateCount"] = 1
+    elif change == "reopen":
+        units.append({"id": "F07-B2"})
+    elif change == "drop":
+        units.remove(next(u for u in units if u["id"] == "F07-C2"))
+    else:
+        next(u for u in units if u["id"] == "F07-C1")["dependsOn"] = ["F07-B2"]
+    with pytest.raises(ValueError, match="resource and host"):
+        ledger.check_statistical_acceptance(data)
 
 
 @pytest.mark.parametrize(
