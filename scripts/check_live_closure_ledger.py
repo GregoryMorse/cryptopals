@@ -186,6 +186,71 @@ def checked_json(path: str, expected: str) -> dict:
     return json.loads(raw)
 
 
+def check_fixed_validation(entry: dict) -> None:
+    """Check the prospective sample, integer confidence limits and Lean receipt."""
+    rec = checked_json(entry["validation"], entry["validationSha256Lf"])
+    design, rows = rec["design"], rec["rows"]
+    sizes = {47: 128, 48: 64}
+    frozen = dict(design, rows=[r[:3] for r in rows])
+    digest = sha256((json.dumps(frozen, indent=2) + "\n").encode()).hexdigest()
+    require(
+        digest
+        == rec["designSha256Lf"]
+        == "6066ecf23206a991bf3f684c2e1a45cf3bab811f787e89a5aee6d5a0212536b2"
+        and rec["simultaneousConfidence"] == "19/20"
+        and len(rows) == sum(sizes.values())
+        and {(r[0], r[1]) for r in rows}
+        == {(ch, i) for ch, n in sizes.items() for i in range(n)},
+        "Changed validation design, population or missing trial",
+    )
+    for source, expected in design["sourceSha256Lf"].items():
+        raw = (ROOT / source).read_bytes().replace(b"\r\n", b"\n")
+        require(
+            sha256(raw).hexdigest() == expected, f"Changed validation input {source}"
+        )
+    for ch, _, blob, status, used, elapsed in rows:
+        stream = bytes.fromhex(blob)
+        # Rejections consume bytes too. Check the recorded stopping position.
+        require(
+            status == "ok"
+            and 0 < elapsed < 600
+            and 0 < used <= len(stream) == 96
+            and stream[used - 1] != 0
+            and sum(b != 0 for b in stream[:used]) == {47: 18, 48: 38}[ch],
+            "Unexpected fixed validation outcome or entropy consumption",
+        )
+    for ch, n in sizes.items():
+        stats = rec["outcomes"][str(ch)]
+        a = stats["upperMillionths"]
+        d = design["grid"]
+        # With zero failures the lower tail is (1-p)^n. Verify both
+        # adjacent grid points, without floating-point rounding.
+        require(
+            stats["trials"] == n
+            and stats["failures"] == 0
+            and 0 < a < d
+            and 40 * (d - a) ** n <= d**n < 40 * (d - a + 1) ** n,
+            "Incorrect one-sided binomial confidence limit",
+        )
+    src = (ROOT / rec["proof"]).read_bytes().replace(b"\r\n", b"\n")
+    queries = re.findall(r"^#print axioms (\S+)", src.decode(), re.MULTILINE)
+    deps = rec["axiomDependencies"]
+    require(
+        rec["proof"] == "scripts/CheckFiniteValidation.lean"
+        and sha256(src).hexdigest() == rec["proofSha256Lf"]
+        and rec["toolchain"] == "leanprover/lean4:v4.35.0-rc3"
+        and rec["runs"][-1]["exitCode"] == rec["runs"][-1]["warnings"] == 0
+        and len(queries) == 12
+        and queries[-3:] == ["observed47", "observed48", "coverage"]
+        and list(deps) == [f"Cryptopals.FiniteValidation.{n}" for n in queries]
+        and all(
+            set(v) <= {"propext", "Quot.sound", "Classical.choice"}
+            for v in deps.values()
+        ),
+        "Invalid confidence proof record",
+    )
+
+
 def check_failure_laws(entry: dict) -> None:
     """Keep the maximum over input laws distinct from a uniform failure rate."""
     law = checked_json(entry["lawCheck"], entry["lawCheckSha256Lf"])
@@ -537,6 +602,7 @@ def check_build_accounting(data: dict, front: str) -> None:
     check_registered_replay(data, registry)
     check_counterexamples(data, plan)
     check_failure_laws(data["counterexamples47and48"])
+    check_fixed_validation(data["counterexamples47and48"])
     check_source_checkpoint(data, registry)
     supporting_proofs(data)
     graph, scanner = plan["graph"], plan["scanner"]

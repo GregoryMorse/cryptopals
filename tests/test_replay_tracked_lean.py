@@ -13,6 +13,61 @@ import check_lean_source_state as state  # noqa: E402
 import replay_tracked_lean as replay  # noqa: E402
 
 
+def test_fixed_validation_matches_frozen_sample_and_proof():
+    ledger = replay.ledger
+    entry = json.loads(ledger.LEDGER.read_bytes())["counterexamples47and48"]
+    ledger.check_fixed_validation(entry)
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        "missing",
+        "replacement",
+        "timeout",
+        "wrong_bytes",
+        "overconfident",
+        "loose",
+        "confidence",
+        "count",
+        "queries",
+        "axiom",
+    ],
+)
+def test_fixed_validation_rejects_adjustments_even_after_repinning(tmp_path, change):
+    ledger = replay.ledger
+    entry = json.loads(ledger.LEDGER.read_bytes())["counterexamples47and48"]
+    record = json.loads((ledger.ROOT / entry["validation"]).read_bytes())
+    if change == "missing":
+        record["rows"].pop()
+    elif change == "replacement":
+        record["rows"][0][2] = record["rows"][1][2]
+    elif change == "timeout":
+        record["rows"][0][3] = "timeout"
+    elif change == "wrong_bytes":
+        record["rows"][0][4] -= 1
+    elif change == "overconfident":
+        record["outcomes"]["47"]["upperMillionths"] -= 1
+    elif change == "loose":
+        record["outcomes"]["48"]["upperMillionths"] += 1
+    elif change == "confidence":
+        record["simultaneousConfidence"] = "99/100"
+    elif change == "count":
+        record["outcomes"]["48"]["trials"] += 1
+    elif change == "queries":
+        record["axiomDependencies"].popitem()
+    elif change == "axiom":
+        record["axiomDependencies"]["Cryptopals.FiniteValidation.coverage"].append(
+            "extra"
+        )
+    raw = json.dumps(record).encode()
+    temp = tmp_path / "study.json"
+    temp.write_bytes(raw)
+    entry.update(validation=str(temp), validationSha256Lf=sha256(raw).hexdigest())
+    with pytest.raises(ValueError):
+        ledger.check_fixed_validation(entry)
+
+
 def test_failure_law_evidence_matches_the_live_sources():
     ledger = replay.ledger
     entry = json.loads(ledger.LEDGER.read_bytes())["counterexamples47and48"]

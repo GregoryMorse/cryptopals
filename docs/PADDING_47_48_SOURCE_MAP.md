@@ -93,6 +93,37 @@ result require their own probability accounting.
 
 [Combined theorem and axiom receipt](benchmarks/common-failure47-48-proofs.json). The [fresh dependency replay](benchmarks/common-failure47-48-fresh-closure.json) checked all 244 root declarations in the selected import and Lake prerequisite closure. Only external package objects were reused. [Reproduction commands](PROOF_COVERAGE.md#tracked-lean-inventory).
 
+### Fixed-message validation
+
+**What can we expect from the two Python exercises with new padding?** We kept each packaged key, message and reference implementation fixed. We ran each trial in a fresh process and compared the first returned field of `solve()` with the original `MESSAGE`. Only the source of the test padding bytes changed. The probability of interest is returning a wrong message or no message on a fresh draw. This includes exceptions and exhaustion.
+
+| Exercise | Independent test cases | Wrong or missing | One-sided failure limit | Equivalent success floor |
+| --- | ---: | ---: | ---: | ---: |
+| 47 | 128 | 0 | 2.8409% | 97.1591% |
+| 48 | 64 | 0 | 5.6010% | 94.3990% |
+
+These are **simultaneous 95% confidence bounds**. Under repeated sampling with the stated law, the probability of reporting an upper limit below the true failure probability for either exercise is at most 5%. Zero observed failures does not imply zero population risk.
+
+**Design.** The [validation record](benchmarks/fixed-padding-validation47-48.json) contains the fixed design, all 192 public test byte strings, outcomes, consumption counts, timings, source hashes and Lean results. Before the randomized trials, we fixed the two sample sizes, the decision rule and all test strings. The SHA-256 of that design was `6066ecf23206a991bf3f684c2e1a45cf3bab811f787e89a5aee6d5a0212536b2`. The two deterministic timing checks are excluded. The test data came from separate 96-byte draws using Python’s `secrets.token_bytes`. The original generator consumed each stream in order, including rejected zeros. The 47 exercise needs 18 nonzero bytes and 48 needs 38. Exceptions, a 600-second timeout, an exhausted test stream and missing outcomes were all to count as failures. No trial was dropped, replaced or repeated. The one-time local runner was separate from the published solutions.
+
+**Calculation.** For a sample of size `n` with `k` failures, report the smallest millionth `u` in the unit interval with
+
+$$
+\sum_{j=0}^k {n\choose j} u^j (1-u)^{n-j} \le 1/40,
+$$
+
+or one if none qualifies. With `k = 0` this reduces to `(1 − u)^n ≤ 1/40`. Integer arithmetic checks that each displayed endpoint passes and the previous millionth fails. Each group spends at most 2.5% error probability. The union bound gives at most 5% for both together.
+
+**Scope of the proof.** The [Lean proof](../scripts/CheckFiniteValidation.lean) assumes that within each group the probability of a trial failure stays fixed conditional on each preceding count threshold. Independent fresh draws with a fixed deterministic outcome rule suffice. `count_law` derives the binomial tail. `coverage` proves joint coverage for any observed counts at least as large as the true ones, allowing conservative timeouts. Dependence between groups is allowed. `observed47` and `observed48` check the two exact endpoints. Lean 4.35.0-rc3 checked all 12 axiom queries at `-M 2048` with no warnings. Only standard axioms appeared. The source of randomness and the recorded Python executions are empirical premises.
+
+The experiment covers the returned message. It does not certify every internal byte or diagnostic counter. The separate one-byte/key experiment for 47 and the full-residue or unit laws for 48 have different populations. No numerical transfer is claimed for those populations, new keys, the manual route or C#. The [ledger checker](../scripts/check_live_closure_ledger.py) verifies the sample digest, source pins, complete trial accounting, arithmetic and proof receipt. Rechecking these rows adds no independent samples.
+
+To recheck the mathematical rule from the `lean` directory with the pinned packages, run
+
+```text
+lake env lean -M 2048 --root=../scripts ../scripts/CheckFiniteValidation.lean
+```
+
 ### What failure rate follows from partial outcomes?
 
 **Result for the current finite policies.** The [Lean check](../scripts/CheckCommonFailureLaws.lean) and [verification record](benchmarks/failure-laws47-48.json) bound the probability of a wrong or missing result, including exhaustion. The counts rule out the preferred `2^-128` ceiling in the experiments below. They leave the actual uniform rates undetermined. In particular there is no proved `2^-32` ceiling for either experiment.

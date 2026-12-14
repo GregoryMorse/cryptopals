@@ -65,8 +65,8 @@ The middle column is the upper bound registered for the whole bad event within t
 | 44 | `0` | An admitted pair of records exists. The difference and scalar guards, exact group order and matching observations hold. |
 | 45 | `0` | Public arithmetic guards and the stipulated generator models. Each branch has its own conclusion. |
 | 46 | `0` | Admitted odd modulus and exponent, canonical message range and a correct Boolean parity observation. |
-| 47 | Open | On the certified key, uniform failure exceeds `2^-85`. The [success count](PADDING_47_48_SOURCE_MAP.md#what-failure-rate-follows-from-partial-outcomes) gives a ceiling just below 1 when correct nonunit results are preserved. |
-| 48 | Open | At the default budget with `B >= 2^72`, failure exceeds `1/294912049153`. The [ceilings](PADDING_47_48_SOURCE_MAP.md#what-failure-rate-follows-from-partial-outcomes) distinguish all residues, positive residues and units. |
+| 47 | Open | [Fixed-message validation](PADDING_47_48_SOURCE_MAP.md#fixed-message-validation) gives a 2.8409% upper confidence limit for Python. On the certified key, uniform failure exceeds `2^-85`. The [success count](PADDING_47_48_SOURCE_MAP.md#what-failure-rate-follows-from-partial-outcomes) gives a ceiling just below 1 when correct nonunit results are preserved. |
+| 48 | Open | [Fixed-message validation](PADDING_47_48_SOURCE_MAP.md#fixed-message-validation) gives a 5.6010% upper confidence limit for Python. At the default budget with `B >= 2^72`, failure exceeds `1/294912049153`. The [ceilings](PADDING_47_48_SOURCE_MAP.md#what-failure-rate-follows-from-partial-outcomes) distinguish all residues, positive residues and units. |
 | 49 | `0` | Exact block and padding views under the specified tagging laws. Application parsing and authorization are outside the algebraic claim. |
 | 50 | `0` | Aligned block views and known key, with the supplied byte example checked separately. No assumption about a script runtime follows. |
 | 51 | `0` | The length score satisfies `UniqueNext`, or a checked minimum/rank trace ends in a singleton. The retained 44-byte instance discharges its signal premises. |

@@ -5,6 +5,9 @@
   "scopedReplay": "docs/benchmarks/registered-lean-replay.json",
   "scopedReplaySha256Lf": "9153dc96082f60ad5c5bbf46889ba3a02df0208406b3a4266db1524e441a0576",
   "counterexamples47and48": {
+    "validation": "docs/benchmarks/fixed-padding-validation47-48.json",
+    "validationSha256Lf": "e809d8b0ac04077b34302a40530d6707f0f53f9d36cd5434892113f3b6adccc5",
+    "validationScope": "The fixed-message Python reference exercises with fresh padding had 0/128 and 0/64 failures. One-sided upper confidence limits are 2.8409% and 5.6010% with at least 95% simultaneous coverage under the stated trial law. The other input populations and implementations remain separate.",
     "lawCheck": "docs/benchmarks/failure-laws47-48.json",
     "lawCheckSha256Lf": "95881c70575ece093cdf36c1c2ce5605552fa124474717b137c8f81d1413a131",
     "conclusion": "The worst case over unrestricted input laws equals 1 when the common event forces whole failure. Under the uniform laws, failure exceeds 2^-85 for 47 on the certified key and 1/294912049153 for 48 at the default budget with B >= 2^72. The positive-nonunit correctness premise gives the recorded upper bounds for 47 and for 48 on all or positive residues. It gives no improvement on units alone. No rarity ceiling follows.",
@@ -181,7 +184,7 @@
         "F07-B",
         "F07-C"
       ],
-      "checked": "For one certified key more than 2^-85 of uniform padding samples fail simultaneously for every one-byte payload and remaining budget through 2^31. The bound survives arbitrary finite schedules on that same sample. Preserving correct positive-nonunit results bounds failure above by 1 - 163349757635100134273912116164/255^28. The passing fixture uses a different modulus.",
+      "checked": "For one certified key more than 2^-85 of uniform padding samples fail simultaneously for every one-byte payload and remaining budget through 2^31. The bound survives arbitrary finite schedules on that same sample. Preserving correct positive-nonunit results bounds failure above by 1 - 163349757635100134273912116164/255^28. The passing fixture uses a different modulus. On that packaged Python exercise with fresh padding there were zero wrong or missing messages in 128 trials, giving a 2.8409% upper confidence limit under the validation law.",
       "remaining": [
         "Choose and prove one practical public-input route with total query, bit-work and retained-state bounds",
         "Prove the strongest justified ceiling on the same route's entire wrong-or-missing event, including exhaustion, under the F07-B2 standard",
@@ -194,7 +197,7 @@
         "F07-B",
         "F07-C"
       ],
-      "checked": "The common event for budgets up to any cap is exactly exhaustion at the cap. The default lower bound exceeds 1/294912049153 on uniform units or residues with B >= 2^72, including retries on one input. When both primes are at least 2^40 the floor exceeds 1/196608032769. For distinct primes and a valid exponent the all-residue ceiling is ((p-1)(q-1)+1)/(pq) when correct positive-nonunit results are preserved. At B >= 2^111 the 2^108 necessary budget still applies. The fixed fixture passes.",
+      "checked": "The common event for budgets up to any cap is exactly exhaustion at the cap. The default lower bound exceeds 1/294912049153 on uniform units or residues with B >= 2^72, including retries on one input. When both primes are at least 2^40 the floor exceeds 1/196608032769. For distinct primes and a valid exponent the all-residue ceiling is ((p-1)(q-1)+1)/(pq) when correct positive-nonunit results are preserved. At B >= 2^111 the 2^108 necessary budget still applies. On the packaged Python exercise with fresh padding there were zero wrong or missing messages in 64 trials, giving a 5.6010% upper confidence limit under the validation law.",
       "remaining": [
         "Apply the final practical bounded route and whole-event theorem to the challenge-48 result",
         "Prove and pair-check both hosts on that same route; accept 48 separately from 47"
