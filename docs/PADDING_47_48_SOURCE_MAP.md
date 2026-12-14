@@ -93,6 +93,32 @@ result require their own probability accounting.
 
 [Combined theorem and axiom receipt](benchmarks/common-failure47-48-proofs.json). The [fresh dependency replay](benchmarks/common-failure47-48-fresh-closure.json) checked all 244 root declarations in the selected import and Lake prerequisite closure. Only external package objects were reused. [Reproduction commands](PROOF_COVERAGE.md#tracked-lean-inventory).
 
+### How much would the probability law have to change?
+
+The [standalone Lean check](../scripts/CheckCommonFailureLaws.lean) imports the two simultaneous lower bounds. Let $U$ denote one of the uniform reference laws below and let $E$ denote the event on which all the permitted choices fail. Suppose the new input law is $Q$ and the probability of a wrong or missing result is $F$. The comparison requires $Q(E)\le F$. It allows arbitrary dependence between choices and the input whenever this containment still holds.
+
+Write $t=2^{-128}$. If $U(E)>2^{-k}$ and $F\le t$, then
+
+$$
+d_{\rm TV}(U,Q)\ \ge\ U(E)-Q(E)\ >\ 2^{-k}-t.
+$$
+
+The theorem `variation_gap` exhibits the existence of an event with this strict gap, using the finite event definition of total variation. The theorem `mixture_weight_lt` gives a second necessary condition. If $Q$ contains a fraction $w$ of $U$, then $w U(E)\le Q(E)$, hence $w<2^{k-128}$.
+
+| Reference law | Required total variation distance | Required reference weight |
+| --- | ---: | ---: |
+| 47 on the certified single key, uniform padding | Greater than `2^-88 - 2^-128` | Less than `2^-40` |
+| 48 on the stated population, budget below `2^31` | Greater than `2^-51 - 2^-128` | Less than `2^-77` |
+
+These are necessary conditions only. In particular, distributions within `2^-128` total variation of the original laws still fail the target. For 47 this statement concerns the specified key. An average over a different key distribution would be a different claim. Neither calculation rules out all alternative models or proves a positive upper bound for any of them.
+
+On 2026-12-14 Lean 4.35.0-rc3 checked the five declarations at `-M 2048` with zero warnings. All five used only `propext`, `Quot.sound` and `Classical.choice`. The check restored 33 project modules from source-verified checkpoints and queried the original 45 names again. All matched the recorded lists. This standalone check is outside the combined project count. To repeat it from the `lean` directory with the project's pinned dependencies, run
+
+```text
+lake build CommonFailure47 CommonFailure48
+lake env lean -M 2048 --root=../scripts ../scripts/CheckCommonFailureLaws.lean
+```
+
 ### 47 under independent uniform nonzero padding
 
 The [Lean proof](../lean/PaddingRotationBudget47.lean) uses one
