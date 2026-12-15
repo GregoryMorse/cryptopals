@@ -34,6 +34,18 @@
       "47": 28409,
       "48": 56010
     },
+    "lowerSuccessMillionths": {
+      "47": 971591,
+      "48": 943990
+    },
+    "secondaryBenchmark": {
+      "minimumSuccess": "19/20",
+      "source": "supplemental47and48.jointZero",
+      "postHoc": true,
+      "sameTrials": true,
+      "replacesPrimary": false,
+      "guaranteesNextTwenty": false
+    },
     "proof": "Cryptopals.FiniteValidation.coverage",
     "claimType": "simultaneous-one-sided-confidence",
     "appliesTo": "python-reference-fixed-key-and-message",
@@ -52,7 +64,9 @@
     "intervalBudget": "docs/benchmarks/interval-budget47-48.json",
     "intervalBudgetSha256Lf": "24ee77072d6210a2fddc719afd9d75f10d9912c71b61695eebe8bcef2bd80916",
     "integerBudget": "docs/benchmarks/integer-budget47-48.json",
-    "integerBudgetSha256Lf": "606b9b1c3d9dff027a38e663c6cdb17c7f3477c742c612789b57d1395f1fda02"
+    "integerBudgetSha256Lf": "606b9b1c3d9dff027a38e663c6cdb17c7f3477c742c612789b57d1395f1fda02",
+    "liveSpace": "docs/benchmarks/live-space47-48.json",
+    "liveSpaceSha256Lf": "8a6d9b9d8790b5a3324b489d4faf847a30b441d3d6c9684634282d5bddff8877"
   },
   "cleanSourceCheckpoint": {
     "throughSet": 7,
@@ -257,8 +271,8 @@
       ],
       "status": "open",
       "dependsOn": [],
-      "progress": "Both widths have a shared call quota and arithmetic ceilings for direct and filtered entry, early exit, interval exhaustion, correction, bytes and the proper-divisor case. The combined code covers the four-list snapshot, two arithmetic stacks, sixteen interval registers, Euclidean quotients and coefficients, pending bytes and output. External calls count against the quota. Their internals are excluded.",
-      "exit": "Prove a single simultaneous workspace bound across all mathematical transitions. Include counters, scan and bisection state, refinement temporaries and arithmetic surrounding external calls. Account for early exits. Diagnostic expansion is outside the production resource scope."
+      "progress": "Both widths have arithmetic and call bounds including early exits and exhaustion. The forward counters and the returned report now follow the same execution. At every controller prefix a resident image exists. All configurations in the fixed InUse layout fit in 1194310 bits for 47 or 6752070 bits for 48.",
+      "exit": "Show that every intermediate mathematical evaluation preserves the live values required on return in the proved layout. Construct the InUse witness for transitions into and out of subroutines, including partial buffers and early returns. Host correspondence is separate. Diagnostic expansion and work inside the external function are excluded."
     },
     {
       "id": "F07-C1",
@@ -411,7 +425,7 @@
       "step": 1,
       "gate": "F07-B",
       "dependsOn": [],
-      "nextEvidence": "Classify the simultaneously live data at every transition. Prove that the existing integer and interval payload plus remaining control and arithmetic values fits one common bound on all branches. Preserve the accepted fixed-message validation scope.",
+      "nextEvidence": "Connect the intermediate evaluations to the fixed InUse layout by a preservation proof. Cover suspended arithmetic, partial buffers and returns. Reuse the established per-prefix and encoding theorems. Keep F07-B2 accepted for the declared experiment.",
       "status": "open"
     },
     {

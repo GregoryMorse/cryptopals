@@ -269,6 +269,19 @@ def check_statistical_acceptance(data: dict) -> None:
         and decision["jointCoverageAtLeast"] == record["simultaneousConfidence"]
         and decision["upperFailureMillionths"]
         == {ch: v["upperMillionths"] for ch, v in record["outcomes"].items()}
+        and decision["lowerSuccessMillionths"]
+        == {
+            ch: 1_000_000 - v["upperMillionths"] for ch, v in record["outcomes"].items()
+        }
+        and decision["secondaryBenchmark"]
+        == dict(
+            minimumSuccess="19/20",
+            source="supplemental47and48.jointZero",
+            postHoc=True,
+            sameTrials=True,
+            replacesPrimary=False,
+            guaranteesNextTwenty=False,
+        )
         and decision["otherInputsOrHostsCovered"] is False
         and decision["unconditionalPopulationGuarantee"] is False
         and decision["completeChallengeAcceptance"] is False,
@@ -319,8 +332,8 @@ def check_supplemental_proof(
     )
 
 
-def check_supplemental_bounds(data: dict) -> None:
-    """The secondary test and the interval cost theorem have separate scopes."""
+def check_joint_validation(data: dict) -> dict:
+    """Verify the secondary joint test against the original observations."""
     pins = data["supplemental47and48"]
     primary = data["counterexamples47and48"]
     sample = checked_json(primary["validation"], primary["validationSha256Lf"])
@@ -377,6 +390,13 @@ def check_supplemental_bounds(data: dict) -> None:
         ],
     )
 
+    return trial
+
+
+def check_supplemental_bounds(data: dict) -> None:
+    """The secondary test and the interval cost theorem have separate scopes."""
+    trial = check_joint_validation(data)
+    pins = data["supplemental47and48"]
     cost = checked_json(pins["intervalGrowth"], pins["intervalGrowthSha256Lf"])
     inputs = cost["inputsSha256Lf"]
     # Pin the complete source manifest so deleting an input can't hide a stale import.
@@ -786,6 +806,96 @@ def check_integer_budget(pins: dict, parent: dict, phase: dict) -> None:
         deps = lists[f"scripts/Check{stem}.lean"]
         names = [name.removeprefix(f"Cryptopals.{stem}.") for name in deps]
         require(len(names) == count, "Missing integer budget theorem")
+        check_supplemental_proof(rec, stem, names, pinned_lists=True)
+    check_live_space(pins, rec)
+
+
+def live_profile(payload: int, width: int) -> dict:
+    """Lengths include a sentinel for each row and one for the entire bank."""
+    v = width - 16 + 2 + 21
+    signed = 3 * v + 3
+    row = 1 + 32 * signed
+    rows = 1 + 12 * row
+    return dict(
+        combinedPayloadBits=payload,
+        tagBits=8,
+        slots=12,
+        fieldsPerRow=32,
+        signedBits=signed,
+        rowBits=row,
+        rowsBits=rows,
+        totalBits=payload + 8 + rows,
+    )
+
+
+def check_live_space(pins: dict, parent: dict) -> None:
+    """Check the register layout without inferring host or full transition coverage."""
+    rec = checked_json(pins["liveSpace"], pins["liveSpaceSha256Lf"])
+    runs = rec["parentRuns"]
+    require(
+        rec["parent"] == pins["integerBudget"]
+        and rec["parentSha256Lf"] == pins["integerBudgetSha256Lf"]
+        and rec["compilerSha256"] == parent["compilerSha256"]
+        and rec["freshExternalFingerprint"] is True
+        and rec["externalInputs"] == parent["externalInputs"]
+        and rec["restoredProjectModules"] == parent["restoredProjectModules"] == 106
+        and rec["recheckedParentQueries"] == 180
+        and runs.keys() == parent["parentRuns"].keys() | parent["proofs"].keys()
+        and all(
+            len(run) == 1
+            and run[0]["leanCapMiB"] == 2048
+            and run[0]["exitCode"] == run[0]["warnings"] == 0
+            for run in runs.values()
+        ),
+        "Changed live storage dependencies or parent replay",
+    )
+    require(
+        rec["completeF07B1"]
+        is rec["hostCorrespondence"]
+        is rec["physicalMemoryClaim"]
+        is rec["callbackInternalsPriced"]
+        is rec["probabilityClaim"]
+        is rec["diagnosticHistory"]
+        is rec["transitionCoverageComplete"]
+        is False
+        and rec["scope"]
+        == (
+            "Simultaneous storage for the fixed mathematical register layout "
+            "at every controller prefix"
+        )
+        and rec["assumptions"] == parent["assumptions"]
+        and rec["budget"] == parent["budget"]
+        and rec["slots"]
+        == (
+            "context entry callback result bytes control candidates seed scan band "
+            "split refinement"
+        ).split()
+        and rec["profiles"]
+        == {
+            w: live_profile(p["combinedPayloadBits"], int(w))
+            for w, p in parent["profiles"].items()
+        },
+        "Invalid live storage layout or scope",
+    )
+    lists = {
+        path: record["axiomDependencies"] for path, record in rec["proofs"].items()
+    }
+    require(
+        proof_digest(lists)
+        == "d18dcc4be8aae7ac8a5a56bb5778fdaf4b682a4e1206448ce8a5c9bc0ca6e2d8",
+        "Changed live storage axiom lists",
+    )
+    for stem, count in (
+        ("LiveBank", 13),
+        ("LiveSearch", 8),
+        ("LiveRefinement", 7),
+        ("LiveBoundary", 7),
+        ("LiveTrace", 14),
+        ("LiveWhole", 12),
+    ):
+        deps = lists[f"scripts/Check{stem}.lean"]
+        names = [name.removeprefix(f"Cryptopals.{stem}.") for name in deps]
+        require(len(names) == count, "Missing live storage theorem")
         check_supplemental_proof(rec, stem, names, pinned_lists=True)
 
 

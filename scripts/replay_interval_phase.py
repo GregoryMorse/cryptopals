@@ -28,6 +28,12 @@ ORDER = (
     "CheckIntegerBoundary",
     "CheckIntegerBudget",
     "CheckIntegerWorkspace",
+    "CheckLiveBank",
+    "CheckLiveSearch",
+    "CheckLiveRefinement",
+    "CheckLiveBoundary",
+    "CheckLiveTrace",
+    "CheckLiveWhole",
 )
 
 
@@ -35,13 +41,14 @@ def inputs(plan):
     data = json.loads(ledger.LEDGER.read_bytes())
     ledger.check_supplemental_bounds(data)
     pins = data["supplemental47and48"]
-    parent, phase, budget, integer = (
+    parent, phase, budget, integer, live = (
         ledger.checked_json(pins[key], pins[key + "Sha256Lf"])
         for key in (
             "intervalGrowth",
             "intervalPhase",
             "intervalBudget",
             "integerBudget",
+            "liveSpace",
         )
     )
     roots = (
@@ -61,7 +68,7 @@ def inputs(plan):
         | integer["additionalInputsSha256Lf"],
         "Interval dependency closure differs from the checked sources",
     )
-    proofs = phase["proofs"] | budget["proofs"] | integer["proofs"]
+    proofs = phase["proofs"] | budget["proofs"] | integer["proofs"] | live["proofs"]
     clean.check(
         set(proofs) == {f"scripts/{name}.lean" for name in ORDER},
         "Interval replay order and proof receipts disagree",

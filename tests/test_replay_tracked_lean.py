@@ -11,6 +11,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 import check_lean_source_state as state  # noqa: E402
+import replay_fixed_validation as validation  # noqa: E402
 import replay_tracked_lean as replay  # noqa: E402
 
 
@@ -19,11 +20,24 @@ def test_fixed_validation_matches_frozen_sample_and_proof():
     ledger.check_statistical_acceptance(json.loads(ledger.LEDGER.read_bytes()))
 
 
+def test_cached_validation_separates_primary_and_secondary(monkeypatch, capsys):
+    monkeypatch.setattr(sys, "argv", ["replay_fixed_validation.py"])
+    monkeypatch.setattr(validation, "replay", lambda _: pytest.fail("unexpected build"))
+    validation.main()
+    report = capsys.readouterr().out
+    assert "No new trials" in report and "post hoc" in report
+    assert "47 128/128 97.1591% 97.6867%" in " ".join(report.split())
+    assert "48 64/64 94.3990% 95.4270%" in " ".join(report.split())
+    assert "no guarantee" in report
+
+
 @pytest.mark.parametrize(
     "field, replacement",
     [
         ("jointCoverageAtLeast", "99/100"),
         ("upperFailureMillionths", {"47": 50000, "48": 50000}),
+        ("lowerSuccessMillionths", {"47": 976867, "48": 954270}),
+        ("secondaryBenchmark", {"minimumSuccess": "19/20", "postHoc": False}),
         ("appliesTo", "all-keys"),
         ("otherInputsOrHostsCovered", True),
         ("unconditionalPopulationGuarantee", True),
@@ -373,6 +387,61 @@ def test_integer_budget_rejects_relabelled_scope_and_proofs(
     path.write_bytes(raw)
     pins.update(integerBudget=str(path), integerBudgetSha256Lf=sha256(raw).hexdigest())
     with pytest.raises(ValueError, match="integer budget|IntegerBudget"):
+        ledger.check_supplemental_bounds(data)
+
+
+@pytest.mark.parametrize(
+    ("field", "replacement"),
+    [
+        ("completeF07B1", True),
+        ("hostCorrespondence", True),
+        ("physicalMemoryClaim", True),
+        ("callbackInternalsPriced", True),
+        ("probabilityClaim", True),
+        ("diagnosticHistory", True),
+        ("transitionCoverageComplete", True),
+        ("scope", "unrestricted"),
+        ("assumptions", []),
+        ("budget", 2_000_001),
+        ("slots", ["context", "entry"]),
+        ("freshExternalFingerprint", False),
+        ("restoredProjectModules", 105),
+        ("parentRuns", {}),
+        ("recheckedParentQueries", 179),
+        ("parentSha256Lf", "0" * 64),
+        ("combinedPayloadBits", 5858096),
+        ("tagBits", 7),
+        ("fieldsPerRow", 31),
+        ("signedBits", 2327),
+        ("rowBits", 74496),
+        ("rowsBits", 893964),
+        ("totalBits", 6752069),
+        ("axioms", []),
+        ("warnings", 1),
+        ("source", "0" * 64),
+    ],
+)
+def test_live_space_rejects_relabelled_scope_and_proofs(tmp_path, field, replacement):
+    ledger = replay.ledger
+    data = json.loads(ledger.LEDGER.read_bytes())
+    pins = data["supplemental47and48"]
+    rec = json.loads((ledger.ROOT / pins["liveSpace"]).read_bytes())
+    proof = rec["proofs"]["scripts/CheckLiveWhole.lean"]
+    if field == "axioms":
+        proof["axiomDependencies"]["Cryptopals.LiveWhole.whole768"] = replacement
+    elif field == "warnings":
+        proof["runs"][0][field] = replacement
+    elif field == "source":
+        proof["sha256Lf"] = replacement
+    elif field in rec:
+        rec[field] = replacement
+    else:
+        rec["profiles"]["768"][field] = replacement
+    raw = json.dumps(rec).encode()
+    path = tmp_path / "live.json"
+    path.write_bytes(raw)
+    pins.update(liveSpace=str(path), liveSpaceSha256Lf=sha256(raw).hexdigest())
+    with pytest.raises(ValueError, match="live storage|LiveWhole"):
         ledger.check_supplemental_bounds(data)
 
 

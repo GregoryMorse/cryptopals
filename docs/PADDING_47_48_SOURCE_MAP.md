@@ -26,7 +26,8 @@ records that separate branch. The
 [earlier host receipt](benchmarks/padding-public-early-host-alignment.json)
 records the initial 48 early-stop alignment.
 F07-B1 has [arithmetic and call bounds](#integer-arithmetic-across-the-branches)
-for the modeled cases. Complete simultaneous workspace is still open.
+for the modeled cases and a [fixed workspace layout](#simultaneous-storage-at-each-controller-prefix).
+The remaining resource proof concerns intermediate evaluations.
 F07-B2 is accepted for the
 [fixed-message experiments](#fixed-message-validation). The existing finite
 exhaustive fallback has a mathematical failure bound but is not practical.
@@ -197,11 +198,35 @@ The [lossless code](../scripts/CheckIntegerWorkspace.lean) combines the interval
 | Pending bytes and fixed-length result | 513 | 1,537 |
 | **Total bits** | **890,161** | **5,858,097** |
 
-**F07-B1 remains open for simultaneous workspace.** The next proof must identify the live values at each transition, including counters, scan and bisection state, refinement temporaries and the arithmetic surrounding calls. It must show that every such configuration fits a single bound, including early exits. The theorem above guarantees an injective code for the specified components. It cannot establish that these are all live components. F07-C1 separately covers the mapping from the two hosts to the mathematical cases.
+### Simultaneous storage at each controller prefix
+
+The [two width theorems](../scripts/CheckLiveWhole.lean) prove an injective encoding for a fixed mathematical layout. They give a resident controller image at every prefix of the actual run. The same size limit holds for every combination of local groups and suspended arithmetic described by `InUse` at that prefix. An empty history covers entry and early return. A failed last selection contributes to the counters even though the interval list never advances.
+
+The [trace proof](../scripts/CheckLiveTrace.lean) ties the forward counters to the same selected steps as the returned report. Its `synchronized` theorem converts recursive additions into three running totals. The `timeline_at` theorem recovers the remaining quota and counters at a prefix. Monotonicity then bounds the intermediate counts by the totals. The mathematical witnesses for the history, the future suffix and the cost calculation take no space in the layout.
+
+| Register groups | Values covered |
+| --- | --- |
+| [Context, entry, callback, result, bytes](../scripts/CheckLiveBoundary.lean) | Inputs, quota, prefix position, signed call argument, response bit, either result path and byte conversion |
+| [Control and candidates](../scripts/CheckLiveRefinement.lean) | Controller counts, list index, partial total and both candidate lists after the small-count test |
+| [Seed, scan, band and split](../scripts/CheckLiveSearch.lean) | Starting index, cursor after a miss, both halves of a split and the partial sums retained during the other floor evaluation |
+| [Refinement](../scripts/CheckLiveRefinement.lean) | Index and proposal operands together, or merge positions and both intervals |
+
+The [encoder](../scripts/CheckLiveBank.lean) uses twelve rows of at most 32 signed fields. With $v=d+21$, each field uses $3v+3$ bits including its sign. Each row has a sentinel, and the bank has one more. Lengths remain distinguishable even when every field is zero. The program tag has eight bits.
+
+| Storage in bits | 47 | 48 |
+| --- | ---: | ---: |
+| Arithmetic, lists and byte buffers | 890,161 | 5,858,097 |
+| One signed field | 792 | 2,328 |
+| One row including sentinel | 25,345 | 74,497 |
+| Twelve rows including bank sentinel | 304,141 | 893,965 |
+| Program tag | 8 | 8 |
+| **Combined ceiling** | **1,194,310** | **6,752,070** |
+
+**What remains in F07-B1.** The proof constructs a resident image for every controller prefix and bounds each permitted interruption. To finish the mathematical resource claim, show that every intermediate evaluation can be placed in `InUse` while retaining the values needed on return. In particular, cover transitions between active and idle arithmetic, partially filled buffers and pending return values without assuming a spare row. A bound conditional on membership alone cannot establish that coverage. F07-C1 separately relates the two hosts to this mathematical execution. Diagnostic histories, work inside the external function and physical allocator usage are outside the bound.
 
 ### Replaying the interval proofs
 
-From the project root, use the [interval replay](../scripts/replay_interval_phase.py) after generating the [tracked plan](PROOF_COVERAGE.md#tracked-lean-inventory). It fingerprints the installed compiler and package artifacts, checks all 106 project imports against the pinned closure, then recompiles thirteen supplemental files in a temporary directory. All 180 full names and individual axiom lists must agree with the receipts for the [first 70 proofs](benchmarks/interval-phase47-48.json), [48 interval results](benchmarks/interval-budget47-48.json) and [62 integer results](benchmarks/integer-budget47-48.json). Each compilation runs at `-M 2048`. Only matching source checkpoints are reused.
+From the project root, use the [interval replay](../scripts/replay_interval_phase.py) after generating the [tracked plan](PROOF_COVERAGE.md#tracked-lean-inventory). It fingerprints the installed compiler and package artifacts, checks all 106 project imports against the pinned closure, then recompiles nineteen supplemental files in a temporary directory. All 241 full names and individual axiom lists must agree with the receipts for the [first 70 proofs](benchmarks/interval-phase47-48.json), [48 interval results](benchmarks/interval-budget47-48.json), [62 integer results](benchmarks/integer-budget47-48.json) and [61 register and trace results](benchmarks/live-space47-48.json). Each compilation runs at `-M 2048`. Only matching source checkpoints are reused.
 
 ```text
 python scripts/forecast_tracked_lean.py verify --emit-plan
@@ -225,7 +250,13 @@ lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckCoprimePref
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntegerEuclid.olean ../scripts/CheckIntegerEuclid.lean
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntegerBoundary.olean ../scripts/CheckIntegerBoundary.lean
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntegerBudget.olean ../scripts/CheckIntegerBudget.lean
-lake env lean -M 2048 --root=../scripts ../scripts/CheckIntegerWorkspace.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntegerWorkspace.olean ../scripts/CheckIntegerWorkspace.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckLiveBank.olean ../scripts/CheckLiveBank.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckLiveSearch.olean ../scripts/CheckLiveSearch.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckLiveRefinement.olean ../scripts/CheckLiveRefinement.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckLiveBoundary.olean ../scripts/CheckLiveBoundary.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckLiveTrace.olean ../scripts/CheckLiveTrace.lean
+lake env lean -M 2048 --root=../scripts ../scripts/CheckLiveWhole.lean
 ```
 
 ### A common event across all choices
@@ -325,7 +356,23 @@ In Lean, **grid_limits** verifies both exact power inequalities and checks that 
 
 This is a **retrospective analysis** of the same observations. Its sharper limits come at the cost of giving up both positive floors after a single failure. The [original analysis](#fixed-message-validation) was specified before sampling and remains the primary result. Neither rule establishes a universal success rate or predicts how many failures will occur in the next twenty runs.
 
-To recheck both statistical files from the `lean` directory after building the dependencies, run
+### Rechecking the accepted reliability evidence
+
+Run the [validation report](../scripts/replay_fixed_validation.py) from the project root. The default checks the cached observations, the sampling design, the source hashes, the exact integer inequalities and the proof records. The second command also compiles both statistical proofs in a temporary directory using the pinned Lean compiler and installed dependencies. Neither command reruns a trial.
+
+```text
+python scripts/replay_fixed_validation.py
+python scripts/replay_fixed_validation.py --lean
+```
+
+| Python exercise | Observed successes | Primary lower limit | Secondary lower limit |
+| --- | ---: | ---: | ---: |
+| 47 | 128/128 | 97.1591% | 97.6867% |
+| 48 | 64/64 | 94.3990% | 95.4270% |
+
+Each column of lower limits uses a separate rule with 95% simultaneous coverage for the two exercises. Only the secondary rule clears 19/20 for both. It uses the same observations and was evaluated after the results were known. The accepted primary analysis remains unchanged. Neither column implies one expected failure per twenty trials or guarantees a particular future block of twenty.
+
+For a manual check from the `lean` directory after building the dependencies, run
 
 ```text
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckFiniteValidation.olean ../scripts/CheckFiniteValidation.lean

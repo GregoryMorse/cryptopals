@@ -1,0 +1,563 @@
+{
+  "passed": true,
+  "asOf": "2026-12-15",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "compilerSha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
+  "externalInputs": {
+    "compilerVersion": "Lean (version 4.35.0-rc3, x86_64-w64-windows-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+    "compilerSha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
+    "packageSourcesSha256": "0df0f5f6fe2bdbf4a3ae6a71c92030570f965d1f61a3a050a2159aec72d3bb15",
+    "packageArtifacts": 35790,
+    "packageArtifactsSha256": "efdc2e8488c0bd384ab14c949cfc8933e2acb6698f0fc482922851435af9590d"
+  },
+  "freshExternalFingerprint": true,
+  "restoredProjectModules": 106,
+  "parent": "docs/benchmarks/integer-budget47-48.json",
+  "parentSha256Lf": "606b9b1c3d9dff027a38e663c6cdb17c7f3477c742c612789b57d1395f1fda02",
+  "recheckedParentQueries": 180,
+  "parentRuns": {
+    "scripts/CheckIntervalGrowth.lean": [
+      {
+        "seconds": 116.337,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1552478208,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalArithmetic.lean": [
+      {
+        "seconds": 19.059,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1518374912,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalStorage.lean": [
+      {
+        "seconds": 17.239,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1492692992,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalBitCost.lean": [
+      {
+        "seconds": 16.14,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1463721984,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalPrimitives.lean": [
+      {
+        "seconds": 17.154,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1490980864,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalVisits.lean": [
+      {
+        "seconds": 17.486,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1486045184,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalBudget.lean": [
+      {
+        "seconds": 15.955,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1454866432,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalWorkspace.lean": [
+      {
+        "seconds": 16.513,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1470861312,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckCoprimePrefix.lean": [
+      {
+        "seconds": 13.11,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1130733568,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntegerEuclid.lean": [
+      {
+        "seconds": 16.167,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1468899328,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntegerBoundary.lean": [
+      {
+        "seconds": 17.215,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1467203584,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntegerBudget.lean": [
+      {
+        "seconds": 16.105,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1452822528,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntegerWorkspace.lean": [
+      {
+        "seconds": 16.11,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1462829056,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ]
+  },
+  "scope": "Simultaneous storage for the fixed mathematical register layout at every controller prefix",
+  "completeF07B1": false,
+  "hostCorrespondence": false,
+  "physicalMemoryClaim": false,
+  "callbackInternalsPriced": false,
+  "probabilityClaim": false,
+  "diagnosticHistory": false,
+  "transitionCoverageComplete": false,
+  "budget": 2000000,
+  "assumptions": [
+    "n = p*q for primes p, q",
+    "2^(width-1) <= n < 2^width",
+    "quota <= 2000000",
+    "e < 2^width",
+    "x < n",
+    "canonical comparison value and correction argument",
+    "calls + remaining <= quota"
+  ],
+  "slots": [
+    "context",
+    "entry",
+    "callback",
+    "result",
+    "bytes",
+    "control",
+    "candidates",
+    "seed",
+    "scan",
+    "band",
+    "split",
+    "refinement"
+  ],
+  "profiles": {
+    "256": {
+      "combinedPayloadBits": 890161,
+      "tagBits": 8,
+      "slots": 12,
+      "fieldsPerRow": 32,
+      "signedBits": 792,
+      "rowBits": 25345,
+      "rowsBits": 304141,
+      "totalBits": 1194310
+    },
+    "768": {
+      "combinedPayloadBits": 5858097,
+      "tagBits": 8,
+      "slots": 12,
+      "fieldsPerRow": 32,
+      "signedBits": 2328,
+      "rowBits": 74497,
+      "rowsBits": 893965,
+      "totalBits": 6752070
+    }
+  },
+  "proofs": {
+    "scripts/CheckLiveBank.lean": {
+      "sha256Lf": "7468d621032bd0ab5355187b50e0286951fa9c187f1359296acd34d7fb7be387",
+      "runs": [
+        {
+          "seconds": 15.84,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1463861248,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.LiveBank.Size.head": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBank.empty": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBank.signed_row": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBank.row_fits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBank.row_inj": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBank.locals_fit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBank.locals_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBank.machine_fits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBank.machine_inj": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBank.suspended": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBank.idle_ready": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBank.size256": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBank.size768": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckLiveSearch.lean": {
+      "sha256Lf": "3cd384fb1a775d88547cdee0e30d7bb6b41a894cffe5269af29d8067414e0804",
+      "runs": [
+        {
+          "seconds": 19.972,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1496727552,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.LiveSearch.scan_row": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveSearch.linear_rows": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveSearch.band_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveSearch.floor_inputs": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveSearch.split_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveSearch.tree_room": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveSearch.window_room": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveSearch.all_windows": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckLiveRefinement.lean": {
+      "sha256Lf": "79a303bfcd0186e9bb7da7ac2266e35f887612ab83e5c1cfac86b552fbc8fa72",
+      "runs": [
+        {
+          "seconds": 19.681,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1499406336,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.LiveRefinement.index_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveRefinement.proposal_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveRefinement.merge_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveRefinement.buffer_partial": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveRefinement.candidate_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveRefinement.state_row": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveRefinement.report_value": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckLiveBoundary.lean": {
+      "sha256Lf": "604d28c5bddb3a1b7122006c7e08035e74641a2f6f6d7a58dd037de82a7b8c5a",
+      "runs": [
+        {
+          "seconds": 18.881,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1495097344,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.LiveBoundary.environment_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBoundary.entry_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBoundary.call_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBoundary.guard_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBoundary.alternate_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBoundary.output_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveBoundary.transfer_row": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckLiveTrace.lean": {
+      "sha256Lf": "408cddc0a519d6737f08d8951b17cda4380a59ef415fe2135ac6ea469f6ab8a0",
+      "runs": [
+        {
+          "seconds": 17.589,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1494339584,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.LiveTrace.suffix": [
+          "propext"
+        ],
+        "Cryptopals.LiveTrace.picture_valid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveTrace.domains": [],
+        "Cryptopals.LiveTrace.previous": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveTrace.segment_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveTrace.visited_room": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveTrace.seed_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveTrace.local_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveTrace.at_end": [
+          "propext"
+        ],
+        "Cryptopals.LiveTrace.monotone": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveTrace.synchronized": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveTrace.timeline_at": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveTrace.selection_visits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveTrace.trace_all": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckLiveWhole.lean": {
+      "sha256Lf": "297bc5fa1b4f0f6673662e3acc0aa1b1fb04dc15636ce3390c099d50d4c1664e",
+      "runs": [
+        {
+          "seconds": 15.855,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1466195968,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.LiveWhole.outer_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveWhole.around_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveWhole.layout_complete": [
+          "propext"
+        ],
+        "Cryptopals.LiveWhole.layout_unique": [
+          "propext"
+        ],
+        "Cryptopals.LiveWhole.in_use": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveWhole.layout_inj": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveWhole.resident_live": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveWhole.during": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveWhole.before": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveWhole.guaranteed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveWhole.whole256": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.LiveWhole.whole768": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  }
+}
