@@ -1,0 +1,785 @@
+{
+  "passed": true,
+  "asOf": "2026-12-15",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "compilerSha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
+  "externalInputs": {
+    "compilerVersion": "Lean (version 4.35.0-rc3, x86_64-w64-windows-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+    "compilerSha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
+    "packageSourcesSha256": "0df0f5f6fe2bdbf4a3ae6a71c92030570f965d1f61a3a050a2159aec72d3bb15",
+    "packageArtifacts": 35790,
+    "packageArtifactsSha256": "efdc2e8488c0bd384ab14c949cfc8933e2acb6698f0fc482922851435af9590d"
+  },
+  "freshExternalFingerprint": true,
+  "restoredProjectModules": 106,
+  "parent": "docs/benchmarks/live-space47-48.json",
+  "parentSha256Lf": "8a6d9b9d8790b5a3324b489d4faf847a30b441d3d6c9684634282d5bddff8877",
+  "recheckedParentQueries": 241,
+  "parentRuns": {
+    "scripts/CheckIntervalGrowth.lean": [
+      {
+        "seconds": 96.121,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1552678912,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalArithmetic.lean": [
+      {
+        "seconds": 18.712,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1520693248,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalStorage.lean": [
+      {
+        "seconds": 17.188,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1478127616,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalBitCost.lean": [
+      {
+        "seconds": 15.927,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1464586240,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalPrimitives.lean": [
+      {
+        "seconds": 17.634,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1491853312,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalVisits.lean": [
+      {
+        "seconds": 16.775,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1479462912,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalBudget.lean": [
+      {
+        "seconds": 15.708,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1453780992,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalWorkspace.lean": [
+      {
+        "seconds": 16.845,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1466986496,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckCoprimePrefix.lean": [
+      {
+        "seconds": 14.248,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1135931392,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntegerEuclid.lean": [
+      {
+        "seconds": 17.299,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1467838464,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntegerBoundary.lean": [
+      {
+        "seconds": 17.179,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1466064896,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntegerBudget.lean": [
+      {
+        "seconds": 16.176,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1452687360,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntegerWorkspace.lean": [
+      {
+        "seconds": 15.679,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1460637696,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckLiveBank.lean": [
+      {
+        "seconds": 15.584,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1463156736,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckLiveSearch.lean": [
+      {
+        "seconds": 16.841,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1497489408,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckLiveRefinement.lean": [
+      {
+        "seconds": 17.241,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1502093312,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckLiveBoundary.lean": [
+      {
+        "seconds": 17.343,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1492660224,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckLiveTrace.lean": [
+      {
+        "seconds": 17.265,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1494888448,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckLiveWhole.lean": [
+      {
+        "seconds": 15.807,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1465102336,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ]
+  },
+  "scope": "Arithmetic descent, return and partial list storage in the fixed mathematical layout",
+  "gate": "F07-B1",
+  "model": "fixed-register-mathematical-evaluation",
+  "budget": 2000000,
+  "assumptions": [
+    "n = p*q for primes p, q",
+    "2^(width-1) <= n < 2^width",
+    "quota <= 2000000",
+    "e < 2^width",
+    "x < n",
+    "canonical comparison value and correction argument",
+    "calls + remaining <= quota"
+  ],
+  "profiles": {
+    "256": {
+      "combinedPayloadBits": 890161,
+      "tagBits": 8,
+      "slots": 12,
+      "fieldsPerRow": 32,
+      "signedBits": 792,
+      "rowBits": 25345,
+      "rowsBits": 304141,
+      "totalBits": 1194310
+    },
+    "768": {
+      "combinedPayloadBits": 5858097,
+      "tagBits": 8,
+      "slots": 12,
+      "fieldsPerRow": 32,
+      "signedBits": 2328,
+      "rowBits": 74497,
+      "rowsBits": 893965,
+      "totalBits": 6752070
+    }
+  },
+  "slots": [
+    "context",
+    "entry",
+    "callback",
+    "result",
+    "bytes",
+    "control",
+    "candidates",
+    "seed",
+    "scan",
+    "band",
+    "split",
+    "refinement"
+  ],
+  "entryPoints": [
+    "Cryptopals.ReturnBridge.width256",
+    "Cryptopals.ReturnBridge.width768"
+  ],
+  "returnTransitions": [
+    "floor",
+    "power",
+    "pair",
+    "byte"
+  ],
+  "descentTransitions": [
+    "floor",
+    "power",
+    "pair",
+    "loop",
+    "byte"
+  ],
+  "partialSnapshots": [
+    "idle",
+    "emit",
+    "sort",
+    "insert",
+    "merge",
+    "reverse",
+    "commit"
+  ],
+  "tag": {
+    "callerBits": 7,
+    "directionBits": 1
+  },
+  "precomputedAnswersRequired": false,
+  "hostCorrespondence": false,
+  "physicalMemoryClaim": false,
+  "callbackInternalsPriced": false,
+  "probabilityClaim": false,
+  "diagnosticHistory": false,
+  "completeChallengeAcceptance": false,
+  "proofs": {
+    "scripts/CheckReturnFrame.lean": {
+      "sha256Lf": "a7e58bf86dad0d7cd222000c83195b798a27c27a2bd54dbdffcd68f441d1bdba",
+      "runs": [
+        {
+          "seconds": 15.335,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1458966528,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.ReturnFrame.start_tracked": [
+          "Quot.sound"
+        ],
+        "Cryptopals.ReturnFrame.loop_suffix": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnFrame.tracked_down": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnFrame.divisor_pos": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnFrame.decreasing": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnFrame.down_progress": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnFrame.path_preserves": [],
+        "Cryptopals.ReturnFrame.down_finish": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckReturnPop.lean": {
+      "sha256Lf": "0c40b21f808da58ae006a99a412547a31cb7516a345d4d285bcc45e62df5b74c",
+      "runs": [
+        {
+          "seconds": 55.107,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1467555840,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.ReturnPop.leaf_values": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnPop.leaf_return": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnPop.return_witness": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnPop.pop_floor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnPop.pop_power": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnPop.pop_pair": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnPop.pop_byte": [],
+        "Cryptopals.ReturnPop.returning_up": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnPop.consumed": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnPop.up_progress": [],
+        "Cryptopals.ReturnPop.up_finish": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnPop.exact_result": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnPop.complete": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckReturnRead.lean": {
+      "sha256Lf": "8d27890c39725c691a6a5cd51e4afce46e1f27118e2959a703fad22d59c68868",
+      "runs": [
+        {
+          "seconds": 15.496,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1449791488,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.ReturnRead.image_active": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnRead.high_part": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnRead.down_read": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnRead.up_read": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnRead.descent_image": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnRead.return_image": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnRead.switch": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnRead.exact_bytes": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckReturnWire.lean": {
+      "sha256Lf": "608dead919dc4e0c219a1f1124a5cae780426a7598082c18853e988295bf760d",
+      "runs": [
+        {
+          "seconds": 17.083,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1464131584,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.ReturnWire.down_view": [
+          "propext"
+        ],
+        "Cryptopals.ReturnWire.up_view": [
+          "propext"
+        ],
+        "Cryptopals.ReturnWire.byte_word": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnWire.down_ready": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnWire.up_ready": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnWire.blank_output": [],
+        "Cryptopals.ReturnWire.written_output": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckReturnExecution.lean": {
+      "sha256Lf": "9ff9abf825f02c9b4fdd0e50425b9af936b8cd84514d8d29512703b915f9c75e",
+      "runs": [
+        {
+          "seconds": 15.719,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1462239232,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.ReturnExecution.preserved": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnExecution.reached": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnExecution.falls": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnExecution.progress": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnExecution.no_move": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnExecution.resume": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnExecution.recover": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnExecution.image_exists": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnExecution.saved_ready": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnExecution.stored": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnExecution.save_inj": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnExecution.safe_run": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckReturnBuffers.lean": {
+      "sha256Lf": "4f16b15adfc0625540707f9a9a538ea03c6bde29fb553f52d9e63b6e412fe82c",
+      "runs": [
+        {
+          "seconds": 16.503,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1463332864,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.ReturnBuffers.insertion_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnBuffers.insertion_member": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnBuffers.insertion_realized": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnBuffers.merge_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnBuffers.fold_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnBuffers.merge_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnBuffers.merge_complete": [
+          "propext"
+        ],
+        "Cryptopals.ReturnBuffers.working_valid": [
+          "propext"
+        ],
+        "Cryptopals.ReturnBuffers.partial_valid": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckReturnCaller.lean": {
+      "sha256Lf": "ba42ad13a3c6b87bd2af1207491ab641c859707334505b415286d645e2f182ad",
+      "runs": [
+        {
+          "seconds": 15.874,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1450733568,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.ReturnCaller.write_here": [
+          "propext"
+        ],
+        "Cryptopals.ReturnCaller.write_else": [
+          "propext"
+        ],
+        "Cryptopals.ReturnCaller.held_sources": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnCaller.idle_at": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnCaller.call_at": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnCaller.commit_result": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnCaller.bound_at": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckReturnSites.lean": {
+      "sha256Lf": "787a92ab10124fd8b23f5255c544582e121c7da7db7e5efadd9c22b8f1f0418f",
+      "runs": [
+        {
+          "seconds": 15.239,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1462210560,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.ReturnSites.sum_arguments": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnSites.split_arguments": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnSites.byte_capacity": [
+          "propext"
+        ],
+        "Cryptopals.ReturnSites.admitted": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnSites.signed_site": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnSites.output_site": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnSites.at_site": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnSites.along": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnSites.early": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckReturnBridge.lean": {
+      "sha256Lf": "ace8f962f23d3e3b54fae1d0d9a769f2b42252db08e3814ebbe90246362b552b",
+      "runs": [
+        {
+          "seconds": 37.659,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1455624192,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.ReturnBridge.position": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnBridge.run": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnBridge.result": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnBridge.width256": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnBridge.width768": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckReturnCoverage.lean": {
+      "sha256Lf": "11647a362a92ad0c03218017075794bd49e1708194f7ab7775628b80e0386dcd",
+      "runs": [
+        {
+          "seconds": 16.597,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1447391232,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.ReturnCoverage.filtered": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnCoverage.alternate": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnCoverage.split": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.ReturnCoverage.finish": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  }
+}

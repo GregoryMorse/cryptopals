@@ -1,0 +1,114 @@
+{
+  "passed": true,
+  "asOf": "2026-12-15",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "compilerSha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
+  "parent": "docs/benchmarks/return-space47-48.json",
+  "parentSha256Lf": "1939c4ac1b4a5901e25b50827cab43387b21f3934daba6657b55cad920c8ad54",
+  "scope": "Unsigned byte lengths and signed 32-bit counter values in the mathematical model",
+  "completeF07C1": false,
+  "hostExecution": false,
+  "allValuesFitInt32": false,
+  "exactBits": [
+    256,
+    768
+  ],
+  "byteLengths": [
+    32,
+    96
+  ],
+  "quota": 2000000,
+  "inspectionCursorMax": 4000002,
+  "attemptsMax": 2000001,
+  "windowsMax": 2000000,
+  "rangeCountMax": [
+    486000000,
+    1510000000
+  ],
+  "proofs": {
+    "scripts/CheckPublicWidths.lean": {
+      "sha256Lf": "595fa85cc4e4cd31d9f9b8f95eb1a63e8f5acd871c91ec89ed60e2ccbfec6213",
+      "runs": [
+        {
+          "seconds": 16.482,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1481285632,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.PublicWidths.size_exact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.PublicWidths.width_exact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.PublicWidths.encoded_word": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.PublicWidths.initial_population": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.PublicWidths.entry_limit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.PublicWidths.counters": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.PublicWidths.operational_limits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.PublicWidths.signed32": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.PublicWidths.signed_counts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.PublicWidths.full_width": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.PublicWidths.byte_count_insufficient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.PublicWidths.width256": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.PublicWidths.width768": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.PublicWidths.actual_counts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.PublicWidths.counter_ceiling_256": [],
+        "Cryptopals.PublicWidths.counter_ceiling_768": []
+      }
+    }
+  }
+}

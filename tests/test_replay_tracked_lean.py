@@ -445,6 +445,114 @@ def test_live_space_rejects_relabelled_scope_and_proofs(tmp_path, field, replace
         ledger.check_supplemental_bounds(data)
 
 
+@pytest.mark.parametrize(
+    ("field", "replacement"),
+    [
+        ("completeChallengeAcceptance", True),
+        ("precomputedAnswersRequired", True),
+        ("physicalMemoryClaim", True),
+        ("hostCorrespondence", True),
+        ("callbackInternalsPriced", True),
+        ("diagnosticHistory", True),
+        ("probabilityClaim", True),
+        ("assumptions", []),
+        ("slots", []),
+        ("tag", {"callerBits": 8, "directionBits": 1}),
+        ("budget", 2_000_001),
+        ("gate", "F07-C1"),
+        ("model", "host-runtime"),
+        ("entryPoints", ["Cryptopals.ReturnBridge.width256"]),
+        ("descentTransitions", ["floor", "power", "pair", "byte"]),
+        ("returnTransitions", ["power", "pair", "byte"]),
+        ("partialSnapshots", ["idle", "commit"]),
+        ("profiles", {}),
+        ("parentSha256Lf", "0" * 64),
+        ("freshExternalFingerprint", False),
+        ("restoredProjectModules", 105),
+        ("recheckedParentQueries", 240),
+        ("parentRuns", {}),
+        ("warnings", 1),
+        ("axioms", []),
+        ("sha256Lf", "0" * 64),
+    ],
+)
+def test_return_storage_rejects_relabelled_scope_and_proofs(
+    tmp_path, field, replacement
+):
+    ledger = replay.ledger
+    data = json.loads(ledger.LEDGER.read_bytes())
+    pins = data["supplemental47and48"]
+    rec = json.loads((ledger.ROOT / pins["returnSpace"]).read_bytes())
+    proof = rec["proofs"]["scripts/CheckReturnBridge.lean"]
+    if field == "warnings":
+        proof["runs"][0][field] = replacement
+    elif field == "axioms":
+        proof["axiomDependencies"]["Cryptopals.ReturnBridge.width768"] = replacement
+    elif field == "sha256Lf":
+        proof[field] = replacement
+    else:
+        rec[field] = replacement
+    raw = json.dumps(rec).encode()
+    path = tmp_path / "returns.json"
+    path.write_bytes(raw)
+    pins.update(returnSpace=str(path), returnSpaceSha256Lf=sha256(raw).hexdigest())
+    with pytest.raises(ValueError, match="return storage|ReturnBridge"):
+        ledger.check_supplemental_bounds(data)
+
+
+@pytest.mark.parametrize(
+    ("field", "replacement"),
+    [
+        ("status", "all-hosts"),
+        ("entryPoints", {"47": "Cryptopals.ReturnBridge.width256"}),
+        ("maximumCalls", 2_000_001),
+        ("workspaceBits", {"47": 1194309, "48": 6752070}),
+        ("arithmeticUnits", {}),
+        ("assumption", "none"),
+        ("excludes", []),
+        ("receiptSha256Lf", "0" * 64),
+        ("completeChallengeAcceptance", True),
+    ],
+)
+def test_resource_acceptance_keeps_host_evidence_separate(field, replacement):
+    ledger = replay.ledger
+    data = json.loads(ledger.LEDGER.read_bytes())
+    data["resourceAcceptance47and48"][field] = replacement
+    with pytest.raises(ValueError, match="Resource decision"):
+        ledger.check_resource_acceptance(data)
+
+
+@pytest.mark.parametrize(
+    ("field", "replacement"),
+    [
+        ("completeF07C1", True),
+        ("hostExecution", True),
+        ("allValuesFitInt32", True),
+        ("parentSha256Lf", "0" * 64),
+        ("exactBits", [255, 767]),
+        ("byteLengths", [33, 97]),
+        ("quota", 2_000_001),
+        ("inspectionCursorMax", 4_000_001),
+        ("attemptsMax", 2_000_000),
+        ("windowsMax", 1_999_999),
+        ("rangeCountMax", [486_000_000, 1_509_999_999]),
+        ("proofs", {}),
+    ],
+)
+def test_public_widths_are_mathematical_prerequisites(tmp_path, field, replacement):
+    ledger = replay.ledger
+    data = json.loads(ledger.LEDGER.read_bytes())
+    pins = data["supplemental47and48"]
+    rec = json.loads((ledger.ROOT / pins["publicWidths"]).read_bytes())
+    rec[field] = replacement
+    raw = json.dumps(rec).encode()
+    path = tmp_path / "widths.json"
+    path.write_bytes(raw)
+    pins.update(publicWidths=str(path), publicWidthsSha256Lf=sha256(raw).hexdigest())
+    with pytest.raises(ValueError, match="public width"):
+        ledger.check_supplemental_bounds(data)
+
+
 def test_failure_law_evidence_matches_the_live_sources():
     ledger = replay.ledger
     entry = json.loads(ledger.LEDGER.read_bytes())["counterexamples47and48"]

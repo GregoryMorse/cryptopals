@@ -293,11 +293,57 @@ def check_statistical_acceptance(data: dict) -> None:
         optional["challengeIds"] == [47, 48]
         and optional["gateCount"] == optional["workUnitCount"] == 0
         and "F07-B2" not in units
-        and {"F07-B1", "F07-C1", "F07-C2"} <= units.keys()
-        and units["F07-C1"]["dependsOn"] == ["F07-B1"]
+        and "F07-B1" not in units
+        and {"F07-C1", "F07-C2"} <= units.keys()
+        and units["F07-C1"]["dependsOn"] == []
         and units["F07-C2"]["dependsOn"] == ["F07-C1"]
         and {47, 48} <= set(data["openChallengeIds"]),
         "F07-B2 must leave resource and host obligations separate",
+    )
+
+
+def check_resource_acceptance(data: dict) -> None:
+    """Keep mathematical space and costs separate from full host acceptance."""
+    pins = data["supplemental47and48"]
+    decision = data["resourceAcceptance47and48"]
+    rec = checked_json(pins["returnSpace"], pins["returnSpaceSha256Lf"])
+    integer = checked_json(pins["integerBudget"], pins["integerBudgetSha256Lf"])
+    widths = {"47": "256", "48": "768"}
+    require(
+        decision["unit"] == rec["gate"] == "F07-B1"
+        and decision["status"] == "accepted-for-fixed-mathematical-layout"
+        and decision["receipt"] == pins["returnSpace"]
+        and decision["receiptSha256Lf"] == pins["returnSpaceSha256Lf"]
+        and decision["maximumCalls"] == rec["budget"] == 2_000_000
+        and decision["entryPoints"]
+        == {ch: f"Cryptopals.ReturnBridge.width{w}" for ch, w in widths.items()}
+        and list(decision["entryPoints"].values()) == rec["entryPoints"]
+        and decision["workspaceBits"]
+        == {ch: rec["profiles"][w]["totalBits"] for ch, w in widths.items()}
+        and decision["arithmeticUnits"]
+        == {ch: integer["profiles"][w]["total"] for ch, w in widths.items()}
+        and decision["assumption"]
+        == (
+            "One arithmetic evaluation with its caller groups retained. "
+            "The mathematical input bounds, typed operation sites and partial "
+            "snapshots are explicit in the proofs."
+        )
+        and decision["excludes"]
+        == [
+            "callback-internal-work",
+            "diagnostic-history",
+            "physical-allocation",
+            "host-correspondence",
+            "probability",
+        ]
+        and decision["completeChallengeAcceptance"] is False
+        and data["remainingByLayer"]["challengeResults"]["gateIds"] == ["F07-C"]
+        and all(
+            data["challengeResultWork"][ch]["gates"] == ["F07-C"]
+            and data["challengeResultWork"][ch]["status"] == "open"
+            for ch in widths
+        ),
+        "Resource decision exceeds the mathematical workspace evidence",
     )
 
 
@@ -897,6 +943,124 @@ def check_live_space(pins: dict, parent: dict) -> None:
         names = [name.removeprefix(f"Cryptopals.{stem}.") for name in deps]
         require(len(names) == count, "Missing live storage theorem")
         check_supplemental_proof(rec, stem, names, pinned_lists=True)
+    check_return_space(pins, rec)
+    check_public_widths(pins)
+
+
+def check_return_space(pins: dict, parent: dict) -> None:
+    """Check transition coverage in the fixed layout, including the two width joins."""
+    rec = checked_json(pins["returnSpace"], pins["returnSpaceSha256Lf"])
+    runs = rec["parentRuns"]
+    require(
+        rec["parent"] == pins["liveSpace"]
+        and rec["parentSha256Lf"] == pins["liveSpaceSha256Lf"]
+        and rec["compilerSha256"] == parent["compilerSha256"]
+        and rec["freshExternalFingerprint"] is True
+        and rec["externalInputs"] == parent["externalInputs"]
+        and rec["restoredProjectModules"] == parent["restoredProjectModules"] == 106
+        and rec["recheckedParentQueries"] == 241
+        and runs.keys() == parent["parentRuns"].keys() | parent["proofs"].keys()
+        and all(
+            len(run) == 1
+            and run[0]["leanCapMiB"] == 2048
+            and run[0]["exitCode"] == run[0]["warnings"] == 0
+            for run in runs.values()
+        ),
+        "Changed return storage dependencies or parent replay",
+    )
+    require(
+        rec["precomputedAnswersRequired"]
+        is rec["hostCorrespondence"]
+        is rec["physicalMemoryClaim"]
+        is rec["callbackInternalsPriced"]
+        is rec["probabilityClaim"]
+        is rec["diagnosticHistory"]
+        is rec["completeChallengeAcceptance"]
+        is False
+        and rec["scope"]
+        == (
+            "Arithmetic descent, return and partial list storage "
+            "in the fixed mathematical layout"
+        )
+        and rec["gate"] == "F07-B1"
+        and rec["model"] == "fixed-register-mathematical-evaluation"
+        and all(
+            rec[k] == parent[k] for k in ("assumptions", "budget", "profiles", "slots")
+        )
+        and rec["tag"] == {"callerBits": 7, "directionBits": 1}
+        and rec["descentTransitions"] == ["floor", "power", "pair", "loop", "byte"]
+        and rec["returnTransitions"] == ["floor", "power", "pair", "byte"]
+        and rec["partialSnapshots"]
+        == ["idle", "emit", "sort", "insert", "merge", "reverse", "commit"]
+        and rec["entryPoints"]
+        == ["Cryptopals.ReturnBridge.width256", "Cryptopals.ReturnBridge.width768"],
+        "Invalid return storage scope, transition or width",
+    )
+    proofs = rec["proofs"]
+    lists = {path: record["axiomDependencies"] for path, record in proofs.items()}
+    require(
+        proof_digest(lists)
+        == "3d735c20c991cbe85cea07478db7748dee24f8d7d2c9e7b2e6119cad4fa6ab4e"
+        and sum(map(len, lists.values())) == 82
+        and all(
+            name in lists["scripts/CheckReturnBridge.lean"]
+            for name in rec["entryPoints"]
+        ),
+        "Changed return storage axiom lists",
+    )
+    for src, deps in lists.items():
+        stem = Path(src).stem.removeprefix("Check")
+        names = [name.removeprefix(f"Cryptopals.{stem}.") for name in deps]
+        raw = (ROOT / src).read_text(encoding="utf-8")
+        require(
+            re.findall(r"^theorem (\S+)", raw, re.MULTILINE) == names
+            and not re.search(r"\b(sorry|admit|native_decide|axiom)\b", raw),
+            "Unchecked return storage declaration",
+        )
+        check_supplemental_proof(rec, stem, names, pinned_lists=True)
+
+
+def check_public_widths(pins: dict) -> None:
+    """Arithmetic prerequisites alone do not certify the language operations."""
+    rec = checked_json(pins["publicWidths"], pins["publicWidthsSha256Lf"])
+    parent = checked_json(pins["returnSpace"], pins["returnSpaceSha256Lf"])
+    budget = parent["budget"]
+    widths = [256, 768]
+    require(
+        rec["parent"] == pins["returnSpace"]
+        and rec["parentSha256Lf"] == pins["returnSpaceSha256Lf"]
+        and rec["compilerSha256"] == parent["compilerSha256"]
+        and rec["scope"]
+        == (
+            "Unsigned byte lengths and signed 32-bit counter values "
+            "in the mathematical model"
+        )
+        and rec["completeF07C1"]
+        is rec["hostExecution"]
+        is rec["allValuesFitInt32"]
+        is False
+        and rec["exactBits"] == widths
+        and rec["byteLengths"] == [w // 8 for w in widths]
+        and rec["quota"] == budget == rec["windowsMax"]
+        and rec["inspectionCursorMax"] == 2 * budget + 2
+        and rec["attemptsMax"] == budget + 1
+        and rec["rangeCountMax"] == [budget * (w - 16 + 2 + 1) for w in widths]
+        and max(rec["rangeCountMax"]) < 2**31,
+        "Changed public width scope or counter limits",
+    )
+    lists = {
+        path: record["axiomDependencies"] for path, record in rec["proofs"].items()
+    }
+    require(
+        proof_digest(lists)
+        == "c99a44ca13cb6230e0ed5133f7090a96a186e29896db56432be8659acac76519",
+        "Changed public width proof statements or axiom lists",
+    )
+    names = [
+        name.removeprefix("Cryptopals.PublicWidths.")
+        for name in lists["scripts/CheckPublicWidths.lean"]
+    ]
+    check_supplemental_proof(rec, "PublicWidths", names, pinned_lists=True)
 
 
 def check_failure_laws(entry: dict) -> None:
@@ -1252,6 +1416,7 @@ def check_build_accounting(data: dict, front: str) -> None:
     check_failure_laws(data["counterexamples47and48"])
     check_statistical_acceptance(data)
     check_supplemental_bounds(data)
+    check_resource_acceptance(data)
     check_source_checkpoint(data, registry)
     supporting_proofs(data)
     graph, scanner = plan["graph"], plan["scanner"]
@@ -1765,7 +1930,8 @@ def main() -> None:
 
     print(
         f"Live ledger consistent: {len(accepted)} scoped accepted, "
-        f"{len(opened)} open, F07-B2 accepted for fixed Python experiments, "
+        f"{len(opened)} open, F07-B1 accepted for the mathematical layout, "
+        "F07-B2 accepted for fixed Python experiments, "
         f"{len(gates)} gates, {len(units)} work units; "
         f"{len(receipts)} component receipts present."
     )

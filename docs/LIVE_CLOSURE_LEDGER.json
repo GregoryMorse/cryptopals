@@ -54,6 +54,35 @@
     "completeChallengeAcceptance": false,
     "recheck": "If the tested source pins, messages, sampling law, outcome rule or budget change, revisit the evidence before carrying this acceptance forward."
   },
+  "resourceAcceptance47and48": {
+    "unit": "F07-B1",
+    "status": "accepted-for-fixed-mathematical-layout",
+    "date": "2026-12-15",
+    "receipt": "docs/benchmarks/return-space47-48.json",
+    "receiptSha256Lf": "1939c4ac1b4a5901e25b50827cab43387b21f3934daba6657b55cad920c8ad54",
+    "entryPoints": {
+      "47": "Cryptopals.ReturnBridge.width256",
+      "48": "Cryptopals.ReturnBridge.width768"
+    },
+    "maximumCalls": 2000000,
+    "workspaceBits": {
+      "47": 1194310,
+      "48": 6752070
+    },
+    "arithmeticUnits": {
+      "47": "11154529134748856707",
+      "48": "936200794564379502723"
+    },
+    "assumption": "One arithmetic evaluation with its caller groups retained. The mathematical input bounds, typed operation sites and partial snapshots are explicit in the proofs.",
+    "excludes": [
+      "callback-internal-work",
+      "diagnostic-history",
+      "physical-allocation",
+      "host-correspondence",
+      "probability"
+    ],
+    "completeChallengeAcceptance": false
+  },
   "supplemental47and48": {
     "jointZero": "docs/benchmarks/joint-zero47-48.json",
     "jointZeroSha256Lf": "b5e8c234a46a7c9cf566c9711e9f0b18204ae59a9e7b8de0598ee1bbc628cd1e",
@@ -66,7 +95,11 @@
     "integerBudget": "docs/benchmarks/integer-budget47-48.json",
     "integerBudgetSha256Lf": "606b9b1c3d9dff027a38e663c6cdb17c7f3477c742c612789b57d1395f1fda02",
     "liveSpace": "docs/benchmarks/live-space47-48.json",
-    "liveSpaceSha256Lf": "8a6d9b9d8790b5a3324b489d4faf847a30b441d3d6c9684634282d5bddff8877"
+    "liveSpaceSha256Lf": "8a6d9b9d8790b5a3324b489d4faf847a30b441d3d6c9684634282d5bddff8877",
+    "returnSpace": "docs/benchmarks/return-space47-48.json",
+    "returnSpaceSha256Lf": "1939c4ac1b4a5901e25b50827cab43387b21f3934daba6657b55cad920c8ad54",
+    "publicWidths": "docs/benchmarks/public-widths47-48.json",
+    "publicWidthsSha256Lf": "a2057a961f5e4d822c25c70d0b4df334441dbd0f26df217ef7d0745defe79b57"
   },
   "cleanSourceCheckpoint": {
     "throughSet": 7,
@@ -93,11 +126,11 @@
   "status": "partial",
   "finalReleaseStatus": "open; no accepted final combined 1-66 release receipt",
   "scopedVersusFinal": "The 64 accepted challenge results are scoped Lean statements on their displayed domains and source laws. Challenge 66 uses an ideal fault-output function and uniform raw-word law. The complete native/source/paper/build release has not been accepted; final-release status is unassessed.",
-  "knownWorkInventoryBoundary": "10 is the exact count of presently identified exits in 9 gates, not an effort estimate or theorem count. F24/F25/F27 can discover additional obligations; final end-to-end exhaustiveness is not established before those audits run.",
+  "knownWorkInventoryBoundary": "Nine work units remain in eight gates. These counts describe the current exits. F24, F25 and F27 may uncover additional work.",
   "acceptanceMeaning": "Scoped Lean mathematical and algorithmic result under each theorem's explicit domain and source law; not an unconditional native/runtime/source certificate",
   "statusTiers": {
     "scopedLeanChallengeResults": "64 accepted on displayed domains and source laws; 47 and 48 open; 66 accepted conditionally under its ideal fault-output and uniform raw-word model",
-    "completeChallengeResultGates": "F07-B and F07-C are open for 47/48. F21-B is scoped-accepted for 66 under the canonical ideal-model theorem and algorithmic source audit; F27 must recheck native routes on frozen bytes.",
+    "completeChallengeResultGates": "F07-C remains open for 47 and 48. F07-B1 covers the mathematical evaluation and F07-B2 covers the fixed Python experiments. F21-B is accepted on the ideal model for 66. F27 must recheck the native routes on frozen bytes.",
     "crossChallengeRelease": "F22-F28 remain open; F22 paper attribution, F23 curve-order scope/cost and F27 native-route review are substantive",
     "literalNativeAndPhysicalSources": "Not certified by the 64-result count; frozen source/premise inventory, native audit and fresh combined build are pending",
     "practicalReliability47and48": "Accepted statistical validation under the two pinned experiments. The 64 scoped Lean results and the two open challenge IDs count a separate layer."
@@ -109,11 +142,10 @@
         48
       ],
       "gateIds": [
-        "F07-B",
         "F07-C"
       ],
-      "workUnitCount": 3,
-      "meaning": "Complete the shared resource proof, both host mappings and separate acceptance receipts. F07-B2 is closed at the accepted statistical scope."
+      "workUnitCount": 2,
+      "meaning": "Both mathematical resource profiles and the fixed Python reliability decision are accepted. Match the hosts and publish separate receipts."
     },
     "substantiveCrossChallenge": {
       "gateIds": [
@@ -151,9 +183,9 @@
     }
   },
   "mathematicalWorkMeaning": "Scoped result theorems, resource bounds and host correspondence use explicit assumptions. For 47 and 48, F07-B2 accepts the Lean coverage theorem plus statistical evidence for wrong or missing messages in the stated experiments.",
-  "exhaustivenessLimit": "The 10 work units are presently identified exits. F24/F25/F27 may reveal further source, premise or theorem mismatches; no pre-audit list can certify exhaustive literal-code closure.",
+  "exhaustivenessLimit": "The 9 identified work units include three audits that can reveal new obligations in the sources, premises or proofs.",
   "closureRule": "A challenge result is accepted only on its displayed domain and source premises; full 1-66 closure additionally requires both open 47/48 challenge gates and F22-F28. Historical receipts, overlapping component counts, uncommitted drafts and local compiled artifacts do not pass a gate.",
-  "wholeGoalVerdict": "OPEN: 47 and 48 have accepted fixed-message statistical reliability. Their resource proof, host correspondence and separate complete-result receipts remain open. Challenge 66 has an accepted scoped <=2^-128 ideal-model result with an algorithmic Python/C# source audit, conditional on uniform raw words and ideal fault outputs; physical OS/SHA laws and literal language semantics are not proved. F22, F23 and F27 retain substantive paper/curve/source work; F24-F26 and F28 retain inventory, premise, fresh-build and reconciliation work. Challenge 56 is conditional on H_RC4. No deferrals or fresh combined all-66 build.",
+  "wholeGoalVerdict": "OPEN: 47 and 48 have accepted fixed-message statistical reliability. Both mathematical resource profiles are accepted. Host correspondence and separate complete-result receipts remain open. Challenge 66 has an accepted scoped <=2^-128 ideal-model result with an algorithmic Python/C# source audit, conditional on uniform raw words and ideal fault outputs; physical OS/SHA laws and literal language semantics are not proved. F22, F23 and F27 retain substantive paper/curve/source work; F24-F26 and F28 retain inventory, premise, fresh-build and reconciliation work. Challenge 56 is conditional on H_RC4. No deferrals or fresh combined all-66 build.",
   "closureStandards": {
     "adopted": "Premise-aware Lean results on stated domains plus final source/build/research audit; 64 accepted, 47/48 open, 66 conditional on its ideal source model",
     "unconditionalRealRC4": "Not achieved: H_RC4 is unproved; if this stronger standard is required, challenge 56 also reopens. The finite-sample certificate does not prove the true RC4 population law or bound validation rejection unconditionally; no exhaustive 2^128-key certificate exists here. No impossibility or P-versus-NP comparison is supported.",
@@ -232,59 +264,43 @@
   "deferredChallengeIds": [],
   "acceptedCount": 64,
   "openCount": 2,
-  "openChallengeAcceptanceGateCount": 2,
+  "openChallengeAcceptanceGateCount": 1,
   "openCrossChallengeReleaseGateCount": 7,
-  "openGateCount": 9,
+  "openGateCount": 8,
   "challengeResultWork": {
     "47": {
       "status": "open",
       "gates": [
-        "F07-B",
         "F07-C"
       ],
-      "checked": "For one certified key more than 2^-85 of uniform padding samples fail simultaneously for every one-byte payload and remaining budget through 2^31. The bound survives arbitrary finite schedules on that same sample. Preserving correct positive-nonunit results bounds failure above by 1 - 163349757635100134273912116164/255^28. The passing fixture uses a different modulus. On that packaged Python exercise with fresh padding there were zero wrong or missing messages in 128 trials, giving a 2.8409% upper confidence limit under the validation law.",
+      "checked": "For one certified key more than 2^-85 of uniform padding samples fail simultaneously for every one-byte payload and remaining budget through 2^31. The bound survives arbitrary finite schedules on that same sample. Preserving correct positive-nonunit results bounds failure above by 1 - 163349757635100134273912116164/255^28. The passing fixture uses a different modulus. On that packaged Python exercise with fresh padding there were zero wrong or missing messages in 128 trials, giving a 2.8409% upper confidence limit under the validation law. The fixed mathematical workspace fits in 1194310 bits including arithmetic returns and partial buffers.",
       "remaining": [
-        "Prove total query, bit-work and retained-state bounds on the adopted route, including exhaustion",
         "Complete the manual host correspondence and paired checks, then publish the separate 47 receipt."
       ]
     },
     "48": {
       "status": "open",
       "gates": [
-        "F07-B",
         "F07-C"
       ],
-      "checked": "The common event for budgets up to any cap is exactly exhaustion at the cap. The default lower bound exceeds 1/294912049153 on uniform units or residues with B >= 2^72, including retries on one input. When both primes are at least 2^40 the floor exceeds 1/196608032769. For distinct primes and a valid exponent the all-residue ceiling is ((p-1)(q-1)+1)/(pq) when correct positive-nonunit results are preserved. At B >= 2^111 the 2^108 necessary budget still applies. On the packaged Python exercise with fresh padding there were zero wrong or missing messages in 64 trials, giving a 5.6010% upper confidence limit under the validation law.",
+      "checked": "The common event for budgets up to any cap is exactly exhaustion at the cap. The default lower bound exceeds 1/294912049153 on uniform units or residues with B >= 2^72, including retries on one input. When both primes are at least 2^40 the floor exceeds 1/196608032769. For distinct primes and a valid exponent the all-residue ceiling is ((p-1)(q-1)+1)/(pq) when correct positive-nonunit results are preserved. At B >= 2^111 the 2^108 necessary budget still applies. On the packaged Python exercise with fresh padding there were zero wrong or missing messages in 64 trials, giving a 5.6010% upper confidence limit under the validation law. The fixed mathematical workspace fits in 6752070 bits including arithmetic returns and partial buffers.",
       "remaining": [
-        "Prove the complete resource bounds for the 48 route, including exhaustion",
         "Complete the manual host correspondence and paired checks, then publish the separate 48 receipt."
       ]
     }
   },
   "exactRemainingWorkUnits": [
     {
-      "id": "F07-B1",
-      "gate": "F07-B",
+      "id": "F07-C1",
+      "gate": "F07-C",
+      "numericPrerequisite": "docs/benchmarks/public-widths47-48.json",
+      "progress": "The mathematical width checks distinguish full bit width from unsigned byte count and signed interpretation. Entry cursors and controller counters fit signed 32-bit values. The initial interval population does not. Actual host types, conversions, control flow and correspondence remain open.",
       "challenges": [
         47,
         48
       ],
       "status": "open",
       "dependsOn": [],
-      "progress": "Both widths have arithmetic and call bounds including early exits and exhaustion. The forward counters and the returned report now follow the same execution. At every controller prefix a resident image exists. All configurations in the fixed InUse layout fit in 1194310 bits for 47 or 6752070 bits for 48.",
-      "exit": "Show that every intermediate mathematical evaluation preserves the live values required on return in the proved layout. Construct the InUse witness for transitions into and out of subroutines, including partial buffers and early returns. Host correspondence is separate. Diagnostic expansion and work inside the external function are excluded."
-    },
-    {
-      "id": "F07-C1",
-      "gate": "F07-C",
-      "challenges": [
-        47,
-        48
-      ],
-      "status": "open",
-      "dependsOn": [
-        "F07-B1"
-      ],
       "exit": "Map both manual Python/C# public inputs, service responses, arithmetic, interval/factor/nonunit branches, termination and counters to the final Lean route.",
       "currentSourceFixtureEvidence": "docs/benchmarks/padding-public-transcript-current-hosts.json; complete four-route fixture transcripts agree for both challenges on current pinned host bytes, on unit ciphertexts",
       "currentNonunitEvidence": "docs/benchmarks/padding-nonunit-public-factor-hosts.json; current Python/C# zero-query public factor branch and paired e=65537 edge case, with Python e=3 edge case"
@@ -376,8 +392,8 @@
       "exit": "Reconcile all challenge, paper, domain, assumption and receipt claims and publish scoped final verdict."
     }
   ],
-  "exactRemainingWorkUnitCount": 10,
-  "workUnitCountingRule": "The 10 work units refine 9 unique acceptance gates. F07-B1 and F07-C1/C2 serve two challenges, each requiring separate final acceptance. The 113 checked component receipts below are evidence for these decisions. Some disprove a proposed bound.",
+  "exactRemainingWorkUnitCount": 9,
+  "workUnitCountingRule": "The 9 work units refine 8 acceptance gates. F07-C1 and F07-C2 serve two challenges, each requiring separate final acceptance. The 113 checked component receipts below include counterexamples.",
   "conditionalResult56": {
     "status": "accepted-under-H_RC4",
     "proved": "Whole operational calibration-rejection/wrong-or-missing event <=3*2^-130 under H_RC4 and stated fresh-key law",
@@ -393,7 +409,6 @@
     "unconditionalUpgrade": "Optional research under the adopted premise-aware standard; would reopen challenge 56 if required"
   },
   "substantiveOpenGateIds": [
-    "F07-B",
     "F07-C",
     "F22",
     "F23",
@@ -419,40 +434,31 @@
     ],
     "note": "Six scoped results checked and joint F07 open. F21/66 is now accepted on its ideal-model domain; the historical seven is not the seven F22-F28 release gates."
   },
-  "gateExecutionPlanMeaning": "Suggested dependency order for the 9 open gates, not an effort estimate. F07-B/C close 47/48; F22/F23/F27 are substantive. F24-F26/F28 finalize evidence only after their prerequisites pass.",
+  "gateExecutionPlanMeaning": "Suggested dependency order for the 8 open gates. F07-C covers 47 and 48. F22, F23 and F27 require substantive audits. F24 through F26 and F28 depend on earlier evidence.",
   "gateExecutionPlan": [
     {
       "step": 1,
-      "gate": "F07-B",
-      "dependsOn": [],
-      "nextEvidence": "Connect the intermediate evaluations to the fixed InUse layout by a preservation proof. Cover suspended arithmetic, partial buffers and returns. Reuse the established per-prefix and encoding theorems. Keep F07-B2 accepted for the declared experiment.",
-      "status": "open"
-    },
-    {
-      "step": 2,
       "gate": "F07-C",
-      "dependsOn": [
-        "F07-B"
-      ],
+      "dependsOn": [],
       "nextEvidence": "Map both Python/C# service, arithmetic, terminal and counter routes and publish separate 47 and 48 acceptance receipts",
       "status": "open"
     },
     {
-      "step": 3,
+      "step": 2,
       "gate": "F22",
       "dependsOn": [],
       "nextEvidence": "Check remaining primary editions, four Naito observations and challenge-text editions. Reconcile the current 256 scope notes and their 5,737 links against the frozen inventory.",
       "status": "open"
     },
     {
-      "step": 4,
+      "step": 3,
       "gate": "F23",
       "dependsOn": [],
       "nextEvidence": "Repeat the source and paper comparison on frozen bytes. Compare all 421 axiom lists in the combined build, preserve physical-source assumptions and refresh the projection.",
       "status": "open"
     },
     {
-      "step": 5,
+      "step": 4,
       "gate": "F27",
       "dependsOn": [
         "F07-C"
@@ -461,7 +467,7 @@
       "status": "open"
     },
     {
-      "step": 6,
+      "step": 5,
       "gate": "F24",
       "dependsOn": [
         "F07-C"
@@ -470,7 +476,7 @@
       "status": "open"
     },
     {
-      "step": 7,
+      "step": 6,
       "gate": "F25",
       "dependsOn": [
         "F24"
@@ -479,7 +485,7 @@
       "status": "open"
     },
     {
-      "step": 8,
+      "step": 7,
       "gate": "F26",
       "dependsOn": [
         "F25"
@@ -488,10 +494,9 @@
       "status": "open"
     },
     {
-      "step": 9,
+      "step": 8,
       "gate": "F28",
       "dependsOn": [
-        "F07-B",
         "F07-C",
         "F22",
         "F23",
@@ -835,7 +840,7 @@
         48
       ],
       "receipt": "docs/benchmarks/padding-four-candidate-gap47-proofs.json",
-      "claim": "Three audited Lean names construct a four-value interval above the early public threshold with exponentially many empty quotient windows at exact byte-power widths for any oracle. This local result leaves semiprimality and full-controller reachability unresolved. F07-B1 remains open. F07-B2 is accepted for the declared Python experiment."
+      "claim": "Three audited Lean names construct a four-value interval above the early public threshold with exponentially many empty quotient windows at exact byte-power widths for any oracle. This local result leaves semiprimality and full-controller reachability unresolved. The separate F07-B1 result covers the adopted mathematical layout. F07-B2 is accepted for the declared Python experiment."
     },
     {
       "id": "F07-fast-quotient-current-hosts",
@@ -1353,68 +1358,83 @@
     },
     {
       "id": "F07-B2-early-no-result-exhausts",
-      "challenges": [47, 48],
+      "challenges": [
+        47,
+        48
+      ],
       "receipt": "docs/benchmarks/padding-public-early-exhaustion47-proofs.json",
       "claim": "One audited standard-axiom Lean theorem proves that any no-result from the honest reachable early public controller consumes its entire query fuel. The at-most-three public branch cannot silently fail. This identifies the no-result event but does not bound its probability, provide a practical fuel/bit-work/state cap, or close F07."
     },
     {
       "id": "F07-B2-initial-rotation47",
-      "challenges": [47],
+      "challenges": [
+        47
+      ],
       "receipt": "docs/benchmarks/padding-initial-rotation47-proofs.json",
       "claim": "The kernel checks the two primes, entry, full remaining fuel exhaustion and the count of valid padding strings for a single admissible 256-bit modulus. A per-key guarantee across all allowed keys fails under this padding law."
     },
     {
       "id": "F07-B2-consecutive-budget48",
-      "challenges": [48],
+      "challenges": [
+        48
+      ],
       "receipt": "docs/benchmarks/padding-consecutive-budget48-proofs.json",
       "claim": "The unit-scan semantics, work counters and exact finite population bound imply a necessary 2^108 query budget under the displayed scale and uniform-unit assumptions. Sufficiency is not claimed."
     },
     {
       "id": "F21-scalar-domain66",
-      "challenges": [66],
+      "challenges": [
+        66
+      ],
       "receipt": "docs/benchmarks/fault66-scalar-domain-proofs.json",
       "claim": "The numeric-domain theorem derives the bit suffix and instantiates the public point and probability space. The mass-one and host corollaries use the same finite ideal model as the accepted result."
     },
     {
       "id": "F23-SEA-cumulative-counter59",
-      "challenges": [59],
+      "challenges": [
+        59
+      ],
       "receipt": "docs/benchmarks/sea-cumulative-matching59-proofs.json",
       "claim": "The generated collection and refinement passes on an admitted prime-field configuration with supported width and budget have cumulative matching work at most 64 times point count times limit. All nonnegative prefixes fit Int64. Verified mode charges zero. The 21 exact-name checks and paired host tests cover this component only."
     },
     {
       "id": "F23-paired-admission59",
-      "challenges": [59],
+      "challenges": [
+        59
+      ],
       "receipt": "docs/benchmarks/curve-paired-admission59-proofs.json",
       "claim": "For each supported input on a prime field the 2^-128 target is equivalent to the explicit raw conditions. On a fixed prime field at least five, every admissible configuration succeeds simultaneously except on at most 2^-248 of the uniform tables or the stopped shared streams. The host checks cover the decision and cumulative byte count after each predicate call."
     },
     {
       "id": "F22-local-errata-domains",
-      "challenges": [17, 28, 41, 60],
+      "challenges": [
+        17,
+        28,
+        41,
+        60
+      ],
       "receipt": "docs/benchmarks/errata-domain-proofs.json",
       "claim": "Eight exact mathematical qualifications cover a valid non-singleton suffix, strict padded-word growth, the unit criterion and a prime-factor example, and the same-period and cross-period reflection laws. Five supplementary existing declarations were checked. Public-edition attribution remains open."
     },
     {
       "id": "F07-B2-common-failure",
-      "challenges": [47, 48],
+      "challenges": [
+        47,
+        48
+      ],
       "receipt": "docs/benchmarks/common-failure47-48-proofs.json",
       "claim": "The intersection of failure events is the minimum under unrestricted input-dependent selection. For 47 its mass exceeds 2^-88 simultaneously over all one-byte payloads and remaining budgets through 2^31 on the certified key. For 48 the common set equals the maximum-budget event. Both bounds lift to arbitrary repeated schedules with the stated uniform marginal on one unchanged sample. No positive end-to-end guarantee follows."
     },
     {
       "id": "F23-curve-edge-orders",
-      "challenges": [59],
+      "challenges": [
+        59
+      ],
       "receipt": "docs/benchmarks/curve-edge-orders-proofs.json",
       "claim": "Thirteen Lean results establish all eight curve orders independently of the host calculations. Seven use point periods and Hasse isolation. The field of seven elements uses direct enumeration. A companion receipt checks 144 complete Python and C# result pairs."
     }
   ],
   "openAcceptanceGates": [
-    {
-      "id": "F07-B",
-      "challenges": [
-        47,
-        48
-      ],
-      "exit": "F07-B1 remains open for whole-route resource bounds. F07-B2 is accepted for the declared Python experiment."
-    },
     {
       "id": "F07-C",
       "challenges": [
@@ -1514,9 +1534,9 @@
     ],
     "frozenEvidenceRule": "Dated benchmark JSON receipts preserve their original conclusions and counts. Use this file's current counts; do not edit or add old 57/9 or 20-unit snapshots into live totals."
   },
-  "legacySnapshotWarning": "Frozen historical 57-accepted/9-open and 20-remaining-work-unit receipts are dated evidence, not live counters. Current live counts are acceptedCount=64, openCount=2, openGateCount=9 and exactRemainingWorkUnitCount=10. Historical conclusions are retained.",
+  "legacySnapshotWarning": "Frozen historical 57-accepted/9-open and 20-remaining-work-unit receipts are dated evidence, not live counters. Current live counts are acceptedCount=64, openCount=2, openGateCount=8 and exactRemainingWorkUnitCount=9. Historical conclusions are retained.",
   "freshCombinedAll66BuildPublished": false,
-  "interpretation": "The 9 open gates are two tests shared by 47/48 plus seven cross-challenge/release gates. F22, F23 and F27 contain substantive research/curve/native work. Challenge 56 is conditional on unproved H_RC4; Challenge 66 is conditional on a uniform raw source and ideal fault-output world. Physical OS entropy, fixed SHA-256 and literal Python/C# language semantics are not proved by the scoped Lean theorem. Historical receipts are immutable checkpoint evidence. Uncommitted drafts are not accepted evidence.",
+  "interpretation": "The 8 open gates include one shared by 47 and 48 plus seven cross-challenge and release gates. F22, F23 and F27 contain substantive research/curve/native work. Challenge 56 is conditional on unproved H_RC4; Challenge 66 is conditional on a uniform raw source and ideal fault-output world. Physical OS entropy, fixed SHA-256 and literal Python/C# language semantics are not proved by the scoped Lean theorem. Historical receipts are immutable checkpoint evidence. Uncommitted drafts are not accepted evidence.",
   "fullEndToEndGoalComplete": false,
   "conditionalResult66": {
     "status": "accepted-under-uniform-raw-and-ideal-fault-world",

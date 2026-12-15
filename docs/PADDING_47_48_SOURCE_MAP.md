@@ -1,9 +1,11 @@
 # Challenges 47–48: current source-to-Lean map
 
-This is a source review of the Python and C# manual routes. It identifies the
-exact correspondence obligations for F07-C1; it is **not** an interpreter
-semantics proof or acceptance of F07-B/C. The general practical completion
-bound for states representing more than three candidates remains open.
+This review tracks the manual Python and C# routes. F07-B covers the
+[mathematical resource model](#arithmetic-interruptions-and-returns)
+and the [fixed Python experiments](#fixed-message-validation).
+F07-C remains open for host correspondence and separate result receipts.
+Resource bounds allow exhaustion and do not imply successful completion
+on every input.
 
 | Source operation | Python / C# | Checked mathematical model | Remaining join |
 | --- | --- | --- | --- |
@@ -27,7 +29,7 @@ records that separate branch. The
 records the initial 48 early-stop alignment.
 F07-B1 has [arithmetic and call bounds](#integer-arithmetic-across-the-branches)
 for the modeled cases and a [fixed workspace layout](#simultaneous-storage-at-each-controller-prefix).
-The remaining resource proof concerns intermediate evaluations.
+The [interruption proof](#arithmetic-interruptions-and-returns) covers intermediate evaluations.
 F07-B2 is accepted for the
 [fixed-message experiments](#fixed-message-validation). The existing finite
 exhaustive fallback has a mathematical failure bound but is not practical.
@@ -222,11 +224,58 @@ The [encoder](../scripts/CheckLiveBank.lean) uses twelve rows of at most 32 sign
 | Program tag | 8 | 8 |
 | **Combined ceiling** | **1,194,310** | **6,752,070** |
 
-**What remains in F07-B1.** The proof constructs a resident image for every controller prefix and bounds each permitted interruption. To finish the mathematical resource claim, show that every intermediate evaluation can be placed in `InUse` while retaining the values needed on return. In particular, cover transitions between active and idle arithmetic, partially filled buffers and pending return values without assuming a spare row. A bound conditional on membership alone cannot establish that coverage. F07-C1 separately relates the two hosts to this mathematical execution. Diagnostic histories, work inside the external function and physical allocator usage are outside the bound.
+### Arithmetic interruptions and returns
+
+**F07-B1 accepted for the fixed mathematical model on 2026-12-15.** The [width theorems](../scripts/CheckReturnBridge.lean) combine the arithmetic ceiling with the space needed at intermediate steps. Both widths allow any quota up to 2,000,000. The [replay record](benchmarks/return-space47-48.json) pins the 82 new declarations and 241 parent checks.
+
+| Model parameter | Challenge 47 | Challenge 48 |
+| --- | ---: | ---: |
+| Width of the product of two primes | 256 bits | 768 bits |
+| Fixed byte count | 32 | 96 |
+| Caller arithmetic ceiling in the units above | 11,154,529,134,748,856,707 | 936,200,794,564,379,502,723 |
+| Simultaneous storage ceiling in bits | 1,194,310 | 6,752,070 |
+| Ceiling rounded to whole bytes | 149,289 | 844,009 |
+
+The public exponent fits the width. The input, comparison value and correction argument are canonical residues. The initial count plus remaining budget is at most the quota. These are deterministic resource statements, including exhaustion. The statistical decision below concerns the chance of returning a correct message.
+
+#### How the return proof works
+
+1. **On descent**, the [current frame](../scripts/CheckReturnFrame.lean) holds operands and four lists of pending values. The floor sum saves one additive term, exponentiation saves a parity bit, recursive Euclid saves a quotient and byte conversion saves the low byte. Iterative Euclid updates its signed state directly. A step decreases the sum of the current divisor, exponent, second Euclidean operand, iterative remainder and remaining byte count. The other components are unchanged.
+2. **At the turn**, the leaf computes the base cases. Each [return step](../scripts/CheckReturnPop.lean) reads only current data and consumes exactly one saved element. A mathematical parent is used to prove preservation. The program never receives the parent as an input. Every permitted order of pops recovers the root answers and the fixed-length byte string, including leading zeroes.
+3. **At an interruption**, a [full mathematical image](../scripts/CheckReturnRead.lean) witnesses membership in the previous `InUse` layout. That image includes mathematical values such as the completed floor sum. To avoid depending on an answer in advance, the [compact encoding](../scripts/CheckReturnWire.lean) separately proves that the actual descent fields fit with a blank output buffer. The return encoding keeps the computed prefix and remaining byte suffix. Both have explicit left inverses.
+4. **On resumption**, one tag bit chooses descent or return. Seven bits retain the caller index. The [execution proof](../scripts/CheckReturnExecution.lean) recovers the direction, current data, snapshot, caller index and all twelve groups. The rank decreases lexicographically, so even an interruption just before the turn cannot introduce a cycle. The final result is the only reachable halted state.
+5. **At the caller**, [partial snapshots](../scripts/CheckReturnBuffers.lean) include the emitted prefix, sorted suffix, insertion at any cursor, every intermediate merge accumulator, reversal and commit. During the merge, the endpoints of the next component may come from different input intervals. The proof bounds both endpoints directly. [Caller preservation](../scripts/CheckReturnCaller.lean) keeps every occupied group across a call. Committing to the selected destination leaves the others unchanged.
+
+#### Which executions are covered
+
+[Operation sites](../scripts/CheckReturnSites.lean) derive the arithmetic bounds from interval visits and branch data. [The controller proof](../scripts/CheckReturnBridge.lean) relates the saved counts to the same execution that produced the report. At every step the current query count plus the remaining quota equals the initial count plus the original budget. A last unsuccessful selection still uses the available budget even though no new interval state follows.
+
+The [branch lemmas](../scripts/CheckReturnCoverage.lean) cover the filtered entry position, separate proper-divisor return, all four floor evaluations at a split and the final reported value or no answer. Within this model a call retains its caller groups. Multiple independent arithmetic components may coexist and descend in any order, then unwind in any order. The arithmetic ceiling charges the operations used by the selected route. Unused capacity in the joint storage layout adds no arithmetic charge.
+
+The result applies to this mathematical schedule and the declared operation sites. It excludes physical allocator overhead, diagnostic histories and the internal work of the external Boolean function. F07-C1 remains responsible for matching the two hosts to the schedule. The [ledger](LIVE_CLOSURE_LEDGER.json) keeps final acceptance of 47 and 48 separate.
+
+### Numeric checks for the host comparison
+
+The [sixteen width lemmas](../scripts/CheckPublicWidths.lean) and [receipt](benchmarks/public-widths47-48.json) are prerequisites for F07-C1. Neither host has to store a full execution history to track the counters.
+
+| Mathematical quantity | 47 | 48 |
+| --- | ---: | ---: |
+| Required significant bits | 256 | 768 |
+| Unsigned bytes | 32 | 96 |
+| Entry position plus two, maximum | 4,000,002 | 4,000,002 |
+| Selection attempts, maximum | 2,000,001 | 2,000,001 |
+| Windows, maximum | 2,000,000 | 2,000,000 |
+| Range count, maximum | 486,000,000 | 1,510,000,000 |
+
+**Check the significant bits separately.** An unsigned byte length of $k$ admits numbers as small as $256^{k-1}$. These have only $8k-7$ significant bits. The two resource profiles require the high bit of the first unsigned byte to be set. Interpreting that exact bit pattern as a signed two’s-complement integer gives a negative value. The fixed-length codec lemma also recovers the original bytes with their leading zeroes.
+
+**Check casts by quantity.** The range count is at most the quota times $d+1$, even with a failed last selection. The proof checks signed 32-bit conversion of the running and final controller counts. The initial interval population is $b$, already at least $2^{31}$ in either profile. The arithmetic ceiling and intermediate products have separate size bounds. A check on the counter types alone cannot justify narrowing those values.
+
+F07-C1 still needs to match the actual bit-length test, signedness, leading zeroes, casts and branch behavior in both hosts. This numerical result neither checks runtime code nor extends the profiles to shorter inputs.
 
 ### Replaying the interval proofs
 
-From the project root, use the [interval replay](../scripts/replay_interval_phase.py) after generating the [tracked plan](PROOF_COVERAGE.md#tracked-lean-inventory). It fingerprints the installed compiler and package artifacts, checks all 106 project imports against the pinned closure, then recompiles nineteen supplemental files in a temporary directory. All 241 full names and individual axiom lists must agree with the receipts for the [first 70 proofs](benchmarks/interval-phase47-48.json), [48 interval results](benchmarks/interval-budget47-48.json), [62 integer results](benchmarks/integer-budget47-48.json) and [61 register and trace results](benchmarks/live-space47-48.json). Each compilation runs at `-M 2048`. Only matching source checkpoints are reused.
+From the project root, use the [interval replay](../scripts/replay_interval_phase.py) after generating the [tracked plan](PROOF_COVERAGE.md#tracked-lean-inventory). It fingerprints the installed compiler and package artifacts, checks all 106 project imports against the pinned closure, then recompiles thirty supplemental files in a temporary directory. All 339 full names and individual axiom lists must agree with the receipts for the [first 70 proofs](benchmarks/interval-phase47-48.json), [48 interval results](benchmarks/interval-budget47-48.json), [62 integer results](benchmarks/integer-budget47-48.json), [61 register and trace results](benchmarks/live-space47-48.json) and [82 interruption and return results](benchmarks/return-space47-48.json), plus the [16 numerical prerequisites](benchmarks/public-widths47-48.json). Each compilation runs at `-M 2048`. Only matching source checkpoints are reused.
 
 ```text
 python scripts/forecast_tracked_lean.py verify --emit-plan
@@ -256,7 +305,18 @@ lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckLiveSearch.
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckLiveRefinement.olean ../scripts/CheckLiveRefinement.lean
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckLiveBoundary.olean ../scripts/CheckLiveBoundary.lean
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckLiveTrace.olean ../scripts/CheckLiveTrace.lean
-lake env lean -M 2048 --root=../scripts ../scripts/CheckLiveWhole.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckLiveWhole.olean ../scripts/CheckLiveWhole.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckReturnFrame.olean ../scripts/CheckReturnFrame.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckReturnPop.olean ../scripts/CheckReturnPop.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckReturnRead.olean ../scripts/CheckReturnRead.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckReturnWire.olean ../scripts/CheckReturnWire.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckReturnExecution.olean ../scripts/CheckReturnExecution.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckReturnBuffers.olean ../scripts/CheckReturnBuffers.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckReturnCaller.olean ../scripts/CheckReturnCaller.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckReturnSites.olean ../scripts/CheckReturnSites.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckReturnBridge.olean ../scripts/CheckReturnBridge.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckReturnCoverage.olean ../scripts/CheckReturnCoverage.lean
+lake env lean -M 2048 --root=../scripts ../scripts/CheckPublicWidths.lean
 ```
 
 ### A common event across all choices
@@ -298,7 +358,7 @@ result require their own probability accounting.
 
 **Decision on 2026-12-14.** F07-B2 is accepted for both exercises on the scope below. The [machine ledger](LIVE_CLOSURE_LEDGER.json) pins the decision to the sample and proof in commit `20ca72a0`. Stronger claims for other keys, payloads or residue distributions are optional research. A changed input law, source, budget or outcome rule calls for fresh validation before the limits can be reused.
 
-As with Challenge 56, the evidence and its assumptions stay visible. The mathematical claims differ. Challenge 56 assumes `H_RC4` and derives a conditional failure bound. Here Lean proves the coverage of the statistical procedure. The data supply its observed endpoints. Resource bounds (F07-B1), host correspondence (F07-C1) and the separate final receipts (F07-C2) remain open.
+As with Challenge 56, the evidence and its assumptions stay visible. The mathematical claims differ. Challenge 56 assumes `H_RC4` and derives a conditional failure bound. Here Lean proves the coverage of the statistical procedure. The data supply its observed endpoints. F07-B1 covers the mathematical resource bounds. Host correspondence (F07-C1) and the separate final receipts (F07-C2) remain open.
 
 **What can we expect from the two Python exercises with new padding?** We kept each packaged key, message and reference implementation fixed. We ran each trial in a fresh process and compared the first returned field of `solve()` with the original `MESSAGE`. Only the source of the test padding bytes changed. The probability of interest is returning a wrong message or no message on a fresh draw. This includes exceptions and exhaustion.
 
