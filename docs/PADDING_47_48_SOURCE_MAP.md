@@ -25,8 +25,9 @@ enter the nonunit branch. The [current nonunit source check](benchmarks/padding-
 records that separate branch. The
 [earlier host receipt](benchmarks/padding-public-early-host-alignment.json)
 records the initial 48 early-stop alignment.
-F07-B1 still requires a proof of total query, bit-work and retained-state
-bounds through all exits on the adopted route. F07-B2 is accepted for the
+F07-B1 has [arithmetic and call bounds](#integer-arithmetic-across-the-branches)
+for the modeled cases. Complete simultaneous workspace is still open.
+F07-B2 is accepted for the
 [fixed-message experiments](#fixed-message-validation). The existing finite
 exhaustive fallback has a mathematical failure bound but is not practical.
 The [four-candidate local Lean obstruction](benchmarks/padding-four-candidate-gap47-proofs.json)
@@ -39,7 +40,7 @@ and proves the compact selector preserves answers and query counts. The local
 gap is therefore removed from the normal single-interval
 host route. The constructed modulus is not certified as an RSA semiprime or
 reachable. The [interval proof](#interval-growth) now covers refinement counts
-through exhaustion. Whole-run cost bounds remain open. The production resource
+through exhaustion. The production resource
 claim concerns `trace=None`. Optional diagnostic tracing expands skipped
 windows and can emit exponentially
 many bands on the local abstract gap family, while fixture trace correctness is
@@ -146,21 +147,72 @@ The [workspace proof](../scripts/CheckIntervalWorkspace.lean) encodes the four l
 | Sixteen registers | 12,657 | 37,233 |
 | **Total bits** | **754,463** | **4,664,607** |
 
-**F07-B1 remains open.** The [receipt](benchmarks/interval-budget47-48.json) covers these arithmetic charges and mathematical payloads. Whole-run accounting still needs the data live outside this encoding and the costs of entry, alternate branches and exit. It must state which external operations are counted separately. F07-C1 covers correspondence with the hosts. Neither table estimates elapsed time or process memory.
+The [interval receipt](benchmarks/interval-budget47-48.json) covers these charges and mathematical payloads. The next calculation uses this interval result in the larger arithmetic bound.
+
+### Integer arithmetic across the branches
+
+The [integer budget theorem](../scripts/CheckIntegerBudget.lean) adds the arithmetic before and after the interval phase. It covers both widths for a product of two primes in either order. The exponent fits the width, the input is canonical and the quota is at most 2,000,000. For a continuation the comparison value and correction argument must also be canonical. The proof permits any response function and every remaining budget that fits after entry. The [receipt](benchmarks/integer-budget47-48.json) records the inputs and separate charges.
+
+#### How many integers must be inspected?
+
+The direct case consumes at most one call. In the other case, consider the consecutive integers from 2 onward. Every inspection pays for a greatest common divisor. Only coprime integers use a call. A stopping predicate can end the prefix early. Write $p$ for the smaller prime, $q$ for the larger and $u$ for the number of calls actually used.
+
+The [prefix proof](../scripts/CheckCoprimePrefix.lean) shows that the inspected length is exactly
+
+$$
+k=u+\left\lfloor\frac{u}{p-1}\right\rfloor.
+$$
+
+Indeed $q$ exceeds 4,000,001 because otherwise even $q^2$ would be below the 256-bit lower bound. Before reaching $q$, the only excluded integers are multiples of $p$. At most $2u$ inspections suffice. A nonempty prefix ends on a coprime value, so the numbers of excluded integers through $k$ and $k+1$ coincide. Inverting that count yields the formula. When the quota is zero, the first check is already terminal and $k=0$.
+
+At the full quota the general ceiling is **4,000,000 inspections**, or **3,000,000** if both primes are odd. If $p>u+1$, every inspection counts. Neither termination nor the skip count assumes independent responses.
+
+#### What the arithmetic total covers
+
+The [Euclid proofs](../scripts/CheckIntegerEuclid.lean) show that the recursive pair of Bézout coefficients and the iterative signed loop agree on the coefficient and gcd. They bound the product before subtraction and allow the first operand to exceed the modulus. The [boundary proofs](../scripts/CheckIntegerBoundary.lean) cover the proper-divisor branch, normalized products, powers, the final comparison charge, and fixed-length byte conversion. A missing result or an out-of-range value stops before the correction charge. The conversion retains leading zero bytes and charges traversal of the previous list at each append.
+
+Let $Q$ denote the quota and $r$ the interval calls. The proof uses $u+r\le Q$. It reserves one additional power and product to recompute the selected value without making another call. After the initial charge the total takes the larger of the proper-divisor and interval branches. An entry that ends before the interval phase fits in the same bound.
+
+| Arithmetic charge | 256-bit width | 768-bit width |
+| --- | ---: | ---: |
+| Initial gcd and fixed setup | 140,363,963 | 3,677,699,259 |
+| Proper-divisor branch after setup | 5,571,029,376 | 144,219,748,992 |
+| Inspections and entry guard | 546,376,172,000,792 | 14,580,652,524,002,328 |
+| Arithmetic per call across both phases, plus one recomputation | 3,863,510,987,754,528 | 99,976,866,692,408,352 |
+| Interval arithmetic | 11,150,119,243,806,325,464 | 936,086,236,947,226,951,896 |
+| Correction, final power and bytes | 3,642,411,960 | 94,258,440,888 |
+| **Initial charge plus larger branch** | **11,154,529,134,748,856,707** | **936,200,794,564,379,502,723** |
+
+The external Boolean function is a mathematical parameter. Its invocations count toward the quota. These charges cover caller arithmetic. They exclude computation inside that function, physical allocation and diagnostic expansion. The figures combine worst-case charges and provide no timing prediction.
+
+#### Additional simultaneous storage
+
+The [lossless code](../scripts/CheckIntegerWorkspace.lean) combines the interval image with both Euclidean methods and two byte buffers. It preserves signed coefficients and zero entries. The fixed-length result needs no delimiter. A suspended conversion does, since the low bytes alone do not identify their count.
+
+| Simultaneously represented values | 256-bit width | 768-bit width |
+| --- | ---: | ---: |
+| Interval image | 754,463 | 4,664,607 |
+| Pending Euclidean quotients | 131,329 | 1,180,417 |
+| Fifteen signed fields | 3,856 | 11,536 |
+| Pending bytes and fixed-length result | 513 | 1,537 |
+| **Total bits** | **890,161** | **5,858,097** |
+
+**F07-B1 remains open for simultaneous workspace.** The next proof must identify the live values at each transition, including counters, scan and bisection state, refinement temporaries and the arithmetic surrounding calls. It must show that every such configuration fits a single bound, including early exits. The theorem above guarantees an injective code for the specified components. It cannot establish that these are all live components. F07-C1 separately covers the mapping from the two hosts to the mathematical cases.
 
 ### Replaying the interval proofs
 
-From the project root, use the [interval replay](../scripts/replay_interval_phase.py) after generating the [tracked plan](PROOF_COVERAGE.md#tracked-lean-inventory). It fingerprints the installed compiler and package artifacts, checks all 71 project imports against the pinned closure, then recompiles eight supplemental files in a temporary directory. The 70 [earlier](benchmarks/interval-phase47-48.json) and 48 [additional](benchmarks/interval-budget47-48.json) full names and individual axiom lists must agree with their receipts. Each compilation runs at `-M 2048`. Only matching source checkpoints are reused.
+From the project root, use the [interval replay](../scripts/replay_interval_phase.py) after generating the [tracked plan](PROOF_COVERAGE.md#tracked-lean-inventory). It fingerprints the installed compiler and package artifacts, checks all 106 project imports against the pinned closure, then recompiles thirteen supplemental files in a temporary directory. All 180 full names and individual axiom lists must agree with the receipts for the [first 70 proofs](benchmarks/interval-phase47-48.json), [48 interval results](benchmarks/interval-budget47-48.json) and [62 integer results](benchmarks/integer-budget47-48.json). Each compilation runs at `-M 2048`. Only matching source checkpoints are reused.
 
 ```text
 python scripts/forecast_tracked_lean.py verify --emit-plan
 python scripts/replay_interval_phase.py
 ```
 
-For manual inspection from the `lean` directory with pinned dependencies, run the commands below in order. The first seven proof files produce local imports for their successors.
+For manual inspection from the `lean` directory with pinned dependencies, run the commands below in order. Each file except the last produces a local import for later proofs.
 
 ```text
 lake build PaddingWholeWork47 PaddingWindowThreshold48 PaddingMergedSeparation47 PaddingPublicEarlyController47 PaddingEuclidDepth47 PaddingFastSourceChoice47 PaddingFastQuotientCertificate47
+lake build EuclidInverseWork PaddingFactorRecovery48 RSAEntry
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalGrowth.olean ../scripts/CheckIntervalGrowth.lean
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalArithmetic.olean ../scripts/CheckIntervalArithmetic.lean
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalStorage.olean ../scripts/CheckIntervalStorage.lean
@@ -168,7 +220,12 @@ lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalBit
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalPrimitives.olean ../scripts/CheckIntervalPrimitives.lean
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalVisits.olean ../scripts/CheckIntervalVisits.lean
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalBudget.olean ../scripts/CheckIntervalBudget.lean
-lake env lean -M 2048 --root=../scripts ../scripts/CheckIntervalWorkspace.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalWorkspace.olean ../scripts/CheckIntervalWorkspace.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckCoprimePrefix.olean ../scripts/CheckCoprimePrefix.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntegerEuclid.olean ../scripts/CheckIntegerEuclid.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntegerBoundary.olean ../scripts/CheckIntegerBoundary.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntegerBudget.olean ../scripts/CheckIntegerBudget.lean
+lake env lean -M 2048 --root=../scripts ../scripts/CheckIntegerWorkspace.lean
 ```
 
 ### A common event across all choices

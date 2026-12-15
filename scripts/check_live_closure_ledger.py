@@ -644,6 +644,149 @@ def check_interval_budget(pins: dict, parent: dict) -> None:
         names = [name.removeprefix(f"Cryptopals.{stem}.") for name in deps]
         require(len(names) == count, "Missing interval budget theorem")
         check_supplemental_proof(rec, stem, names, pinned_lists=True)
+    check_integer_budget(pins, rec, parent)
+
+
+def integer_profile(width: int, budget: int) -> dict:
+    """Independent arithmetic for the two Euclidean methods and shared quota."""
+    interval = interval_budget_profile(width, budget)
+    w = interval["signedBits"]
+    length = width // 8
+    steps = 2 * width + 1
+
+    def fee(linear, products, divisions):
+        return linear * w + (products + 2 * divisions) * w**2
+
+    gcd = (2 * width + 3) ** 3
+    pair = steps * fee(2, 1, 2) + w + fee(1, 0, 1)
+    loop = steps * (6 * steps**2 + 12) + 1 + 3 * steps**2 + 3 * (width + 1) + 20
+    inverse = max(pair, loop)
+    byte_cost = 2 * w + length * fee(6, 1, 2) + length * (length - 1) // 2 * w
+    power = fee(1, 0, 1) + width * fee(2, 2, 5)
+    scale = power + fee(3, 1, 2)
+    finish = fee(6, 1, 1) + inverse + power + byte_cost
+    alternate = fee(8, 1, 1) + inverse + 2 * power + byte_cost
+    start = gcd + fee(12, 2, 2)
+    prefix = w + 2 * budget * (gcd + 4 * w)
+    scaled = (budget + 1) * scale
+    route = prefix + scaled + int(interval["total"]) + finish
+    charges = dict(
+        gcd=gcd,
+        pair=pair,
+        loop=loop,
+        bytes=byte_cost,
+        power=power,
+        scale=scale,
+        exit=finish,
+        alternate=alternate,
+        start=start,
+        prefix=prefix,
+        scaled=scaled,
+        interval=interval["total"],
+        route=route,
+        total=start + max(alternate, route),
+    )
+    fields = dict(
+        intervalPayloadBits=interval["combinedPayloadBits"],
+        quotientStackBits=1 + steps * width,
+        signedFieldBits=1 + 15 * (width + 1),
+        byteBufferBits=1 + 2 * width,
+    )
+    return dict(
+        **{name: str(charge) for name, charge in charges.items()},
+        **fields,
+        combinedPayloadBits=sum(fields.values()),
+    )
+
+
+def check_integer_budget(pins: dict, parent: dict, phase: dict) -> None:
+    """Bind the integer estimates to the checked interval proofs and source closure."""
+    rec = checked_json(pins["integerBudget"], pins["integerBudgetSha256Lf"])
+    runs = rec["parentRuns"]
+    extra = rec["additionalInputsSha256Lf"]
+    require(
+        rec["parent"] == pins["intervalBudget"]
+        and rec["parentSha256Lf"] == pins["intervalBudgetSha256Lf"]
+        and rec["compilerSha256"] == parent["compilerSha256"]
+        and rec["freshExternalFingerprint"] is True
+        and rec["externalInputs"] == parent["externalInputs"]
+        and rec["restoredProjectModules"]
+        == parent["restoredProjectModules"] + len(extra)
+        == 106
+        and rec["recheckedParentQueries"] == 118
+        and runs.keys() == phase["proofs"].keys() | parent["proofs"].keys()
+        and all(
+            len(run) == 1
+            and run[0]["leanCapMiB"] == 2048
+            and run[0]["exitCode"] == run[0]["warnings"] == 0
+            for run in runs.values()
+        )
+        and rec["additionalImports"]
+        == ["EuclidInverseWork", "PaddingFactorRecovery48", "RSAEntry"]
+        and proof_digest(extra)
+        == "a03b977f03147f8231c3b5dd1976455fd005376cda2191f2b1f388e4ac4eb63c"
+        and all(
+            sha256((ROOT / path).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+            == digest
+            for path, digest in extra.items()
+        ),
+        "Changed integer budget dependencies or parent replay",
+    )
+    budget = parent["budget"]
+    require(
+        rec["completeF07B1"]
+        is rec["hostCorrespondence"]
+        is rec["physicalMemoryClaim"]
+        is rec["callbackInternalsPriced"]
+        is rec["probabilityClaim"]
+        is rec["completeWorkspace"]
+        is False
+        and rec["scope"]
+        == (
+            "Integer arithmetic for all modeled branches and a lossless code "
+            "for the named data"
+        )
+        and rec["assumptions"]
+        == [
+            "n = p*q for primes p, q",
+            "2^(width-1) <= n < 2^width",
+            "quota <= 2000000",
+            "e < 2^width",
+            "x < n",
+            "canonical comparison value and correction argument",
+            "calls + remaining <= quota",
+        ]
+        and rec["budget"] == budget
+        and rec["prefix"]
+        == dict(
+            first=2,
+            exactInspections="u + floor(u/(p-1))",
+            smallerPrime="p",
+            maxInspections=2 * budget,
+            maxOddInspections=budget + budget // 2,
+        )
+        and rec["profiles"] == {str(w): integer_profile(w, budget) for w in (256, 768)},
+        "Invalid integer budget arithmetic, storage or scope",
+    )
+    lists = {
+        path: record["axiomDependencies"] for path, record in rec["proofs"].items()
+    }
+    require(
+        proof_digest(lists)
+        == "b4e6a251b58d6a0710f26472b6eaed8b18f4c89a4f1e32976a3bb693ee059eaa",
+        "Changed integer budget axiom lists",
+    )
+    for stem, count in (
+        ("CoprimePrefix", 15),
+        ("IntegerEuclid", 13),
+        ("IntegerBoundary", 12),
+        ("IntegerBudget", 7),
+        ("IntegerWorkspace", 15),
+    ):
+        deps = lists[f"scripts/Check{stem}.lean"]
+        names = [name.removeprefix(f"Cryptopals.{stem}.") for name in deps]
+        require(len(names) == count, "Missing integer budget theorem")
+        check_supplemental_proof(rec, stem, names, pinned_lists=True)
 
 
 def check_failure_laws(entry: dict) -> None:

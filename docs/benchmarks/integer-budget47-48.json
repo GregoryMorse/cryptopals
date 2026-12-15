@@ -1,0 +1,545 @@
+{
+  "passed": true,
+  "asOf": "2026-12-15",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "compilerSha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
+  "externalInputs": {
+    "compilerVersion": "Lean (version 4.35.0-rc3, x86_64-w64-windows-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+    "compilerSha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
+    "packageSourcesSha256": "0df0f5f6fe2bdbf4a3ae6a71c92030570f965d1f61a3a050a2159aec72d3bb15",
+    "packageArtifacts": 35790,
+    "packageArtifactsSha256": "efdc2e8488c0bd384ab14c949cfc8933e2acb6698f0fc482922851435af9590d"
+  },
+  "freshExternalFingerprint": true,
+  "restoredProjectModules": 106,
+  "parent": "docs/benchmarks/interval-budget47-48.json",
+  "parentSha256Lf": "24ee77072d6210a2fddc719afd9d75f10d9912c71b61695eebe8bcef2bd80916",
+  "additionalImports": [
+    "EuclidInverseWork",
+    "PaddingFactorRecovery48",
+    "RSAEntry"
+  ],
+  "additionalInputsSha256Lf": {
+    "lean/SubgroupArithmetic57.lean": "14e3c60245d2afc84d31fee7db74d994d55b64d615db2c53024f38c71c6473b0",
+    "lean/CollisionSearchProbability.lean": "52d4fc5b10da699cfae97510f55e3eb7bd4709e06adaffe34d38de6423e22a6b",
+    "lean/UniformBelowSource.lean": "90d0eddeccf4e325681d8de9bb32ff8683e3cb1527ebe354341c287cda0bd065",
+    "lean/Rsa39FirstPrimeLaw.lean": "7f48e38814172664b72256d550718178f6e4c3908fed4d0a53acd68ca414fa67",
+    "lean/EuclideanWorkBound.lean": "b0bdc33d9ed55d0c8db34b615b4a94ccab01a5740aaafde980abd35115d9dced",
+    "lean/CollisionProbabilityBudget.lean": "1d7cade0ed1a7e1b5d4db3a7b5de0b355cd6d2c1dbceef56a7836aa4ad275e92",
+    "lean/Solution5_33.lean": "040676dfbc5cc8723e5cf932b13e71720f0aac1a693c48aa6bab73b2c42b814a",
+    "lean/IntegerNewtonRoot.lean": "c44476253085128c7b3cdb383384fde10714df45273c1211b67868db164a149e",
+    "lean/EuclidCoefficientInvariant.lean": "c92a46898caa5b449e5c3ed71638927939b06708d2e6126751d60bf2e67aa6c5",
+    "lean/CollisionUniformCounting.lean": "77be4c593803f057a00126c72170e211b3b0733153bac062d5051cf08c5f2b0a",
+    "lean/Solution5_34.lean": "b67b13e3db92e68f9d02bd3193ec39a3a64b271c21ed84a26b2bf4ef15330960",
+    "lean/EuclidInverseTrace.lean": "9e18325ec3697c0c5763d74c4c8acc0c523fb9295e479a001d2c165d57fd3b6c",
+    "lean/UniformBelowCounting.lean": "c7be94f0aeedd4c27e4cd1d2d5ad51ecbbe0c85d3626c7294c1ce42adc0185a7",
+    "lean/Solution5_35.lean": "d9627b54067cf615d06e2c920b15c3b6fda5ed29fe9a81cfedcece50b40b6ad7",
+    "lean/IntegerNewtonBroadcast.lean": "956b7c90a5397ddf3f18efdd4f4285624da894c81c37b090d6c2f6561c9ef28c",
+    "lean/EuclidInverseWork.lean": "065a66d302426147d7ee58bcef62d455bc16f35fb9156e45183909d490a5bc96",
+    "lean/UniformBelowProduct.lean": "d3c6289a304eea4cfa1d8dbc6ddf698c9d9a1b1574920c4af0722cea902014ed",
+    "lean/GroupEntry.lean": "c40a4a346e51e2faf6635108f6232ebadcc7ac248b307b9c707dea3053675398",
+    "lean/UniformBelowTransfer.lean": "6c5390ca2fd1e08db6505128a7b406cca6d28bc5bed490d6d6a1a1a9431e20f6",
+    "lean/RSAProductPrime.lean": "78bc8273744824cc03c7eeb462c8b4fc354bfa98b64830e1a0999144f1ba6c32",
+    "lean/UniformBelowLayout.lean": "e3beee673e0cef6a3b352a297900a5cfdc10c92e2aa6e7139f4c8b8c113c031e",
+    "lean/RSACrtManual.lean": "eb5b1a6198b1fa8148189dd64386ad56af5d166e72a75f2b7cbd3cdd4553421b",
+    "lean/RSAEntry.lean": "f8931c82bb5cf9845095020a2ff10c78ccfc6f8df6239beae6616fe489eb3410",
+    "lean/PaddingSingleCompletion.lean": "b315967fb2e6f1c3eb9d2072b300595abb8b0b1b65e410a649871c7ed84f92f8",
+    "lean/PaddingSearchBoundary.lean": "b4d5fc15b680df0281807d37fa79ef31104c5db83acde444b128012cb89d7373",
+    "lean/PaddingSeparationCount.lean": "83461b4c123f5fa1ad0228e32b89150d04063572030406af5ea9d28b92161a21",
+    "lean/PaddingUniformBudget.lean": "4f3ffa9f9bd6af8836447ea0aceb52e358e8b350d4e64db33849b2f77f496bd8",
+    "lean/PaddingSampler128.lean": "7552f907f78c03034e3893c9c4887d815eca0bae85480f8cea12414eeb7b2a06",
+    "lean/PaddingCandidateDescent47.lean": "ff1cea25cd963af48988f4cb5e941123b7f23a9daeb3b9dc9d3a0ab8cae9e0bf",
+    "lean/PaddingSampledIntervals47.lean": "55d73c1f643cc55e7f223336cc19ad3eea18161a01af692b0f6bee75a3145533",
+    "lean/PaddingSampledResume47.lean": "73b3c7524477459ea8ec0384f6461e6bc04c0acd73e2bf3e59f30189b0be41f9",
+    "lean/PaddingAdaptiveResumeJoin47.lean": "2c9a520aedfcc21f4e6bd693796771362a3fd1dae5d35920543e8d0b65437705",
+    "lean/PaddingBlindedHybrid48.lean": "724c45e30c0372f3c524320ad9eeed415948ecefb8f6ac8170c9725be6ef6a23",
+    "lean/PaddingNonunitPower48.lean": "09f252e2ad0603c7bda671c0d376dc35b6be804ebe46f4cda6397e40cbb3967c",
+    "lean/PaddingFactorRecovery48.lean": "728710ce92312998f9141e9785f153316799ec1f2cae08a206d412499f263fd8"
+  },
+  "recheckedParentQueries": 118,
+  "parentRuns": {
+    "scripts/CheckIntervalGrowth.lean": [
+      {
+        "seconds": 49.33,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1554542592,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalArithmetic.lean": [
+      {
+        "seconds": 19.537,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1521586176,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalStorage.lean": [
+      {
+        "seconds": 16.368,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1489788928,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalBitCost.lean": [
+      {
+        "seconds": 17.777,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1461755904,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalPrimitives.lean": [
+      {
+        "seconds": 16.79,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1496481792,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalVisits.lean": [
+      {
+        "seconds": 17.148,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1481875456,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalBudget.lean": [
+      {
+        "seconds": 16.943,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1457291264,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ],
+    "scripts/CheckIntervalWorkspace.lean": [
+      {
+        "seconds": 18.263,
+        "leanCapMiB": 2048,
+        "peakWorkingSetBytes": 1470959616,
+        "exitCode": 0,
+        "warnings": 0
+      }
+    ]
+  },
+  "scope": "Integer arithmetic for all modeled branches and a lossless code for the named data",
+  "completeF07B1": false,
+  "hostCorrespondence": false,
+  "physicalMemoryClaim": false,
+  "callbackInternalsPriced": false,
+  "probabilityClaim": false,
+  "completeWorkspace": false,
+  "budget": 2000000,
+  "assumptions": [
+    "n = p*q for primes p, q",
+    "2^(width-1) <= n < 2^width",
+    "quota <= 2000000",
+    "e < 2^width",
+    "x < n",
+    "canonical comparison value and correction argument",
+    "calls + remaining <= quota"
+  ],
+  "prefix": {
+    "first": 2,
+    "exactInspections": "u + floor(u/(p-1))",
+    "smallerPrime": "p",
+    "maxInspections": 4000000,
+    "maxOddInspections": 3000000
+  },
+  "profiles": {
+    "256": {
+      "gcd": "136590875",
+      "pair": "1611000864",
+      "loop": "810830637",
+      "bytes": "100908720",
+      "power": "1928615832",
+      "scale": "1931754528",
+      "exit": "3642411960",
+      "alternate": "5571029376",
+      "start": "140363963",
+      "prefix": "546376172000792",
+      "scaled": "3863510987754528",
+      "interval": "11150119243806325464",
+      "route": "11154529134608492744",
+      "total": "11154529134748856707",
+      "intervalPayloadBits": 754463,
+      "quotientStackBits": 131329,
+      "signedFieldBits": 3856,
+      "byteBufferBits": 513,
+      "combinedPayloadBits": 890161
+    },
+    "768": {
+      "gcd": "3645153819",
+      "pair": "41667503136",
+      "loop": "21792874797",
+      "bytes": "2613361584",
+      "power": "49961303448",
+      "scale": "49988408352",
+      "exit": "94258440888",
+      "alternate": "144219748992",
+      "start": "3677699259",
+      "prefix": "14580652524002328",
+      "scaled": "99976866692408352",
+      "interval": "936086236947226951896",
+      "route": "936200794560701803464",
+      "total": "936200794564379502723",
+      "intervalPayloadBits": 4664607,
+      "quotientStackBits": 1180417,
+      "signedFieldBits": 11536,
+      "byteBufferBits": 1537,
+      "combinedPayloadBits": 5858097
+    }
+  },
+  "proofs": {
+    "scripts/CheckCoprimePrefix.lean": {
+      "sha256Lf": "2d28526cb3f2d25530a409e9138586c2b4a3571b96f17591cb4abc24bb1d3b73",
+      "runs": [
+        {
+          "seconds": 13.512,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1130708992,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.CoprimePrefix.unique": [],
+        "Cryptopals.CoprimePrefix.before": [],
+        "Cryptopals.CoprimePrefix.last_paid": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.CoprimePrefix.used_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.CoprimePrefix.one_factor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.CoprimePrefix.count_exact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.CoprimePrefix.quota_reached": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.CoprimePrefix.exists_first": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.CoprimePrefix.inspections_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.CoprimePrefix.inspections_exact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.CoprimePrefix.no_skips": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.CoprimePrefix.odd_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.CoprimePrefix.beyond": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.CoprimePrefix.bill_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.CoprimePrefix.priced": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckIntegerEuclid.lean": {
+      "sha256Lf": "bae972d9bdf4d67ab7df78ef45595a9f0bcc5e587e4e78d4734f525ad1bff5b4",
+      "runs": [
+        {
+          "seconds": 16.418,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1470611456,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.IntegerEuclid.combination": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerEuclid.reduced": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerEuclid.loop_agreement": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerEuclid.iterative_price": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerEuclid.coefficients": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerEuclid.temporary": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerEuclid.exact_price": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerEuclid.recursive_price": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerEuclid.restore_pair": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerEuclid.pending_bounds": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerEuclid.stack_price": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerEuclid.signed_fields": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerEuclid.inverse_agreement": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckIntegerBoundary.lean": {
+      "sha256Lf": "2bff48a8a8761a41511fa7040e0d3c884536263d7e03f5bff3a80c76667e6f04",
+      "runs": [
+        {
+          "seconds": 16.91,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1469657088,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.IntegerBoundary.radix": [
+          "propext"
+        ],
+        "Cryptopals.IntegerBoundary.decoded_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerBoundary.encode_decode": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerBoundary.code_inj": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerBoundary.byte_price_exact": [
+          "propext"
+        ],
+        "Cryptopals.IntegerBoundary.pending_bytes": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerBoundary.inverse_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerBoundary.scaled_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerBoundary.period_bounds": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerBoundary.finish_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerBoundary.corrected_output": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerBoundary.alternate_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckIntegerBudget.lean": {
+      "sha256Lf": "382da8823a9a1da2f989c67e55f0030f301b3352be6be5fd764be3582bc7171e",
+      "runs": [
+        {
+          "seconds": 48.437,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1453797376,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.IntegerBudget.entry_le": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerBudget.shared_cap": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerBudget.combine": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerBudget.all_cases": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerBudget.factor_order": [
+          "propext"
+        ],
+        "Cryptopals.IntegerBudget.width256": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerBudget.width768": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckIntegerWorkspace.lean": {
+      "sha256Lf": "5091c16596817b1f5d0c83f4c3dc999c3f829a9370e089ffa803a83a2d7dddb0",
+      "runs": [
+        {
+          "seconds": 16.148,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1462173696,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.IntegerWorkspace.signed_inj": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerWorkspace.signed_fits": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerWorkspace.list_limit": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerWorkspace.byte_buffer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerWorkspace.byte_buffer_inj": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerWorkspace.pair_fits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerWorkspace.loop_fits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerWorkspace.field_digits": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerWorkspace.fields_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerWorkspace.output_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerWorkspace.code_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerWorkspace.code_inj": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerWorkspace.live": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntegerWorkspace.space256": [],
+        "Cryptopals.IntegerWorkspace.space768": []
+      }
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 ## Snapshot: what remains
 
-**Full project status remains OPEN.** There are **64 of 66 scoped Lean challenge results** accepted. **47 and 48 have accepted statistical reliability** for the packaged Python reference exercises. They still need resource bounds, host correspondence and separate full-result receipts. No challenges are deferred.
+**Full project status remains OPEN.** There are **64 of 66 scoped Lean challenge results** accepted. **47 and 48 have accepted statistical reliability** for the packaged Python reference exercises. They still need a complete simultaneous workspace bound, host correspondence and separate full-result receipts. No challenges are deferred.
 
 The [per-challenge premise table](CHALLENGE_PREMISES.md) distinguishes 53 zero bounds on admitted domains, eight upper bounds of `2^-128`, three stricter bounds and two open results. It lists the scope of each claim, including the extra hypotheses for score rankings, generated inputs and fixed instances.
 
@@ -38,7 +38,7 @@ The [machine ledger](LIVE_CLOSURE_LEDGER.json) is the authoritative count mirror
 
 The [secondary analysis](PADDING_47_48_SOURCE_MAP.md#the-19-in-20-benchmark) uses those same samples. If either exercise succeeds at most 95% of the time, the probability of zero failures in both samples is at most `(19/20)^64`, about 3.7524%. The [joint lower limits](PADDING_47_48_SOURCE_MAP.md#joint-lower-limits-after-two-clean-samples) are **97.6867% for 47** and **95.4270% for 48** at 95% simultaneous confidence. This rule reports zero for both after even one failure. It was evaluated after seeing the results. The original limits remain the primary analysis.
 
-**F07-B1 progress, 2026-12-15.** Lean bounds [interval arithmetic](PADDING_47_48_SOURCE_MAP.md#interval-arithmetic-budget) through exhaustion at both widths. The [48 new declarations and 70 rechecked results](benchmarks/interval-budget47-48.json) cover selection, refinement, floor sums, bookkeeping and final powers. A four-list snapshot, both pending arithmetic stacks and sixteen registers fit in 754,463 or 4,664,607 bits. Whole-run costs still need entry, alternate branches, exits and live data outside this encoding. The proof counts external calls separately.
+**F07-B1 progress, 2026-12-15.** Lean now bounds [entry, interval and exit arithmetic](PADDING_47_48_SOURCE_MAP.md#integer-arithmetic-across-the-branches) under one quota, including exhaustion and the separate proper-divisor branch. The [62 new declarations and 118 rechecked results](benchmarks/integer-budget47-48.json) include an exact inspection count and agreement of both Euclidean methods. The named data fit in **890,161 or 5,858,097 bits**. F07-B1 still needs a proof that every simultaneously live value fits a single bound. Calls to the external function count toward the quota. Its internal work is excluded.
 
 **Optional population research for 47 and 48.** The [checked bounds](PADDING_47_48_SOURCE_MAP.md#what-failure-rate-follows-from-partial-outcomes) rule out `2^-128` for the current finite policies under the stated input laws. Uniform failure exceeds `2^-85` on 47’s single certified key and `1/294912049153` for 48 at the default budget with `B >= 2^72`. When both primes are at least `2^40`, the latter exceeds `1/196608032769`. Preserving correct returns on positive nonunits gives ceilings of `1 − G/255^28` for 47 and `((p−1)(q−1)+1)/(pq)` for 48 on all residues. Here `G = 163349757635100134273912116164`. On units alone this argument gives only 1. The broad populations still lack a rarity guarantee. Over unrestricted distributions the maximum is exactly 1 under the failure containment premise. The host correspondence remains open.
 
@@ -65,7 +65,7 @@ The [decision recorded at the fixed-message scope](PADDING_47_48_SOURCE_MAP.md#f
 
 | Unit | Required exit |
 | --- | --- |
-| **F07-B1** | Combine the [interval arithmetic and storage bounds](PADDING_47_48_SOURCE_MAP.md#interval-arithmetic-budget) with entry, alternate paths, exits and remaining simultaneous workspace. State the cost boundary for external calls. The [paired selector check](benchmarks/padding-fast-quotient-current-hosts.json) covers the earlier [empty-window example](benchmarks/padding-four-candidate-gap47-proofs.json). Diagnostic traces are outside the production resource scope. |
+| **F07-B1** | Extend the [joint encoding](PADDING_47_48_SOURCE_MAP.md#additional-simultaneous-storage) to all live values at each transition. Include counters, scan and bisection state, refinement temporaries and the arithmetic around calls. Cover early exits. The [paired selector check](benchmarks/padding-fast-quotient-current-hosts.json) covers the earlier [empty-window example](benchmarks/padding-four-candidate-gap47-proofs.json). Diagnostic traces are outside this scope. |
 | **F07-C1** | Map both Python/C# manual routes' inputs, service replies, arithmetic, interval/factor/nonunit branches, termination and counters to the final Lean controller. The [source review](PADDING_47_48_SOURCE_MAP.md), [current full fixture transcript comparison](benchmarks/padding-public-transcript-current-hosts.json) and separate nonunit receipt pin current host bytes. They do not prove arbitrary-input correspondence. |
 | **F07-C2** | Pass paired checks and publish *separate* exact-name, allowed-axiom and source receipts for 47 and 48. |
 | **F22** | [Current paper comparison](benchmarks/paper-source-updates.json) reconciles the 43-paper map and rebuilds all 94 affected modules. The [four local questions](ERRATA_EVIDENCE.md#challenge-text-errata) have mathematical evidence. Verify primary Naito English/ICISC and P18 editions, `P20-T1` through `P20-T4` and public challenge wording. The [256 individual scope notes](PAPER_DOMAIN_REVIEW.md) now link to current declarations. The [link check](benchmarks/paper-domain-review.json) covers all 5,737 references. Recheck domains on frozen sources and keep unsupported attributions unverified. |
@@ -80,7 +80,7 @@ The [decision recorded at the fixed-message scope](PADDING_47_48_SOURCE_MAP.md#f
 
 | Gate | State and dependency |
 | --- | --- |
-| **F07-B / 47-48** | F07-B1 remains open for total work and retained state. F07-B2 is accepted for the two fixed-message experiments. |
+| **F07-B / 47-48** | F07-B1 has arithmetic and call bounds. Complete simultaneous workspace remains open. F07-B2 is accepted for the two fixed-message experiments. |
 | **F07-C / 47-48** | Open after F07-B: both hosts and separate receipts. |
 | **F22 / research** | Open: paper and errata attribution. |
 | **F23 / Schoof/SEA** | Open for final source, cost and paper comparison. Current scoped checks pass. |

@@ -3,6 +3,7 @@
 import json
 import sys
 from hashlib import sha256
+from math import gcd
 from pathlib import Path
 
 import pytest
@@ -289,6 +290,89 @@ def test_interval_budget_rejects_relabelled_scope_and_proofs(
         intervalBudget=str(path), intervalBudgetSha256Lf=sha256(raw).hexdigest()
     )
     with pytest.raises(ValueError, match="interval budget|IntervalWorkspace"):
+        ledger.check_supplemental_bounds(data)
+
+
+@pytest.mark.parametrize("p", [2, 3, 5, 11, 101])
+def test_coprime_inspection_count_including_zero_and_early_stops(p):
+    # For q > 2*quota+1, the count only depends on the smaller prime.
+    q = 211
+    calls = 0
+    inspected = 0
+    for target in range(101):
+        while calls < target:
+            inspected += 1
+            calls += gcd(inspected + 1, p * q) == 1
+        assert inspected == target + target // (p - 1)
+        assert inspected <= 2 * target
+        if p > 2:
+            assert inspected <= target + target // 2
+        if p > target + 1:
+            assert inspected == target
+
+
+@pytest.mark.parametrize(
+    ("field", "replacement"),
+    [
+        ("completeF07B1", True),
+        ("completeWorkspace", True),
+        ("hostCorrespondence", True),
+        ("physicalMemoryClaim", True),
+        ("callbackInternalsPriced", True),
+        ("probabilityClaim", True),
+        ("budget", 2_000_001),
+        ("assumptions", ["n < 2^width"]),
+        ("externalInputs", {}),
+        ("additionalInputsSha256Lf", {}),
+        ("additionalImports", ["RSAEntry"]),
+        ("parentRuns", {}),
+        ("recheckedParentQueries", 117),
+        ("parentSha256Lf", "0" * 64),
+        ("exactInspections", "u"),
+        ("first", 1),
+        ("maxInspections", 2_000_000),
+        ("maxOddInspections", 2_999_999),
+        ("pair", "0"),
+        ("loop", "0"),
+        ("alternate", "0"),
+        ("exit", "0"),
+        ("prefix", "0"),
+        ("scaled", "0"),
+        ("total", "936200794564379502722"),
+        ("quotientStackBits", 1180416),
+        ("signedFieldBits", 11535),
+        ("byteBufferBits", 1536),
+        ("combinedPayloadBits", 5858096),
+        ("axioms", []),
+        ("warnings", 1),
+        ("source", "0" * 64),
+    ],
+)
+def test_integer_budget_rejects_relabelled_scope_and_proofs(
+    tmp_path, field, replacement
+):
+    ledger = replay.ledger
+    data = json.loads(ledger.LEDGER.read_bytes())
+    pins = data["supplemental47and48"]
+    rec = json.loads((ledger.ROOT / pins["integerBudget"]).read_bytes())
+    proof = rec["proofs"]["scripts/CheckIntegerBudget.lean"]
+    if field == "axioms":
+        proof["axiomDependencies"]["Cryptopals.IntegerBudget.width768"] = replacement
+    elif field == "warnings":
+        proof["runs"][0][field] = replacement
+    elif field == "source":
+        proof["sha256Lf"] = replacement
+    elif field in rec["prefix"]:
+        rec["prefix"][field] = replacement
+    elif field in rec["profiles"]["768"]:
+        rec["profiles"]["768"][field] = replacement
+    else:
+        rec[field] = replacement
+    raw = json.dumps(rec).encode()
+    path = tmp_path / "integer.json"
+    path.write_bytes(raw)
+    pins.update(integerBudget=str(path), integerBudgetSha256Lf=sha256(raw).hexdigest())
+    with pytest.raises(ValueError, match="integer budget|IntegerBudget"):
         ledger.check_supplemental_bounds(data)
 
 
