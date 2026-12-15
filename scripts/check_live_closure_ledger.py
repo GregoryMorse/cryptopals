@@ -288,7 +288,9 @@ def check_statistical_acceptance(data: dict) -> None:
     )
 
 
-def check_supplemental_proof(rec: dict, stem: str, names: list[str]) -> None:
+def check_supplemental_proof(
+    rec: dict, stem: str, names: list[str], *, pinned_lists: bool = False
+) -> None:
     """Check the precise query order and axiom lists against the Lean source."""
     src = f"scripts/Check{stem}.lean"
     raw = (ROOT / src).read_bytes().replace(b"\r\n", b"\n")
@@ -310,7 +312,7 @@ def check_supplemental_proof(rec: dict, stem: str, names: list[str]) -> None:
         and re.findall(r"^#print axioms (\S+)", raw.decode(), re.MULTILINE) == names
         and list(deps) == [f"Cryptopals.{stem}.{name}" for name in names]
         and all(
-            ax == exceptions.get(name, full)
+            (set(ax) <= set(full) if pinned_lists else ax == exceptions.get(name, full))
             for name, ax in zip(names, deps.values(), strict=True)
         ),
         f"Stale {stem} proof or incorrect axiom report",
@@ -432,6 +434,94 @@ def check_supplemental_bounds(data: dict) -> None:
             "width768",
         ],
     )
+    check_interval_phase(pins, cost)
+
+
+def interval_profile(width: int, budget: int) -> dict:
+    """Recompute the two numeric instances with exact integer arithmetic."""
+    bits = width - 14
+    exponent = bits + 21
+    register = 3 * exponent + 2
+    frames = budget * bits * (8 * bits)
+    charge = 7 * register + 19 * register**2
+    state = 2 * 185 * bits + bits + 1 + 21 + 8
+    return dict(
+        endpointBits=bits,
+        argumentExponent=exponent,
+        euclideanRegisterBits=register,
+        compactDepthTotal=budget * (bits + 1),
+        hybridEuclideanFrames=frames,
+        perFrameCharge=charge,
+        floorSumCharge=str(frames * charge),
+        packedStateBits=state,
+        fourListSnapshotBits=2 * state + 2 * 185 * 2 * bits,
+    )
+
+
+def check_interval_phase(pins: dict, parent: dict) -> None:
+    """Validate the supplements against their parent and all eight new imports."""
+    rec = checked_json(pins["intervalPhase"], pins["intervalPhaseSha256Lf"])
+    extra = rec["additionalInputsSha256Lf"]
+    manifest = json.dumps(extra, sort_keys=True, separators=(",", ":")).encode()
+    require(
+        rec["parent"] == pins["intervalGrowth"]
+        and rec["parentSha256Lf"] == pins["intervalGrowthSha256Lf"]
+        and rec["compilerSha256"] == parent["compilerSha256"]
+        and rec["freshExternalFingerprint"] is False
+        and rec["restoredProjectModules"] == parent["restoredProjectModules"] == 63
+        and rec["newProjectModules"] == len(extra) == 8
+        and rec["additionalImports"]
+        == [
+            "PaddingEuclidDepth47",
+            "PaddingFastSourceChoice47",
+            "PaddingFastQuotientCertificate47",
+        ]
+        and sha256(manifest).hexdigest()
+        == "933fcdb809cc7eb32696cf266c0caf3c9fdfed115135a01501eea23ffce7dd71"
+        and all(
+            sha256((ROOT / path).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+            == digest
+            for path, digest in extra.items()
+        ),
+        "Changed interval phase imports or parent",
+    )
+    budget = parent["bounds"]["entryBudgetMax"]
+    require(
+        rec["completeF07B1"]
+        is rec["hostCorrespondence"]
+        is rec["probabilityClaim"]
+        is rec["physicalMemoryClaim"]
+        is False
+        and rec["precondition"] == "initial + budget <= 2000000"
+        and rec["singleBudgetMax"] == rec["maxWindows"] == budget
+        and rec["maxSelections"] == budget + 1
+        and rec["directPrefixSlots"] == 8 * budget
+        and rec["profiles"]
+        == {str(w): interval_profile(w, budget) for w in (256, 768)},
+        "Invalid interval phase arithmetic, storage or scope",
+    )
+    proofs = rec["proofs"]
+    lists = {path: record["axiomDependencies"] for path, record in proofs.items()}
+    encoded = json.dumps(lists, sort_keys=True, separators=(",", ":")).encode()
+    # Freeze all 70 axiom lists, including the 19 rechecked imports.
+    require(
+        sha256(encoded).hexdigest()
+        == "de0dba0570d23d0a438a40a4fd99b784059293b09f1ccdb7be78d55a6e612a23"
+        and lists["scripts/CheckIntervalGrowth.lean"]
+        == parent["proofs"]["scripts/CheckIntervalGrowth.lean"]["axiomDependencies"],
+        "Changed interval phase axiom lists",
+    )
+    for stem, count in (
+        ("IntervalGrowth", 19),
+        ("IntervalArithmetic", 20),
+        ("IntervalStorage", 17),
+        ("IntervalBitCost", 14),
+    ):
+        src = f"scripts/Check{stem}.lean"
+        deps = lists[src]
+        names = [name.removeprefix(f"Cryptopals.{stem}.") for name in deps]
+        require(len(names) == count, "Missing interval phase theorem")
+        check_supplemental_proof(rec, stem, names, pinned_lists=True)
 
 
 def check_failure_laws(entry: dict) -> None:

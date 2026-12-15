@@ -1,0 +1,436 @@
+{
+  "passed": true,
+  "asOf": "2026-12-15",
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "compilerSha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
+  "scope": "Interval phase from initialState through any exit. Exact Euclidean frames of hybrid bisection tails and a fixed-width schoolbook cost model for those frames only. Abstract encoding size only.",
+  "completeF07B1": false,
+  "hostCorrespondence": false,
+  "probabilityClaim": false,
+  "physicalMemoryClaim": false,
+  "parent": "docs/benchmarks/interval-growth47-48.json",
+  "parentSha256Lf": "930f65bdbffb8f2cf060623da35060d80024fb3251934e5ff74474b00b431f5e",
+  "restoredProjectModules": 63,
+  "newProjectModules": 8,
+  "freshExternalFingerprint": false,
+  "additionalInputsSha256Lf": {
+    "lean/PaddingEuclidDepth47.lean": "cf83bfe49a516c17a725ac50f9e9a58b05cdcd7a39511c14c0c1f2c3df6c2790",
+    "lean/PaddingFastQuotientCertificate47.lean": "5c9af6f7ec3a62f0f4f6e839e81bcb2681baa23f08321a823d821c26f0cc9ad6",
+    "lean/PaddingFastQuotientDepth47.lean": "eeea43473810854f6f1786bfaee08edadc4dd0190d8f895b83ae10465a1d31df",
+    "lean/PaddingFastQuotientSigned47.lean": "9b4c9f421f8dc852b00f98fd7ecd0a63b4b185fb127d9bb85a10e9dacd7c462e",
+    "lean/PaddingFastQuotientSourceBudget47.lean": "92b79a227f5bfe9a44e86e96b0920e1d52f061c10adb1773096e69aa19851b80",
+    "lean/PaddingFastQuotientWindow47.lean": "f5a70692656366fbd0abbce1563d9f4abfb344dc438aa247625d223fd0e5d5be",
+    "lean/PaddingFastSourceChoice47.lean": "499353b9756fc59c0faff19ef71195ee2be16d5f06141066230c090a55c1c31b",
+    "lean/PaddingFastSourceSingle47.lean": "55e3d7765ac26f3b3adc87dfa02421f83a3408e78d83c0ba725ac5a662445e80"
+  },
+  "additionalImports": [
+    "PaddingEuclidDepth47",
+    "PaddingFastSourceChoice47",
+    "PaddingFastQuotientCertificate47"
+  ],
+  "precondition": "initial + budget <= 2000000",
+  "singleBudgetMax": 2000000,
+  "maxSelections": 2000001,
+  "maxWindows": 2000000,
+  "directPrefixSlots": 16000000,
+  "profiles": {
+    "256": {
+      "endpointBits": 242,
+      "argumentExponent": 263,
+      "euclideanRegisterBits": 791,
+      "compactDepthTotal": 486000000,
+      "hybridEuclideanFrames": 937024000000,
+      "perFrameCharge": 11893476,
+      "floorSumCharge": "11144472455424000000",
+      "packedStateBits": 89812,
+      "fourListSnapshotBits": 358704
+    },
+    "768": {
+      "endpointBits": 754,
+      "argumentExponent": 775,
+      "euclideanRegisterBits": 2327,
+      "compactDepthTotal": 1510000000,
+      "hybridEuclideanFrames": 9096256000000,
+      "perFrameCharge": 102899940,
+      "floorSumCharge": "936004196624640000000",
+      "packedStateBits": 279764,
+      "fourListSnapshotBits": 1117488
+    }
+  },
+  "proofs": {
+    "scripts/CheckIntervalGrowth.lean": {
+      "sha256Lf": "ec420ccd0fb407c6e4ad466ccba247feadbcc96ea1d9b57283d5da672ab7a901",
+      "runs": [
+        {
+          "seconds": 49.177,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1557012480,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.IntervalGrowth.width_product": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.refined_narrow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.linear_proposals": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.cap_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.cap_mono": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.initial_control": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.transition_charge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.advance": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.raw_ordered": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.linear_sort": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.row_bits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.width_bits": [
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.prefix_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.public_history": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.public_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.default_capacity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.full_width_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.width256": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.width768": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckIntervalArithmetic.lean": {
+      "sha256Lf": "0611de7bf14e7180dc4502320ab366228697edf0f9e938c73a389a9718ed3cde",
+      "runs": [
+        {
+          "seconds": 18.822,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1520156672,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.IntervalArithmetic.smaller_count": [
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.Box.tail": [
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.Box.descendant": [
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.Box.local_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.floor_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.prefix_costs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.range_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.span_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.measured_tree": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.hybrid_frames": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.group_frames": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.all_segments": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.Profile.parameters": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.first_fits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.one_choice": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.account": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.magnitude": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.phase": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.phase256": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalArithmetic.phase768": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckIntervalStorage.lean": {
+      "sha256Lf": "daa0da6c9e7582069d5fa00671117fa253caf0708dcc8adf6909514602cca42c",
+      "runs": [
+        {
+          "seconds": 17.201,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1481211904,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.IntervalStorage.put_fits": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.put_inj": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.packed_fits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.packed_inj": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.prior_fits": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.prior_inj": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.encode_fits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.encode_inj": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.buffer_fits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.trace_fits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.snapshot_fits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.snapshot_inj": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.trace_head": [
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.snapshot_valid": [
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.stored": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.storage256": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalStorage.storage768": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckIntervalBitCost.lean": {
+      "sha256Lf": "63a3ef50a2fb21a2f7c3a9f805238fc436b5e929d9aeec67401c08571474c490",
+      "runs": [
+        {
+          "seconds": 15.721,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1465651200,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.IntervalBitCost.single_price": [
+          "propext"
+        ],
+        "Cryptopals.IntervalBitCost.charge_step": [
+          "propext"
+        ],
+        "Cryptopals.IntervalBitCost.charge_add": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalBitCost.charge_bound": [
+          "propext"
+        ],
+        "Cryptopals.IntervalBitCost.cost_eq": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalBitCost.positive_frames": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalBitCost.operands": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalBitCost.range_price": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalBitCost.tree_price": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalBitCost.tree_step_price": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalBitCost.partition_price": [
+          "propext"
+        ],
+        "Cryptopals.IntervalBitCost.priced": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalBitCost.priced256": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalBitCost.priced768": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  }
+}

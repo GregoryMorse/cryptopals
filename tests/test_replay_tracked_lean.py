@@ -182,6 +182,54 @@ def test_interval_bounds_reject_drift_after_repinning(tmp_path, change):
         ledger.check_supplemental_bounds(data)
 
 
+@pytest.mark.parametrize(
+    ("field", "replacement"),
+    [
+        ("precondition", "budget <= 2000000"),
+        ("maxSelections", 2000000),
+        ("directPrefixSlots", 0),
+        ("physicalMemoryClaim", True),
+        ("completeF07B1", True),
+        ("hostCorrespondence", True),
+        ("parentSha256Lf", "0" * 64),
+        ("newProjectModules", 7),
+        ("additionalInputsSha256Lf", {}),
+        ("packedStateBits", 89811),
+        ("fourListSnapshotBits", 2 * 89812),
+        ("euclideanRegisterBits", 790),
+        ("hybridEuclideanFrames", 0),
+        ("floorSumCharge", "11144472455423999999"),
+        ("axioms", []),
+        ("warnings", 1),
+        ("source", "0" * 64),
+    ],
+)
+def test_interval_phase_rejects_relabelled_costs_and_proofs(
+    tmp_path, field, replacement
+):
+    ledger = replay.ledger
+    data = json.loads(ledger.LEDGER.read_bytes())
+    pins = data["supplemental47and48"]
+    rec = json.loads((ledger.ROOT / pins["intervalPhase"]).read_bytes())
+    proof = rec["proofs"]["scripts/CheckIntervalBitCost.lean"]
+    if field == "axioms":
+        proof["axiomDependencies"]["Cryptopals.IntervalBitCost.priced768"] = replacement
+    elif field == "warnings":
+        proof["runs"][0][field] = replacement
+    elif field == "source":
+        proof["sha256Lf"] = replacement
+    elif field in rec["profiles"]["256"]:
+        rec["profiles"]["256"][field] = replacement
+    else:
+        rec[field] = replacement
+    raw = json.dumps(rec).encode()
+    path = tmp_path / "phase.json"
+    path.write_bytes(raw)
+    pins.update(intervalPhase=str(path), intervalPhaseSha256Lf=sha256(raw).hexdigest())
+    with pytest.raises(ValueError, match="interval phase|IntervalBitCost"):
+        ledger.check_supplemental_bounds(data)
+
+
 def test_failure_law_evidence_matches_the_live_sources():
     ledger = replay.ledger
     entry = json.loads(ledger.LEDGER.read_bytes())["counterexamples47and48"]

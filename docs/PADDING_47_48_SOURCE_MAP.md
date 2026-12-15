@@ -82,13 +82,64 @@ For either full width, $32768B\le n<65536B$. With $Q\le 2{,}000{,}000$ the bound
 
 The specific products and division numerators in `RowBits` have absolute value below $32B^2$. That gives 485 magnitude bits at $B=2^{240}$ and 1,509 at $B=2^{752}$. These are upper limits on integer magnitudes. They say nothing about elapsed seconds or allocator overhead.
 
-**F07-B1 remains open.** The next proof must combine these counts with entry, selection including the last unsuccessful search, integer arithmetic costs, live storage and final checks. This includes work before entering the interval controller. F07-C1 separately compares the mathematical operations with both hosts. The receipt records 63 restored project imports and 19 fresh axiom queries under Lean 4.35.0-rc3. It reuses the recorded external package identity. The combined release build remains separate.
+The [first receipt](benchmarks/interval-growth47-48.json) records 63 restored project imports and 19 fresh axiom queries. The [combined interval receipt](benchmarks/interval-phase47-48.json) adds eight project imports and checks all 70 declarations in the four files below. Both use Lean 4.35.0-rc3 and the recorded external package identity. The combined release build remains separate.
 
-From the `lean` directory with the pinned packages, recheck the dependencies and proof using
+### Selection and exhaustion
+
+A selection can fail after consuming the last call. It then contributes no refinement row. Counting only successful rows would miss its cost. The [arithmetic proof](../scripts/CheckIntervalArithmetic.lean) uses `Visits` to record every selection under the equations of `runPublic`. Its final case charges the last unsuccessful attempt. Immediate return and zero fuel are distinct from an attempted selection.
+
+For $Q$ calls left on entry, the phase makes at most $Q+1$ selections. Each visited nonempty window consumes at least one call. There are at most $Q$ such windows and $8Q$ slots for the direct prefix checks. For each window, Lean checks that the eight-position prefix followed by bisection returns the same first index as the counted reference. When the prefix succeeds the bisection cost is zero.
+
+Write $d$ for the endpoint bit width. Each bisection uses at most $d$ internal nodes. The leaf contributes no range predicate. Each internal node evaluates two prefix differences with four Euclidean floor sums in total. Each sum has at most $2d$ nonzero-divisor frames. Thus the hybrid tails together have at most $8Qd^2$ frames. The alternative full-bisection reference has a depth count of at most $Q(d+1)$ including leaves. The alternative cost is excluded from the hybrid total.
+
+| Worst-case quantity at two million calls | 256-bit width | 768-bit width |
+| --- | ---: | ---: |
+| Endpoint bits $d$ | 242 | 754 |
+| Full-bisection depth count | 486,000,000 | 1,510,000,000 |
+| Hybrid Euclidean frames | 937,024,000,000 | 9,096,256,000,000 |
+| Euclidean register bits $W$ | 791 | 2,327 |
+| Floor-sum charge in the model below | 11,144,472,455,424,000,000 | 936,004,196,624,640,000,000 |
+
+**Integer sizes and cost model.** The count argument never increases at a Euclidean descent. The other three inputs stay within the same bound $K=2^{d+21}$, including on an unsuccessful run. The products, affine numerators and accumulated sums fit below $3K^3$, hence $W=3(d+21)+2$ bits suffice. The [floor-sum proof](../scripts/CheckIntervalBitCost.lean) counts a test, addition or subtraction as $W$ units, a multiplication as $W^2$ and a division or remainder as $2W^2$. These are fixed-width schoolbook charges. The two occurrences of the reduced affine numerator each pay their own arithmetic.
+
+Each frame pays $5W+13W^2$ and a nonterminal frame pays another $2W+6W^2$. With $F$ frames in $L$ nonempty chains, the exact charge in this model is
+
+$$
+F(5W+13W^2)+(F-L)(2W+6W^2).
+$$
+
+The displayed ceiling drops the terminal discount. It deliberately combines worst cases. It gives no prediction of wall time, typical work or machine instructions.
+
+### Retained interval state
+
+The [storage proof](../scripts/CheckIntervalStorage.lean) applies when the initial counter plus remaining budget is at most two million. It constructs an injective code for every state in the successful prefix, including the final state on exhaustion. Each of at most 185 pairs has two $d$-bit endpoints. The endpoints are positive, so zero padding distinguishes different list lengths. A previous value uses $d+1$ bits, with zero denoting absence. The counter and peak use 21 and 8 bits.
+
+| Lossless representation | 256-bit width | 768-bit width |
+| --- | ---: | ---: |
+| One retained state, $371d+30$ bits | 89,812 | 279,764 |
+| Before and after states, raw and sorted lists together | 358,704 | 1,117,488 |
+
+The second code assumes no sharing. The proof checks its injectivity and the validity of the snapshot at each refinement. It concerns the listed mathematical values. Stack frames, allocator overhead and language-specific object layouts are outside this figure.
+
+**F07-B1 remains open.** Charge the direct checks, scans, refinement and public powers. Bound remaining arithmetic workspace and combine the interval results with entry and exit costs on every branch. F07-C1 separately compares the mathematical operations with both hosts. No statistical premise is used in these resource bounds.
+
+### Replaying the interval proofs
+
+From the project root, use the [interval replay](../scripts/replay_interval_phase.py) after generating the [tracked plan](PROOF_COVERAGE.md#tracked-lean-inventory). It fingerprints the installed compiler and package artifacts, checks all 71 project imports against the pinned closure, then recompiles the four supplemental files in a temporary directory. The 70 full names and individual axiom lists must agree with the receipt. Each compilation of a supplement runs at `-M 2048`. Only matching source checkpoints are reused.
 
 ```text
-lake build PaddingWholeWork47 PaddingWindowThreshold48 PaddingMergedSeparation47 PaddingPublicEarlyController47
-lake env lean -M 2048 --root=../scripts ../scripts/CheckIntervalGrowth.lean
+python scripts/forecast_tracked_lean.py verify --emit-plan
+python scripts/replay_interval_phase.py
+```
+
+For manual inspection from the `lean` directory with pinned dependencies, run the commands below in order. The first three proof files produce local imports for their successors.
+
+```text
+lake build PaddingWholeWork47 PaddingWindowThreshold48 PaddingMergedSeparation47 PaddingPublicEarlyController47 PaddingEuclidDepth47 PaddingFastSourceChoice47 PaddingFastQuotientCertificate47
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalGrowth.olean ../scripts/CheckIntervalGrowth.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalArithmetic.olean ../scripts/CheckIntervalArithmetic.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalStorage.olean ../scripts/CheckIntervalStorage.lean
+lake env lean -M 2048 --root=../scripts ../scripts/CheckIntervalBitCost.lean
 ```
 
 ### A common event across all choices

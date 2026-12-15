@@ -46,7 +46,9 @@
     "jointZero": "docs/benchmarks/joint-zero47-48.json",
     "jointZeroSha256Lf": "63c29d1ed9be5fe21b548a92f9d45bb2d98b6fe822bead517fd9b56efc906a77",
     "intervalGrowth": "docs/benchmarks/interval-growth47-48.json",
-    "intervalGrowthSha256Lf": "930f65bdbffb8f2cf060623da35060d80024fb3251934e5ff74474b00b431f5e"
+    "intervalGrowthSha256Lf": "930f65bdbffb8f2cf060623da35060d80024fb3251934e5ff74474b00b431f5e",
+    "intervalPhase": "docs/benchmarks/interval-phase47-48.json",
+    "intervalPhaseSha256Lf": "0978f5c2c6920a51f9cb92b1c6f2195f94cba85f59fe0b9b8c3717ddeb8a78c5"
   },
   "cleanSourceCheckpoint": {
     "throughSet": 7,
@@ -251,8 +253,8 @@
       ],
       "status": "open",
       "dependsOn": [],
-      "progress": "The interval controller has deterministic bounds for peak components, refinement proposals, merge visits, measured sort comparisons and refinement product and numerator sizes through exhaustion at both widths.",
-      "exit": "Combine the interval bounds with entry, selection including unsuccessful exits, arithmetic costs, live storage and final checks into a whole-run resource theorem. Diagnostic expansion is outside the production resource scope."
+      "progress": "For both widths the interval phase bounds refinement and selection through the final unsuccessful visit. Lean checks the hybrid Euclidean frame count, a fixed-width cost for these floor sums, and injective codes for every state and refinement snapshot.",
+      "exit": "Complete bit charges for direct checks, scans, refinement and final powers. Bound remaining arithmetic workspace and combine with entry and exit costs on every branch. Diagnostic expansion is outside the production resource scope."
     },
     {
       "id": "F07-C1",
@@ -405,7 +407,7 @@
       "step": 1,
       "gate": "F07-B",
       "dependsOn": [],
-      "nextEvidence": "Compose the interval controller counts and bit widths with the remaining F07-B1 costs through all exits. Preserve the accepted fixed-message evidence and revalidate it if the tested conditions change.",
+      "nextEvidence": "Extend the Euclidean charge to the remaining arithmetic, prove simultaneous workspace caps, and join entry and exit costs to both width theorems. Preserve the accepted fixed-message validation scope.",
       "status": "open"
     },
     {
