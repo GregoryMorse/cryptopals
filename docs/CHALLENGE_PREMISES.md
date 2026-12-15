@@ -15,6 +15,8 @@ The probability target is per challenge. There is no single experiment in which 
 
 **F07-B2 accepted for 47 and 48, 2026-12-14.** The [fixed-message validation](PADDING_47_48_SOURCE_MAP.md#fixed-message-validation) observed zero wrong or missing messages in 128 and 64 fresh-padding trials of the Python reference exercises. The upper confidence limits on failure are **2.8409% for 47** and **5.6010% for 48**. The 95% figure describes simultaneous coverage of both limits. Stronger population guarantees are optional research. Changes to the tested sources or trial law require revalidation.
 
+The [secondary 19-in-20 calculation](PADDING_47_48_SOURCE_MAP.md#the-19-in-20-benchmark) uses those same observations. If either exercise succeeds at most 95% of the time, the probability of zero failures in both samples is at most `(19/20)^64`, about 3.7524%. The threshold was considered after observing the results. The original confidence limits remain in force.
+
 ## Per-challenge boundaries
 
 The middle column is the upper bound registered for the whole bad event within the row's scope. The right column highlights assumptions that change the meaning of success. Full hypotheses and source hashes are available from the inventory command below.

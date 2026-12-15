@@ -1,0 +1,142 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "compilerSha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
+  "passed": true,
+  "asOf": "2026-12-15",
+  "scope": "Secondary fixed-threshold calculation on the original trials. No new draws. The original simultaneous confidence limits remain the prospective analysis.",
+  "prospective": false,
+  "unconditionalPopulationGuarantee": false,
+  "replacesPrimaryAnalysis": false,
+  "validation": "docs/benchmarks/fixed-padding-validation47-48.json",
+  "validationSha256Lf": "e809d8b0ac04077b34302a40530d6707f0f53f9d36cd5434892113f3b6adccc5",
+  "appliesTo": "python-reference-fixed-key-and-message",
+  "trials": [
+    128,
+    64
+  ],
+  "observedFailures": [
+    0,
+    0
+  ],
+  "rule": "both-counts-zero",
+  "nullHypothesis": "either-failure-rate-at-least-1/20",
+  "maximumFalsePositiveProbability": {
+    "numerator": "6921981926137087576636956665404142898527372227760574567236831247644037253481253121",
+    "denominator": "184467440737095516160000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "proofs": {
+    "scripts/CheckFiniteValidation.lean": {
+      "sha256Lf": "47ce8f388f56f05a922536421ae9f01ee32361bcdb3088bf7e6e81d8d7f80b22",
+      "runs": [
+        {
+          "seconds": 15.796,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1098682368,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.FiniteValidation.recurrence": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.FiniteValidation.cdf_mono": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.FiniteValidation.cdf_antitone": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.FiniteValidation.integer_tail": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.FiniteValidation.missed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.FiniteValidation.count_law": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.FiniteValidation.one_sided": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.FiniteValidation.simultaneous": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.FiniteValidation.upper_certified": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.FiniteValidation.observed47": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.FiniteValidation.observed48": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.FiniteValidation.coverage": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "scripts/CheckAllClear.lean": {
+      "sha256Lf": "ee9fdc9ce722624f4d111356d566c9bafe7c61f289dea0e380aaf998326f0a7a",
+      "runs": [
+        {
+          "seconds": 13.78,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1059409920,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.AllClear.clean_mass": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.AllClear.joint": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.AllClear.nineteen_of_twenty": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.AllClear.error_decimal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.AllClear.boundary": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  }
+}

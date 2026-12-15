@@ -38,9 +38,10 @@ counts logarithmically, proves the eight-window hybrid equals full bisection,
 and proves the compact selector preserves answers and query counts. The local
 gap is therefore removed from the normal single-interval
 host route. The constructed modulus is not certified as an RSA semiprime or
-reachable; full refinement and budget-exhaustion
-bounds remain open. The production resource claim concerns `trace=None`;
-optional diagnostic tracing expands skipped windows and can emit exponentially
+reachable. The [interval proof](#interval-growth) now covers refinement counts
+through exhaustion. Whole-run cost bounds remain open. The production resource
+claim concerns `trace=None`. Optional diagnostic tracing expands skipped
+windows and can emit exponentially
 many bands on the local abstract gap family, while fixture trace correctness is
 still checked.
 The [Lean no-result theorem](benchmarks/padding-public-early-exhaustion47-proofs.json)
@@ -48,15 +49,47 @@ rules out silent early failure on an honest reachable interval state; all
 modeled no-result outcomes consume the supplied query budget. It does not
 bound the chance of that budget being exhausted.
 
-The nonunit route now aligns with the existing Lean factor theorem. It does
-not affect the two fixed unit-ciphertext transcripts or close the remaining
-unit-route resource and failure-probability obligations.
+The nonunit route now aligns with the existing Lean factor theorem. It leaves
+the two fixed unit-ciphertext transcripts unchanged. The accepted statistical
+statement covers only the [fixed-message experiments](#fixed-message-validation).
 
 ## What the budget proofs establish
 
-The current deterministic first stages rule out a general `2^-128` result
-under the following laws. These are counts of finite sets. Neither proof
-treats replies to successive queries as independent trials.
+The interval argument bounds the work performed within a budget. Separate
+finite counts rule out a general `2^-128` failure bound under the input laws
+below. Neither count assumes independent replies to successive queries.
+
+### Interval growth
+
+The [Lean proof](../scripts/CheckIntervalGrowth.lean) and [checked result](benchmarks/interval-growth47-48.json) cover the mathematical interval controller starting from its one initial interval. They apply to any answers, including when the controller stops early or uses all the remaining calls. Write $Q$ for the remaining budget, $n$ for the modulus and $B$ for the interval width. The initial counter can already be nonzero.
+
+The peak number of components and the number of proposed intersections in **each** refinement are at most
+
+$$
+K(Q)=\left\lfloor\frac{2n+3BQ}{n}\right\rfloor.
+$$
+
+The key is to count the extra pieces created by a change in scale. The earlier scale bounds the width of each surviving piece. The disjoint pieces together span at most $B$, so their extra costs can be summed before rounding. Empty intersections count as proposals. Surviving pieces are already ordered, so the measured insertion sort needs at most one comparison per piece. The proof uses a history as a logical witness. It does not charge the implementation for storing that history.
+
+For either full width, $32768B\le n<65536B$. With $Q\le 2{,}000{,}000$ the bound becomes $2+\lfloor 6{,}000{,}000/32768\rfloor=185$.
+
+| Quantity | Proved limit at either width |
+| --- | ---: |
+| Calls since entry | $Q$ |
+| Final public power checks | 3 |
+| Peak components and proposals per refinement | 185 each |
+| Total proposals, merge visits and modeled sort comparisons | $QK(Q)\le 370{,}000{,}000$ each |
+
+The specific products and division numerators in `RowBits` have absolute value below $32B^2$. That gives 485 magnitude bits at $B=2^{240}$ and 1,509 at $B=2^{752}$. These are upper limits on integer magnitudes. They say nothing about elapsed seconds or allocator overhead.
+
+**F07-B1 remains open.** The next proof must combine these counts with entry, selection including the last unsuccessful search, integer arithmetic costs, live storage and final checks. This includes work before entering the interval controller. F07-C1 separately compares the mathematical operations with both hosts. The receipt records 63 restored project imports and 19 fresh axiom queries under Lean 4.35.0-rc3. It reuses the recorded external package identity. The combined release build remains separate.
+
+From the `lean` directory with the pinned packages, recheck the dependencies and proof using
+
+```text
+lake build PaddingWholeWork47 PaddingWindowThreshold48 PaddingMergedSeparation47 PaddingPublicEarlyController47
+lake env lean -M 2048 --root=../scripts ../scripts/CheckIntervalGrowth.lean
+```
 
 ### A common event across all choices
 
@@ -122,10 +155,27 @@ or one if none qualifies. With `k = 0` this reduces to `(1 − u)^n ≤ 1/40`. I
 
 The experiment covers the returned message. It does not certify every internal byte or diagnostic counter. The separate one-byte/key experiment for 47 and the full-residue or unit laws for 48 have different populations. No numerical transfer is claimed for those populations, new keys, the manual route or C#. The [ledger checker](../scripts/check_live_closure_ledger.py) verifies the sample digest, source pins, complete trial accounting, arithmetic and proof receipt. Rechecking these rows adds no independent samples.
 
-To recheck the mathematical rule from the `lean` directory with the pinned packages, run
+### The 19-in-20 benchmark
+
+**Secondary calculation, 2026-12-15.** The 19-in-20 question came after the original results. This calculation uses the same 192 observations. The prospective analysis above remains the basis of F07-B2.
+
+Suppose **either** exercise has a true success probability at most $19/20$. How likely is a clean sweep in **both** groups? The weaker population must itself have produced a clean sweep. If that is 47, the probability is at most $(19/20)^{128}$. If it is 48, the bound is $(19/20)^{64}$. The larger number covers both possibilities, even if the groups are dependent.
+
+$$
+\Pr(\text{zero failures in both groups}) \le
+\max\{(19/20)^{128}, (19/20)^{64}\} =
+(19/20)^{64} \approx 3.752414\%.
+$$
+
+This bound is sharp under the trial model. If 47 always succeeds, 48 succeeds with probability exactly $19/20$ on each fresh draw and all outcomes are counted exactly, equality holds. Pooling 192 trials would incorrectly assume the two populations share a rate. The joint rule makes no claim after even one failure. The original procedure reports two limits for every outcome.
+
+The [five Lean theorems](../scripts/CheckAllClear.lean) and [replay record](benchmarks/joint-zero47-48.json) verify the inequality and boundary case. The percentage is a sampling probability under the stated hypothesis. It gives neither the probability that the hypothesis is true nor an unconditional guarantee of future performance. The same fixed keys, messages, Python implementation, timeouts and exhaustion rules apply.
+
+To recheck both statistical files from the `lean` directory after building the dependencies, run
 
 ```text
-lake env lean -M 2048 --root=../scripts ../scripts/CheckFiniteValidation.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckFiniteValidation.olean ../scripts/CheckFiniteValidation.lean
+lake env lean -M 2048 --root=../scripts ../scripts/CheckAllClear.lean
 ```
 
 ### What failure rate follows from partial outcomes?

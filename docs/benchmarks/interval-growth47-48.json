@@ -1,0 +1,213 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc3",
+  "compilerSha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
+  "passed": true,
+  "asOf": "2026-12-15",
+  "scope": "Mathematical interval controller from initialState through any exit. Only the listed costs are bounded.",
+  "completeF07B1": false,
+  "hostCorrespondence": false,
+  "probabilityClaim": false,
+  "imports": [
+    "PaddingWholeWork47",
+    "PaddingWindowThreshold48",
+    "PaddingMergedSeparation47",
+    "PaddingPublicEarlyController47"
+  ],
+  "restoredProjectModules": 63,
+  "inputsSha256Lf": {
+    "lean/Hex.lean": "b1eb79b079d1fae2b24ea0ce298d8f411309563f77d91001c35d52fed5dd57c4",
+    "lean/IntegerRoots.lean": "8b56239efea28b183439cf42e2716272da54d52c75a903277840faf302065366",
+    "lean/MerkleDamgard.lean": "9978c75292fbe61d997d0924d7a3377f944a3ee4e873cc0f9dc97c770b1774fe",
+    "lean/ModularArithmetic.lean": "3c8d663af167ea26222ae83cad21a1ee210714c7be6cde68802f003f4683b838",
+    "lean/PaddingAcceptedMilestone.lean": "121efdb067a06308837382efd2ea520fd67b0e5d03f7e35620a1941ba4648745",
+    "lean/PaddingAdaptiveCanonical47.lean": "c7d0e703558219101c50d316a59bab04f9c45e603c57960008a26edb8a366b84",
+    "lean/PaddingAdaptiveDomain47.lean": "ac3d2924d84ab45e4d1127c836ae8c48458df19398efee267de6dc5d1f14d0d1",
+    "lean/PaddingAdaptiveRefine47.lean": "b939364f889ee688a8c0626b8f2fc8310450170419c9a9bb2ab88aa9a1895d36",
+    "lean/PaddingBandProgress.lean": "42b31135ee609f778c591a25f5e93a7b1b3ddaf88a7f5c75e6ac5fc2ec86285d",
+    "lean/PaddingCanonicalHistory47.lean": "44b0826d6956ec472f4551a3fdb1a9c87266148b2522f2d3b2a035f9a571c592",
+    "lean/PaddingCanonicalMultiplier47.lean": "63b6d3e8f090b45f9119348a9f468149a57af646ebb7a926d4bb3cd5fe569360",
+    "lean/PaddingFastWindowCount47.lean": "b2630ab97fc8e340b7fd64a0675808ffd1510904551270f15510a3af63401682",
+    "lean/PaddingFastWindowReadout47.lean": "66a3546559024794a0c9404302f1bb2fcdce9f927983cf1077c8db2cc07f8dcf",
+    "lean/PaddingFirstStepWork47.lean": "eee3231ee4883c5e6aa3a8a78e38324a96b280a175cbaf5f1e6774ed3a747f54",
+    "lean/PaddingFloorSumEuclid47.lean": "d42185e65f9fcda65c5f764fcbdc331207327bd29b4cf666db3e33bc04e1b562",
+    "lean/PaddingFloorWindowCount47.lean": "2dae598a0bd802730ba8c9bd87eab65549adb3a2a6a04605c7b71f249fa7549b",
+    "lean/PaddingIntervals.lean": "1d9120a09c2596e140f0c5d395d796102198c253f1f89fb777786df160f176de",
+    "lean/PaddingMergedComponentBound47.lean": "a277cdeba6054e05723b2f2ac37cc38e85052c9ceb99b3f5698586b32281289e",
+    "lean/PaddingMergedSeparation47.lean": "f456afc1044b3d7bc785d12b099154b96daa17c9c79e20bb2621e33144679272",
+    "lean/PaddingMilestoneSeekBudget47.lean": "352f52a420a62930ffab2cd22c1a30ebb51b9505e6cddac8297b1ab44f71535e",
+    "lean/PaddingMultiLinearWork47.lean": "8a68fbe808da612fec79ecc81c9ae3d12ccf55175ef5d648e68358f2e6e8e29a",
+    "lean/PaddingMultiWindowCount47.lean": "04bc7475dcdc053e3b0489a12c3dc974e747725fb37a9f7ce621475e6424214f",
+    "lean/PaddingMultiplierGrowth47.lean": "ea79c37c192fb632c07890cdbb407363810275f2779e81be45332db95fccbb4f",
+    "lean/PaddingOracleConcrete47.lean": "0c792c36fc77069bae19bd3887a6e2d0219d82b348a9fad0364eb9e5e183ec96",
+    "lean/PaddingOracleHistory.lean": "a8ad52b83c3e116e654edc1aa86ff475cc2fb409b6f1d4755de1050920e7957e",
+    "lean/PaddingOracleHostMerge.lean": "1f2a687536ac9fac2bed212af1fa7cef7cbfbfc9b41855029aa72e456950d499",
+    "lean/PaddingOracleHostRefine.lean": "d2856c6aed53c87568ab0e38e44344e567d9da8df705725582410c80fb37b90b",
+    "lean/PaddingOracleSearchGap.lean": "10f990f50b282bdfcc3b29f1bbb7ccc70be3be05c7188fb4646fb3b7c50af795",
+    "lean/PaddingOracleSourceTrace.lean": "f1fb846992dee4056ea26dc8d1d1174002cc9cf26e52c525ba9595ae79b6c2c0",
+    "lean/PaddingPublicCandidateReadout47.lean": "ab1ad9737a50fa165ac7b9e76d108f5b6855df03587b2b452b5c8a5e0ffb4488",
+    "lean/PaddingPublicEarlyController47.lean": "05576a50c2bd04d252115940827bd6ba618600fc45c0cb99a051c00c32195bcf",
+    "lean/PaddingPublicIntervalReadout47.lean": "af65c563f47ad13851cbfd186d4c1a01bd6d1606ce08081772170f7d050883df",
+    "lean/PaddingPublicTerminalController47.lean": "700e0b4d420dca07ef4fd8eab8f1b7d44e12ad16caca7a0f02e9254e485ea653",
+    "lean/PaddingQuotientLower47.lean": "224228db208c870cc20783c097dc2e472e02defca1d0f41674c5a44abb72ce77",
+    "lean/PaddingQuotientSpan48.lean": "e6e54b59380829eaa4319b04d21afbf1ee64fc4f6a040df7c92e50dc92d8159b",
+    "lean/PaddingQuotientWidth47.lean": "07dc333fe5b94a4a1ed8e106244a758b0aa78a294d6c16c0a15fc44a1fe458df",
+    "lean/PaddingRefinementWork47.lean": "dfa39be4c5ece25f7b64192e24b77c89704b70e06c7854765c54e5f0e0776ede",
+    "lean/PaddingRunStepBudget47.lean": "e6fbd61026af2e93a2546acad1b23e9dcc878e4fc56a156eb2664bc3812fc421",
+    "lean/PaddingSignedFastCount47.lean": "7c475e8ad0f7f4b60e0b8d9a5d8f6e2706e369a15f18e750bb48fec52f2dd0cf",
+    "lean/PaddingSignedMultiReadout47.lean": "184ac8e80a33a8a2abf2d7b88e96ecb3af21a15e9af6a8254d06c4c6ac1aeb48",
+    "lean/PaddingSignedResidue47.lean": "b061caf3a6e0d27c13ef556e0d1d4cba831ee6125ce7b67df4ecfc380c007620",
+    "lean/PaddingSingleExactBudget47.lean": "1237ecb8b24cabf4adf7523a79f60e3cc327337c8168dfbe2353d29b0bea4a59",
+    "lean/PaddingSingleWindowWork47.lean": "84bf0fe479b95ab17fe495f5f55e13cb966001804eec5f504f66575399f5c75a",
+    "lean/PaddingSourceController.lean": "1a35a43777776ed6c215f3e3a9e8af0a10cfb42d5537e3644b8a2b8c83b36c75",
+    "lean/PaddingSourceScan.lean": "65e9969c7f403dc852e2ebb9b00bc7cdcbb6b078f3caac6d72894d9ff219fe0f",
+    "lean/PaddingSourceSeek.lean": "15e6bab8c433afd1395384ba24440e3c5d5cb5c26787aaf6b53803a88115809c",
+    "lean/PaddingSourceSingle.lean": "87582d3a7cec213c2a1bfab43ae5f6d1694f2838f6ddccb2736295fbb9321815",
+    "lean/PaddingWholeMultiplierCap47.lean": "a9d73bb60c611faa00ebfd0dd8c2a9dc55375fd25c5a41a42b36a7a28d29bb71",
+    "lean/PaddingWholeWork47.lean": "182b1ac43f5ee5c5756da797e4bff52db066979ed420fb97208576a83ab5712c",
+    "lean/PaddingWindowRefine47.lean": "0e74e9e78baaebcf68de4f96d35e73a843afc19f4cad5fbe7d7cbadf289c6b14",
+    "lean/PaddingWindowThreshold48.lean": "4d20ebc3f93b461dcc0e56512a1b871ee75a560082763dd75bc7c696891ffc2e",
+    "lean/PaddingWindowWork47.lean": "b73e3da48cb333dc45ca568a4300ad3ec34885a6d56cf1245f9440531645366d",
+    "lean/SHA256.lean": "23336fdff121b5b89e5af0322cd1bc37b2ba11f7dd20dc8b29993d05a55acb22",
+    "lean/Search.lean": "9c7ce7f6ea6b2563b22c7849b2be73eab0c20b862734c8b1bae12911f567f510",
+    "lean/Solution1_2.lean": "cb1e57751ba31b544effb4c4a913fe24cdb7789aa9753584cce93da1c9ae80f9",
+    "lean/Solution1_3.lean": "b9b9180864755e23d89f39bfc539935c3a0ecd3851f618f7185631a7d6b38a72",
+    "lean/Solution5_36.lean": "c67040b6f10afe5566080eab675ef93301133b1d02b576f6b11db9a4aeedf49a",
+    "lean/Solution5_39.lean": "cb05a9b6ea8f1e46df1d85bf4fb3c8c512d1e761e30fc6b016ff0d877bad268d",
+    "lean/Solution5_40.lean": "22f4f0ce84d2b0f1418fc41ac2c179aee6a397d94580cff71c0cfaba1c843029",
+    "lean/Solution6_41.lean": "5de45acc172bc60ccdc04b0a2ae30791fe5d1513d708d3a2473ad7e0726a5b34",
+    "lean/Solution6_47.lean": "8856d5f0c6407a6c6dab852af0724fa542a304bbda0b98e04290809c06e0439d",
+    "lean/Solution6_48.lean": "3cb75717ae7cf198da0d13e56290603356c3be6aadf6e627ffae1edfadf4261c",
+    "lean/TwoPrimePowerRoundtrip.lean": "1e8a5aacba8be6b7f92763b50c3b274611ab2cbd16896d8e191bd360bb0bdb70",
+    "lean/lake-manifest.json": "fbc50eb660f1b4dcd97aadabf5d98ece08441fd2ae644951a23fd81f10099d9b",
+    "lean/lakefile.toml": "8bef71b39f38fb76f5020ad73da9691f60604ca7ea3d6e2f5943f6f0264a4617",
+    "lean/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47"
+  },
+  "externalIdentityFrom": "docs/benchmarks/clean-source-through-7.json",
+  "freshExternalFingerprint": false,
+  "bounds": {
+    "widths": [
+      256,
+      768
+    ],
+    "minRatio": 32768,
+    "entryBudgetMax": 2000000,
+    "peakComponents": 185,
+    "perStepProposals": 185,
+    "proposals": 370000000,
+    "mergePasses": 370000000,
+    "measuredSortComparisons": 370000000,
+    "finalPublicPowers": 3,
+    "refinementProductAndNumeratorMagnitudeBits": [
+      485,
+      1509
+    ]
+  },
+  "proofs": {
+    "scripts/CheckIntervalGrowth.lean": {
+      "sha256Lf": "ec420ccd0fb407c6e4ad466ccba247feadbcc96ea1d9b57283d5da672ab7a901",
+      "runs": [
+        {
+          "seconds": 19.65,
+          "leanCapMiB": 2048,
+          "peakWorkingSetBytes": 1534562304,
+          "exitCode": 0,
+          "warnings": 0
+        }
+      ],
+      "axiomDependencies": {
+        "Cryptopals.IntervalGrowth.width_product": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.refined_narrow": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.linear_proposals": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.cap_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.cap_mono": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.initial_control": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.transition_charge": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.advance": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.raw_ordered": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.linear_sort": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.row_bits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.width_bits": [
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.prefix_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.public_history": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.public_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.default_capacity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.full_width_cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.width256": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.IntervalGrowth.width768": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  }
+}

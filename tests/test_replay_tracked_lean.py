@@ -104,6 +104,84 @@ def test_fixed_validation_rejects_adjustments_even_after_repinning(tmp_path, cha
         ledger.check_fixed_validation(entry)
 
 
+def test_supplemental_bounds_match_live_sources():
+    ledger = replay.ledger
+    ledger.check_supplemental_bounds(json.loads(ledger.LEDGER.read_bytes()))
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        {"prospective": True},
+        {"replacesPrimaryAnalysis": True},
+        {"unconditionalPopulationGuarantee": True},
+        {"rule": "one-clean-group"},
+        {"trials": [128, 128]},
+        {"observedFailures": [0, 1]},
+        {
+            "maximumFalsePositiveProbability": {
+                "numerator": str(19**192),
+                "denominator": str(20**192),
+            }
+        },
+    ],
+)
+def test_joint_calculation_rejects_relabeling_or_pooling(tmp_path, change):
+    ledger = replay.ledger
+    data = json.loads(ledger.LEDGER.read_bytes())
+    pins = data["supplemental47and48"]
+    rec = json.loads((ledger.ROOT / pins["jointZero"]).read_bytes())
+    rec.update(change)
+    raw = json.dumps(rec).encode()
+    path = tmp_path / "secondary.json"
+    path.write_bytes(raw)
+    pins.update(jointZero=str(path), jointZeroSha256Lf=sha256(raw).hexdigest())
+    with pytest.raises(ValueError, match="joint zero-failure"):
+        ledger.check_supplemental_bounds(data)
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        "completeF07B1",
+        "hostCorrespondence",
+        "probabilityClaim",
+        "inputs",
+        "axioms",
+        "source",
+        "peakComponents",
+        "entryBudgetMax",
+        "measuredSortComparisons",
+        "refinementProductAndNumeratorMagnitudeBits",
+    ],
+)
+def test_interval_bounds_reject_drift_after_repinning(tmp_path, change):
+    ledger = replay.ledger
+    data = json.loads(ledger.LEDGER.read_bytes())
+    pins = data["supplemental47and48"]
+    rec = json.loads((ledger.ROOT / pins["intervalGrowth"]).read_bytes())
+    proof = rec["proofs"]["scripts/CheckIntervalGrowth.lean"]
+    if change == "inputs":
+        rec["inputsSha256Lf"].pop("lean/PaddingIntervals.lean")
+        rec["restoredProjectModules"] -= 1
+    elif change == "axioms":
+        proof["axiomDependencies"]["Cryptopals.IntervalGrowth.width768"].clear()
+    elif change == "source":
+        proof["sha256Lf"] = "0" * 64
+    elif change in rec["bounds"]:
+        rec["bounds"][change] = 0
+    else:
+        rec[change] = True
+    raw = json.dumps(rec).encode()
+    path = tmp_path / "cost.json"
+    path.write_bytes(raw)
+    pins.update(
+        intervalGrowth=str(path), intervalGrowthSha256Lf=sha256(raw).hexdigest()
+    )
+    with pytest.raises(ValueError, match="interval|IntervalGrowth"):
+        ledger.check_supplemental_bounds(data)
+
+
 def test_failure_law_evidence_matches_the_live_sources():
     ledger = replay.ledger
     entry = json.loads(ledger.LEDGER.read_bytes())["counterexamples47and48"]

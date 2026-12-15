@@ -288,6 +288,152 @@ def check_statistical_acceptance(data: dict) -> None:
     )
 
 
+def check_supplemental_proof(rec: dict, stem: str, names: list[str]) -> None:
+    """Check the precise query order and axiom lists against the Lean source."""
+    src = f"scripts/Check{stem}.lean"
+    raw = (ROOT / src).read_bytes().replace(b"\r\n", b"\n")
+    proof = rec["proofs"][src]
+    runs = proof["runs"]
+    deps = proof["axiomDependencies"]
+    full = ["Classical.choice", "Quot.sound", "propext"]
+    exceptions = {
+        "width_bits": ["propext"],
+        "public_history": ["Quot.sound", "propext"],
+    }
+    require(
+        rec["passed"] is True
+        and rec["toolchain"] == "leanprover/lean4:v4.35.0-rc3"
+        and sha256(raw).hexdigest() == proof["sha256Lf"]
+        and len(runs) == 1
+        and runs[0]["leanCapMiB"] == 2048
+        and runs[0]["warnings"] == runs[0]["exitCode"] == 0
+        and re.findall(r"^#print axioms (\S+)", raw.decode(), re.MULTILINE) == names
+        and list(deps) == [f"Cryptopals.{stem}.{name}" for name in names]
+        and all(
+            ax == exceptions.get(name, full)
+            for name, ax in zip(names, deps.values(), strict=True)
+        ),
+        f"Stale {stem} proof or incorrect axiom report",
+    )
+
+
+def check_supplemental_bounds(data: dict) -> None:
+    """The secondary test and the interval cost theorem have separate scopes."""
+    pins = data["supplemental47and48"]
+    primary = data["counterexamples47and48"]
+    sample = checked_json(primary["validation"], primary["validationSha256Lf"])
+    trial = checked_json(pins["jointZero"], pins["jointZeroSha256Lf"])
+    results = [sample["outcomes"][ch] for ch in ("47", "48")]
+    n = min(trial["trials"])
+    require(
+        trial["prospective"]
+        is trial["unconditionalPopulationGuarantee"]
+        is trial["replacesPrimaryAnalysis"]
+        is False
+        and trial["appliesTo"] == data["statisticalAcceptance47and48"]["appliesTo"]
+        and trial["validation"] == primary["validation"]
+        and trial["validationSha256Lf"] == primary["validationSha256Lf"]
+        and trial["compilerSha256"] == sample["compilerSha256"]
+        and trial["proofs"][sample["proof"]]["axiomDependencies"]
+        == sample["axiomDependencies"]
+        and trial["trials"] == [r["trials"] for r in results] == [128, 64]
+        and trial["observedFailures"] == [r["failures"] for r in results] == [0, 0]
+        and trial["rule"] == "both-counts-zero"
+        and trial["nullHypothesis"] == "either-failure-rate-at-least-1/20"
+        and trial["maximumFalsePositiveProbability"]
+        == {"numerator": str(19**n), "denominator": str(20**n)}
+        and 37524 * 20**n < 10**6 * 19**n < 37525 * 20**n,
+        "Incorrect joint zero-failure calculation or scope",
+    )
+    check_supplemental_proof(
+        trial,
+        "FiniteValidation",
+        [name.rsplit(".", 1)[1] for name in sample["axiomDependencies"]],
+    )
+    check_supplemental_proof(
+        trial,
+        "AllClear",
+        ["clean_mass", "joint", "nineteen_of_twenty", "error_decimal", "boundary"],
+    )
+
+    cost = checked_json(pins["intervalGrowth"], pins["intervalGrowthSha256Lf"])
+    inputs = cost["inputsSha256Lf"]
+    # Pin the complete source manifest so deleting an input can't hide a stale import.
+    manifest = json.dumps(inputs, sort_keys=True, separators=(",", ":")).encode()
+    require(
+        sha256(manifest).hexdigest()
+        == "6903788528e02b70633d660e171c4eb13f05abfc04f60f507389315401ee849a"
+        and cost["restoredProjectModules"] == sum(p.endswith(".lean") for p in inputs)
+        and all(
+            sha256((ROOT / p).read_bytes().replace(b"\r\n", b"\n")).hexdigest() == h
+            for p, h in inputs.items()
+        ),
+        "Changed interval proof inputs",
+    )
+    budget = 2_000_000
+    ratio = 2**15
+    components = 2 + 3 * budget // ratio
+    total = budget * components
+    widths = [256, 768]
+    require(
+        cost["completeF07B1"]
+        is cost["hostCorrespondence"]
+        is cost["probabilityClaim"]
+        is False
+        and cost["freshExternalFingerprint"] is False
+        and cost["externalIdentityFrom"] == data["cleanSourceCheckpoint"]["receipt"]
+        and cost["compilerSha256"] == trial["compilerSha256"]
+        and cost["imports"]
+        == [
+            "PaddingWholeWork47",
+            "PaddingWindowThreshold48",
+            "PaddingMergedSeparation47",
+            "PaddingPublicEarlyController47",
+        ]
+        and cost["bounds"]
+        == dict(
+            widths=widths,
+            minRatio=ratio,
+            entryBudgetMax=budget,
+            peakComponents=components,
+            perStepProposals=components,
+            proposals=total,
+            mergePasses=total,
+            measuredSortComparisons=total,
+            finalPublicPowers=3,
+            refinementProductAndNumeratorMagnitudeBits=[
+                2 * (w - 16) + 5 for w in widths
+            ],
+        ),
+        "Invalid interval bound or unsupported whole-run claim",
+    )
+    check_supplemental_proof(
+        cost,
+        "IntervalGrowth",
+        [
+            "width_product",
+            "refined_narrow",
+            "linear_proposals",
+            "cap_iff",
+            "cap_mono",
+            "initial_control",
+            "transition_charge",
+            "advance",
+            "raw_ordered",
+            "linear_sort",
+            "row_bits",
+            "width_bits",
+            "prefix_cost",
+            "public_history",
+            "public_cost",
+            "default_capacity",
+            "full_width_cost",
+            "width256",
+            "width768",
+        ],
+    )
+
+
 def check_failure_laws(entry: dict) -> None:
     """Keep the maximum over input laws distinct from a uniform failure rate."""
     law = checked_json(entry["lawCheck"], entry["lawCheckSha256Lf"])
@@ -640,6 +786,7 @@ def check_build_accounting(data: dict, front: str) -> None:
     check_counterexamples(data, plan)
     check_failure_laws(data["counterexamples47and48"])
     check_statistical_acceptance(data)
+    check_supplemental_bounds(data)
     check_source_checkpoint(data, registry)
     supporting_proofs(data)
     graph, scanner = plan["graph"], plan["scanner"]

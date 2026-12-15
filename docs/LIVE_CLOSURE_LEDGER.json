@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "scopedInventory": "docs/benchmarks/scoped-challenge-inventory.json",
   "scopedInventorySha256Lf": "8c5d67d418b29cf6c2764d715ba0d53a7975238679be94970861f44337e0d656",
   "scopedReplay": "docs/benchmarks/registered-lean-replay.json",
@@ -41,6 +41,12 @@
     "unconditionalPopulationGuarantee": false,
     "completeChallengeAcceptance": false,
     "recheck": "If the tested source pins, messages, sampling law, outcome rule or budget change, revisit the evidence before carrying this acceptance forward."
+  },
+  "supplemental47and48": {
+    "jointZero": "docs/benchmarks/joint-zero47-48.json",
+    "jointZeroSha256Lf": "63c29d1ed9be5fe21b548a92f9d45bb2d98b6fe822bead517fd9b56efc906a77",
+    "intervalGrowth": "docs/benchmarks/interval-growth47-48.json",
+    "intervalGrowthSha256Lf": "930f65bdbffb8f2cf060623da35060d80024fb3251934e5ff74474b00b431f5e"
   },
   "cleanSourceCheckpoint": {
     "throughSet": 7,
@@ -245,7 +251,8 @@
       ],
       "status": "open",
       "dependsOn": [],
-      "exit": "Prove whole-run query, bit-work and retained-state bounds through every exit, including exhaustion, on the adopted route. The fixed-message reliability decision is separate. Diagnostic expansion is outside the production resource scope."
+      "progress": "The interval controller has deterministic bounds for peak components, refinement proposals, merge visits, measured sort comparisons and refinement product and numerator sizes through exhaustion at both widths.",
+      "exit": "Combine the interval bounds with entry, selection including unsuccessful exits, arithmetic costs, live storage and final checks into a whole-run resource theorem. Diagnostic expansion is outside the production resource scope."
     },
     {
       "id": "F07-C1",
@@ -398,7 +405,7 @@
       "step": 1,
       "gate": "F07-B",
       "dependsOn": [],
-      "nextEvidence": "Prove the F07-B1 resource bounds on the retained route. Preserve the accepted fixed-message evidence and revalidate it if the tested conditions change.",
+      "nextEvidence": "Compose the interval controller counts and bit widths with the remaining F07-B1 costs through all exits. Preserve the accepted fixed-message evidence and revalidate it if the tested conditions change.",
       "status": "open"
     },
     {
