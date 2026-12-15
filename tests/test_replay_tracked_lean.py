@@ -118,6 +118,10 @@ def test_supplemental_bounds_match_live_sources():
         {"rule": "one-clean-group"},
         {"trials": [128, 128]},
         {"observedFailures": [0, 1]},
+        {"jointLowerSuccessMillionths": {"47": 976868, "48": 954270}},
+        {"jointLowerSuccessMillionths": {"47": 976867, "48": 954271}},
+        {"otherOutcomeLowerSuccessMillionths": 1},
+        {"jointLowerCoverageAtLeast": "99/100"},
         {
             "maximumFalsePositiveProbability": {
                 "numerator": str(19**192),
@@ -227,6 +231,64 @@ def test_interval_phase_rejects_relabelled_costs_and_proofs(
     path.write_bytes(raw)
     pins.update(intervalPhase=str(path), intervalPhaseSha256Lf=sha256(raw).hexdigest())
     with pytest.raises(ValueError, match="interval phase|IntervalBitCost"):
+        ledger.check_supplemental_bounds(data)
+
+
+@pytest.mark.parametrize(
+    ("field", "replacement"),
+    [
+        ("completeF07B1", True),
+        ("probabilityClaim", True),
+        ("physicalMemoryClaim", True),
+        ("callbackInternalsPriced", True),
+        ("hostCorrespondence", True),
+        ("budget", 2_000_001),
+        ("parentSha256Lf", "0" * 64),
+        ("parentRuns", {}),
+        ("recheckedParentQueries", 69),
+        ("externalInputs", {}),
+        ("freshExternalFingerprint", False),
+        ("assumptions", ["budget <= 2000000"]),
+        ("signedBits", 791),
+        ("powers", "0"),
+        ("admin", "0"),
+        ("total", "11150119243806325463"),
+        ("floorStackBits", 382844),
+        ("parityStackBits", 256),
+        ("registerPayloadBits", 12656),
+        ("combinedPayloadBits", 754462),
+        ("axioms", []),
+        ("warnings", 1),
+        ("source", "0" * 64),
+    ],
+)
+def test_interval_budget_rejects_relabelled_scope_and_proofs(
+    tmp_path, field, replacement
+):
+    ledger = replay.ledger
+    data = json.loads(ledger.LEDGER.read_bytes())
+    pins = data["supplemental47and48"]
+    rec = json.loads((ledger.ROOT / pins["intervalBudget"]).read_bytes())
+    proof = rec["proofs"]["scripts/CheckIntervalWorkspace.lean"]
+    if field == "axioms":
+        proof["axiomDependencies"]["Cryptopals.IntervalWorkspace.live_image"] = (
+            replacement
+        )
+    elif field == "warnings":
+        proof["runs"][0][field] = replacement
+    elif field == "source":
+        proof["sha256Lf"] = replacement
+    elif field in rec["profiles"]["256"]:
+        rec["profiles"]["256"][field] = replacement
+    else:
+        rec[field] = replacement
+    raw = json.dumps(rec).encode()
+    path = tmp_path / "budget.json"
+    path.write_bytes(raw)
+    pins.update(
+        intervalBudget=str(path), intervalBudgetSha256Lf=sha256(raw).hexdigest()
+    )
+    with pytest.raises(ValueError, match="interval budget|IntervalWorkspace"):
         ledger.check_supplemental_bounds(data)
 
 

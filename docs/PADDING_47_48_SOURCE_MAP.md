@@ -121,25 +121,54 @@ The [storage proof](../scripts/CheckIntervalStorage.lean) applies when the initi
 
 The second code assumes no sharing. The proof checks its injectivity and the validity of the snapshot at each refinement. It concerns the listed mathematical values. Stack frames, allocator overhead and language-specific object layouts are outside this figure.
 
-**F07-B1 remains open.** Charge the direct checks, scans, refinement and public powers. Bound remaining arithmetic workspace and combine the interval results with entry and exit costs on every branch. F07-C1 separately compares the mathematical operations with both hosts. No statistical premise is used in these resource bounds.
+### Interval arithmetic budget
+
+The [combined proof](../scripts/CheckIntervalBudget.lean) bounds the arithmetic of **one interval run**, including early returns and exhaustion. The modulus has exactly the indicated width, the nonnegative exponent fits that width, and the comparison value lies in $[0,n)$. The initial call count plus remaining budget is at most 2,000,000. The proof works for any Boolean response function. It bounds calls to that function separately and leaves their internal work outside the arithmetic total.
+
+The [visit proof](../scripts/CheckIntervalVisits.lean) counts direct checks, scans and bisections, including the last unsuccessful visit. The [refinement and readout proof](../scripts/CheckIntervalPrimitives.lean) charges proposals before filtering and follows the halving recurrence for each final power, including its base case. The arithmetic uses the floor-sum prices above with one extra sign bit outside the floor sums. The two signed widths are 792 and 2,328 bits.
+
+| Fixed-width arithmetic charges | 256-bit width | 768-bit width |
+| --- | ---: | ---: |
+| Euclidean floor sums | 11,144,472,455,424,000,000 | 936,004,196,624,640,000,000 |
+| Selection outside floor sums | 1,918,585,152,001,584 | 49,876,990,272,004,656 |
+| Refinement, sorting and merging | 3,720,435,840,000,000 | 32,104,609,920,000,000 |
+| Bookkeeping | 7,761,604,471,632 | 58,572,511,022,928 |
+| Final powers and comparisons | 5,785,852,248 | 149,883,924,312 |
+| **Total ceiling** | **11,150,119,243,806,325,464** | **936,086,236,947,226,951,896** |
+
+The [workspace proof](../scripts/CheckIntervalWorkspace.lean) encodes the four lists above together with the pending returns for both arithmetic recursions. One sentinel bit per sequence preserves its length even for all-zero entries. The proof shows how to reconstruct the arithmetic result after suspension and proves that two different valid payloads cannot share a code.
+
+| Simultaneously represented values | 256-bit width | 768-bit width |
+| --- | ---: | ---: |
+| Four-list snapshot | 358,704 | 1,117,488 |
+| Pending floor-sum additions | 382,845 | 3,509,117 |
+| Pending exponent parity bits | 257 | 769 |
+| Sixteen registers | 12,657 | 37,233 |
+| **Total bits** | **754,463** | **4,664,607** |
+
+**F07-B1 remains open.** The [receipt](benchmarks/interval-budget47-48.json) covers these arithmetic charges and mathematical payloads. Whole-run accounting still needs the data live outside this encoding and the costs of entry, alternate branches and exit. It must state which external operations are counted separately. F07-C1 covers correspondence with the hosts. Neither table estimates elapsed time or process memory.
 
 ### Replaying the interval proofs
 
-From the project root, use the [interval replay](../scripts/replay_interval_phase.py) after generating the [tracked plan](PROOF_COVERAGE.md#tracked-lean-inventory). It fingerprints the installed compiler and package artifacts, checks all 71 project imports against the pinned closure, then recompiles the four supplemental files in a temporary directory. The 70 full names and individual axiom lists must agree with the receipt. Each compilation of a supplement runs at `-M 2048`. Only matching source checkpoints are reused.
+From the project root, use the [interval replay](../scripts/replay_interval_phase.py) after generating the [tracked plan](PROOF_COVERAGE.md#tracked-lean-inventory). It fingerprints the installed compiler and package artifacts, checks all 71 project imports against the pinned closure, then recompiles eight supplemental files in a temporary directory. The 70 [earlier](benchmarks/interval-phase47-48.json) and 48 [additional](benchmarks/interval-budget47-48.json) full names and individual axiom lists must agree with their receipts. Each compilation runs at `-M 2048`. Only matching source checkpoints are reused.
 
 ```text
 python scripts/forecast_tracked_lean.py verify --emit-plan
 python scripts/replay_interval_phase.py
 ```
 
-For manual inspection from the `lean` directory with pinned dependencies, run the commands below in order. The first three proof files produce local imports for their successors.
+For manual inspection from the `lean` directory with pinned dependencies, run the commands below in order. The first seven proof files produce local imports for their successors.
 
 ```text
 lake build PaddingWholeWork47 PaddingWindowThreshold48 PaddingMergedSeparation47 PaddingPublicEarlyController47 PaddingEuclidDepth47 PaddingFastSourceChoice47 PaddingFastQuotientCertificate47
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalGrowth.olean ../scripts/CheckIntervalGrowth.lean
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalArithmetic.olean ../scripts/CheckIntervalArithmetic.lean
 lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalStorage.olean ../scripts/CheckIntervalStorage.lean
-lake env lean -M 2048 --root=../scripts ../scripts/CheckIntervalBitCost.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalBitCost.olean ../scripts/CheckIntervalBitCost.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalPrimitives.olean ../scripts/CheckIntervalPrimitives.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalVisits.olean ../scripts/CheckIntervalVisits.lean
+lake env lean -M 2048 --root=../scripts -o .lake/build/lib/lean/CheckIntervalBudget.olean ../scripts/CheckIntervalBudget.lean
+lake env lean -M 2048 --root=../scripts ../scripts/CheckIntervalWorkspace.lean
 ```
 
 ### A common event across all choices
@@ -220,7 +249,24 @@ $$
 
 This bound is sharp under the trial model. If 47 always succeeds, 48 succeeds with probability exactly $19/20$ on each fresh draw and all outcomes are counted exactly, equality holds. Pooling 192 trials would incorrectly assume the two populations share a rate. The joint rule makes no claim after even one failure. The original procedure reports two limits for every outcome.
 
-The [five Lean theorems](../scripts/CheckAllClear.lean) and [replay record](benchmarks/joint-zero47-48.json) verify the inequality and boundary case. The percentage is a sampling probability under the stated hypothesis. It gives neither the probability that the hypothesis is true nor an unconditional guarantee of future performance. The same fixed keys, messages, Python implementation, timeouts and exhaustion rules apply.
+The [Lean proofs](../scripts/CheckAllClear.lean) and [replay record](benchmarks/joint-zero47-48.json) verify the inequality and boundary case. The percentage is a sampling probability under the stated hypothesis. It gives neither the probability that the hypothesis is true nor an unconditional guarantee of future performance. The same fixed keys, messages, Python implementation, timeouts and exhaustion rules apply.
+
+### Joint lower limits after two clean samples
+
+The observed success rates were **128/128** and **64/64**. We can invert the joint test above to answer a different question. How high a success floor can the two clean samples support together at 95% confidence?
+
+For a group of size $n$, take the largest integer $k$ with $20k^n \le 10^{6n}$. Report $k/10^6$ for each group **only if both groups had zero failures**. Otherwise report zero for both. The smaller sample determines the common floor when both groups are clean.
+
+| Exercise | Sample size | Lower success limit | Upper failure limit |
+| --- | ---: | ---: | ---: |
+| 47 | 128 | 97.6867% | 2.3133% |
+| 48 | 64 | 95.4270% | 4.5730% |
+
+If either reported floor is too high, the corresponding group must have produced a clean sample despite having success probability below its threshold. That happens with probability at most $1/20$. When both true rates are below the thresholds, the rule still needs both samples to be clean. This is why the error bound uses the maximum of the two tail probabilities. The argument allows dependence between groups.
+
+In Lean, **grid_limits** verifies both exact power inequalities and checks that raising either floor by one millionth exceeds the corresponding tail budget. **lower_coverage** bounds the probability of overstating either success rate over the entire sample space. **observed_coverage** specializes it to these sample sizes and thresholds.
+
+This is a **retrospective analysis** of the same observations. Its sharper limits come at the cost of giving up both positive floors after a single failure. The [original analysis](#fixed-message-validation) was specified before sampling and remains the primary result. Neither rule establishes a universal success rate or predicts how many failures will occur in the next twenty runs.
 
 To recheck both statistical files from the `lean` directory after building the dependencies, run
 

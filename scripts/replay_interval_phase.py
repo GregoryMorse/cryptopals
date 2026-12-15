@@ -1,8 +1,8 @@
-"""Recheck the four interval proofs in isolation on the pinned Lean toolchain.
+"""Recheck the interval proofs in isolation on the pinned Lean toolchain.
 
 Use the tracked source plan for the project's import graph. Reuse only
 source-build checkpoints whose inputs match, then always recompile the
-four supplements and compare their exact theorem and axiom lists.
+eight supplements and compare their exact theorem and axiom lists.
 """
 
 import json
@@ -19,6 +19,10 @@ ORDER = (
     "CheckIntervalArithmetic",
     "CheckIntervalStorage",
     "CheckIntervalBitCost",
+    "CheckIntervalPrimitives",
+    "CheckIntervalVisits",
+    "CheckIntervalBudget",
+    "CheckIntervalWorkspace",
 )
 
 
@@ -26,9 +30,9 @@ def inputs(plan):
     data = json.loads(ledger.LEDGER.read_bytes())
     ledger.check_supplemental_bounds(data)
     pins = data["supplemental47and48"]
-    parent, phase = (
+    parent, phase, budget = (
         ledger.checked_json(pins[key], pins[key + "Sha256Lf"])
-        for key in ("intervalGrowth", "intervalPhase")
+        for key in ("intervalGrowth", "intervalPhase", "intervalBudget")
     )
     roots = parent["imports"] + phase["additionalImports"]
     needed = clean.build.closure(plan["allPrerequisites"], roots)
@@ -42,7 +46,11 @@ def inputs(plan):
         planned == parent["inputsSha256Lf"] | phase["additionalInputsSha256Lf"],
         "Interval dependency closure differs from the checked sources",
     )
-    proofs = phase["proofs"]
+    proofs = phase["proofs"] | budget["proofs"]
+    clean.check(
+        set(proofs) == {f"scripts/{name}.lean" for name in ORDER},
+        "Interval replay order and proof receipts disagree",
+    )
     sources = {}
     for name in ORDER:
         path = f"scripts/{name}.lean"

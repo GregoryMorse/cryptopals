@@ -3,7 +3,7 @@
   "compilerSha256": "cc24f20c0766382b971cd74cd67fb19413d16d01d6bc09ef90ed02c207cd6e1a",
   "passed": true,
   "asOf": "2026-12-15",
-  "scope": "Secondary fixed-threshold calculation on the original trials. No new draws. The original simultaneous confidence limits remain the prospective analysis.",
+  "scope": "Secondary joint test and lower confidence limits on the original trials. No new draws. The original simultaneous confidence limits remain the prospective analysis.",
   "prospective": false,
   "unconditionalPopulationGuarantee": false,
   "replacesPrimaryAnalysis": false,
@@ -24,14 +24,20 @@
     "numerator": "6921981926137087576636956665404142898527372227760574567236831247644037253481253121",
     "denominator": "184467440737095516160000000000000000000000000000000000000000000000000000000000000000"
   },
+  "jointLowerCoverageAtLeast": "19/20",
+  "jointLowerSuccessMillionths": {
+    "47": 976867,
+    "48": 954270
+  },
+  "otherOutcomeLowerSuccessMillionths": 0,
   "proofs": {
     "scripts/CheckFiniteValidation.lean": {
       "sha256Lf": "47ce8f388f56f05a922536421ae9f01ee32361bcdb3088bf7e6e81d8d7f80b22",
       "runs": [
         {
-          "seconds": 15.796,
+          "seconds": 65.853,
           "leanCapMiB": 2048,
-          "peakWorkingSetBytes": 1098682368,
+          "peakWorkingSetBytes": 1097940992,
           "exitCode": 0,
           "warnings": 0
         }
@@ -100,12 +106,12 @@
       }
     },
     "scripts/CheckAllClear.lean": {
-      "sha256Lf": "ee9fdc9ce722624f4d111356d566c9bafe7c61f289dea0e380aaf998326f0a7a",
+      "sha256Lf": "3c3aab1af61c41d7bec0dd5b7e015280a4cb88f0589c885ec4695b1e17423d84",
       "runs": [
         {
-          "seconds": 13.78,
+          "seconds": 13.833,
           "leanCapMiB": 2048,
-          "peakWorkingSetBytes": 1059409920,
+          "peakWorkingSetBytes": 1063665664,
           "exitCode": 0,
           "warnings": 0
         }
@@ -132,6 +138,21 @@
           "propext"
         ],
         "Cryptopals.AllClear.boundary": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.AllClear.grid_limits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.AllClear.lower_coverage": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Cryptopals.AllClear.observed_coverage": [
           "Classical.choice",
           "Quot.sound",
           "propext"

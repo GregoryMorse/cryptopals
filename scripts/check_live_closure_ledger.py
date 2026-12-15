@@ -327,6 +327,7 @@ def check_supplemental_bounds(data: dict) -> None:
     trial = checked_json(pins["jointZero"], pins["jointZeroSha256Lf"])
     results = [sample["outcomes"][ch] for ch in ("47", "48")]
     n = min(trial["trials"])
+    floors = trial["jointLowerSuccessMillionths"]
     require(
         trial["prospective"]
         is trial["unconditionalPopulationGuarantee"]
@@ -341,6 +342,15 @@ def check_supplemental_bounds(data: dict) -> None:
         and trial["trials"] == [r["trials"] for r in results] == [128, 64]
         and trial["observedFailures"] == [r["failures"] for r in results] == [0, 0]
         and trial["rule"] == "both-counts-zero"
+        and trial["jointLowerCoverageAtLeast"] == "19/20"
+        and trial["otherOutcomeLowerSuccessMillionths"] == 0
+        and floors == {"47": 976867, "48": 954270}
+        and all(
+            20 * floors[ch] ** draws
+            <= 10 ** (6 * draws)
+            < 20 * (floors[ch] + 1) ** draws
+            for ch, draws in zip(("47", "48"), trial["trials"], strict=True)
+        )
         and trial["nullHypothesis"] == "either-failure-rate-at-least-1/20"
         and trial["maximumFalsePositiveProbability"]
         == {"numerator": str(19**n), "denominator": str(20**n)}
@@ -355,7 +365,16 @@ def check_supplemental_bounds(data: dict) -> None:
     check_supplemental_proof(
         trial,
         "AllClear",
-        ["clean_mass", "joint", "nineteen_of_twenty", "error_decimal", "boundary"],
+        [
+            "clean_mass",
+            "joint",
+            "nineteen_of_twenty",
+            "error_decimal",
+            "boundary",
+            "grid_limits",
+            "lower_coverage",
+            "observed_coverage",
+        ],
     )
 
     cost = checked_json(pins["intervalGrowth"], pins["intervalGrowthSha256Lf"])
@@ -521,6 +540,109 @@ def check_interval_phase(pins: dict, parent: dict) -> None:
         deps = lists[src]
         names = [name.removeprefix(f"Cryptopals.{stem}.") for name in deps]
         require(len(names) == count, "Missing interval phase theorem")
+        check_supplemental_proof(rec, stem, names, pinned_lists=True)
+    check_interval_budget(pins, rec)
+
+
+def interval_budget_profile(width: int, budget: int) -> dict:
+    """Recompute all five arithmetic allowances and the joint encoding size."""
+    phase = interval_profile(width, budget)
+    d = phase["endpointBits"]
+    register = phase["euclideanRegisterBits"]
+    w = register + 1
+
+    def fee(linear, products, divisions):
+        return linear * w + (products + 2 * divisions) * w**2
+
+    windows = 8 * fee(9, 4, 2) + d * fee(17, 4, 1) + fee(26, 4, 2)
+    states = budget + 1
+    rows = 185
+    charges = dict(
+        selections=states * 2 * w + budget * (windows + 6 * w),
+        refinements=budget * rows * (2 * fee(9, 4, 2) + 6 * w),
+        admin=states * (rows * 5 * w + 3 * w + fee(12, 3, 1)) + rows * 4 * w + 6 * w,
+        powers=3 * (fee(1, 0, 1) + width * fee(2, 2, 5) + 2 * w),
+        euclid=int(phase["floorSumCharge"]),
+    )
+    stacks = dict(
+        floorStackBits=1 + 2 * d * register,
+        parityStackBits=1 + width,
+        registerPayloadBits=1 + 16 * register,
+    )
+    return dict(
+        signedBits=w,
+        **{name: str(charge) for name, charge in charges.items()},
+        total=str(sum(charges.values())),
+        **stacks,
+        combinedPayloadBits=phase["fourListSnapshotBits"] + sum(stacks.values()),
+    )
+
+
+def check_interval_budget(pins: dict, parent: dict) -> None:
+    """Tie the numerical bounds to the exact proofs and the rechecked imports."""
+    rec = checked_json(pins["intervalBudget"], pins["intervalBudgetSha256Lf"])
+    runs = rec["parentRuns"]
+    require(
+        rec["parent"] == pins["intervalPhase"]
+        and rec["parentSha256Lf"] == pins["intervalPhaseSha256Lf"]
+        and rec["compilerSha256"] == parent["compilerSha256"]
+        and rec["freshExternalFingerprint"] is True
+        and proof_digest(rec["externalInputs"])
+        == "c007f111aa30967e4f68df718f0e90bec7b3b957a15392135aa869704ff5914a"
+        and rec["restoredProjectModules"]
+        == parent["restoredProjectModules"] + parent["newProjectModules"]
+        and rec["recheckedParentQueries"] == 70
+        and runs.keys() == parent["proofs"].keys()
+        and all(
+            len(run) == 1
+            and run[0]["leanCapMiB"] == 2048
+            and run[0]["exitCode"] == run[0]["warnings"] == 0
+            for run in runs.values()
+        ),
+        "Changed interval budget dependencies or parent replay",
+    )
+    budget = parent["singleBudgetMax"]
+    require(
+        rec["completeF07B1"]
+        is rec["hostCorrespondence"]
+        is rec["physicalMemoryClaim"]
+        is rec["callbackInternalsPriced"]
+        is rec["probabilityClaim"]
+        is False
+        and rec["scope"]
+        == (
+            "Interval arithmetic and a lossless code for four lists, "
+            "two pending stacks and sixteen registers"
+        )
+        and rec["assumptions"]
+        == [
+            "2^(width-1) <= n < 2^width",
+            "initial + budget <= 2000000",
+            "e < 2^width",
+            "x < n",
+        ]
+        and rec["budget"] == budget
+        and rec["profiles"]
+        == {str(w): interval_budget_profile(w, budget) for w in (256, 768)},
+        "Invalid interval budget arithmetic, storage or scope",
+    )
+    lists = {
+        path: record["axiomDependencies"] for path, record in rec["proofs"].items()
+    }
+    require(
+        proof_digest(lists)
+        == "8da882b26dad2dce4f28f9d5d611ead82e0ee4f0300ec92dbdac830334e15046",
+        "Changed interval budget axiom lists",
+    )
+    for stem, count in (
+        ("IntervalPrimitives", 14),
+        ("IntervalVisits", 13),
+        ("IntervalBudget", 7),
+        ("IntervalWorkspace", 14),
+    ):
+        deps = lists[f"scripts/Check{stem}.lean"]
+        names = [name.removeprefix(f"Cryptopals.{stem}.") for name in deps]
+        require(len(names) == count, "Missing interval budget theorem")
         check_supplemental_proof(rec, stem, names, pinned_lists=True)
 
 

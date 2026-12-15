@@ -44,11 +44,13 @@
   },
   "supplemental47and48": {
     "jointZero": "docs/benchmarks/joint-zero47-48.json",
-    "jointZeroSha256Lf": "63c29d1ed9be5fe21b548a92f9d45bb2d98b6fe822bead517fd9b56efc906a77",
+    "jointZeroSha256Lf": "b5e8c234a46a7c9cf566c9711e9f0b18204ae59a9e7b8de0598ee1bbc628cd1e",
     "intervalGrowth": "docs/benchmarks/interval-growth47-48.json",
     "intervalGrowthSha256Lf": "930f65bdbffb8f2cf060623da35060d80024fb3251934e5ff74474b00b431f5e",
     "intervalPhase": "docs/benchmarks/interval-phase47-48.json",
-    "intervalPhaseSha256Lf": "0978f5c2c6920a51f9cb92b1c6f2195f94cba85f59fe0b9b8c3717ddeb8a78c5"
+    "intervalPhaseSha256Lf": "0978f5c2c6920a51f9cb92b1c6f2195f94cba85f59fe0b9b8c3717ddeb8a78c5",
+    "intervalBudget": "docs/benchmarks/interval-budget47-48.json",
+    "intervalBudgetSha256Lf": "24ee77072d6210a2fddc719afd9d75f10d9912c71b61695eebe8bcef2bd80916"
   },
   "cleanSourceCheckpoint": {
     "throughSet": 7,
@@ -253,8 +255,8 @@
       ],
       "status": "open",
       "dependsOn": [],
-      "progress": "For both widths the interval phase bounds refinement and selection through the final unsuccessful visit. Lean checks the hybrid Euclidean frame count, a fixed-width cost for these floor sums, and injective codes for every state and refinement snapshot.",
-      "exit": "Complete bit charges for direct checks, scans, refinement and final powers. Bound remaining arithmetic workspace and combine with entry and exit costs on every branch. Diagnostic expansion is outside the production resource scope."
+      "progress": "Lean bounds the interval arithmetic at both widths through exhaustion, including selection, refinement, floor sums, bookkeeping and final powers. The lossless representation covers the four-list snapshot, both pending arithmetic stacks and sixteen registers. Calls to the external function are counted separately.",
+      "exit": "Bound the remaining simultaneous workspace and combine the interval results with entry, alternate branch and exit costs on every path. State the cost boundary for external calls. Diagnostic expansion is outside the production resource scope."
     },
     {
       "id": "F07-C1",
@@ -407,7 +409,7 @@
       "step": 1,
       "gate": "F07-B",
       "dependsOn": [],
-      "nextEvidence": "Extend the Euclidean charge to the remaining arithmetic, prove simultaneous workspace caps, and join entry and exit costs to both width theorems. Preserve the accepted fixed-message validation scope.",
+      "nextEvidence": "Account for live data outside the encoded interval payload and combine both arithmetic bounds with entry, alternate branch and exit costs. Keep external calls explicit and preserve the accepted fixed-message validation scope.",
       "status": "open"
     },
     {
@@ -817,7 +819,7 @@
         48
       ],
       "receipt": "docs/benchmarks/padding-four-candidate-gap47-proofs.json",
-      "claim": "Three audited Lean names construct a four-value interval above the early public threshold with exponentially many empty quotient windows at exact byte-power widths for any oracle. This is a local state-domain obstruction only: RSA semiprimality and full-controller reachability are not established. F07-B1/B2 remain open."
+      "claim": "Three audited Lean names construct a four-value interval above the early public threshold with exponentially many empty quotient windows at exact byte-power widths for any oracle. This local result leaves semiprimality and full-controller reachability unresolved. F07-B1 remains open. F07-B2 is accepted for the declared Python experiment."
     },
     {
       "id": "F07-fast-quotient-current-hosts",
