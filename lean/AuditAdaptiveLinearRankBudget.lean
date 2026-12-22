@@ -1,0 +1,11 @@
+import AdaptiveLinearRankBudget
+
+#print axioms Cryptopals.AdaptiveLinearRankBudget.count_by_history
+#print axioms Cryptopals.AdaptiveLinearRankBudget.halving_from_histories
+#print axioms Cryptopals.AdaptiveLinearRankBudget.exact_half_of_involution
+#print axioms Cryptopals.AdaptiveLinearRankBudget.survives_succ_iff
+#print axioms Cryptopals.AdaptiveLinearRankBudget.rank_deficient_iff_not_injective
+#print axioms Cryptopals.AdaptiveLinearRankBudget.halving_of_involutions
+#print axioms Cryptopals.AdaptiveLinearRankBudget.witness_count_bound
+#print axioms Cryptopals.AdaptiveLinearRankBudget.deficiency_count_bound
+#print axioms Cryptopals.AdaptiveLinearRankBudget.binary_deficiency_below_power

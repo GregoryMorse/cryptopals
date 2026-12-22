@@ -1,0 +1,12 @@
+import BlockPolynomialComposition
+
+#print axioms Cryptopals.BlockPolynomialComposition.polynomial_append
+#print axioms Cryptopals.BlockPolynomialComposition.append_coeff_suffix
+#print axioms Cryptopals.BlockPolynomialComposition.append_coeff_prefix
+#print axioms Cryptopals.BlockPolynomialComposition.polynomial_append_eq_iff
+#print axioms Cryptopals.BlockPolynomialComposition.blocks_eq_of_polynomial_eq
+#print axioms Cryptopals.BlockPolynomialComposition.degree_le_block_count
+#print axioms Cryptopals.BlockPolynomialComposition.degree_of_nonzero_head
+#print axioms Cryptopals.BlockPolynomialComposition.trim_preserves_polynomial
+#print axioms Cryptopals.BlockPolynomialComposition.degree_eq_trimmed_length
+#print axioms Cryptopals.BlockPolynomialComposition.polynomial_eq_iff_trim_eq

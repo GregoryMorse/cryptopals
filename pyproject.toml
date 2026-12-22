@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "cryptopals-films"
 version = "0.1.0"
-description = "Verified Cryptopals solutions and a Manim narration studio"
+description = "Cryptopals solutions, Lean proofs and episode plans"
 requires-python = ">=3.11"
 authors = [{name = "Gregory Morse"}]
 dependencies = ["cryptography==50.0.2"]
@@ -14,16 +14,9 @@ dependencies = ["cryptography==50.0.2"]
 video = ["manim==0.21.0", "imageio-ffmpeg==0.6.0"]
 dev = ["pytest>=8,<10", "ruff>=0.14,<1"]
 
-[project.scripts]
-manimext = "manimext.cli:main"
-cryptopals-video = "manimext.cli:main"
-
 [tool.setuptools.packages.find]
-include = ["manimext*", "Python", "Python.Set1", "Python.Set2", "Python.Set3", "Python.Set4", "Python.Set5", "Python.Set6", "Python.Set7", "Python.Set8", "VideoPlan"]
+include = ["Python", "Python.Set1", "Python.Set2", "Python.Set3", "Python.Set4", "Python.Set5", "Python.Set6", "Python.Set7", "Python.Set8", "VideoPlan"]
 exclude = ["VideoPlan.legacy*", "Python.Legacy*"]
-
-[tool.setuptools.package-data]
-manimext = ["upload.html", "studio/*.html", "studio/*.js", "studio/*.css", "studio/*.mjs", "studio/*.png"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

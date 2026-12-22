@@ -1,5 +1,14 @@
 {
   "asOf": "2026-12-15",
+  "handoff": {
+    "asOf": "2026-12-22",
+    "notes": "docs/HANDOFF.md",
+    "draftInventory": "docs/benchmarks/handoff-drafts.json",
+    "draftCount": 19,
+    "draftsAccepted": false,
+    "ignoredSeparateProjects": ["manimext", "humanizer"],
+    "videoPlansRetained": true
+  },
   "scopedInventory": "docs/benchmarks/scoped-challenge-inventory.json",
   "scopedInventorySha256Lf": "8c5d67d418b29cf6c2764d715ba0d53a7975238679be94970861f44337e0d656",
   "scopedReplay": "docs/benchmarks/registered-lean-replay.json",
@@ -346,7 +355,7 @@
       "dependsOn": [
         "F07-C2"
       ],
-      "exit": "Freeze accepted source, exact-name and import inventory including F15-F20, serial build registration and source/configuration pins. All 15,264 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
+      "exit": "Freeze accepted source, exact-name and import inventory including F15-F20, serial build registration and source/configuration pins. The pre-handoff inventory covers 15,264 Lean sources with ordered dependencies. Reconcile the ten newly saved lean/ drafts and nine scripts/ supplements with that inventory and the final accepted claims. The saved drafts have not been accepted."
     },
     {
       "id": "F25",
@@ -479,7 +488,7 @@
       "dependsOn": [
         "F07-C"
       ],
-      "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration. All 15,264 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims.",
+      "nextEvidence": "Frozen deduplicated source/name/import inventory and build registration. The pre-handoff 15,264-source inventory has registrations and ordered dependencies. Account for the 19 unverified handoff drafts before freezing the final accepted inventory.",
       "status": "open"
     },
     {
@@ -1465,7 +1474,7 @@
     {
       "id": "F24",
       "challenges": [],
-      "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins. All 15,264 committed Lean sources are registered and their dependencies are ordered. Reconcile the candidate inventory with the final accepted claims."
+      "exit": "Freeze deduplicated source, exact-name and import-dependency inventory, including accepted F15-F20 receipts; register serial build schedule and source/configuration pins. The pre-handoff 15,264-source inventory has registrations and ordered dependencies. Account for the 19 unverified handoff drafts before freezing the final accepted inventory."
     },
     {
       "id": "F25",

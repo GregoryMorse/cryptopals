@@ -1,0 +1,13 @@
+import Fault66FullReachedCellMass
+
+set_option autoImplicit false
+set_option Elab.async false
+
+#print axioms Cryptopals.Fault66FullReachedCellMass.mem_full_prior_cell
+#print axioms Cryptopals.Fault66FullReachedCellMass.full_reached_cell_eq_pullback
+#print axioms Cryptopals.Fault66FullReachedCellMass.good_for_witness_full_cell_bound
+#print axioms Cryptopals.Fault66FullReachedCellMass.full_prior_cells_disjoint
+#print axioms Cryptopals.Fault66FullReachedCellMass.good_for_witness_subset_full_cell
+#print axioms Cryptopals.Fault66FullReachedCellMass.selected_full_good_cell_subset
+#print axioms Cryptopals.Fault66FullReachedCellMass.selected_full_good_cell_card_bound
+#print axioms Cryptopals.Fault66FullReachedCellMass.full_reached_mixture_good_mass

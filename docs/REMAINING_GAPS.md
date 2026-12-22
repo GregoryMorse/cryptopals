@@ -23,6 +23,8 @@ The [9 open work units](CURRENT_STATUS.md#work-units-inside-the-open-gates) incl
 
 **Independent studio checks on 2026-12-22.** The [recording and publishing tests](STUDIO_VALIDATION.md) passed 91 Python tests and 29 JavaScript test entries. The standalone package built and its generic CLI worked from a separate workspace. This completes the independent studio check for the current snapshot. The challenge, paper and frozen release checks remain open.
 
+**Repository handoff on 2026-12-22.** [The saved drafts and project boundaries](HANDOFF.md) are recorded separately. Nineteen Lean drafts were preserved without validation and remain outside the accepted proof inventory. `VideoPlan/` is retained. The generic studio and humanizer projects are ignored.
+
 The [Challenge 66 dependency replay](benchmarks/fault66-supported-fresh-closure.json) passed on 325 rebuilt project modules. Its 1,657 queries cover 1,646 distinct names. The [scope and reproduction notes](FAULT66_FULL_WIDTH_MATH.md#dependency-replay) explain the assumptions and warnings. This adds evidence to the same accepted result and leaves the queue unchanged.
 
 **F22 update.** All 94 affected paper modules compiled and 1,234 public names passed their axiom checks. The [paper comparison](PAPER_SCOPE_ALL_43.md#current-source-comparison) and [local qualifications](ERRATA_EVIDENCE.md#challenge-text-errata) now have [256 clause-specific scope notes](PAPER_DOMAIN_REVIEW.md). Primary-edition attribution, four Naito observations, public challenge wording and rechecking the interpretations on final sources remain open.

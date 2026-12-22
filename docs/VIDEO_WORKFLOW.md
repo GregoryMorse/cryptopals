@@ -8,6 +8,19 @@ natural narration determines recording and final delivery duration. Source panel
 
 ## Run this checkout
 
+The reusable studio is a separately managed `manimext-studio` project.
+Its source and the unrelated `humanizer/` project are ignored here.
+Episode plans, scenes and metadata remain in `VideoPlan/`.
+For a fresh checkout, supply the tool's source directory when setting up.
+
+```text
+python scripts/setup.py --manimext ../manimext
+```
+
+An existing ignored `./manimext` checkout is the default when the argument
+is omitted. The setup command installs that project separately. This
+repository's Python package does not include the studio or its CLI.
+
 The repository-local environment and portable tools have been installed for this
 checkout. From any terminal at the repository root:
 

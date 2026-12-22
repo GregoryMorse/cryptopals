@@ -1,9 +1,10 @@
 # Cryptopals: solutions, proofs, and narrated Manim films
 
 The repository contains Python and C# routes and Lean **4.35.0-rc3** work for
-all **66 challenges in Sets 1–8**. **Full formal closure is still open:** 63
+all **66 challenges in Sets 1–8**. **Full formal closure is still open:** 64
 challenge results are accepted on their stated Lean domains and source laws;
-47, 48 and 66 lack complete result acceptance. The final source, research and
+47 and 48 lack complete result acceptance. Challenge 66 has scoped conditional
+acceptance. The final source, research and
 combined-build audit also remains open, and Challenge 56 depends on an
 explicit unproved RC4 population hypothesis. See the [live closure ledger](docs/CURRENT_STATUS.md)
 for the exact remaining work. See the implementations and proof scope for
@@ -31,13 +32,15 @@ Choose a video in the studio's plan dropdown; switching keeps the same server.
 Use `python scripts/film.py stop` (or `.\scripts\film.cmd stop`) to stop it.
 `start` replaces an existing instance on port 8765; `studio` remains an alias.
 Python entry points also work on Linux/macOS with the platform prerequisites installed.
-Use `python scripts/setup.py` for a fresh environment.
+Use `python scripts/setup.py --manimext ../manimext` for a fresh environment
+with a separately managed checkout of the video tool. The default tool path
+is the ignored local `./manimext` directory.
 
 The studio records naturally at your pace. Browser speech recognition or Deepgram
 tracks the script, updates the teleprompter, and triggers animation reveals.
 Whisper through OpenRouter refines final visual timing and provides a listening
 review. Credentials can live in the gitignored `.env`; see
-[studio documentation](manimext/README.md). Stop adds one second of grace.
+[studio workflow](docs/VIDEO_WORKFLOW.md). Stop adds one second of grace.
 After saving or loading a take, click **Prepare YouTube package**. A new window on the same port 8765 shows 4K MP4 export progress while you pose for the thumbnail. Capture instantly or after three seconds; drag the camera layer and its corners to move and resize it. The package includes script-derived SRT captions and copy-ready YouTube fields. The portable CLI remains available as `python scripts/film.py deliver 1.1`.
 
 **Author:** Gregory Morse | [GitHub](https://github.com/GregoryMorse)
@@ -53,6 +56,10 @@ the animation master is 4K/60. Natural narration determines the final duration.
 
 Challenge-specific scenes live in `VideoPlan`; `manimext` accepts any plan file
 and derives publishing filenames, programs and branding from that plan.
+The `manimext/` and `humanizer/` directories are separate projects, ignored
+in this repository. Video plans and episode metadata stay here. Removing the
+tool directories from Git tracking preserves their local files and earlier
+history. The [handoff notes](docs/HANDOFF.md) record the unfinished work.
 The first published episode is [Hex to Base64](https://www.youtube.com/watch?v=T0Yp43G-2Ug).
 
 ## Table of Contents
@@ -136,7 +143,7 @@ cryptopals/
 |-- VideoPlan/Video1_1.py, Video1_2.py
 |-- VideoPlan/Scenes1_1.py, Scenes1_2.py
 |-- VideoPlan/Examples1_2.py, Speech1_2.py, legacy/manim_2019.py
-|-- manimext/                       # Reusable code/LaTeX, timing, studio, export
+|-- manimext/                       # Ignored local checkout of a separate project
 |-- vendor/manim/                   # Official pinned upstream submodule
 |-- data/                          # Challenge ciphertexts and frequency tables
 |-- scripts/                       # Portable setup, checks, and film commands

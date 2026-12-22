@@ -247,6 +247,9 @@ ModelManifest.xml
 # Reviewed solutions and video tooling
 .venv/
 .tools/
+/.dotnet/
+/manimext/
+/humanizer/
 **/__pycache__/
 .pytest_cache/
 .ruff_cache/

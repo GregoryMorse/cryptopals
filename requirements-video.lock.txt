@@ -1,7 +1,9 @@
 # Verified on Windows with Python 3.14.5 and Manim v0.21.0.
 # Install with: python -m pip install -r requirements-video.lock.txt
+# Requires the separately managed manimext checkout at ./manimext.
 -e ./vendor/manim
 -e .
+-e ./manimext
 audioop-lts==0.2.2
 av==19.0.1
 beautifulsoup4==4.15.0
