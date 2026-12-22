@@ -381,6 +381,8 @@
       "exit": "Reproduce adopted manual/reference Python/C# routes and pinned computational evidence against the same built state. Report or resolve outstanding repository-wide Ruff failures separately.",
       "ruffReport": "docs/benchmarks/repository-hygiene.json",
       "ruffStatus": "Reported for 175a76b2 with Ruff 0.16.10. Configured lint and format checks both failed, affecting 221 distinct files. Frozen native evidence remains open.",
+      "independentStudioEvidence": "docs/benchmarks/studio-validation.json",
+      "independentStudioScope": "91 Python and 29 JavaScript test entries passed at df34bdd1. Standalone wheel integrity and generic external-workspace CLI passed. This evidence does not close F27 or validate challenge implementations.",
       "partialEvidence66": "docs/benchmarks/fault66-f27-current-native-recheck.json: current paired 66 controlled paths pass; full frozen-source F27 remains open"
     },
     {

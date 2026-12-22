@@ -1,0 +1,535 @@
+{
+  "asOf": "2026-12-22",
+  "baseCommit": "df34bdd127fc90207700f0fdaf308738704296e7",
+  "scope": "Independent narration studio, recording, export and standalone packaging checks",
+  "fullReleaseAccepted": false,
+  "cryptanalyticWorkPerformed": false,
+  "sourceChanged": false,
+  "python": "3.14.5",
+  "versions": {
+    "av": "19.0.1",
+    "pytest": "9.1.1",
+    "pillow": "12.3.0",
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "node": "v26.13.0",
+  "sourcePins": {
+    "manimext/README.md": {
+      "gitBlob": "82b7cf3aa8f66a18553d773a2ac1f8405ca8b728",
+      "sha256": "156b3c636fff972078819ea32e7142c40009a1ea9e15e89ab977ea3067ae92cd"
+    },
+    "manimext/__init__.py": {
+      "gitBlob": "3a50ecf3c56fa11d43fadfd879b96632e1e3ecf9",
+      "sha256": "78180d1579d56f10f8fc5f42cc58eb4d7a71b59b5f3b2deaed5ad8624225d272"
+    },
+    "manimext/__main__.py": {
+      "gitBlob": "304c3e59bed63bdcad2d8d6b4f3e1e0a96e149ef",
+      "sha256": "a15e4d97ae09e8719198601a1489265ff517b212aaed8a1f1cca778293436120"
+    },
+    "manimext/camera.py": {
+      "gitBlob": "4cb258e269b0ad592ff193f6ad19acb596e8891d",
+      "sha256": "a7fed1405c44f47ff3109c604f35942bee3249c9050bc74fbf547548f017ed55"
+    },
+    "manimext/captions.py": {
+      "gitBlob": "205852dfde108dfb0001fe152916dce8cf8e9460",
+      "sha256": "d85dc722efeae09a8b815f091a98a9b5901172ccebe67251a32bed1f4487a5e7"
+    },
+    "manimext/cleanup.py": {
+      "gitBlob": "c777bf0aef6d87cb4292a5cede49f71ab1d8e128",
+      "sha256": "4efdd2ef7844803dff202bde4bb8a775f72d0f1345dcb2e21c1cde5dac6c7671"
+    },
+    "manimext/cli.py": {
+      "gitBlob": "d778415d8e6b948c112dd16eff718264bc71d47d",
+      "sha256": "f698a73544bcf19daebb14ba411cf7ed5001dc976c7819bcca706a1ce3d7f7df"
+    },
+    "manimext/credentials.py": {
+      "gitBlob": "8248de15d49eecce5e9519df4fae9e0a11734234",
+      "sha256": "c5615aac8f52db04ea9d47f4430f23d4a9c6d69439dd33b3e609b46bc6caf8c7"
+    },
+    "manimext/deepgram.py": {
+      "gitBlob": "dcd310e048729b6e988815cd84b861d618afeedc",
+      "sha256": "216cd8af55c88d8e79be0683986ca087e97d62d7fac039388e024bccd0fcc627"
+    },
+    "manimext/delivery.py": {
+      "gitBlob": "0bad9c9ba1c1b7c5d7d98ed4e5657fd52cab29b1",
+      "sha256": "2cabea22068e1dd256f03d736c341dabf87bf88d1f2e7be43a2cccc900c2ce0d"
+    },
+    "manimext/executions.py": {
+      "gitBlob": "46ca0065179c3c93c87b86497fe3e20dd19f050f",
+      "sha256": "aeaf328c62852b720dd51caafc80e76178af8df51f3b7d709212db88439bc5b4"
+    },
+    "manimext/jobs.py": {
+      "gitBlob": "e7f1adf025ce53f685a7d4a440981148f8803e55",
+      "sha256": "0dc02facddbb83f669cc6fd401a8290a9bbbd5a39c9b753aa7e160e844def09f"
+    },
+    "manimext/library.py": {
+      "gitBlob": "7cd707ce6d4d3cbe7c8f3af8fab2e60971b762d5",
+      "sha256": "6b0507d7ed7c513ffc41fa1101024a1a72168888e2fda6f94649a54c008206fe"
+    },
+    "manimext/openrouter.py": {
+      "gitBlob": "1f4174c5ec9646e01785fee08156ef04653f85e2",
+      "sha256": "9989efccb89e773f203d15803756729cfa9808a233f8cda7b8e9556d3a3dd8db"
+    },
+    "manimext/plan.py": {
+      "gitBlob": "789f9c2a0a2f2f17e050332681945a4a28d8ba4c",
+      "sha256": "87d0d9a429a3d71378a07853f61e81c28cd40add3f27d0f71b5ed22801ec4252"
+    },
+    "manimext/portrait.py": {
+      "gitBlob": "00f27252ce4fad002552515d00704cf31bebd384",
+      "sha256": "a96aa3a5223adc5eefbd733e614db9459c828f94c148d06d82ea2858410991d5"
+    },
+    "manimext/production.py": {
+      "gitBlob": "88bab5c7982020def900c150860b39de093aba2e",
+      "sha256": "8256d70af6479d057c90af18d70defa01c1666289500295d567962cb710c7bcc"
+    },
+    "manimext/publishing.py": {
+      "gitBlob": "bc04477cf6d1d1c0719b4c27736dedcd37feab91",
+      "sha256": "3d1cd52255af7fc20f7dcc5531ca6519aa3449802e4b7892d0e2ef5ccb66ca90"
+    },
+    "manimext/pyproject.toml": {
+      "gitBlob": "1d07782308986f522999de96d02f15fe0b127ab6",
+      "sha256": "8c7b243a4db3a16a5b47ed733c6b913e82d385d3ff594592db2531cfe2b773a6"
+    },
+    "manimext/scene.py": {
+      "gitBlob": "18042d9175a17f5836eeb71c3c584dc624c1d2e0",
+      "sha256": "cac30e6249b810c8446421fa6f77580b1f669204bb1561c417fc903e3bc9e7c8"
+    },
+    "manimext/server.py": {
+      "gitBlob": "f0a45080eca641bd15011116e0b9277361b66f92",
+      "sha256": "dbe0b0089a514a9fda88016ddb1c113fb654e785ef4f16d639736288f4efea7d"
+    },
+    "manimext/settings.py": {
+      "gitBlob": "bc459d2d84e20a1366786c16e108900ddcae69d3",
+      "sha256": "f2a17a21b6715fd9a19e1b5f0bfbe83eb8de88d8b03049c581b3346a8ba878bc"
+    },
+    "manimext/source.py": {
+      "gitBlob": "5d11caccbdc7896c0946fbeed5a359cd09f5ac48",
+      "sha256": "c5069fee504795ad9bd4bfc807c5ac692f1ffbbdd48e37a48dc105be88f07489"
+    },
+    "manimext/studio/app.js": {
+      "gitBlob": "e17baf5dcc3fbf147d4224919fb354feda0b2d29",
+      "sha256": "46ac4346c9fb1f6a8387874de973f48f4e264d9e3acaf668d3be82f62c8b6899"
+    },
+    "manimext/studio/background-blue.png": {
+      "gitBlob": "03e183077487664c692f655bb05c0a5a180d09d7",
+      "sha256": "4e3e6f2fc7fa3b87a488c5248fc71b9892665bec2cb3cff5c4feb7379391946b"
+    },
+    "manimext/studio/background-green.png": {
+      "gitBlob": "67260f5ed8e73ee265a333cb279c24863c01ad78",
+      "sha256": "7735ec65eda088805284b5efd168ef56ba2b65b5575f6ea46056586113cf8dce"
+    },
+    "manimext/studio/camera.mjs": {
+      "gitBlob": "d61b2501b0d2b6eff3898661f61e0b4f7853827a",
+      "sha256": "90857bfa612d141fe17ce4965998eaa5d5d00bf5cb1e95f384f38f38aef6d063"
+    },
+    "manimext/studio/capture.js": {
+      "gitBlob": "52cbfb37ba8982e16c995c1472021c340b6625c0",
+      "sha256": "29246cec4d0a733229673ef314add513da8dc4f26007f0b51181e7d81120a14b"
+    },
+    "manimext/studio/index.html": {
+      "gitBlob": "801c095e561b2336444cbe4dd8ab063854b970e1",
+      "sha256": "8d5c057666f17326c986af8192006c94210a9301918545688185ad87d8401ae5"
+    },
+    "manimext/studio/library.html": {
+      "gitBlob": "491fe6ce4bdffc6f8abe97924a989c4df9aa6a3e",
+      "sha256": "f772f975dffee263959b6d9265de2f6d1e8882fdbaeced011ceb574155fffa8a"
+    },
+    "manimext/studio/matte.mjs": {
+      "gitBlob": "b0a8fddd394a9c3f5580ef504b420a6e38e80644",
+      "sha256": "bdc15228f8184eda7ee66b77c12cef869a5c17f41cd9ef2cb26915d24ecd4b73"
+    },
+    "manimext/studio/pacing.mjs": {
+      "gitBlob": "ea69db1cebd068678e2ac54bc732e14b8dca417f",
+      "sha256": "dd271e7796d9243b3608081f77a237197853cf75f9a6fe2637500ba4de0010df"
+    },
+    "manimext/studio/placement.mjs": {
+      "gitBlob": "455faf27c74422462d01055dbb8e8b0a8659a568",
+      "sha256": "130256d3d290d6b9e2f2edfb499a1fde569f9e59063410c6605aca4fd9568f8e"
+    },
+    "manimext/studio/plan-picker.mjs": {
+      "gitBlob": "58541a6ebb1d3a1a688969e32d5542e23e0afece",
+      "sha256": "5897227208ad83e23116136ef75720f80bf66f262d0a69ee61b9da9939c23b0e"
+    },
+    "manimext/studio/portrait-worker.mjs": {
+      "gitBlob": "2e8eeae5e9dbd4520553832de4c080d5f1373dea",
+      "sha256": "48b4b0ce5cb1c7014bbeacacb3144937e2a8a4175afb5cdae0f01e66010b2226"
+    },
+    "manimext/studio/preview.mjs": {
+      "gitBlob": "b4fceb55c5ebd429a76e5610ed7de1a98fb29a53",
+      "sha256": "401dc93dbb726ae90f6123cc96f31056140237d41235afa89a465f0c0a599ba0"
+    },
+    "manimext/studio/publish.css": {
+      "gitBlob": "0521537aeb0a9e8d75f33e621d1954c42229f911",
+      "sha256": "8669e37f4581eae58182c7b260a5fb5c7d1f7b26879d8158331a9431fa23f9af"
+    },
+    "manimext/studio/publish.html": {
+      "gitBlob": "022443ddd3e2589ca42ad528113f5d88821ef5e9",
+      "sha256": "6ea5821d0e5e7bfc91d2fb43d415eb9dc31795cf8e6d43cba18e66be1cb54287"
+    },
+    "manimext/studio/publish.js": {
+      "gitBlob": "811b7318c07b6a98c4e9cd9b9461c9bb016daf27",
+      "sha256": "1e3eaf87e97c9c4d02be6154c7dcc6d24a25b29c68dbec257d0f38f702807d57"
+    },
+    "manimext/studio/recording.mjs": {
+      "gitBlob": "9cfedd6e2c2c9c83d995f810f9a13fd4d84787b0",
+      "sha256": "6de4c3f5b51f3aa4cb36522f3f80701376a9322ee57f7488451bfc3fda88b40c"
+    },
+    "manimext/studio/retakes.mjs": {
+      "gitBlob": "5deddcba2b805c1fd847bbd74e08237e9e0b2f42",
+      "sha256": "f614f5016919384e6854b074ef7b1f0e16aeb50a43e71e40fd16168d872f1319"
+    },
+    "manimext/studio/routing.mjs": {
+      "gitBlob": "8768d3a1e407d603683fc54a53c3a4244c44a5dc",
+      "sha256": "7234d6ef3a06bbef4c39a2b18a283ba6b45c7dbef353b1bbe658e337da684a56"
+    },
+    "manimext/studio/session.mjs": {
+      "gitBlob": "e2eb6a6873450b6697e338d28458e77b92f52939",
+      "sha256": "4fb9814c8d7755e98827d313d0663ded91d8af1e1698f7cf0c5db45d5a6922d9"
+    },
+    "manimext/studio/speech.mjs": {
+      "gitBlob": "5d28ea74f0f45de66153334c6fdfec0195a46c61",
+      "sha256": "12e7996758304aaa8e0e470896f7d81fb33b0ae0ddf561d7fbaf3e5a20f8c146"
+    },
+    "manimext/studio/studio.css": {
+      "gitBlob": "e08ecce028ed07af0ac1a624ed42edd3c5ed472f",
+      "sha256": "f229c982966ea373da153dfc8f2b44facb75c5f8c879e4002f55c0fc6c26c700"
+    },
+    "manimext/studio/timeline.mjs": {
+      "gitBlob": "a2c88fa3e025d1069c7ad4f89bac79c8dfcc6a69",
+      "sha256": "6128c6e86598cc3b6d449a279e7dd8a52d23bb9c0e4c5ffa562fd945cb45b3fb"
+    },
+    "manimext/studio/transcription.mjs": {
+      "gitBlob": "29f264aca32a2a794c47dcae5acdf894c7cdcf25",
+      "sha256": "bdcc47d3b46bbbbc476c8ff1724775bc567e6e2cfab7a848cdc75317befa4bf9"
+    },
+    "manimext/studio_process.py": {
+      "gitBlob": "6ad8d52c4630aeee939b04346f3236a81ce6bed7",
+      "sha256": "0bbb878e0f7aed52368a23c37c2bebbf7f396b379d34b1c33b49702842c26b37"
+    },
+    "manimext/theme.py": {
+      "gitBlob": "ca4d6470c1b87b29f0f6855694302ef56d4ecf40",
+      "sha256": "522cbe253dbee3d94262fff629aae71cd6106c6d857a58293f99db1147c68e5a"
+    },
+    "manimext/timing.py": {
+      "gitBlob": "b23386cfbb051aa19bad4f26544d84ac28e874df",
+      "sha256": "81b6d6295bab0851f322bcecfd6672fd4ea7d9a0736bc278edf5bcaaba4ece31"
+    },
+    "manimext/transcript.py": {
+      "gitBlob": "4ff8424fa43dd44551eed1818fe3eced2b747b9f",
+      "sha256": "68d61d7f79ad43a9ba97a3b91ff38dc60bc5a0b870e927c646edbd81172a1705"
+    },
+    "manimext/transcription.py": {
+      "gitBlob": "c561b83a8fa887ababf7bb20d63a9fb9736176c8",
+      "sha256": "21a90b4fa8e99606a8b426d6389f02afb61dfdf2e18abe2f4005a0fbaa824282"
+    },
+    "manimext/upload.html": {
+      "gitBlob": "b81b33ce1aa62fce0f65ce5f5a67588bee69e1c7",
+      "sha256": "d159992ba6a16d880d939c75d67b5069de6d22f1a16ad5cac251f7f1b35c284d"
+    },
+    "pyproject.toml": {
+      "gitBlob": "9d652c02bc964b716ec4a1fadd66ffafb604942c",
+      "sha256": "10186dcdbcfd5c40670e0577b8bef3ce1025af098077ac62adfc12deafcc9736"
+    },
+    "requirements-video.lock.txt": {
+      "gitBlob": "048b279ae28355491ad10fda21c56190d062e4a4",
+      "sha256": "36bf4b6da2e1b493a5e76b3c49d31ffe2e61cb63bca5d82571eabb2df8654062"
+    },
+    "scripts/film.py": {
+      "gitBlob": "a52aaddd7be3ee5abcbbfba263900f93ca474cd8",
+      "sha256": "5fd5abdd320b4cb76a8dfee4406c3af9805465d6a7b9d5350242c172b21ed0ae"
+    },
+    "scripts/setup.py": {
+      "gitBlob": "8fcb65adb1952b60b7be29cf7eb3d61e5ed16ae0",
+      "sha256": "60b1532cd92771034afce2bfbcd5681222d09bdd79aa590c016a77dcdfe9f950"
+    },
+    "scripts/verify_delivery.py": {
+      "gitBlob": "074e7e5ef7b792eaee10b371506d8c91a579fcf4",
+      "sha256": "07aba7aca9813e5c75d9b3f6db33db34c87f1489dd10835b32e5ab1fe1ca6e41"
+    },
+    "scripts/verify_transparency.py": {
+      "gitBlob": "1ea45f39ceff6eb227b32c428c6b3674a4c1515d",
+      "sha256": "ba923a034d103a6bae254b26820da28a5883a51ad6f3448d8047f138759b105f"
+    },
+    "tests/camera-matte.test.mjs": {
+      "gitBlob": "41e359e0d78dc6cd24f1307dfe81b26a22a03f5e",
+      "sha256": "2838cb768182f98d4b523ef67a6661a3a59d10dfeb56c79c38ad2ad5a38a0a71"
+    },
+    "tests/retakes.test.mjs": {
+      "gitBlob": "4fc743289702978882f75cce65a57c3031f41f78",
+      "sha256": "cc6b507f79acdbf9694125dfa76a9612f886b493aa67bbcf7001f55625b52d8e"
+    },
+    "tests/routing.test.mjs": {
+      "gitBlob": "622b3bc3b1a39b29f3d222b6ceedfb857ce7f945",
+      "sha256": "2091cb77f754dee19b820876d07c0adff2687b098a33fba487e27f55622a027f"
+    },
+    "tests/speech.test.mjs": {
+      "gitBlob": "8d2e3639a538ec9256e556992e15a7e8a5f0abef",
+      "sha256": "a34f7542ad0506d032c8c42ff2dfb7beca713a60579738ee14dad66f18f70c10"
+    },
+    "tests/studio-recording.test.mjs": {
+      "gitBlob": "3c46618f404595cdcfa906a96a04464d6b37d300",
+      "sha256": "e5ad945ce7d3bcf519e90c8706b6ea20b22f1830c2a58c3579e57c11d033e90a"
+    },
+    "tests/studio.test.mjs": {
+      "gitBlob": "94278e71dd5e8a1b369882615b631a20ec61a8d1",
+      "sha256": "c3ddf020efc6b6ec61e2c09000e73ce880ee21b4fe57b16a34f61e1e6f28916e"
+    },
+    "tests/test_camera.py": {
+      "gitBlob": "2fe0069baa652872028157868b9a65c6fe792a04",
+      "sha256": "ab24d313dce7ca34d03136a96a43f104be838ff933750d76bbe6fedcf0921660"
+    },
+    "tests/test_delivery.py": {
+      "gitBlob": "e568d0325f4c2df14a48bbb8e4381220029cc23b",
+      "sha256": "f5af6cf1b19b1da47dc5a5cb33ef86712fa748b35629dffd5417828d0005b755"
+    },
+    "tests/test_generic_plan.py": {
+      "gitBlob": "a0953299f5f1cdecc32643f1789e86d90026be2f",
+      "sha256": "ecc85b56d3cea0398350de4d6abf77d676a5cbf528d25ee92ddaa24efffe8f67"
+    },
+    "tests/test_publishing.py": {
+      "gitBlob": "a5edde5a8b5f953ec874f078a08059e5abd98230",
+      "sha256": "1f6b104b0668f1fda5f0bf7660d22a226dee302976eeccef484ac18cf1f56f6c"
+    },
+    "tests/test_speech_timing.py": {
+      "gitBlob": "5995a4a3aa513ae4aa4517d5bf2eda82b2b637a0",
+      "sha256": "14c51ddc948962efac8e3200dfac24988daf1b0f7479a5c6d7876dd7bf1d1c41"
+    },
+    "tests/test_studio_library.py": {
+      "gitBlob": "2ed43f124f16fe61d3206ea55c6095d0000ff73b",
+      "sha256": "c5bf23a8d00a9123caea2bb303b3f5bcdbc1e7d13baaffcf801db29bb447893d"
+    },
+    "tests/test_studio_restart.py": {
+      "gitBlob": "41522765913b532ec0c331666f8a2b58ebdaf53c",
+      "sha256": "b55c5820ebb75dbc37dfd4e9535263faaa0424b699a93387baf7d05d4847488a"
+    },
+    "tests/test_studio_server.py": {
+      "gitBlob": "aa7d6a1a021677efb82f3c7be590b719bcf58fa5",
+      "sha256": "9b283404e0ed308e745002ec7e5c7f40704a7020fba8aa4e366355512163309b"
+    },
+    "tests/test_transcript.py": {
+      "gitBlob": "c3327c944f787c1054e2496bf8ae48137e6d6c37",
+      "sha256": "0811cb128d55ea24e2ffc5044475a3bb043902e5223a64ed26bb33e676ba02de"
+    },
+    "tests/test_transcription.py": {
+      "gitBlob": "d1fbcc8b11918aff62889c7891950d92232fd85e",
+      "sha256": "99e47ca9cfe07bd159264bd575c26dbbdaf42c0848f818b645c85b78a71d7f5b"
+    },
+    "tests/thumbnail-placement.test.mjs": {
+      "gitBlob": "dd1c26ed2765865b02d26f3ff2379d85a0b7bcc4",
+      "sha256": "d9efb10faab1879c854570b37aa3a15aae7f9f845e4c1cb4d86b5ad407412e3c"
+    },
+    "tests/timeline.test.mjs": {
+      "gitBlob": "e230808c4dc0ddf979b0f01cdb14222db381a2d3",
+      "sha256": "42f9a114e83c04e5ff992cfb4aa94b39c9f707ec2f7f7730898de8b07f38223f"
+    },
+    "tests/transcription.test.mjs": {
+      "gitBlob": "db7be0c0c2671ffb44b0e59e47cf0267973c7b1b",
+      "sha256": "0e784939f3afb08294751bbf311450ef022bd5b31c3f4ed69cc259869a196f88"
+    }
+  },
+  "pythonTests": {
+    "files": {
+      "tests/test_camera.py": [
+        "test_camera_requires_unchanged_local_media",
+        "test_camera_rejects_invalid_placements[file-../camera.webm]",
+        "test_camera_rejects_invalid_placements[media_start--1]",
+        "test_camera_rejects_invalid_placements[media_end-6]",
+        "test_camera_rejects_invalid_placements[source_in-nan]",
+        "test_camera_can_be_disabled",
+        "test_camera_rejects_unsafe_mattes[color-#000000]",
+        "test_camera_rejects_unsafe_mattes[type-arbitrary-filter]",
+        "test_camera_rejects_unsafe_mattes[similarity-nan]",
+        "test_camera_rejects_unsafe_mattes[blend--1]",
+        "test_camera_rejects_unsafe_mattes[spill-inf]",
+        "test_real_ffmpeg_matte_preserves_black_and_feathers_edges[False]",
+        "test_real_ffmpeg_matte_preserves_black_and_feathers_edges[True]",
+        "test_keyed_clips_have_no_rectangular_border",
+        "test_camera_segments_are_contiguous_and_latest_retake_wins",
+        "test_subframe_camera_boundaries_do_not_drop_film_frames"
+      ],
+      "tests/test_delivery.py": [
+        "test_upload_page_preserves_copy_fields_and_reports_missing_captions",
+        "test_invalid_upload_fields_fail_before_encoding[change0]",
+        "test_invalid_upload_fields_fail_before_encoding[change1]",
+        "test_invalid_upload_fields_fail_before_encoding[change2]",
+        "test_invalid_upload_fields_fail_before_encoding[change3]",
+        "test_latest_take_skips_a_newer_incompatible_script"
+      ],
+      "tests/test_generic_plan.py": [
+        "test_external_plan_commands_use_its_workspace_and_detect_stale_sources",
+        "test_artifact_names_are_plan_driven_and_path_safe",
+        "test_declared_command_failure_reports_its_stderr"
+      ],
+      "tests/test_publishing.py": [
+        "test_script_srt_preserves_every_word_and_timeline",
+        "test_placement_rejects_invalid_bounds[change0]",
+        "test_placement_rejects_invalid_bounds[change1]",
+        "test_placement_rejects_invalid_bounds[change2]",
+        "test_placement_rejects_invalid_bounds[change3]",
+        "test_placement_rejects_invalid_bounds[change4]",
+        "test_placement_rejects_invalid_bounds[change5]",
+        "test_native_alpha_portrait_composition_and_mirroring",
+        "test_runner_cancellation_stops_the_owned_process",
+        "test_real_4k_job_embeds_script_captions_and_reuses_package[YouTube1_1]",
+        "test_real_4k_job_embeds_script_captions_and_reuses_package[IndependentFilm]",
+        "test_cancellation_releases_owned_windows_descendants"
+      ],
+      "tests/test_speech_timing.py": [
+        "test_dotenv_is_literal_local_and_never_returned",
+        "test_deepgram_only_grants_temporary_tokens",
+        "test_invalid_natural_timing_is_rejected[bad0]",
+        "test_invalid_natural_timing_is_rejected[bad1]",
+        "test_invalid_natural_timing_is_rejected[bad2]",
+        "test_invalid_natural_timing_is_rejected[bad3]",
+        "test_spoken_chapters_use_audio_time_and_grace_is_bounded",
+        "test_every_authored_trigger_exists_and_is_ordered",
+        "test_final_alignment_requires_word_times_and_does_not_rewrite_audio",
+        "test_real_4k_export_holds_visuals_until_the_recorded_voice_finishes[False]",
+        "test_real_4k_export_holds_visuals_until_the_recorded_voice_finishes[True]",
+        "test_short_animation_template_has_a_valid_default_entrance",
+        "test_final_alignment_accepts_spoken_technical_terms_and_digits"
+      ],
+      "tests/test_studio_library.py": [
+        "test_catalog_never_executes_plans_and_only_opens_authorized_workspace_paths",
+        "test_switching_preserves_server_takes_private_tokens_and_active_export",
+        "test_start_and_studio_are_optional_plan_launchers",
+        "test_stop_does_not_load_a_plan_and_reports_already_stopped"
+      ],
+      "tests/test_studio_restart.py": [
+        "test_shutdown_requires_origin_and_token",
+        "test_repeated_and_simultaneous_launches_replace_the_process",
+        "test_unrelated_application_is_preserved"
+      ],
+      "tests/test_studio_server.py": [
+        "test_recorded_camera_range_playback_and_native_4k_upload",
+        "test_saving_session_keeps_canonical_plan_and_audio",
+        "test_joined_preview_preserves_chapter_frames",
+        "test_publishing_routes_are_private_and_resolve_loaded_audio",
+        "test_sse_progress_and_atomic_portrait_save",
+        "test_hosted_transcription_routes_keep_credentials_and_review_private",
+        "test_speech_grant_requires_private_origin_and_returns_only_temporary_auth",
+        "test_natural_session_can_outlast_template_but_requires_valid_mapping",
+        "test_automatic_save_cleanup_keeps_only_current_pair_and_validates_requests"
+      ],
+      "tests/test_transcript.py": [
+        "test_actual_srt_preserves_time_and_multiline_text",
+        "test_invalid_captions_are_rejected[The written plan is not a timed transcript.]",
+        "test_invalid_captions_are_rejected[1\\n00:00:02,000 --> 00:00:01,000\\nBackward.]",
+        "test_invalid_captions_are_rejected[1\\n00:62:00,000 --> 00:62:02,000\\nInvalid minute.]",
+        "test_review_flags_terms_without_claiming_pronunciation_accuracy"
+      ],
+      "tests/test_transcription.py": [
+        "test_official_stt_payload_never_prompts_with_the_script",
+        "test_format_fallback_is_narrow_and_errors_never_expose_secrets[400-response_format verbose_json is not supported-True]",
+        "test_format_fallback_is_narrow_and_errors_never_expose_secrets[400-bad audio-False]",
+        "test_format_fallback_is_narrow_and_errors_never_expose_secrets[401-sk-or-v1-obviously-fake-test-credential-False]",
+        "test_format_fallback_is_narrow_and_errors_never_expose_secrets[402-insufficient credit-False]",
+        "test_format_fallback_is_narrow_and_errors_never_expose_secrets[429-rate limit-False]",
+        "test_format_fallback_is_narrow_and_errors_never_expose_secrets[503-sk-or-v1-obviously-fake-test-credential-False]",
+        "test_timeout_is_not_automatically_retried",
+        "test_redirect_does_not_forward_the_bearer_key",
+        "test_live_pricing_shape_and_fallback_are_honest",
+        "test_timestamps_are_absolute_and_invalid_provider_values_are_discarded",
+        "test_fallback_captions_preserve_recognized_text_with_readable_lines",
+        "test_curly_apostrophes_match_straight_apostrophes",
+        "test_chunks_cover_every_frame_and_never_exceed_the_upload_window",
+        "test_session_and_environment_credentials_are_never_returned",
+        "test_remembered_key_is_encrypted_and_survives_backend_restart",
+        "test_real_ffmpeg_audio_review_cache_and_published_delivery_are_independent",
+        "test_resume_only_resends_unfinished_chunks",
+        "test_cancellation_caches_inflight_response_without_starting_next_chunk",
+        "test_changed_wav_is_rejected_before_audio_upload"
+      ]
+    },
+    "passed": 91,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 36.59
+  },
+  "javascriptTests": {
+    "files": [
+      "tests/camera-matte.test.mjs",
+      "tests/retakes.test.mjs",
+      "tests/routing.test.mjs",
+      "tests/speech.test.mjs",
+      "tests/studio-recording.test.mjs",
+      "tests/studio.test.mjs",
+      "tests/thumbnail-placement.test.mjs",
+      "tests/timeline.test.mjs",
+      "tests/transcription.test.mjs"
+    ],
+    "totals": {
+      "tests": 29,
+      "pass": 29,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "seconds": 0.282
+  },
+  "wheel": {
+    "passed": true,
+    "wheel": "manimext_studio-0.1.0-py3-none-any.whl",
+    "wheelSha256": "63b4004f535b0a77a4291785532513b182fb99a7fce21f676ef593372d547ee9",
+    "moduleCount": 26,
+    "resourceCount": 25,
+    "recordHashesVerified": true,
+    "importedFromWheel": true,
+    "externalWorkspace": true,
+    "isolatedSitePackages": true,
+    "networkAccess": false,
+    "programOutput": "A standalone recording tool.",
+    "seconds": 3.111
+  },
+  "ruff": {
+    "version": "ruff 0.16.10",
+    "paths": [
+      "manimext",
+      "scripts/film.py",
+      "scripts/setup.py",
+      "scripts/verify_delivery.py",
+      "scripts/verify_transparency.py",
+      "tests/test_camera.py",
+      "tests/test_delivery.py",
+      "tests/test_generic_plan.py",
+      "tests/test_publishing.py",
+      "tests/test_speech_timing.py",
+      "tests/test_studio_library.py",
+      "tests/test_studio_restart.py",
+      "tests/test_studio_server.py",
+      "tests/test_transcript.py",
+      "tests/test_transcription.py"
+    ],
+    "lintExitCode": 0,
+    "formatExitCode": 0,
+    "formatterSummary": "41 files already formatted",
+    "wholeRepositoryClean": false
+  },
+  "environment": {
+    "initialCollectionFailed": true,
+    "initialReason": "Default Python lacked project-local PyAV",
+    "successfulRun": "Python 3.14.5 with installed project packages on PYTHONPATH",
+    "physicalCameraAndMicrophoneTested": false,
+    "liveSpeechServiceTested": false,
+    "paidTranscriptionRequested": false,
+    "youtubeUploadRequested": false,
+    "latexAndManimSceneRenderingTested": false,
+    "standaloneCommands": [
+      "--help",
+      "execute Film.py",
+      "plan Film.py"
+    ]
+  },
+  "temporaryResources": {
+    "retained": false,
+    "evidence": "Source hashes, test names, counts and wheel identity retained in this report",
+    "removed": [
+      "pytest-generated fixtures and synthetic media",
+      "wheel source snapshot and build output",
+      "unpacked wheel and demo workspace",
+      "temporary test reports and logs"
+    ]
+  }
+}

@@ -81,6 +81,8 @@ The [decision recorded at the fixed-message scope](PADDING_47_48_SOURCE_MAP.md#f
 
 ### Eight acceptance gates
 
+The [independent studio check](STUDIO_VALIDATION.md) at `df34bdd1` passed 91 Python tests, 29 JavaScript test entries and a standalone wheel check. Its scoped lint and formatting checks passed. F27 remains open for the frozen challenge routes and broader repository findings.
+
 | Gate | State and dependency |
 | --- | --- |
 | **F07-C / 47-48** | Open for both host mappings and separate receipts. |
