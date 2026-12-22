@@ -355,7 +355,9 @@
       "dependsOn": [
         "F24"
       ],
-      "exit": "Audit clean-checkout bytes/transport, all source-law and algorithmic premises, exact names and allowed axioms."
+      "exit": "Audit clean-checkout bytes/transport, all source-law and algorithmic premises, exact names and allowed axioms.",
+      "workspaceComparison": "docs/benchmarks/repository-hygiene.json",
+      "workspaceScope": "At 175a76b2 all 25,293 tracked regular files matched directly or after newline conversion. The frozen release checkout is still required."
     },
     {
       "id": "F26",
@@ -376,6 +378,8 @@
         "F07-C2"
       ],
       "exit": "Reproduce adopted manual/reference Python/C# routes and pinned computational evidence against the same built state. Report or resolve outstanding repository-wide Ruff failures separately.",
+      "ruffReport": "docs/benchmarks/repository-hygiene.json",
+      "ruffStatus": "Reported for 175a76b2 with Ruff 0.16.10. Configured lint and format checks both failed, affecting 221 distinct files. Frozen native evidence remains open.",
       "partialEvidence66": "docs/benchmarks/fault66-f27-current-native-recheck.json: current paired 66 controlled paths pass; full frozen-source F27 remains open"
     },
     {

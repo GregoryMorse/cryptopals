@@ -1,0 +1,264 @@
+{
+  "asOf": "2026-12-22",
+  "commit": "175a76b2117a423b1ccfdddb73e0eada3f207681",
+  "scope": "Repository file comparison and Ruff diagnostics only",
+  "frozenRelease": false,
+  "challengeStatusChanged": false,
+  "transport": {
+    "commit": "175a76b2117a423b1ccfdddb73e0eada3f207681",
+    "files": 25293,
+    "bytes": 541842545,
+    "gitlinks": {
+      "vendor/manim": "861cd4849b17db1db3515b531ffe80b297848f93"
+    },
+    "counts": {
+      "identical": 11218,
+      "crlfOnly": 14075
+    },
+    "byRoot": {
+      "(root)": {
+        "identical": 2,
+        "crlfOnly": 7
+      },
+      "CSharp": {
+        "crlfOnly": 90,
+        "identical": 62
+      },
+      "LICENSES": {
+        "identical": 1
+      },
+      "Python": {
+        "crlfOnly": 82,
+        "identical": 73
+      },
+      "VideoPlan": {
+        "crlfOnly": 8
+      },
+      "data": {
+        "identical": 40,
+        "crlfOnly": 13
+      },
+      "docs": {
+        "identical": 739,
+        "crlfOnly": 730
+      },
+      "examples": {
+        "identical": 5
+      },
+      "lean": {
+        "crlfOnly": 7475,
+        "identical": 7801
+      },
+      "manimext": {
+        "crlfOnly": 48,
+        "identical": 5
+      },
+      "outputs": {
+        "identical": 2116,
+        "crlfOnly": 5567
+      },
+      "scripts": {
+        "identical": 333,
+        "crlfOnly": 27
+      },
+      "tests": {
+        "identical": 41,
+        "crlfOnly": 28
+      }
+    },
+    "different": [],
+    "caseInsensitiveCollisions": 0
+  },
+  "ruff": {
+    "version": "ruff 0.16.10",
+    "os": "Windows",
+    "inputs": {
+      "python": 910,
+      "toml": 3,
+      "gitignore": 1,
+      "blobCount": 914,
+      "selectionSha256": "ca6a869674d8c321fdc89c7d68953d5fc262a3e21ab24b3f6b6735c55fa6022e",
+      "worktreeIdentical": 534,
+      "worktreeCrlfOnly": 380,
+      "source": "Git blobs with LF endings",
+      "fingerprint": "SHA-256 over records in path order, each encoded in UTF-8 as Git blob ID, space, path with forward slashes, LF"
+    },
+    "forBothScopes": {
+      "projectExcludedPython": 12,
+      "formatterExcludedProjectMetadata": 2,
+      "cache": false,
+      "filesRewritten": 0
+    },
+    "configured": {
+      "respectGitignore": true,
+      "checkedPathsSha256": "8f766efca8fff2b55509209d2c5d102546062fd30c8401ad90306c13980bacb1",
+      "checked": 555,
+      "lintExit": 1,
+      "formatExit": 1,
+      "diagnostics": 2116,
+      "lintFiles": 155,
+      "formatFiles": 216,
+      "both": 150,
+      "any": 221,
+      "ruleCounts": {
+        "B007": 3,
+        "B023": 27,
+        "B904": 1,
+        "B905": 5,
+        "E402": 23,
+        "E501": 1866,
+        "E701": 5,
+        "E702": 4,
+        "E731": 8,
+        "F401": 2,
+        "F541": 7,
+        "F841": 3,
+        "I001": 161,
+        "UP022": 1
+      },
+      "excludedByRoot": {
+        "Python": 11,
+        "VideoPlan": 1,
+        "outputs": 345
+      },
+      "byRoot": {
+        "Python": {
+          "checked": 144,
+          "diagnostics": 33,
+          "lint": 12,
+          "format": 44,
+          "both": 12
+        },
+        "VideoPlan": {
+          "checked": 7,
+          "diagnostics": 0,
+          "lint": 0,
+          "format": 0,
+          "both": 0
+        },
+        "manimext": {
+          "checked": 27,
+          "diagnostics": 0,
+          "lint": 0,
+          "format": 0,
+          "both": 0
+        },
+        "outputs": {
+          "checked": 0,
+          "diagnostics": 0,
+          "lint": 0,
+          "format": 0,
+          "both": 0
+        },
+        "pyproject.toml": {
+          "checked": 1,
+          "diagnostics": 0,
+          "lint": 0,
+          "format": 0,
+          "both": 0
+        },
+        "scripts": {
+          "checked": 316,
+          "diagnostics": 2054,
+          "lint": 133,
+          "format": 155,
+          "both": 129
+        },
+        "tests": {
+          "checked": 60,
+          "diagnostics": 29,
+          "lint": 10,
+          "format": 17,
+          "both": 9
+        }
+      },
+      "formatterSummary": "216 files would be reformatted, 337 files already formatted"
+    },
+    "includingIgnored": {
+      "respectGitignore": false,
+      "checkedPathsSha256": "7219f2f85e532c3ff1b7fe48c7ce88e0001829f907d23e856092c6f045e730f3",
+      "checked": 900,
+      "lintExit": 1,
+      "formatExit": 1,
+      "diagnostics": 11168,
+      "lintFiles": 500,
+      "formatFiles": 561,
+      "both": 495,
+      "any": 566,
+      "ruleCounts": {
+        "B007": 6,
+        "B020": 9,
+        "B023": 40,
+        "B904": 1,
+        "B905": 7,
+        "E402": 281,
+        "E501": 9758,
+        "E701": 136,
+        "E702": 164,
+        "E731": 9,
+        "F401": 124,
+        "F541": 11,
+        "F841": 3,
+        "I001": 617,
+        "UP022": 1,
+        "UP033": 1
+      },
+      "excludedByRoot": {
+        "Python": 11,
+        "VideoPlan": 1
+      },
+      "byRoot": {
+        "Python": {
+          "checked": 144,
+          "diagnostics": 33,
+          "lint": 12,
+          "format": 44,
+          "both": 12
+        },
+        "VideoPlan": {
+          "checked": 7,
+          "diagnostics": 0,
+          "lint": 0,
+          "format": 0,
+          "both": 0
+        },
+        "manimext": {
+          "checked": 27,
+          "diagnostics": 0,
+          "lint": 0,
+          "format": 0,
+          "both": 0
+        },
+        "outputs": {
+          "checked": 345,
+          "diagnostics": 9052,
+          "lint": 345,
+          "format": 345,
+          "both": 345
+        },
+        "pyproject.toml": {
+          "checked": 1,
+          "diagnostics": 0,
+          "lint": 0,
+          "format": 0,
+          "both": 0
+        },
+        "scripts": {
+          "checked": 316,
+          "diagnostics": 2054,
+          "lint": 133,
+          "format": 155,
+          "both": 129
+        },
+        "tests": {
+          "checked": 60,
+          "diagnostics": 29,
+          "lint": 10,
+          "format": 17,
+          "both": 9
+        }
+      },
+      "formatterSummary": "561 files would be reformatted, 337 files already formatted"
+    }
+  }
+}
