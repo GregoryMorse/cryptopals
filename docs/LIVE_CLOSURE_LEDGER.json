@@ -324,6 +324,7 @@
       "challenges": [],
       "status": "open",
       "dependsOn": [],
+      "localFileInventory": "docs/benchmarks/edition-file-inventory.json",
       "exit": "The 43-paper source comparison, four local mathematical qualifications and all 256 individual scope links passed. See docs/PAPER_DOMAIN_REVIEW.md and docs/benchmarks/paper-domain-review.json. Verify the Naito English/ICISC and P18 editions, P20-T1..T4 and challenge wording against primary evidence. Recheck the reviewed domains on frozen sources and leave unsupported attributions unverified."
     },
     {

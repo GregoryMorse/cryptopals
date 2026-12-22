@@ -84,7 +84,7 @@ The [decision recorded at the fixed-message scope](PADDING_47_48_SOURCE_MAP.md#f
 | Gate | State and dependency |
 | --- | --- |
 | **F07-C / 47-48** | Open for both host mappings and separate receipts. |
-| **F22 / research** | Open: paper and errata attribution. |
+| **F22 / research** | Open for paper and errata attribution. The [local file inventory](ERRATA_EVIDENCE.md#local-edition-files) confirms four prior PDF hashes. The English Naito and ICISC files contain HTML. P18 remains unverified. |
 | **F23 / Schoof/SEA** | Open for final source, cost and paper comparison. Current scoped checks pass. |
 | **F24 / inventory** | Open after 47/48 acceptance. |
 | **F25 / premises** | Open after F24. |

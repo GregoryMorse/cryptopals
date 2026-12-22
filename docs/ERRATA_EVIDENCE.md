@@ -9,6 +9,21 @@
 
 The edition checks and mathematical evidence below use the local research record. The [reconciliation receipt](benchmarks/errata-evidence-reconciliation.json) pins the editions, disposition records, and exact Lean declarations used here.
 
+## Local edition files
+
+On 2026-12-22, six files in the two local paper caches had a `.pdf` suffix. **Four were PDFs and two were HTML.** The [file inventory](benchmarks/edition-file-inventory.json) records the exact sizes, hashes, formats and page counts. None of the six files is tracked by Git.
+
+| Record | Current local file | Evidence |
+| --- | --- | --- |
+| Wang, earlier and later copies | Two separate 18-page PDFs | Each matches its own previously recorded SHA-256. |
+| Naito, Japanese report | Eight-page PDF | Matches the recorded SHA-256. |
+| P17, author copy | 17-page PDF | Matches the recorded SHA-256. |
+| Naito, English ePrint | 14,137 bytes of HTML | No PDF page count. The HTML hash identifies this local file only. |
+| Naito, ICISC chapter | 247,087 bytes of HTML | No PDF page count. The HTML hash identifies this local file only. |
+| P18 | No matching PDF in either inspected cache | Raw edition remains unverified. |
+
+The three-page and 13-page descriptions in the [historical review](MD4_PRIMARY_VERSION_REVIEW.md#version-identities-and-review-limits) refer to earlier website printouts. Neither page count applies to the present HTML files. Both PDF readers agreed on the four page counts above. No pages were visually reviewed and no publication was fetched. This inventory changes no edition attribution or mathematical disposition.
+
 ## Paper editions and mathematical dispositions
 
 | Edition | Local evidence |
@@ -16,8 +31,8 @@ The edition checks and mathematical evidence below use the local research record
 | Wang, earlier EUROCRYPT mirror | The retained raw PDF matches its recorded SHA-256. [Version comparison](MD4_PRIMARY_VERSION_REVIEW.md#version-identities-and-review-limits) |
 | Wang, current EUROCRYPT cache | The retained raw PDF matches its distinct SHA-256. The visual comparison covers pages 9, 15, and 16. [Version comparison](MD4_PRIMARY_VERSION_REVIEW.md#version-identities-and-review-limits) |
 | Naito, Japanese technical report | The retained raw PDF matches its recorded SHA-256. The prior visual review covers all eight pages. [Version comparison](MD4_PRIMARY_VERSION_REVIEW.md#version-identities-and-review-limits) |
-| Naito, five-page English ePrint | Retained indexed primary text and a local website printout. Raw primary PDF and visual verification remain open. [Version comparison](MD4_PRIMARY_VERSION_REVIEW.md#version-identities-and-review-limits) |
-| Naito, published ICISC chapter | Retained indexed primary text through Table 21 and a local website printout. Raw primary PDF and visual verification remain open. [Version comparison](MD4_PRIMARY_VERSION_REVIEW.md#version-identities-and-review-limits) |
+| Naito, five-page English ePrint | Earlier review used indexed primary text. The [current local file](#local-edition-files) contains HTML. Raw primary PDF and visual verification remain open. [Version comparison](MD4_PRIMARY_VERSION_REVIEW.md#version-identities-and-review-limits) |
+| Naito, published ICISC chapter | Earlier review used indexed primary text through Table 21. The [current local file](#local-edition-files) contains HTML. Raw primary PDF and visual verification remain open. [Version comparison](MD4_PRIMARY_VERSION_REVIEW.md#version-identities-and-review-limits) |
 | Kelsey–Schneier, author-hosted P17 edition | The retained raw PDF matches the visual-review SHA-256. The reviewed indexing and storage corrections have exact Lean counterexamples and corrected identities. [Hash-construction errata](HASH_CONSTRUCTION_ERRATA.md) |
 | Kelsey–Kohno, P18 qualification | The reviewed edition is identified in the scope record. Raw edition verification remains open. The duplicate-parent example and whole-event result apply on their stated finite domains and laws. [P16–P18 scope receipt](benchmarks/paper-scope-p16-p18.json) |
 

@@ -19,6 +19,8 @@ The [9 open work units](CURRENT_STATUS.md#work-units-inside-the-open-gates) incl
 
 **Repository checks on 2026-12-22.** The [F27 lint report and F25 workspace comparison](REPOSITORY_HYGIENE.md) cover commit `175a76b2`. Ruff flagged 221 distinct files under the configured exclusions. All 25,293 tracked regular files matched the commit either directly or after newline conversion. The nine untracked Lean drafts were outside that snapshot. The final checkout and release checks remain open.
 
+**F22 edition inventory on 2026-12-22.** The [six cached files](ERRATA_EVIDENCE.md#local-edition-files) include four PDFs with matching prior hashes and two HTML documents. The English Naito, ICISC and P18 primary PDFs remain unverified. The paper and challenge attributions remain open.
+
 The [Challenge 66 dependency replay](benchmarks/fault66-supported-fresh-closure.json) passed on 325 rebuilt project modules. Its 1,657 queries cover 1,646 distinct names. The [scope and reproduction notes](FAULT66_FULL_WIDTH_MATH.md#dependency-replay) explain the assumptions and warnings. This adds evidence to the same accepted result and leaves the queue unchanged.
 
 **F22 update.** All 94 affected paper modules compiled and 1,234 public names passed their axiom checks. The [paper comparison](PAPER_SCOPE_ALL_43.md#current-source-comparison) and [local qualifications](ERRATA_EVIDENCE.md#challenge-text-errata) now have [256 clause-specific scope notes](PAPER_DOMAIN_REVIEW.md). Primary-edition attribution, four Naito observations, public challenge wording and rechecking the interpretations on final sources remain open.

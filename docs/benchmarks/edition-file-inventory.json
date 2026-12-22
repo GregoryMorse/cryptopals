@@ -1,0 +1,83 @@
+{
+  "asOf": "2026-12-22",
+  "baseCommit": "e712296261cda2defdbe4f6e83d6778220011dbc",
+  "scope": "Offline metadata for files with PDF names in the two local edition caches",
+  "directories": [
+    "tmp/pdfs",
+    "outputs/research/mathematics/paper-primary-sources"
+  ],
+  "priorRecord": "docs/benchmarks/errata-evidence-reconciliation.json",
+  "priorRecordSha256Lf": "10c5cb7d6026d6d6d55f80efc3078eac713181c8da334b7f98f4575113a5bb2d",
+  "trackedFiles": 0,
+  "counts": {
+    "pdfNames": 6,
+    "parseablePdfs": 4,
+    "priorPdfHashesMatched": 4,
+    "htmlDocuments": 2
+  },
+  "methods": {
+    "hash": "SHA-256 of exact file bytes",
+    "pdf": "PDF header and page count agreement between pypdf 6.16.1 and PyMuPDF 1.27.2.3",
+    "html": "HTML doctype and opening and closing html tags with no PDF header or EOF marker",
+    "priorHashMatch": "Null means the earlier raw-edition list provided no comparison hash. HTML hashes identify only local HTML."
+  },
+  "files": {
+    "wang-earlier": {
+      "path": "outputs/research/mathematics/paper-primary-sources/P19-Wang-MD4.pdf",
+      "bytes": 212042,
+      "format": "pdf",
+      "pages": 18,
+      "sha256": "351741d8a4f46a4779b7c46b6a10788ffe3cc1d8ecc42f7aa814c86dfa98dbbb",
+      "priorHashMatch": true
+    },
+    "wang-current-cache": {
+      "path": "tmp/pdfs/wang-md4-eurocrypt2005.pdf",
+      "bytes": 160208,
+      "format": "pdf",
+      "pages": 18,
+      "sha256": "0503deca6781d3d4d5e8bb4e958737c70b1036b676e9b4a3e5bf4f524a6a59d4",
+      "priorHashMatch": true
+    },
+    "naito-japanese-report": {
+      "path": "tmp/pdfs/naito-md4-technical-report.pdf",
+      "bytes": 908947,
+      "format": "pdf",
+      "pages": 8,
+      "sha256": "7f4876cb00892ab9494a622f8cdb71d8b10be89ccc8013f4e8dfa93e065948f4",
+      "priorHashMatch": true
+    },
+    "p17-author-hosted": {
+      "path": "outputs/research/mathematics/paper-primary-sources/P17-author-preimages.pdf",
+      "bytes": 781481,
+      "format": "pdf",
+      "pages": 17,
+      "sha256": "0b1d55647208e9181c4b616c4a4c2d38c754d5431d13d0cf122c64ab507379e4",
+      "priorHashMatch": true
+    },
+    "naito-english-summary": {
+      "path": "tmp/pdfs/naito-md4-eprint-2005-151.pdf",
+      "bytes": 14137,
+      "format": "html",
+      "pages": null,
+      "sha256": "87c7db767a279cbe6a39dd414f75d4587862564bfeaefc71b1ad60ffb42f337d",
+      "priorHashMatch": null
+    },
+    "naito-published-chapter": {
+      "path": "tmp/pdfs/naito-md4-icisc2005.pdf",
+      "bytes": 247087,
+      "format": "html",
+      "pages": null,
+      "sha256": "3a1b33a6a241a29504c4933d4b8b16f2ba2613410cafb384be7003756ed66654",
+      "priorHashMatch": null
+    }
+  },
+  "primaryPdfsStillUnverified": [
+    "naito-english-summary",
+    "naito-published-chapter",
+    "P18"
+  ],
+  "remoteFetch": false,
+  "visualReview": false,
+  "newEditionAttributions": 0,
+  "completeF22": false
+}
